@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-01",
- "built": "2026-12-01 17:49 IST",
+ "built": "2026-12-01 21:23 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -26,30 +26,30 @@
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.51,
-   "change_pct": -0.51,
-   "asof": "01 Dec 16:39 IST"
+   "value": 92.49,
+   "change_pct": -0.54,
+   "asof": "01 Dec 20:06 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 89.8,
-   "change_pct": -6.13,
-   "asof": "01 Dec 17:38 IST"
+   "value": 91.82,
+   "change_pct": -4.01,
+   "asof": "01 Dec 21:13 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3684.0,
-   "change_pct": 0.51,
-   "asof": "01 Dec 17:38 IST"
+   "value": 3633.0,
+   "change_pct": -0.9,
+   "asof": "01 Dec 21:13 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 4.92,
-   "change_pct": -0.26,
-   "asof": "01 Dec 01:29 IST"
+   "value": 5.04,
+   "change_pct": 2.42,
+   "asof": "01 Dec 21:08 IST"
   }
  ],
  "features": {
@@ -79,9 +79,51 @@
  },
  "desks": {
   "Policy": {
-   "total": 430,
-   "new_today": 5,
+   "total": 434,
+   "new_today": 9,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 44,
+     "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
+     "date": "2026-11-27",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Notifications - Reserve Bank of India",
+     "lead": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 , where under banks have been directed to undertake diligence measures, monitor the transactions meticulously to identify the accounts, which are operated as Money ...",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 44,
+     "title": "RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062",
+     "date": "2026-11-27",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "The Reserve Bank had issued the draft Reserve Bank of India (Know Your Customer) Amendment Directions, 2026 on September 11, 2026, for seeking feedback from stakeholders. The draft Amendment Directions proposed a Standard Operating Procedure (SOP) laying down a uniform, time-bound procedure for banks to suo moto place temporary debit holds on amounts or accounts suspected to be linked to money mule activity and cyber-enabled financial ...",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 8,
@@ -121,53 +163,33 @@
      "tags": [
       "Budget & Fiscal"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 7,
-     "priority": 39,
-     "title": "Public Sector Banks (PSBs) continue to raise profitability with efficient risk management",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343633",
-     "date": "2026-11-30",
-     "source": "PIB",
-     "label": "Banking & Rates",
-     "snippet": "The Public Sector Banks (PSBs) are now highly profitable with growing net profits reaching ~₹2 lakh crore in a financial year with significant growth in operating profits. Efficiency gains led by segm",
-     "lead": "Ministry of Finance Public Sector Banks (PSBs) continue to raise profitability with efficient risk management PSBs earned net profit of ~₹8 lakh crore in last five and half years while keeping provision coverage ratio of more than 95.0% as on 30.9.2026 PSBs achieve historically low stressed assets with Net NPA ratio to 0.33% as on 30.09.2026 PSBs Capital to Risk‑Weighted Assets Ratio (CRAR) reaches 16.9%; Each PSB has CRAR of more than ...",
-     "image": null,
-     "why": [
-      "Ministry of Finance",
-      "Large outlay (Rs 10,000 Cr or more)"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 7,
-     "priority": 39,
-     "title": "DGGI Patna Zonal Unit unearths GST refund fraud exceeding ₹88 crore in tobacco sector; Cigarettes valued at over ₹150 crore placed under prohibition",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343025",
-     "date": "2026-11-28",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "Continuing its sustained efforts to curb tax evasion in the tobacco sector, the Patna Zonal Unit of Directorate General of GST Intelligence (DGGI) has unearthed a syndicate engaged in fraudulent avail",
-     "lead": "Ministry of Finance DGGI Patna Zonal Unit unearths GST refund fraud exceeding ₹88 crore in tobacco sector; Cigarettes valued at over ₹150 crore placed under prohibition Posted On: 28 NOV 2026 3:36PM by PIB Delhi Continuing its sustained efforts to curb tax evasion in the tobacco sector, the Patna Zonal Unit of Directorate General of GST Intelligence (DGGI) has unearthed a syndicate engaged in fraudulent availment of GST refunds. ...",
-     "image": null,
-     "why": [
-      "GST change",
-      "Ministry of Finance"
-     ],
-     "tags": [
-      "Tax, Duties & Trade"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 25,
+   "new_today": 36,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 83,
+     "title": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission",
+     "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission",
+     "date": "2026-12-01",
+     "source": "YourStory",
+     "label": "India · Other",
+     "snippet": "SoketAI launched its open weight model EKA-1, a 26 billion parameter foundation model that has the ability to understand over 100 languages, including Indian, global and programming languages.",
+     "lead": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission SoketAI launched its open weight model EKA-1, a 26 billion parameter foundation model that has the ability to understand over 100 languages, including Indian, global and programming languages. Team YS 17696 Stories Tuesday December 01, 2026 , 2 min Read Bengaluru-headquartered Soket AI has raised $27 million in a seed round of funding led by IndiaAI Mission, with ...",
+     "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/SoketAI-final-1796117495716.png",
+     "why": [
+      "Funding",
+      "Sizeable deal (about $27M)"
+     ],
+     "tags": [
+      "Funding"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 10,
@@ -230,93 +252,71 @@
       "Funding",
       "AI & Deeptech"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 83,
-     "title": "ElevenLabs in talks to raise funding at $33bn valuation, reports say",
-     "url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest/",
-     "date": "2026-11-26",
-     "source": "Sifted",
-     "label": "Global · Other",
-     "snippet": "The AI voice startup is reportedly set to kick off fundraising efforts in first quarter of 2027.",
-     "lead": "AI voice startup ElevenLabs is in early talks with investors about a new funding round that could value the company at $33bn — three times the valuation it secured at the beginning of the year.",
-     "image": "https://images.sifted.eu/cdn-cgi/image/width=975,quality=75,fit=cover,format=auto/wp-content/uploads/2026/02/04150650/251222_Eleven-Labs3655-v1-1-e1770217781484.jpg",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $33,000M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 46,
+   "new_today": 70,
    "items": [
     {
      "desk": "Immigration",
-     "score": 6,
-     "priority": 55,
-     "title": "Karine Kneissl Rejects Claims of Harm to Austria After Moving to Russia and Relinquishing Citizenship",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZk1yUkdUZ194bHZmUVEzTW5uVHpSUG9XY0N0QmhkRjE4amkzVUJHSDVGdk5aSEdUY3ZVNFc2a1RJQ29QX18xRXFxQXFQMzJtV0g0elRXVm84QmxPbVIwbmhHNThCcVQtUkJSYVYtT0tpN3JkZ0E4TzBSaWZ6YWt3NWhxMndxMXFvbTN5MDQzZ25LQkRxbGY4NGU3RWtkTjB0dWpNZVNSTWNFZUxkbERRVA?oc=5",
-     "date": "2026-11-30",
-     "source": "112.ua",
-     "label": "Austria",
-     "snippet": "Karine Kneissl denies harming Austria by moving to Russia and renouncing citizenship, affirming her intention to maintain ties with her home country.",
-     "lead": "According to Espreso.tv : Karine Kneissl, who served as Austria's Foreign Minister from 2017 to 2019, denies allegations that her relocation to Russia has damaged Austria's interests. Despite holding a residence permit in Russia, she has publicly stated that she does not intend to acquire Russian citizenship. These remarks were made in an interview with Reuters on November 30. On November 17, Austrian authorities initiated an ...",
-     "image": "https://112.ua/uploads/nai_gen_1796049014_6b0d8876b5010.png",
+     "score": 8,
+     "priority": 67,
+     "title": "China Extends Visa-Free Entry for Korea, 48 Others to End-2028",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZEd0NsdXdTMjJNS1h3dXE2dnVYU0daR1lkRnBZczVRcnlzLW9GN1pCaTVMZ1k5TVlJalhiYVhoWWVsZXAtcjZyOXJoTkhtWjdhVENyczN5T1gyNWc2SE9GWTE0SUJhZUE3QzdQOFV3VGhQbW8tTkc2OFNaQkhtQmVueWpCQUNYdWpsdzVnQ09RTWpiQkVZbUtRMHpCbHc?oc=5",
+     "date": "2026-12-01",
+     "source": "Seoul Economic Daily",
+     "label": "South Korea",
+     "snippet": "China will extend visa-free entry for 49 countries, including South Korea, through Dec. 31, 2028, allowing stays of up to 30 days.",
+     "lead": "Korea, France, Germany, Italy Among 49 Countries Covered Visitors May Stay Up to 30 Days Without a Visa Published 2026.12.01. 17:18:29 | By Park Yoon-sun sepys@sedaily.com | Summary | Save A A A China will extend visa-free entry for nationals of 49 countries, including South Korea, by two more years through the end of 2028. Chinese Foreign Ministry spokesperson Mao Ning announced the decision at a regular briefing on the 1st, ...",
+     "image": "https://wimg.sedaily.com/news/cms/2026/12/01/news-p.v1.20261201.6f2623c157564ed79ed30ef12399e875_P1.png",
+     "why": [
+      "Announces a change",
+      "Major story (9 headlines that day)"
+     ],
+     "tags": [
+      "South Korea"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 7,
+     "priority": 58,
+     "title": "Belgian passport in 7th place, Dutch in 8th: one visa-free destination makes the difference",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ2VwZlRQT3RWM2Y2ZUs2VVBTU1Jwd2l1Zm1PY3dIdkt4WktlMGEzQlY0LUNGRDBOUmlLdUlOMWptQmtGVUpHVkxvOHU0SUhUTHkzdW83Z2tBbDRnQ3B3cG5YWTh4MVRQbXVzMVZEbVpHckZZdjBPMkZuY1JyTDMwS2hnYU1ieDRvNzgzTkNpeUZmamViMjZOWDUyaXduUkJOeV9naV9fUWVDWExCMTkzZHlVTk9Sc29pcTc4UA?oc=5",
+     "date": "2026-12-01",
+     "source": "Dit is Italië",
+     "label": "Netherlands",
+     "snippet": "Belgium and the Netherlands both have one of the strongest passports in the world. In the latest world rankings, they are even close to each other: Belgium occupies 7th place, with the Netherlands following in 8th. Remarkably enough, they achieve",
+     "lead": "Make This is Italy your Google favorite Belgium and the Netherlands both have one of the strongest passports in the world. In the latest global rankings, they are even very close to each other: Belgium occupies 7th place, with the Netherlands following in 8th. Remarkably, both countries achieve the same mobility score of 158 points. The difference lies in just one additional destination that Belgian citizens can visit completely ...",
+     "image": "https://www.ditisitalie.nl/wp-content/uploads/2026/12/Nl-paspoort.jpg",
      "why": [
       "Affects citizenship"
      ],
      "tags": [
       "Citizenship",
-      "Austria"
+      "Netherlands"
      ]
     },
     {
      "desk": "Immigration",
-     "score": 6,
-     "priority": 55,
-     "title": "French Senate votes to double cost of residency card applications and quadruple citizenship cost",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWG4zTER3MUJMcm1RMW9YVXVtcUp6Q2t5U1Z3LUdVc2syS1Bwa21nb2NhQmE2ZEpkQW9PdTZCWUFVQWlOU21LRDJwVXRjekx6MFpUeTlxYXBPb0psWnpyMWtoNndXWWxtZXVfOXFETVRDTEFSWWlkYnlhUFJmYUY3T0tpNWI2Yk5vaHIxSTIwalNxQnFGQ1dMZTVTazlQWlRBRVhUajJ6T3ppVkVIQ0JLZFJ5cWkzbWtuOUVyY2hBUmVBU2RTdjltMXJYT1B1ZGxndzk5RFBHdWE5MHNoWXVGMExaVlVrV0NiNG53Y2UzdDVsMEU?oc=5",
-     "date": "2026-11-30",
-     "source": "connexionfrance",
-     "label": "France",
-     "snippet": "Amendment would also increase naturalisation costs",
-     "lead": "Total costs for some residency card applications could increase to €700 and citizenship fee could rise to €1,000. The proposal has been included in the Senate’s version of the 2027 budget NeydtStock/Shutterstock Zane Lilley Zane Lilley Editorial Team - The Connexion Published Monday 30 November 2026 - 15:00 Modified Monday 30 November 2026 - 16:02 Make us preferred on Google France’s Senate has voted to double the cost of many ...",
-     "image": "https://image.connexionfrance.com/832566.jpg?imageId=832566&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=600",
+     "score": 7,
+     "priority": 58,
+     "title": "Sweden enforces higher salary requirement for work permit renewals",
+     "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPc013ZHVjRV9Pa3l1NlZycDBBVms0MTBtZTdnQzFGd1ZtLUVXeGVPWEV0ZHc0QzBuNmJRNWJmZ3hTRFR0dVg4S0hsLWI4aVlTWW1rNDlqeTUzc29pQVVmbUdiZDJDM1EtN2dwTWJSQU5lN0ozdVdDcWR3bXdqT1JHcTY3MUFNaHZJSThDYlJKQ2lQeWZLbHlBTjFxYVBmMUlmaUdid19DWXExZ29iRlM3aU03bUNEZkI3UGo5c2w2cnNtZVlKQWZqa1pZMTVIdFRkODRic0ZaNjd1RXNIRVdzbkJZQ0RuN0hKNW1aWDcwU1lfSExvZElJRGxxdWhWNGRfLXViUEdhY21ocGo4V19XVkxDMWxzN0JISnc5c1Z2Y01Yd2lqQWxpb1dWRm5NTS11VGt5cTc1blk1WFl1LXAwYjFsbTBmZXQ2UVoxZGZONFNGd0NiLURLTWRNMTFzbWFJdkNlRlBFUkpCZkZFNXJVempMR3JNRWxLekRJdnFicVhUcGtMOXMwVTg4Q1pqdjhXT0FvRWd5c3Fka2VnZTJGakJreFdSMUE?oc=5",
+     "date": "2026-12-01",
+     "source": "The Local Sweden",
+     "label": "Sweden",
+     "snippet": "",
+     "lead": "",
+     "image": null,
      "why": [
-      "Affects citizenship"
+      "Salary threshold change"
      ],
      "tags": [
-      "Citizenship",
-      "France"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 55,
-     "title": "94 percent of Albanians from Kosovo with dual citizenship have obtained their Swiss passport through naturalization",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaGtXS3hIZ2pxdVNBZFBvUGdDQl9OYTc1MUU1eHAtb2FfX0psQUxuUDR2eGY0VmU3TTNuZ1kzcGdHS3JyMXBTUzdVQndKeFFQbEM2bVhsdzhWM2xzalhZWEUxQXlpWFl2QnE1YVhsZl93Zlg0cFktcGgxME5wMXZtV0FxVXo1Nm9IU1Z5NXd4Tk0xcVBpMS1xTEJkN0VtRWxFa0NjN01RZmZFZTd3a0J0VmFJdTNMWDJWVHE3Z1k0TW93UnFnNHhQT0U5ZFlHSFlTTDNrempwNmNPT1QwQXE0RjUxa0lUcV9SY1E?oc=5",
-     "date": "2026-11-28",
-     "source": "Bota Sot",
-     "label": "Switzerland",
-     "snippet": "The Federal Statistical Office has published the annual structural survey this week. This is the largest population and household structure survey conducted in...",
-     "lead": "Shqip sq Shqip en English de Deutsch fr Français it Italiano es Español sv Svenska ballina News World Sporti Opinions Diaspora Albania Showbiz Finances Rubric Home News CHRONICLE Top Story Politics exclusive Social History Curiosities World Europe America Azia Sporti football basketball Handball volley-ball Judo Formula 1 Boxing Athletics Tennis Skiing cycling Opinions Comment Editorial column Analysis interview Diaspora America ...",
-     "image": "https://cdn.botasot.info/botasot.info/images/2023/November/13/zvicer1699881705.png?width=851&enlarge=1",
-     "why": [
-      "Affects citizenship",
-      "Announces a change"
-     ],
-     "tags": [
-      "Citizenship",
-      "Switzerland"
+      "Salary threshold",
+      "Sweden"
      ]
     }
    ]
@@ -442,6 +442,53 @@
    "desk": "Startups",
    "score": 12,
    "priority": 100,
+   "title": "Khosla Ventures files to raise more than $6B across three new funds",
+   "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+   "date": "2026-12-01",
+   "source": "TechCrunch",
+   "label": "Global · Other",
+   "snippet": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
+   "lead": "Khosla Ventures files to raise more than $6B across three new funds Dominic-Madori Davis 6:20 AM PST · December 1, 2026 Khosla Ventures is raising three new venture funds, according to SEC filings. On November 30th, the firm filed to raise a $4 billion Fund X, a $1.5 billion Opportunity Fund IV , and a seed fund for $700 million. That’s $6.2 billion across three funds — higher than the “as much as” $5.5 billion Bloomberg reported the ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/2243821602.jpg?resize=1200,800",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $6,000M: round or valuation)",
+    "Also covered by 1 other outlet(s)"
+   ],
+   "tags": [
+    "Funding"
+   ],
+   "rank": 2,
+   "must_read": true
+  },
+  {
+   "desk": "Immigration",
+   "score": 12,
+   "priority": 100,
+   "title": "Guidance: UKRI endorsement: employing or hosting institutions (Global Talent visa)",
+   "url": "https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa",
+   "date": "2026-12-01",
+   "source": "GOV.UK (UK Visas and Immigration)",
+   "label": "United Kingdom",
+   "snippet": "A list of employing or hosting institutions approved by UK Research and Innovation (UKRI) for Global Talent.",
+   "lead": "Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and living abroad Visas and immigration Working, jobs and pensions ...",
+   "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+   "why": [
+    "Affects work visas",
+    "Official government notice",
+    "Major story (10 headlines that day)"
+   ],
+   "tags": [
+    "Work visa",
+    "United Kingdom"
+   ],
+   "rank": 3,
+   "must_read": true
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 100,
    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
    "date": "2026-11-30",
@@ -458,79 +505,7 @@
    "tags": [
     "Funding"
    ],
-   "rank": 2,
-   "must_read": true
-  },
-  {
-   "desk": "Immigration",
-   "score": 11,
-   "priority": 100,
-   "title": "Spain Could Tighten Citizenship and Residency Rules After Sanchez Election Defeat",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONjJ5ME9XbVlCM2xEZXhsRENLMncxSWZOOXc0eGVTN3hNWG1mSmZRc3pvXzR1VWVuSlFmLTd6WUFxNUwtMWlCMEF1OUMtRnFPclNUNmVWUHk1MGlET3BaWXZKVTk2NmR0WVR5M0JDUmE2d3dSUk9GSHhFb19DMDljRDJsU0czMXZ0VW5kSzA3MVlCXzF2aWo0QnBkbC1sSmdhZWNWall2Q1oxWlE2aU1uRGo5QjRaY25GMUVjdVpqMDhwZw?oc=5",
-   "date": "2026-11-30",
-   "source": "Rus Tourism News",
-   "label": "Spain",
-   "snippet": "Spain could tighten citizenship and residency requirements after the November 29 election, with stricter language tests and integration rules under discussion.",
-   "lead": "Spanish citizenship requirements could become significantly stricter following the November 29, 2026, general election, in which the conservative Popular Party (PP) and far-right Vox secured a combined parliamentary majority, ending Pedro Sanchez’s eight years in power. The PP secured 132 of the 350 parliamentary seats, while Vox won 52 and the Socialist Party retained 116. Together, PP and Vox hold 184 seats, exceeding the 176 ...",
-   "image": "https://www.rustourismnews.com/wp-content/uploads/2026/08/Valencia.jpg",
-   "why": [
-    "Affects citizenship",
-    "Announces a change",
-    "Major story (12 headlines that day)"
-   ],
-   "tags": [
-    "Citizenship",
-    "Spain"
-   ],
-   "rank": 3,
-   "must_read": true
-  },
-  {
-   "desk": "Immigration",
-   "score": 11,
-   "priority": 100,
-   "title": "Shabana Mahmood Uk Immigration Changes: most care workers keep five-year ILR",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2ZXRvQXJKTkhZMFNWZ2VVdUl5Sm9TLThaMGVQMTFRakJEdGtCbHJpUThuNEdCcFVPMzRRaktiY2NlbC1GMlZoSVFJZFBJRG9RWXNn?oc=5",
-   "date": "2026-11-30",
-   "source": "شبكة تواصل الإخبارية",
-   "label": "United Kingdom",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Affects permanent residence",
-    "Announces a change",
-    "Major story (14 headlines that day)"
-   ],
-   "tags": [
-    "PR / Settlement",
-    "United Kingdom"
-   ],
    "rank": 4,
-   "must_read": true
-  },
-  {
-   "desk": "Immigration",
-   "score": 11,
-   "priority": 100,
-   "title": "Archbishop Makarios of Australia reportedly approved for Turkish citizenship",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc2pkWV9BcEItUDBJNUdxUEFNamNwU2ZORldnR2RBaTBNZmpiYUJRRkh1bG85bE1CbEJ1b3lUbENJaXV6Y2s4YU4tcFcyd3JKbmRZOURQZXQxS0VWSW1zT0xyb2lNVDFOZWxsanVVSFVmZTZBajZyU2dDTXhQQmVpWklMbG8wSm01Wmtra1BVSjFLZkh4cUZTUTBXbUw0bGlJVmlRTUR5ZndOWkNYU0MtaF9ZSmtKYlpKbW9kcVZB?oc=5",
-   "date": "2026-11-30",
-   "source": "The Greek Herald",
-   "label": "Australia",
-   "snippet": "Archbishop Makarios of Australia's application for Turkish citizenship has reportedly received approval from the Turkish Presidency.",
-   "lead": "His Eminence Archbishop Makarios of Australia is among a group of Ecumenical Patriarchate hierarchs and clergy whose applications for Turkish citizenship have reportedly received approval from the Turkish Presidency. The development follows Archbishop Makarios’ acquisition of Australian citizenship at a ceremony in Sydney involving Home Affairs Minister Tony Burke , as previously reported by The Greek Herald. Born in Heraklion, Crete, ...",
-   "image": "https://greekherald.com.au/wp-content/uploads/2026/11/archbishop-makarios-turkish-citizenship.jpeg",
-   "why": [
-    "Affects citizenship",
-    "Announces a change",
-    "Major story (24 headlines that day)"
-   ],
-   "tags": [
-    "Citizenship",
-    "Australia"
-   ],
-   "rank": 5,
    "must_read": true
   },
   {
@@ -554,8 +529,8 @@
    "tags": [
     "Debt & Bonds"
    ],
-   "rank": 6,
-   "must_read": false
+   "rank": 5,
+   "must_read": true
   },
   {
    "desk": "Startups",
@@ -578,7 +553,7 @@
     "Acquisition",
     "Health & Wellness"
    ],
-   "rank": 7,
+   "rank": 6,
    "must_read": false
   },
   {
@@ -602,7 +577,7 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 8,
+   "rank": 7,
    "must_read": false
   },
   {
@@ -625,7 +600,55 @@
     "Funding",
     "AI & Deeptech"
    ],
+   "rank": 8,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 11,
+   "priority": 92,
+   "title": "Spain Could Tighten Citizenship and Residency Rules After Sanchez Election Defeat",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONjJ5ME9XbVlCM2xEZXhsRENLMncxSWZOOXc0eGVTN3hNWG1mSmZRc3pvXzR1VWVuSlFmLTd6WUFxNUwtMWlCMEF1OUMtRnFPclNUNmVWUHk1MGlET3BaWXZKVTk2NmR0WVR5M0JDUmE2d3dSUk9GSHhFb19DMDljRDJsU0czMXZ0VW5kSzA3MVlCXzF2aWo0QnBkbC1sSmdhZWNWall2Q1oxWlE2aU1uRGo5QjRaY25GMUVjdVpqMDhwZw?oc=5",
+   "date": "2026-11-30",
+   "source": "Rus Tourism News",
+   "label": "Spain",
+   "snippet": "Spain could tighten citizenship and residency requirements after the November 29 election, with stricter language tests and integration rules under discussion.",
+   "lead": "Spanish citizenship requirements could become significantly stricter following the November 29, 2026, general election, in which the conservative Popular Party (PP) and far-right Vox secured a combined parliamentary majority, ending Pedro Sanchez’s eight years in power. The PP secured 132 of the 350 parliamentary seats, while Vox won 52 and the Socialist Party retained 116. Together, PP and Vox hold 184 seats, exceeding the 176 ...",
+   "image": "https://www.rustourismnews.com/wp-content/uploads/2026/08/Valencia.jpg",
+   "why": [
+    "Affects citizenship",
+    "Announces a change",
+    "Major story (12 headlines that day)"
+   ],
+   "tags": [
+    "Citizenship",
+    "Spain"
+   ],
    "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 11,
+   "priority": 92,
+   "title": "Archbishop Makarios of Australia reportedly approved for Turkish citizenship",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc2pkWV9BcEItUDBJNUdxUEFNamNwU2ZORldnR2RBaTBNZmpiYUJRRkh1bG85bE1CbEJ1b3lUbENJaXV6Y2s4YU4tcFcyd3JKbmRZOURQZXQxS0VWSW1zT0xyb2lNVDFOZWxsanVVSFVmZTZBajZyU2dDTXhQQmVpWklMbG8wSm01Wmtra1BVSjFLZkh4cUZTUTBXbUw0bGlJVmlRTUR5ZndOWkNYU0MtaF9ZSmtKYlpKbW9kcVZB?oc=5",
+   "date": "2026-11-30",
+   "source": "The Greek Herald",
+   "label": "Australia",
+   "snippet": "Archbishop Makarios of Australia's application for Turkish citizenship has reportedly received approval from the Turkish Presidency.",
+   "lead": "His Eminence Archbishop Makarios of Australia is among a group of Ecumenical Patriarchate hierarchs and clergy whose applications for Turkish citizenship have reportedly received approval from the Turkish Presidency. The development follows Archbishop Makarios’ acquisition of Australian citizenship at a ceremony in Sydney involving Home Affairs Minister Tony Burke , as previously reported by The Greek Herald. Born in Heraklion, Crete, ...",
+   "image": "https://greekherald.com.au/wp-content/uploads/2026/11/archbishop-makarios-turkish-citizenship.jpeg",
+   "why": [
+    "Affects citizenship",
+    "Announces a change",
+    "Major story (24 headlines that day)"
+   ],
+   "tags": [
+    "Citizenship",
+    "Australia"
+   ],
+   "rank": 10,
    "must_read": false
   },
   {
@@ -648,7 +671,7 @@
    "tags": [
     "Debt & Bonds"
    ],
-   "rank": 10,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -672,7 +695,7 @@
     "Regulatory",
     "Banks & Financials"
    ],
-   "rank": 11,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -694,28 +717,6 @@
    "tags": [
     "Funding",
     "AI & Deeptech"
-   ],
-   "rank": 12,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 83,
-   "title": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission",
-   "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission",
-   "date": "2026-12-01",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "SoketAI launched its open weight model EKA-1, a 26 billion parameter foundation model that has the ability to understand over 100 languages, including Indian, global and programming languages.",
-   "lead": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission SoketAI launched its open weight model EKA-1, a 26 billion parameter foundation model that has the ability to understand over 100 languages, including Indian, global and programming languages. Team YS 17696 Stories Tuesday December 01, 2026 , 2 min Read Bengaluru-headquartered Soket AI has raised $27 million in a seed round of funding led by IndiaAI Mission, with ...",
-   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/SoketAI-final-1796117495716.png",
-   "why": [
-    "Funding",
-    "Sizeable deal (about $27M)"
-   ],
-   "tags": [
-    "Funding"
    ],
    "rank": 13,
    "must_read": false
@@ -768,24 +769,46 @@
   },
   {
    "desk": "Immigration",
-   "score": 7,
-   "priority": 64,
-   "title": "South Korea Weighs Permanent Residence for Foreigners Who Put 1 Billion Won Into Startup Funds",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQzMzQWhtNkhCOThYNlMzVlZOaHJneEEzLVU3ZXpaTkJNTVh3UVloOU9NUmVNa2U4MUtuMEpfRWZTZHRnVVlTb21RSzNYUE94NHNZTlp3YlJPSng3S0dBTlotM0x6WExmbndndkZ5Yk9rdVQyQUM0UnJwLVFCZVhTOGpxYUVDTzA1N2NTNU9R?oc=5",
-   "date": "2026-11-30",
-   "source": "Outbound Investment Group",
-   "label": "South Korea",
-   "snippet": "South Korea is weighing F-2 residence, then F-5 permanent residence, for foreigners who keep 1 billion won in five-year startup funds. What is known.",
-   "lead": "",
-   "image": null,
+   "score": 8,
+   "priority": 67,
+   "title": "‘Pending green card not enough’: US influencer’s Finnish wife held by ICE over visa overstay; DHS respond",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQjVFSWtkd0EyLWtNY1BpTC1tOHRjN3FCdFNPb0t4bU1hSkxiQUgzMFlzclQtQlVuM191V3pfNmtwVUMwS0ppOWpOQ2hNdDJYOVdDMUk3eTh1QzZMbFBFalNJN096NlZRd1JxOVE3UU5OTkNaRnRqOTl3Y3E3c3BfMDN3V1VSTGRnZUlvNjU5R3dwZXJlRWR3OW1ZaUZlU2E2S3N4eUFmUHc1XzJabTQxN214M0RuMUpjRThhT2lzdGg3VFhaVGFxamhDZm1UQmlpeG5meUtSUnlqRzhQZUZnTV93TEhCYUlyd0IzbWNHMXpDN0t2dVFmRHlqM1ZWZ0h6RFHSAYcCQVVfeXFMTkhJWnBZY2pMbU9TakFiY2RKd05RSVBld3ZDSXdvNjh2a0xhR0tTZkw1Q3RKSzdOY2U4YXk3WXBDNjVyZTNuYzluSmYxbzhlclZCeWx5OFpjTURlN3JYX0huRm9ZSTc1aTZGNkRPM3lBYzJBLUVNWk5aTzdCbkRDa3FUVGZBSnNwZ1Z4cWRmWGtVa1BULVVLWkN0WHNCcUl0ZWpsMTFtX2lsb2Zya05vSkc3QmkzSWgyNHI3T0ZrYjFVYlNiT3g0STNaUklCOTg5V1Z1SkVRSnhPdWNPUW0yVmhRZHp5TkZpWElXa29IZjhfRXUzWVRJZmdWWTVPaTJJSnYxbVlJZGM?oc=5",
+   "date": "2026-12-01",
+   "source": "The Times of India",
+   "label": "Finland",
+   "snippet": "Sanna Maarit Ordonez, an illegal alien from Finland, was arrested by @ICEgov because she overstayed her visa for almost a year and was in the United States ILLEGALLY.On October 11, 2026, ICE arrested her during a targeted enforcement operation at the John Wayne Airport in Santa Ana, California. Ordonez lawfully entered the United States o",
+   "lead": "Our Privacy Policy has been revised. Please review updated ';P+=' Privacy Policy Here ';P+='",
+   "image": "https://static.toiimg.com/thumb/msid-136324879,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
    "why": [
     "Affects permanent residence"
    ],
    "tags": [
     "PR / Settlement",
-    "South Korea"
+    "Finland"
    ],
    "rank": 16,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 8,
+   "priority": 67,
+   "title": "Indonesian E-Passport Holders Can Register for Japan Visa Waiver",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObkFkVkFVeFBoZVBpUzlSODR0UHJWOHR5aC1reFF3eVp2XzlkcEtXcEtjYnFFZ0hob2JvSm1XbUcxamFaZEhJRFk1ajJKS0ZZUXh6MVZzcUNhSlIyRml4UG1WeUUwS09uNW9hTWJYb3RFVGE2Sy14Qk04UFNERmZKVXpCZWpldmJETWxuUTVOcEc?oc=5",
+   "date": "2026-12-01",
+   "source": "JournalArta",
+   "label": "Japan",
+   "snippet": "Eligible Indonesian e-passport holders can register for a Japan visa waiver before travel for short visits of up to 15 days. JAKARTA — Indonesian e-passport…",
+   "lead": "Eligible Indonesian e-passport holders can register online for a visa exemption for short trips to Japan, with stays limited to 15 days. JAKARTA — Indonesian e-passport holders who meet Japan’s requirements can register before departure for a visa exemption covering short visits of up to 15 days, an option for travelers visiting for tourism, business or family trips. The exemption requires advance registration; holding an electronic ...",
+   "image": "https://journalarta.com/wp-content/uploads/2026/12/e-paspor-ri-memudahkan-autogate-dan-kunjungan-ke-jepang-c3aae0-ja-discover-1200x675.jpg",
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "Japan"
+   ],
+   "rank": 17,
    "must_read": false
   },
   {
@@ -807,7 +830,7 @@
    "tags": [
     "Infrastructure & Transport"
    ],
-   "rank": 17,
+   "rank": 18,
    "must_read": false
   },
   {
@@ -830,42 +853,42 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 18,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 6,
-   "priority": 55,
-   "title": "Sweden plans to hire 18,000 techies every year: Work permit rules, salary, how to apply and sectors to tar",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPVUdtNmlYbUEzNVI1RzhuNUZWX0sxQ1c2TTk4c0x3eG1BU29xbUdXeFl3WmMzNVl3X3l3NHdMamdVRzNPWFJRUk85Sng3YWFNbGxYa3BpYkVFNG9HMjlMdXBuTFFZT0U5Mjhid0R0NXN0YXdCZWtKN1JmU2JQdXpMZXhrNUpHY3FoUmp0RkVncloxVjFnQU0zbU10YWVJUTBxNlFMOUY0YjNaM0ZPbnduZGdXTC1wLU9ic2tUaXozX2hzazBXdUpsbGFmRlZva0Y3Qzg4SHlmOTUzeDNaZlBZVXYwcUlIcE1TeTZiX1pWYjh1bjJEQXFoMy1nRVpNUDAzQldURmc4STVlWGYyMnlxSDRuWHFyQdIBmwJBVV95cUxOMGYxeXZmRE1mbFdTN2RGREFFZ0k2eWVqWFVPMGRYMFBXaml1MkhzV3p3V2lVcTNlNHVhbjhOMTNwdUx1VXcxeS05WlZoU3B5ZDJVcG4xa1NVTm5sNmczaHpvNUpoVzBfNk0zOFpoaGUwbTF1UTBlT0tYOFlfY25DR3ZjSzc2dTdvdjMzUFp0dGVUSTJlSlBXNHUxb3llelRpNllMMFNnV1FuUHN5LWRDUGtuZ0Z4RkFmbUdrUTQ5eEtPY2lyakVIRmNCUzExNWtFUFBQZHNEc1M0b0VtSTlZUUZnWW5EUy1Oc0cxbnpkMTVvUmZvbEhaa1VGWVExS0JiQjkzTldFNmFLRDI0NEd3REpjRXFxbVNtYzdN?oc=5",
-   "date": "2026-12-01",
-   "source": "The Economic Times",
-   "label": "Sweden",
-   "snippet": "Sweden is seeking thousands of skilled technology professionals annually, particularly from India. The country estimates a requirement of around 18,000 technology experts each year. Recruitment opportunities span various sectors, including artificial intelligence, automotive, and life sciences. Potential candidates must navigate Sweden",
-   "lead": "",
-   "image": "https://img.etimg.com/thumb/msid-136319455,width-1200,height-900,imgsize-137602,overlay-economictimes/articleshow.jpg",
-   "why": [
-    "Salary threshold change"
-   ],
-   "tags": [
-    "Salary threshold",
-    "Sweden"
-   ],
    "rank": 19,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 9,
-   "priority": 50,
-   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 01, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64086",
-   "date": "2026-11-30",
+   "score": 10,
+   "priority": 56,
+   "title": "TRAI releases “Indian Telecom Services Performance Indicator Report” for the Quarter July - September, 2026",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344420",
+   "date": "2026-12-01",
+   "source": "PIB",
+   "label": "Banking & Rates",
+   "snippet": "TRAI today has released the “Indian Telecom Services Performance Indicator Report” for the quarter ending 30th September 2026. This Report provides a broad perspective of the Telecom Services in India",
+   "lead": "Ministry of Communications TRAI releases “Indian Telecom Services Performance Indicator Report” for the Quarter July - September, 2026 Posted On: 01 DEC 2026 6:04PM by PIB Delhi TRAI today has released the “ Indian Telecom Services Performance Indicator Report” for the quarter ending 30 th September 2026. This Report provides a broad perspective of the Telecom Services in India and presents the key parameters and growth trends of the ...",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Rule change"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 20,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 10,
+   "priority": 56,
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64096",
+   "date": "2026-12-01",
    "source": "RBI",
    "label": "Banking & Rates",
    "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 01, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 02, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
    "image": null,
    "why": [
     "Rates and liquidity",
@@ -874,7 +897,29 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 20,
+   "rank": 21,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 50,
+   "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
+   "date": "2026-12-01",
+   "source": "SEBI",
+   "label": "Markets & Regulation",
+   "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Subsidy or incentive",
+    "Regulator: SEBI"
+   ],
+   "tags": [
+    "Markets & Regulation"
+   ],
+   "rank": 22,
    "must_read": false
   },
   {
@@ -891,52 +936,6 @@
    "image": null,
    "why": [
     "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 44,
-   "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
-   "date": "2026-11-27",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 , where under banks have been directed to undertake diligence measures, monitor the transactions meticulously to identify the accounts, which are operated as Money ...",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
-    "Rule change",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 44,
-   "title": "RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062",
-   "date": "2026-11-27",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The Reserve Bank had issued the draft Reserve Bank of India (Know Your Customer) Amendment Directions, 2026 on September 11, 2026, for seeking feedback from stakeholders. The draft Amendment Directions proposed a Standard Operating Procedure (SOP) laying down a uniform, time-bound procedure for banks to suo moto place temporary debit holds on amounts or accounts suspected to be linked to money mule activity and cyber-enabled financial ...",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
-    "Rule change",
     "Regulator: RBI"
    ],
    "tags": [
