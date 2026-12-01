@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-01",
- "built": "2026-12-01 12:47 IST",
+ "built": "2026-12-01 17:49 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25928.0,
-   "change_pct": -0.85,
-   "asof": "01 Dec 12:47 IST"
+   "value": 25893.0,
+   "change_pct": -0.98,
+   "asof": "01 Dec 15:31 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84609.0,
-   "change_pct": -0.48,
-   "asof": "01 Dec 12:32 IST"
+   "value": 84483.0,
+   "change_pct": -0.63,
+   "asof": "01 Dec 15:32 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 91.95,
-   "change_pct": -1.12,
-   "asof": "01 Dec 12:47 IST"
+   "value": 92.51,
+   "change_pct": -0.51,
+   "asof": "01 Dec 16:39 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 89.56,
-   "change_pct": -6.38,
-   "asof": "01 Dec 12:37 IST"
+   "value": 89.8,
+   "change_pct": -6.13,
+   "asof": "01 Dec 17:38 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3674.0,
-   "change_pct": 0.23,
-   "asof": "01 Dec 12:37 IST"
+   "value": 3684.0,
+   "change_pct": 0.51,
+   "asof": "01 Dec 17:38 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,13 +79,73 @@
  },
  "desks": {
   "Policy": {
-   "total": 426,
-   "new_today": 1,
+   "total": 430,
+   "new_today": 5,
    "items": [
     {
      "desk": "Policy",
+     "score": 8,
+     "priority": 44,
+     "title": "Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024",
+     "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/half-yearly-review-of-significant-indices-under-sebi-index-providers-regulations-2024_105853.html",
+     "date": "2026-11-25",
+     "source": "SEBI",
+     "label": "Markets & Regulation",
+     "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
+     "lead": "",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Regulator: SEBI"
+     ],
+     "tags": [
+      "Markets & Regulation"
+     ]
+    },
+    {
+     "desk": "Policy",
      "score": 7,
-     "priority": 64,
+     "priority": 39,
+     "title": "NLMC extends registration and bid submission timelines for e-auction of 5.12-acre prime land parcel at Zakhira, New Delhi, from 30th Nov. 2026 to 10th Dec. 2026; e-auction scheduled for 24 December 2026",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344231",
+     "date": "2026-12-01",
+     "source": "PIB",
+     "label": "Budget & Fiscal",
+     "snippet": "The National Land Monetization Corporation Limited (NLMC), a Government of India Enterprise under the Department of Public Enterprises, Ministry of Finance, has extended the timelines for the e-auctio",
+     "lead": "Ministry of Finance NLMC extends registration and bid submission timelines for e-auction of 5.12-acre prime land parcel at Zakhira, New Delhi, from 30th Nov. 2026 to 10th Dec. 2026; e-auction scheduled for 24 December 2026 Zakhira property is strategically located land parcel valued at ₹829.69 crore, offering significant investment opportunity for real estate developers, institutional investors and infrastructure companies seeking to ...",
+     "image": null,
+     "why": [
+      "Rule change",
+      "Ministry of Finance"
+     ],
+     "tags": [
+      "Budget & Fiscal"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 7,
+     "priority": 39,
+     "title": "Public Sector Banks (PSBs) continue to raise profitability with efficient risk management",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343633",
+     "date": "2026-11-30",
+     "source": "PIB",
+     "label": "Banking & Rates",
+     "snippet": "The Public Sector Banks (PSBs) are now highly profitable with growing net profits reaching ~₹2 lakh crore in a financial year with significant growth in operating profits. Efficiency gains led by segm",
+     "lead": "Ministry of Finance Public Sector Banks (PSBs) continue to raise profitability with efficient risk management PSBs earned net profit of ~₹8 lakh crore in last five and half years while keeping provision coverage ratio of more than 95.0% as on 30.9.2026 PSBs achieve historically low stressed assets with Net NPA ratio to 0.33% as on 30.09.2026 PSBs Capital to Risk‑Weighted Assets Ratio (CRAR) reaches 16.9%; Each PSB has CRAR of more than ...",
+     "image": null,
+     "why": [
+      "Ministry of Finance",
+      "Large outlay (Rs 10,000 Cr or more)"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 7,
+     "priority": 39,
      "title": "DGGI Patna Zonal Unit unearths GST refund fraud exceeding ₹88 crore in tobacco sector; Cigarettes valued at over ₹150 crore placed under prohibition",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343025",
      "date": "2026-11-28",
@@ -101,88 +161,28 @@
      "tags": [
       "Tax, Duties & Trade"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 7,
-     "priority": 64,
-     "title": "NLMC holds 22nd Board Meeting; Considers fresh asset monetisation and valuation proposals worth approximately ₹1,300 crore",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341730",
-     "date": "2026-11-26",
-     "source": "PIB",
-     "label": "Budget & Fiscal",
-     "snippet": "The National Land Monetization Corporation Limited (NLMC), under the Department of Public Enterprises (DPE), Ministry of Finance, Government of India, held its 22nd Meeting of the Board of Directors y",
-     "lead": "Ministry of Finance NLMC holds 22nd Board Meeting; Considers fresh asset monetisation and valuation proposals worth approximately ₹1,300 crore NLMC considers fresh proposals to further strengthen monetisation pipeline in addition to over ₹9,000 crore in assets monetised in FY2026-27 NLMC to advance monetisation of its own residential property portfolio in New Delhi and Mumbai Posted On: 26 NOV 2026 11:45AM by PIB Delhi The National ...",
-     "image": null,
-     "why": [
-      "Capital and ownership policy",
-      "Ministry of Finance"
-     ],
-     "tags": [
-      "Budget & Fiscal"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 6,
-     "priority": 55,
-     "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
-     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
-     "date": "2026-11-30",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Notifications - Reserve Bank of India",
-     "lead": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 1.1 In light of the deteriorating financial health of the urban co-operative banking sector, it was decided in June 2004 to consider issuance of fresh licenses only after a comprehensive policy on Urban Co-operative Banks (UCBs), including an appropriate legal and regulatory framework for the sector, is put in place, ...",
-     "image": null,
-     "why": [
-      "Rule change",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 6,
-     "priority": 55,
-     "title": "RBI issues final Guidelines for ‘on tap’ Licensing of Urban Co-operative Banks",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64081",
-     "date": "2026-11-30",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "The Reserve Bank of India had issued the ‘ Draft Guidelines for ‘on tap’ Licensing of Urban Co-operative Banks ’ for stakeholder consultation on August 05, 2026. Feedback received on the draft guidelines has been examined and consequent modifications as deemed appropriate have been suitably incorporated in the final guidelines. A statement on the feedback received for the draft guidelines is provided in the Annex . 2. Accordingly, the ...",
-     "image": null,
-     "why": [
-      "Rule change",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 7,
+   "new_today": 25,
    "items": [
     {
      "desk": "Startups",
-     "score": 9,
-     "priority": 75,
-     "title": "US medtech major Intuitive picks TN for first India manufacturing unit, to invest over Rs 820 cr",
-     "url": "https://yourstory.com/2026/11/us-medtech-major-intuitive-picks-tn-first-india-manufacturing-unit",
-     "date": "2026-11-30",
-     "source": "YourStory",
+     "score": 10,
+     "priority": 83,
+     "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+     "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+     "date": "2026-12-01",
+     "source": "TechCrunch",
      "label": "India · AI & Deeptech",
-     "snippet": "The project is expected to generate high-value employment opportunities in specialised fields such as robotics, precision engineering and advanced medical device manufacturing.",
-     "lead": "US medtech major Intuitive picks TN for first India manufacturing unit, to invest over Rs 820 cr The project is expected to generate high-value employment opportunities in specialised fields such as robotics, precision engineering and advanced medical device manufacturing. Press Trust of India 11315 Stories Monday November 30, 2026 , 4 min Read US-based medical technology major Intuitive will invest over Rs 820 crore to set up its ...",
-     "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Imagetd5g-1778569357048.jpg",
+     "snippet": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+     "lead": "India leads Soket’s $27M round after VCs balked at its AI model ambitions Jagmeet Singh 12:30 AM PST · December 1, 2026 As countries race to build their own artificial intelligence models and reduce reliance on U.S. and Chinese contenders, the Indian government has led a $27 million seed financing round for Bengaluru-based Soket AI , a 20-person startup pursuing the South Asian nation’s ambitions for sovereign AI. The round comprises ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/11/soket-ai-co-founders.jpg?resize=1200,800",
      "why": [
       "Funding",
-      "Sizeable deal (about $86M)"
+      "Sizeable deal (about $27M)"
      ],
      "tags": [
       "Funding",
@@ -191,40 +191,19 @@
     },
     {
      "desk": "Startups",
-     "score": 9,
-     "priority": 75,
-     "title": "Nvidia and AMD back quantum startup Riverlane in $140m Series D",
-     "url": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/",
-     "date": "2026-11-30",
-     "source": "Sifted",
-     "label": "Global · AI & Deeptech",
-     "snippet": "The UK-based startup is building a chip to carry out error correction in quantum computers",
-     "lead": "UK-based Riverlane , which builds chips that help quantum computers make fewer errors, has raised $140m in Series D funding at a valuation of $1.2bn.",
-     "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/11/27155350/Steve-Brierley-landscape-scaled.jpg",
-     "why": [
-      "Funding",
-      "Large deal (about $140M)"
-     ],
-     "tags": [
-      "Funding",
-      "AI & Deeptech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 9,
-     "priority": 75,
-     "title": "CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets",
-     "url": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/",
-     "date": "2026-11-30",
+     "score": 10,
+     "priority": 83,
+     "title": "SIDBI Anchors Capria Ventures’ ₹800 Cr Fund",
+     "url": "https://inc42.com/buzz/sidbi-anchors-capria-ventures-%e2%82%b9800-cr-fund/",
+     "date": "2026-12-01",
      "source": "Inc42",
      "label": "India · AI & Deeptech",
-     "snippet": "Astrobase will deploy the fresh capital to advance the development of its reusable medium-lift launch vehicle and strengthen its capabilities across design, manufacturing, testing and launch",
-     "lead": "Astrobase has raised $75 Mn in a Series A round led by Peak XV Partners, with participation from an ADIA subsidiary, Stargazer Fund, and All In Capital Astrobase is targeting India’s relatively underserved private medium-lift launch segment, while startups such as Skyroot Aerospace and Agnikul Cosmos have focused on smaller launch vehicles Astrobase plans to invest ₹500 Cr in expanding its Bengaluru manufacturing facility to produce 40 ...",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/FT-Rocket-.png",
+     "snippet": "Capria Ventures secures a SIDBI anchor commitment for its ₹800 crore India Fund III to back Indian AI startups across healthcare, manufacturing and enterprise operations.",
+     "lead": "The DPIIT’s Startup India Fund of Funds 2.0, managed by SIDBI, has made an anchor commitment to Capria Ventures’ third India fund. Capria is backing startups that use AI to help specialists do more across healthcare, manufacturing and enterprise operations. The fund has backed nine companies and could build a portfolio of up to 30.",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/SOC-12.jpg",
      "why": [
       "Funding",
-      "Sizeable deal (about $75M)"
+      "Sizeable deal (about $84M)"
      ],
      "tags": [
       "Funding",
@@ -233,30 +212,51 @@
     },
     {
      "desk": "Startups",
-     "score": 9,
-     "priority": 75,
-     "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
-     "url": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
+     "score": 10,
+     "priority": 83,
+     "title": "Nvidea-backed UK quantum start-up Riverlane valued at $1.2 billion after fund raising",
+     "url": "https://economictimes.indiatimes.com/tech/technology/nvidea-backed-uk-quantum-start-up-riverlane-valued-at-1-2-billion-after-fund-raising/articleshow/136288248.cms",
      "date": "2026-11-30",
-     "source": "YourStory",
-     "label": "India · AI & Deeptech",
-     "snippet": "Astrobase will use the funds to develop its first flight vehicle, test its EVEREST rocket engine and build manufacturing and testing facilities.",
-     "lead": "Astrobase Space Technologies raises $75M in Series A led by Peak XV Astrobase will use the funds to develop its first flight vehicle, test its EVEREST rocket engine and build manufacturing and testing facilities. Team YS 17681 Stories Monday November 30, 2026 , 2 min Read Bengaluru-based spacetech startup Astrobase Space Technologies has raised $75 million (around Rs 700 crore) in a Series A funding round led by Peak XV Partners. The ...",
-     "image": "https://images.yourstory.com/cs/2/1a70b4f0170611edbdd8b5d28d859895/Image7jvo-1785407080517.jpg",
+     "source": "ET Startups",
+     "label": "Global · AI & Deeptech",
+     "snippet": "Riverlane, a pioneering quantum computing start-up based in the UK, has successfully secured $140 million in its most recent funding round. The company, founded in 2016, specializes in quantum error correction technology, vital for advancing practical quantum computing applications. With plans to strengthen operations in the US and Asia-P",
+     "lead": "",
+     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-86686,resizemode-75,msid-136288248/tech/technology/nvidea-backed-uk-quantum-start-up-riverlane-valued-at-1-2-billion-after-fund-raising.jpg",
      "why": [
       "Funding",
-      "Sizeable deal (about $75M)"
+      "Very large figure in headline (about $1,200M: round or valuation)"
      ],
      "tags": [
       "Funding",
       "AI & Deeptech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 83,
+     "title": "ElevenLabs in talks to raise funding at $33bn valuation, reports say",
+     "url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest/",
+     "date": "2026-11-26",
+     "source": "Sifted",
+     "label": "Global · Other",
+     "snippet": "The AI voice startup is reportedly set to kick off fundraising efforts in first quarter of 2027.",
+     "lead": "AI voice startup ElevenLabs is in early talks with investors about a new funding round that could value the company at $33bn — three times the valuation it secured at the beginning of the year.",
+     "image": "https://images.sifted.eu/cdn-cgi/image/width=975,quality=75,fit=cover,format=auto/wp-content/uploads/2026/02/04150650/251222_Eleven-Labs3655-v1-1-e1770217781484.jpg",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $33,000M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding"
      ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 23,
+   "new_today": 46,
    "items": [
     {
      "desk": "Immigration",
@@ -317,27 +317,6 @@
      "tags": [
       "Citizenship",
       "Switzerland"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 55,
-     "title": "New Zealand introduces 6 month graduate Work Visa: Can Indian students apply? Check eligibility",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUThBYXI0TEVKaE10RVZ2bmRBa0d2V1NGdS1CeU5pb1h6UThKUTdGUW52a1doTFdhTXRaM244U3lPNjlDTjhTNmI4bFlQOWprcGFLbWNSeVMyLTdxdEYydjNxVy1hQlYxaHNzYkV4OVE0aW5yRHp6UmZ2Ti02cllfeXp0RFEzb0RGYnlfa3haa1JXLUo0Z29RYTNFUEdheTN4MG02RXBuaG1IS3B2bHZyN0ZEWER0TGJGYi0yMGN6QTg4MnhtamxfZlQ1VUhsTUh0LXU1QVdBVzlMUXNpZkM3Z2c2ZXN3alZjdGVBV1dqNkN6Ny1BeHc?oc=5",
-     "date": "2026-11-27",
-     "source": "Education Times",
-     "label": "New Zealand",
-     "snippet": "International students who want to work after finishing school now have a new chance in New Zealand.",
-     "lead": "International students who want to work after finishing school now have a new chance in New Zealand. New Zealand has created a six month Short Term Graduate Work Visa that lets eligible international graduates stay and work after they finish their courses. The application window for this visa opened on November 16, 2026. This option is very useful for students who have finished a qualifying course in New Zealand but do not meet the ...",
-     "image": "https://static.toiimg.com/thumb/msid-136212598,width-1280,height-720,imgsize-225178,resizemode-6,y_pad-600/photo.jpg",
-     "why": [
-      "Announces a change",
-      "Mentions India or Indians"
-     ],
-     "tags": [
-      "Student / Graduate",
-      "New Zealand"
      ]
     }
    ]
@@ -437,6 +416,29 @@
  },
  "items": [
   {
+   "desk": "Policy",
+   "score": 18,
+   "priority": 100,
+   "title": "Cabinet-delegated alternative mechanism approves asset monetisation proposals of Central Public Sector Enterprises (CPSEs) worth over ₹1,162 crore",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344230",
+   "date": "2026-12-01",
+   "source": "PIB",
+   "label": "Budget & Fiscal",
+   "snippet": "The Alternative Mechanism (AM), a Cabinet-delegated body empowered to approve the monetisation of assets of Central Public Sector Enterprises (CPSEs), has accorded approval for monetisation proposals",
+   "lead": "Ministry of Finance Cabinet-delegated alternative mechanism approves asset monetisation proposals of Central Public Sector Enterprises (CPSEs) worth over ₹1,162 crore Three MTNL properties located in New Delhi at Hauz Khas, Vasant Vihar and Chanakyapuri approved for monetisation Posted On: 01 DEC 2026 2:49PM by PIB Delhi The Alternative Mechanism (AM), a Cabinet-delegated body empowered to approve the monetisation of assets of Central ...",
+   "image": null,
+   "why": [
+    "Cabinet decision",
+    "Capital and ownership policy",
+    "Ministry of Finance"
+   ],
+   "tags": [
+    "Budget & Fiscal"
+   ],
+   "rank": 1,
+   "must_read": true
+  },
+  {
    "desk": "Startups",
    "score": 12,
    "priority": 100,
@@ -456,7 +458,7 @@
    "tags": [
     "Funding"
    ],
-   "rank": 1,
+   "rank": 2,
    "must_read": true
   },
   {
@@ -480,7 +482,7 @@
     "Citizenship",
     "Spain"
    ],
-   "rank": 2,
+   "rank": 3,
    "must_read": true
   },
   {
@@ -498,13 +500,13 @@
    "why": [
     "Affects permanent residence",
     "Announces a change",
-    "Major story (13 headlines that day)"
+    "Major story (14 headlines that day)"
    ],
    "tags": [
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 3,
+   "rank": 4,
    "must_read": true
   },
   {
@@ -528,7 +530,7 @@
     "Citizenship",
     "Australia"
    ],
-   "rank": 4,
+   "rank": 5,
    "must_read": true
   },
   {
@@ -551,29 +553,6 @@
    ],
    "tags": [
     "Debt & Bonds"
-   ],
-   "rank": 5,
-   "must_read": true
-  },
-  {
-   "desk": "Policy",
-   "score": 11,
-   "priority": 100,
-   "title": "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market Infrastructure Institutions (MIIs)",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/clarification-on-certain-media-reports-regarding-consultation-paper-on-strengthening-the-governance-of-market-infrastructure-institutions-miis-_105978.html",
-   "date": "2026-11-27",
-   "source": "SEBI",
-   "label": "Markets & Regulation",
-   "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator rulebook change",
-    "Regulator: SEBI"
-   ],
-   "tags": [
-    "Markets & Regulation"
    ],
    "rank": 6,
    "must_read": false
@@ -627,26 +606,24 @@
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 10,
-   "priority": 91,
-   "title": "Canada updates visa processing times; cuts Indian work permit processing time to 9 weeks, but visitor visa",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNVUw3d3VnTEJEclljR095bmVpdzdYaE93LVFkWmZiWngxampna3ZzdTZibkNxU21fQk9OcDdIQnUwOW42RmJfcVIzN0Z6UVgxb0Q4dWlqbzdtV0VQWkdrR2VIck5IN3dSQmZtTlNxeDdHOEsyeXNRVW91N2hqeDJVTm9BemJKc3dTdzk0OUJXbzQxRVQ5RXd5LW9DLUNhTHdGUGJSRlJGeGNIMEFrUk5JVzNDZGRsVjF0Q2NURnNkdTQ5bXpJSlpNOFQzWGpFMXhIRjY1a1BNc2FOMzlERjBRbzNXb1piYmRuOU4zVV9DLTgtRV82VW1ESHpQM1E2S0tiZzRSd2ZUZUJKWVpneldQbXZBYnpXWUnSAZwCQVVfeXFMT3ppeXRSTHJJVll2ZTB0alM5ZWxJbDdTbklRV1pNdUlLMXZNemNYRWVjNktTRUdkdlBCVWU3RnRfc1RwX3doMTBIc2tNNjlPWlNDTVgyRllzZUstcDhaZEwxRk1MZGREdDZ1cEpFWHdqNnpadWtJMUN5MlJwZ1Z4WjB4VFprWGZKUmlxRFl3SURUOVh5czVnZXFLNlBqdkM2VGZNbV9rYVFpRVJUM2VBbUlrRjNxc3QtcWNTUkNjMGh5Vkoxa1JUWEtXQ2V3S2NSbGxPb2pqOXZxLVlNbHh3Rm5INWY2bGhBS1VTUXI3OEVXckY4UDFIdFJUV0RUNUhQck5sZ1MteTh3T1JPY3M5V0pOY2pLM0IzMHhYUlM?oc=5",
-   "date": "2026-11-26",
-   "source": "The Economic Times",
-   "label": "Canada",
-   "snippet": "Canada has revised its temporary residence visa processing estimates, with Indian work permit applicants seeing a one-week reduction in waiting time, according to Immigration, Refugees and Citizenship Canada (IRCC). The recent update also shows changes in study permits, visitor visas and super visas across several countries. Indian applic",
-   "lead": "",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1140522,resizemode-75,msid-136181514/nri/latest-updates/canada-updates-visa-processing-times-cuts-indian-work-permit-processing-time-to-9-weeks-but-visitor-visa-wait-rises.jpg",
+   "desk": "Startups",
+   "score": 11,
+   "priority": 92,
+   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "date": "2026-12-01",
+   "source": "TechCrunch Venture",
+   "label": "Global · AI & Deeptech",
+   "snippet": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+   "lead": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst Marina Temkin 12:00 AM PST · December 1, 2026 Aries Global , a UK-based startup that buys established software companies and uses AI to improve their products and profitability, has raised $500 million in non-dilutive growth financing from General Catalyst’s Customer Value Fund (CVF). Founded two years ago by Michael Mitterlehner (pictured right), ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/Thibaut-and-Michael-Aries.jpg?resize=1200,800",
    "why": [
-    "Affects work visas",
-    "Announces a change",
-    "Major story (19 headlines that day)",
-    "Mentions India or Indians"
+    "Funding",
+    "Very large figure in headline (about $500M: round or valuation)"
    ],
    "tags": [
-    "Work visa",
-    "Canada"
+    "Funding",
+    "AI & Deeptech"
    ],
    "rank": 9,
    "must_read": false
@@ -702,17 +679,17 @@
    "desk": "Startups",
    "score": 10,
    "priority": 83,
-   "title": "SIDBI Anchors Capria Ventures’ ₹800 Cr Fund",
-   "url": "https://inc42.com/buzz/sidbi-anchors-capria-ventures-%e2%82%b9800-cr-fund/",
+   "title": "Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model",
+   "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
    "date": "2026-12-01",
    "source": "Inc42",
    "label": "India · AI & Deeptech",
-   "snippet": "Capria Ventures secures a SIDBI anchor commitment for its ₹800 crore India Fund III to back Indian AI startups across healthcare, manufacturing and enterprise operations.",
-   "lead": "The DPIIT’s Startup India Fund of Funds 2.0, managed by SIDBI, has made an anchor commitment to Capria Ventures’ third India fund. Capria is backing startups that use AI to help specialists do more across healthcare, manufacturing and enterprise operations. The fund has backed nine companies and could build a portfolio of up to 30.",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/SOC-12.jpg",
+   "snippet": "Soket AI’s $27 Mn seed round includes around $21 Mn in IndiaAI Mission support and $6 Mn from Bajaj Finance, Pennant Technologies, and Finvolve.",
+   "lead": "The startup is counting ₹177 Cr (around $21 Mn) in previously announced IndiaAI Mission support towards the round. Much of this support comprises compute resources, rather than cash, with the remaining $6 Mn coming from private investors. Bajaj Finance invested $2 Mn through Finserv Intelligence, Bajaj Finserv’s applied research and innovation initiative. Pennant Technologies invested another $2 Mn, while deeptech investor Finvolve ...",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Soket-ai-social.jpg",
    "why": [
     "Funding",
-    "Sizeable deal (about $84M)"
+    "Sizeable deal (about $27M)"
    ],
    "tags": [
     "Funding",
@@ -725,90 +702,22 @@
    "desk": "Startups",
    "score": 10,
    "priority": 83,
-   "title": "Nvidea-backed UK quantum start-up Riverlane valued at $1.2 billion after fund raising",
-   "url": "https://economictimes.indiatimes.com/tech/technology/nvidea-backed-uk-quantum-start-up-riverlane-valued-at-1-2-billion-after-fund-raising/articleshow/136288248.cms",
-   "date": "2026-11-30",
-   "source": "ET Startups",
-   "label": "Global · AI & Deeptech",
-   "snippet": "Riverlane, a pioneering quantum computing start-up based in the UK, has successfully secured $140 million in its most recent funding round. The company, founded in 2016, specializes in quantum error correction technology, vital for advancing practical quantum computing applications. With plans to strengthen operations in the US and Asia-P",
-   "lead": "",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-86686,resizemode-75,msid-136288248/tech/technology/nvidea-backed-uk-quantum-start-up-riverlane-valued-at-1-2-billion-after-fund-raising.jpg",
+   "title": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission",
+   "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission",
+   "date": "2026-12-01",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "SoketAI launched its open weight model EKA-1, a 26 billion parameter foundation model that has the ability to understand over 100 languages, including Indian, global and programming languages.",
+   "lead": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission SoketAI launched its open weight model EKA-1, a 26 billion parameter foundation model that has the ability to understand over 100 languages, including Indian, global and programming languages. Team YS 17696 Stories Tuesday December 01, 2026 , 2 min Read Bengaluru-headquartered Soket AI has raised $27 million in a seed round of funding led by IndiaAI Mission, with ...",
+   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/SoketAI-final-1796117495716.png",
    "why": [
     "Funding",
-    "Very large figure in headline (about $1,200M: round or valuation)"
-   ],
-   "tags": [
-    "Funding",
-    "AI & Deeptech"
-   ],
-   "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 83,
-   "title": "ElevenLabs in talks to raise funding at $33bn valuation, reports say",
-   "url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest/",
-   "date": "2026-11-26",
-   "source": "Sifted",
-   "label": "Global · Other",
-   "snippet": "The AI voice startup is reportedly set to kick off fundraising efforts in first quarter of 2027.",
-   "lead": "AI voice startup ElevenLabs is in early talks with investors about a new funding round that could value the company at $33bn — three times the valuation it secured at the beginning of the year.",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=975,quality=75,fit=cover,format=auto/wp-content/uploads/2026/02/04150650/251222_Eleven-Labs3655-v1-1-e1770217781484.jpg",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $33,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
+    "Sizeable deal (about $27M)"
    ],
    "tags": [
     "Funding"
    ],
-   "rank": 14,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 82,
-   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 01, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64086",
-   "date": "2026-11-30",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 01, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 15,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 82,
-   "title": "RBI publishes Payment System Report, June 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64069",
-   "date": "2026-11-30",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The Reserve Bank has today published the half-yearly Payment System Report, June 2026 . This report, in addition to analysing the trends in payment transactions carried out using various payment systems in India during the last five calendar years up to H1:2026 i.e. first half of Calendar year (CY) 2026, covers important developments in the payment ecosystem and a detailed journey of paper-based instruments in India.",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 16,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -830,7 +739,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 17,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -854,97 +763,7 @@
    "tags": [
     "Global"
    ],
-   "rank": 18,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 73,
-   "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
-   "date": "2026-11-27",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 , where under banks have been directed to undertake diligence measures, monitor the transactions meticulously to identify the accounts, which are operated as Money ...",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
-    "Rule change",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 19,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 73,
-   "title": "RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062",
-   "date": "2026-11-27",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The Reserve Bank had issued the draft Reserve Bank of India (Know Your Customer) Amendment Directions, 2026 on September 11, 2026, for seeking feedback from stakeholders. The draft Amendment Directions proposed a Standard Operating Procedure (SOP) laying down a uniform, time-bound procedure for banks to suo moto place temporary debit holds on amounts or accounts suspected to be linked to money mule activity and cyber-enabled financial ...",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
-    "Rule change",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 20,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 73,
-   "title": "Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024",
-   "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/half-yearly-review-of-significant-indices-under-sebi-index-providers-regulations-2024_105853.html",
-   "date": "2026-11-25",
-   "source": "SEBI",
-   "label": "Markets & Regulation",
-   "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
-    "Regulator: SEBI"
-   ],
-   "tags": [
-    "Markets & Regulation"
-   ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 7,
-   "priority": 64,
-   "title": "Public Sector Banks (PSBs) continue to raise profitability with efficient risk management",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343633",
-   "date": "2026-11-30",
-   "source": "PIB",
-   "label": "Banking & Rates",
-   "snippet": "The Public Sector Banks (PSBs) are now highly profitable with growing net profits reaching ~₹2 lakh crore in a financial year with significant growth in operating profits. Efficiency gains led by segm",
-   "lead": "Ministry of Finance Public Sector Banks (PSBs) continue to raise profitability with efficient risk management PSBs earned net profit of ~₹8 lakh crore in last five and half years while keeping provision coverage ratio of more than 95.0% as on 30.9.2026 PSBs achieve historically low stressed assets with Net NPA ratio to 0.33% as on 30.09.2026 PSBs Capital to Risk‑Weighted Assets Ratio (CRAR) reaches 16.9%; Each PSB has CRAR of more than ...",
-   "image": null,
-   "why": [
-    "Ministry of Finance",
-    "Large outlay (Rs 10,000 Cr or more)"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 22,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -965,6 +784,163 @@
    "tags": [
     "PR / Settlement",
     "South Korea"
+   ],
+   "rank": 16,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 11,
+   "priority": 61,
+   "title": "TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344201",
+   "date": "2026-12-01",
+   "source": "PIB",
+   "label": "Infrastructure & Transport",
+   "snippet": "The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations,",
+   "lead": "Ministry of Communications TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026” Posted On: 01 DEC 2026 2:06PM by PIB Delhi The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”. ...",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
+    "Rule change"
+   ],
+   "tags": [
+    "Infrastructure & Transport"
+   ],
+   "rank": 17,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 11,
+   "priority": 61,
+   "title": "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market Infrastructure Institutions (MIIs)",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/clarification-on-certain-media-reports-regarding-consultation-paper-on-strengthening-the-governance-of-market-infrastructure-institutions-miis-_105978.html",
+   "date": "2026-11-27",
+   "source": "SEBI",
+   "label": "Markets & Regulation",
+   "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator rulebook change",
+    "Regulator: SEBI"
+   ],
+   "tags": [
+    "Markets & Regulation"
+   ],
+   "rank": 18,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 6,
+   "priority": 55,
+   "title": "Sweden plans to hire 18,000 techies every year: Work permit rules, salary, how to apply and sectors to tar",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPVUdtNmlYbUEzNVI1RzhuNUZWX0sxQ1c2TTk4c0x3eG1BU29xbUdXeFl3WmMzNVl3X3l3NHdMamdVRzNPWFJRUk85Sng3YWFNbGxYa3BpYkVFNG9HMjlMdXBuTFFZT0U5Mjhid0R0NXN0YXdCZWtKN1JmU2JQdXpMZXhrNUpHY3FoUmp0RkVncloxVjFnQU0zbU10YWVJUTBxNlFMOUY0YjNaM0ZPbnduZGdXTC1wLU9ic2tUaXozX2hzazBXdUpsbGFmRlZva0Y3Qzg4SHlmOTUzeDNaZlBZVXYwcUlIcE1TeTZiX1pWYjh1bjJEQXFoMy1nRVpNUDAzQldURmc4STVlWGYyMnlxSDRuWHFyQdIBmwJBVV95cUxOMGYxeXZmRE1mbFdTN2RGREFFZ0k2eWVqWFVPMGRYMFBXaml1MkhzV3p3V2lVcTNlNHVhbjhOMTNwdUx1VXcxeS05WlZoU3B5ZDJVcG4xa1NVTm5sNmczaHpvNUpoVzBfNk0zOFpoaGUwbTF1UTBlT0tYOFlfY25DR3ZjSzc2dTdvdjMzUFp0dGVUSTJlSlBXNHUxb3llelRpNllMMFNnV1FuUHN5LWRDUGtuZ0Z4RkFmbUdrUTQ5eEtPY2lyakVIRmNCUzExNWtFUFBQZHNEc1M0b0VtSTlZUUZnWW5EUy1Oc0cxbnpkMTVvUmZvbEhaa1VGWVExS0JiQjkzTldFNmFLRDI0NEd3REpjRXFxbVNtYzdN?oc=5",
+   "date": "2026-12-01",
+   "source": "The Economic Times",
+   "label": "Sweden",
+   "snippet": "Sweden is seeking thousands of skilled technology professionals annually, particularly from India. The country estimates a requirement of around 18,000 technology experts each year. Recruitment opportunities span various sectors, including artificial intelligence, automotive, and life sciences. Potential candidates must navigate Sweden",
+   "lead": "",
+   "image": "https://img.etimg.com/thumb/msid-136319455,width-1200,height-900,imgsize-137602,overlay-economictimes/articleshow.jpg",
+   "why": [
+    "Salary threshold change"
+   ],
+   "tags": [
+    "Salary threshold",
+    "Sweden"
+   ],
+   "rank": 19,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 50,
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 01, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64086",
+   "date": "2026-11-30",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 01, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 20,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 50,
+   "title": "RBI publishes Payment System Report, June 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64069",
+   "date": "2026-11-30",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "The Reserve Bank has today published the half-yearly Payment System Report, June 2026 . This report, in addition to analysing the trends in payment transactions carried out using various payment systems in India during the last five calendar years up to H1:2026 i.e. first half of Calendar year (CY) 2026, covers important developments in the payment ecosystem and a detailed journey of paper-based instruments in India.",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 21,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 8,
+   "priority": 44,
+   "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
+   "date": "2026-11-27",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 , where under banks have been directed to undertake diligence measures, monitor the transactions meticulously to identify the accounts, which are operated as Money ...",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 22,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 8,
+   "priority": 44,
+   "title": "RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062",
+   "date": "2026-11-27",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "The Reserve Bank had issued the draft Reserve Bank of India (Know Your Customer) Amendment Directions, 2026 on September 11, 2026, for seeking feedback from stakeholders. The draft Amendment Directions proposed a Standard Operating Procedure (SOP) laying down a uniform, time-bound procedure for banks to suo moto place temporary debit holds on amounts or accounts suspected to be linked to money mule activity and cyber-enabled financial ...",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
    ],
    "rank": 23,
    "must_read": false
