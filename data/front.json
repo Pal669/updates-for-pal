@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-01",
- "built": "2026-12-01 05:12 IST",
+ "built": "2026-12-01 12:47 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25607.0,
-   "change_pct": -1.07,
-   "asof": "30 Nov 15:31 IST"
+   "value": 25928.0,
+   "change_pct": -0.85,
+   "asof": "01 Dec 12:47 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 83339.0,
-   "change_pct": -1.17,
-   "asof": "30 Nov 15:32 IST"
+   "value": 84609.0,
+   "change_pct": -0.48,
+   "asof": "01 Dec 12:32 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.29,
-   "change_pct": -0.17,
-   "asof": "01 Dec 04:41 IST"
+   "value": 91.95,
+   "change_pct": -1.12,
+   "asof": "01 Dec 12:47 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 88.0,
-   "change_pct": -7.8,
-   "asof": "01 Dec 04:48 IST"
+   "value": 89.56,
+   "change_pct": -6.38,
+   "asof": "01 Dec 12:37 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3654.0,
-   "change_pct": 0.4,
-   "asof": "01 Dec 05:02 IST"
+   "value": 3674.0,
+   "change_pct": 0.23,
+   "asof": "01 Dec 12:37 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,8 +79,8 @@
  },
  "desks": {
   "Policy": {
-   "total": 425,
-   "new_today": 0,
+   "total": 426,
+   "new_today": 1,
    "items": [
     {
      "desk": "Policy",
@@ -166,8 +166,29 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 0,
+   "new_today": 7,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 9,
+     "priority": 75,
+     "title": "US medtech major Intuitive picks TN for first India manufacturing unit, to invest over Rs 820 cr",
+     "url": "https://yourstory.com/2026/11/us-medtech-major-intuitive-picks-tn-first-india-manufacturing-unit",
+     "date": "2026-11-30",
+     "source": "YourStory",
+     "label": "India · AI & Deeptech",
+     "snippet": "The project is expected to generate high-value employment opportunities in specialised fields such as robotics, precision engineering and advanced medical device manufacturing.",
+     "lead": "US medtech major Intuitive picks TN for first India manufacturing unit, to invest over Rs 820 cr The project is expected to generate high-value employment opportunities in specialised fields such as robotics, precision engineering and advanced medical device manufacturing. Press Trust of India 11315 Stories Monday November 30, 2026 , 4 min Read US-based medical technology major Intuitive will invest over Rs 820 crore to set up its ...",
+     "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Imagetd5g-1778569357048.jpg",
+     "why": [
+      "Funding",
+      "Sizeable deal (about $86M)"
+     ],
+     "tags": [
+      "Funding",
+      "AI & Deeptech"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 9,
@@ -230,33 +251,12 @@
       "Funding",
       "AI & Deeptech"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 9,
-     "priority": 75,
-     "title": "Why CrowdStrike is spending $44 billion to acquire cloud security platform Zscaler",
-     "url": "https://www.medianama.com/2026/11/223-crowdstrike-acquire-cloud-zscaler/",
-     "date": "2026-11-24",
-     "source": "MediaNama",
-     "label": "Global · AI & Deeptech",
-     "snippet": "Why is CrowdStrike acquiring Zscaler for $43.9 billion, and how does the deal advance its ambitions in AI and cybersecurity?",
-     "lead": "Cybersecurity firm CrowdStrike announced on Monday, November 23, that it had entered into a definitive agreement to acquire cloud security platform Zscaler in an all-stock deal worth $43.9 billion. This exceeds the $32 billion Google agreed to pay for Wiz in March last year and makes it the largest acquisition in the cybersecurity industry to date. In filings with the US Securities and Exchange Commission (SEC), CrowdStrike said the ...",
-     "image": null,
-     "why": [
-      "Acquisition",
-      "Very large figure in headline (about $44,000M: round or valuation)"
-     ],
-     "tags": [
-      "Acquisition",
-      "AI & Deeptech"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 9,
+   "new_today": 23,
    "items": [
     {
      "desk": "Immigration",
@@ -344,25 +344,24 @@
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 0,
+   "new_today": 158,
    "items": [
     {
      "desk": "Advisory",
-     "score": 9,
-     "priority": 75,
-     "title": "Gold price prediction: Another crash ahead? What investors should expect ahead of US Fed meeting | Experts' views",
-     "url": "https://www.livemint.com/market/commodities/gold-price-prediction-another-crash-ahead-what-investors-should-expect-ahead-of-us-fed-meeting-experts-views-11795934849924.html",
-     "date": "2026-11-29",
-     "source": "Mint",
+     "score": 11,
+     "priority": 79,
+     "title": "Fed's bigger move, January rate hike real risk for gold: Naveen Mathur",
+     "url": "https://www.business-standard.com/markets/interviews/fed-s-bigger-move-january-rate-hike-real-risk-for-gold-naveen-mathur-126112700349_1.html",
+     "date": "2026-12-01",
+     "source": "Business Standard",
      "label": "Gold & Silver",
-     "snippet": "Gold price prediction: According to market experts, the Federal Reserve's interest rate decision and commentary on the future policy trajectory will be key triggers for gold prices.",
-     "lead": "Gold price prediction: Gold prices have been on a roller coaster ride in the month of November as the precious metal has witnessed a sharp crash followed by a strong rebound. ( AI generated image ) AI Quick Read Gold price prediction : Gold prices have been on a roller coaster ride in the month of November as the precious metal has witnessed a sharp crash followed by a strong rebound on the Multi Commodity Exchange (MCX). MCX gold ...",
-     "image": null,
+     "snippet": "A bigger move, or another hike in January, is the real risk. Silver feels this twice, through rates and through weaker growth, said Naveen Mathur, director commodity & currencies Anand Rathi",
+     "lead": "Naveen Mathur, Director of Commodity & Currencies at Anand Rathi Share & Stock Brokers Limited Margin calls are being triggered on gold; how is that impacting the price outlook? Don't miss the most important news and views of the day. Get them on our Telegram channel",
+     "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/27/thumb/fitandfill/1200X628/1795764878-08.jpeg",
      "why": [
+      "Interest-rate decision",
       "Precious metals",
-      "Global macro driver",
-      "Sharp market move",
-      "Also covered by 1 other outlet(s)"
+      "Global macro driver"
      ],
      "tags": [
       "Gold & Silver"
@@ -370,65 +369,67 @@
     },
     {
      "desk": "Advisory",
-     "score": 9,
-     "priority": 75,
-     "title": "India bonds slump as oil spike adds to RBI hike bets",
-     "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slump-as-oil-spike-adds-to-rbi-hike-bets/articleshow/136221243.cms",
-     "date": "2026-11-27",
-     "source": "Economic Times",
-     "label": "Debt & Bonds",
-     "snippet": "Indian government bonds experienced a decline this week, largely influenced by rising oil prices and US Treasury yields. The benchmark bond yield reached its highest point in a week at 7.2650% on Friday. Analysts are anticipating a potential increase in interest rates from the Reserve Bank of India in their upcoming policy decision. A sur",
-     "lead": "Indian government bonds experienced a decline this week, largely influenced by rising oil prices and US Treasury yields. The benchmark bond yield reached its highest point in a week at 7.2650% on Friday. Analysts are anticipating a potential increase in interest rates from the Reserve Bank of India in their upcoming policy decision. A surge in oil prices raises inflation concerns, especially since retail inflation exceeded the RBI's ...",
-     "image": "https://img.etimg.com/thumb/msid-136221283,width-1200,height-900,imgsize-54618,overlay-etmarkets/articleshow.jpg",
+     "score": 11,
+     "priority": 79,
+     "title": "MCX gold plunges ₹4,420/10g, silver sheds nearly ₹8,800/kg as PCE data fuels December Fed rate hike bets",
+     "url": "https://www.livemint.com/market/commodities/mcx-gold-plunges-rs-4-500-10g-silver-sheds-nearly-rs-8-800-kg-as-pce-data-fuels-december-fed-rate-hike-fears-11795621934097.html",
+     "date": "2026-11-25",
+     "source": "Mint",
+     "label": "Gold & Silver",
+     "snippet": "Gold and silver extended their sharp declines as hotter-than-target US inflation strengthened expectations of Federal Reserve rate hikes and lifted the dollar. MCX gold fell 3.6% to  ₹1,17,906 per 10 grams, while silver dropped  ₹8,800 to  ₹1,36,712 per kg.",
+     "lead": "MCX gold plunges ₹4,500/10g, silver sheds nearly ₹8,500/kg as PCE data fuels December Fed rate hike fears ( AI generated image ) AI Quick Read The sell-off in precious metals, gold and silver, accelerated in Wednesday's trade as the latest PCE inflation data reinforced expectations of US Federal Reserve rate hikes in December, making non-yielding assets such as precious metals less attractive to investors. In addition, a sharp rally in ...",
+     "image": null,
      "why": [
-      "Regulator: SEBI or RBI",
-      "Sharp market move",
-      "Also covered by 2 other outlet(s)"
+      "Interest-rate decision",
+      "Precious metals",
+      "Global macro driver",
+      "Sharp market move"
      ],
      "tags": [
-      "Debt & Bonds"
+      "Gold & Silver"
      ]
     },
     {
      "desk": "Advisory",
-     "score": 8,
-     "priority": 67,
-     "title": "Opening multiple demat or mutual fund accounts? SEBI simplifies KYC norms: 8 key changes for investors from 24 December",
-     "url": "https://www.livemint.com/money/personal-finance/opening-multiple-demat-or-mutual-fund-accounts-sebi-simplifies-kyc-norms-8-key-changes-for-investors-from-24-december-11795659284549.html",
-     "date": "2026-11-26",
-     "source": "Mint",
-     "label": "Mutual Funds",
-     "snippet": "SEBI has announced eight changes to simplify the KYC process for investors opening demat, trading and mutual fund accounts with multiple intermediaries. The new rules will reduce paperwork and avoid repeated verification. Here's what changes from 24 December.",
-     "lead": "Opening demat or mutual fund accounts? SEBI simplifies KYC norms; 8 key changes for investors from 24 December. (AI-generated image for representational purposes only) AI Quick Read Opening a demat, trading or mutual fund account could become simpler as the Securities and Exchange Board of India ( SEBI ) has announced eight changes to the Know Your Customer (KYC) process. The changes will reduce repeated documentation, make KYC records ...",
-     "image": null,
+     "score": 10,
+     "priority": 71,
+     "title": "Private credit funds seek distinct status from Sebi under AIF framework",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZHltNWNyM21MYVRCOTNHSjFMQlR0bmlNY2dlRVhyZjFWMTBpbnk1MjZLMUgwUmN2Ri1hZ0hvMTBjdDVnSVpibVBFVlFTQmFsSzBkNi0xMWdFeWhFdWFGVWpsY1hfOEs1cE5GaUdnSUxjUXVyYnMwaDQ2eXJ5eXpqMzFYTHRvOGtqbEh5NW81TkZqcVJMQUw4UjBlUk1mcWVpZVk1cWxySVZPYUtVdHYzWWdvcjJuQ0dZTjJiLUQ3MU92ZXJoOGlscVNmMy0xckNJalFmbtIB2gFBVV95cUxOMFgwbHE4V05HTU5LTUpQM2Y3U2dycU41dHNOUWw1YW12Q2VqY0ZpSkJfTFI1dm5CdDROczBrcVJWb1d0VU85NEk4VUJ6U2hGbUxqSHowU3F1cEdUZElCcEFpd1Q1WmY2Q2pRMFdhNGEtMmRDSjZYbXR5ZlYxWG12NlZtdXlRNXdsWGlZXzE0cHlRcFhkdzFLNDNTZFpEZk9BdE1obUNzZHFxS3pxYnVESzhPSjAwcDZ2MGVjZ2FzeHJxVWZqM0c0TURwYW9pTzBxbVJEY2tkY21EZw?oc=5",
+     "date": "2026-11-24",
+     "source": "Business Standard",
+     "label": "AIF",
+     "snippet": "Private credit funds want a separate Sebi category, citing restrictions on leverage and tranching under Category II AIF rules and differences in cash flows and taxation.",
+     "lead": "",
+     "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/24/thumb/fitandfill/1200X628/1795538999-5932.jpg",
      "why": [
+      "AIF news",
       "Regulator: SEBI or RBI",
       "Rule or framework change",
       "Also covered by 1 other outlet(s)"
      ],
      "tags": [
-      "Mutual Funds"
+      "AIF"
      ]
     },
     {
      "desk": "Advisory",
-     "score": 8,
-     "priority": 67,
-     "title": "Nasdaq-100 nears bear market as futures plunge 3.2%, Nvidia slides amid Fed rate hike concerns | Hindustan Times",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPM0piVVgxdllIOWQwc1lLeDBublR0cnlSYzgxYVIzeWJuUUxYMUQwNnFFa19pQk1EOFU3VkFWdmJVLTJHOFV0dVlUTVZVUG9ndk9SREZlT2k5YzhVaEZFWW1XWU9QaFZEaEkzN2lVdjRHc1o2cDBweElOeTBiTzJYSExKeDZXdVhXQzU3Z21uMGQxV3E0ZGlHQ2Q2cERsYXFhb2RUc2lhMVRUZm5iWkpVT3dSTHZ2REl4MDc4ZWFncXZaakhBbGJsSDIxUFR2WUtEeklsUllyX09PcUVKWl9TWGtOSVlTcmxMTy11dkFtemZmMWFy0gH6AUFVX3lxTFB6MTdSeWhNdUpiWWpPdGgtaGJfU3pBclNvZFlKUUVVMFBSWV9sdXp0UG11NnF0TWNZQklPSkFiRmFaa2p5WXJMamJEdVh6dkhubDl5aGZhTExUazdlRGFTUnZ0eXI1UHZ4LUJlYXZBODhCTC1BVlhsbVkybm1hRmZiT2JfaVd4My0teDRfZDFSUkdqa2w1R3RZZFFYQjNtYUtqUktYTzNLS3F3aDhZTVB3c3Ezend0WngzeXhaUU1IdDNXd3Q1TUdWRDRGOFpaMHZKX3NBZXlXWTNRbElKZzdGWHdEN2VSamQwdERYTUFRVmpNVHBYMlNTOXc?oc=5",
-     "date": "2026-11-25",
-     "source": "Hindustan Times",
-     "label": "Global",
-     "snippet": "Nasdaq-100 futures plunge 3.2% as Nvidia and AI stocks slide, while Fed rate hike concerns and inflation worries weigh on Wall Street.",
-     "lead": "Durva More is a Senior Content Producer at Hindustan Times, where she covers finance, and global news. She brings experience across digital and television journalism, with a strong focus on breaking news, business reporting, and international affairs. Before joining Hindustan Times, Durva worked as an International News Writer at The Economic Times, covering a diverse range of subjects including global politics, business, sports, ...",
-     "image": null,
+     "score": 9,
+     "priority": 64,
+     "title": "CBDT eases TDS on REIT, InvIT dividends; tightens disclosure norms for NDB",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/cbdt-eases-tds-on-reit-invit-dividends-tightens-disclosure-norms-for-ndb/articleshow/136311656.cms",
+     "date": "2026-12-01",
+     "source": "Economic Times",
+     "label": "REITs & InvITs",
+     "snippet": "In a  notification issued Monday, the Central Board of Direct Taxes (CBDT) exempted dividend income distributed by business trusts from TDS where the underlying special purpose vehicle (SPV) has exercised the concessional tax option under Section 200 of the Income-tax Act, 2025.",
+     "lead": "The relief is limited to eligible SPV-linked dividends and does not amount to a blanket exemption from income tax. Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price",
+     "image": "https://img.etimg.com/thumb/msid-136306182,width-1200,height-900,imgsize-42218,overlay-etmarkets/articleshow.jpg",
      "why": [
-      "Interest-rate decision",
-      "Global macro driver",
-      "Sharp market move"
+      "REIT / InvIT news",
+      "Rule or framework change",
+      "Also covered by 1 other outlet(s)"
      ],
      "tags": [
-      "Global"
+      "REITs & InvITs"
      ]
     }
    ]
@@ -462,6 +463,30 @@
    "desk": "Immigration",
    "score": 11,
    "priority": 100,
+   "title": "Spain Could Tighten Citizenship and Residency Rules After Sanchez Election Defeat",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONjJ5ME9XbVlCM2xEZXhsRENLMncxSWZOOXc0eGVTN3hNWG1mSmZRc3pvXzR1VWVuSlFmLTd6WUFxNUwtMWlCMEF1OUMtRnFPclNUNmVWUHk1MGlET3BaWXZKVTk2NmR0WVR5M0JDUmE2d3dSUk9GSHhFb19DMDljRDJsU0czMXZ0VW5kSzA3MVlCXzF2aWo0QnBkbC1sSmdhZWNWall2Q1oxWlE2aU1uRGo5QjRaY25GMUVjdVpqMDhwZw?oc=5",
+   "date": "2026-11-30",
+   "source": "Rus Tourism News",
+   "label": "Spain",
+   "snippet": "Spain could tighten citizenship and residency requirements after the November 29 election, with stricter language tests and integration rules under discussion.",
+   "lead": "Spanish citizenship requirements could become significantly stricter following the November 29, 2026, general election, in which the conservative Popular Party (PP) and far-right Vox secured a combined parliamentary majority, ending Pedro Sanchez’s eight years in power. The PP secured 132 of the 350 parliamentary seats, while Vox won 52 and the Socialist Party retained 116. Together, PP and Vox hold 184 seats, exceeding the 176 ...",
+   "image": "https://www.rustourismnews.com/wp-content/uploads/2026/08/Valencia.jpg",
+   "why": [
+    "Affects citizenship",
+    "Announces a change",
+    "Major story (12 headlines that day)"
+   ],
+   "tags": [
+    "Citizenship",
+    "Spain"
+   ],
+   "rank": 2,
+   "must_read": true
+  },
+  {
+   "desk": "Immigration",
+   "score": 11,
+   "priority": 100,
    "title": "Shabana Mahmood Uk Immigration Changes: most care workers keep five-year ILR",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2ZXRvQXJKTkhZMFNWZ2VVdUl5Sm9TLThaMGVQMTFRakJEdGtCbHJpUThuNEdCcFVPMzRRaktiY2NlbC1GMlZoSVFJZFBJRG9RWXNn?oc=5",
    "date": "2026-11-30",
@@ -473,13 +498,13 @@
    "why": [
     "Affects permanent residence",
     "Announces a change",
-    "Major story (10 headlines that day)"
+    "Major story (13 headlines that day)"
    ],
    "tags": [
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 2,
+   "rank": 3,
    "must_read": true
   },
   {
@@ -497,13 +522,37 @@
    "why": [
     "Affects citizenship",
     "Announces a change",
-    "Major story (21 headlines that day)"
+    "Major story (24 headlines that day)"
    ],
    "tags": [
     "Citizenship",
     "Australia"
    ],
-   "rank": 3,
+   "rank": 4,
+   "must_read": true
+  },
+  {
+   "desk": "Advisory",
+   "score": 14,
+   "priority": 100,
+   "title": "Bond yields surge in India as bets grow on larger RBI rate hike",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMzBVTUdpZFJSZGRiSzgtc2lET1hwWFJOVVIxUngtY2Y4UWcxSmpZek5WVHNCdWxpWUFBNjJTNEhYZ0FQd3F4dDMyM1l3X2N0eVVKSk1CQW5kc0JXaUVxLWZ5WEZ4T05ZUGVQYWJvcEd5a2JzQ19kWWR4YmMwZFUwR0ZCc0VpcHVfUklSdWRsUnJQTEdRZS11YXV5ZWNfM3A5bVA4M0FKVUY1RUVQX0RoZDlxMGhtdWczdG1NRC05ZE5JdFMxRXVka1JIUUbSAdIBQVVfeXFMTkxFa0g2TmRpUWZHSmJ4Sk5jNzhRSmt3Nm90RmM3dFlxLTJrNTR0WWYyOXNpZFBJQUM3cF9JOG5qV1dIQS1sV3FWQVBYLXFuT0xlYjJ5ZDVoT3BtS1lmZGRvdEI0Zk5SZWpkRWVlc3hQZWFXUVNYRU1haVl5c3FlT21GZXpuS2pVRVVQZ2RZQnU1S2lFQUVGendrUGNYM1dxUUhaeDVmdVpjUkxFbW1BMFlMR29BdEJ1QVFQcWNPQmZ0UWp0WFRoLTdveU5IaFVNeEpR?oc=5",
+   "date": "2026-11-30",
+   "source": "Moneycontrol.com",
+   "label": "Debt & Bonds",
+   "snippet": "",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Government bond yields",
+    "Sharp market move"
+   ],
+   "tags": [
+    "Debt & Bonds"
+   ],
+   "rank": 5,
    "must_read": true
   },
   {
@@ -526,8 +575,8 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 4,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Startups",
@@ -550,8 +599,8 @@
     "Acquisition",
     "Health & Wellness"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 7,
+   "must_read": false
   },
   {
    "desk": "Startups",
@@ -574,103 +623,7 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 6,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 100,
-   "title": "Fed's monetary policy signals linked to rupee depreciation, higher bond yields, according to RBI...",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOc2Z5Vi1hSW5pLVhaXy1FVE1PMFN6T3BMcEpkUkdJekd5ZUJKbUZNSlFJSHQta1hTTEJiVVJUdW5uYkhsQzBNVmJQTTFMSVNSbi1UVGFWWkhvY1lfcmNnMk5zZFJfdzN5R0NMcjhPRW9CYi0yV1NzLWpMcHRDREp1X2hlV1VFM0RGaFpPWktEQmhMSGJablJtU0E4LWplT2hnZE0yOXlXX2R1VFg4eEVnX0NQU194WXd1SDVIWUdSWGozYXAzVW16MFVzWnRCU3NXbFpscnVkeDE3SHFxdzZFTmNfRnAyVlg4ZVppaDE1QzhVZ3ZOWEHSAfsBQVVfeXFMUEdsTXgxdHZTRE1mdS1lZk04R2NkWUFxTlRvTHR2N25GbzdMQk44TDRzWWk5TVVCdDdtal9ncE10empHLWlRNTdtel8ydkROMHgzZ3Vld2NBRlJ3TG5ON2p2OVlkUnV6UFhIdVhIRmYtMXlfX0M0RTZONFFzTUltMW1PMHZva0lOZnJPZFZndWh5Z3JTNHVnUlBkWkozbXVheHlsalZlQnA1UHk3N3J1MExucFlNQ3RQcU5ZTHZpdEdMVWJwV2JHNThXOFNSREE0Z2lRYWNlVDhLVFpzRVVtN080aVFxTkdxRGRWcGc3OG9VWV9acEVmeVd3UFE?oc=5",
-   "date": "2026-11-25",
-   "source": "Moneycontrol.com",
-   "label": "Debt & Bonds",
-   "snippet": "A 100-basis-point rise in US two-year Treasury yields associated with monetary policy news was linked to a 1.6 percent depreciation in the rupee",
-   "lead": "You are using an outdated browser. Please upgrade your browser to improve your experience and security. Start --> Quotes Mutual Funds ETFs Commodities Futures & Options Unlisted Shares Currency News Topic Cryptocurrency Forum Notices Videos Glossary All My Alerts Go Ad-Free Hello, Login Hello, Login Log-in or Sign-Up My Account Discover the secret world of unlisted shares — analyse India's top pre-IPO companies and invest before they ...",
-   "image": "https://images.moneycontrol.com/static-mcnews/2025/08/20250806054020_reserve-bank-of-india-RBI.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Government bond yields",
-    "Global macro driver"
-   ],
-   "tags": [
-    "Debt & Bonds"
-   ],
-   "rank": 7,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 92,
-   "title": "SBI raises December RBI rate hike forecast to 50 bps from 25 bps earlier",
-   "url": "https://www.business-standard.com/finance/news/sbi-raises-december-rbi-rate-hike-forecast-to-50-bps-from-25-bps-earlier-126112900501_1.html",
-   "date": "2026-11-29",
-   "source": "Business Standard",
-   "label": "Regulatory",
-   "snippet": "SBI joins Nomura in forecasting a 50 bps rate hike in December amid rising inflationary pressures, while Bank of Baroda continues to expect a 25 bps increase in the repo rate",
-   "lead": "Don't miss the most important news and views of the day. Get them on our Telegram channel",
-   "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-03/30/thumb/fitandfill/1200X628/1743334211-4253.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "New product or fund",
-    "Also covered by 1 other outlet(s)"
-   ],
-   "tags": [
-    "Regulatory",
-    "Banks & Financials"
-   ],
    "rank": 8,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 92,
-   "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
-   "date": "2026-11-27",
-   "source": "RBI",
-   "label": "Regulatory",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 , where under banks have been directed to undertake diligence measures, monitor the transactions meticulously to identify the accounts, which are operated as Money ...",
-   "image": null,
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Official notice",
-    "Also covered by 3 other outlet(s)"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
-   "rank": 9,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 92,
-   "title": "MCX gold plunges ₹4,420/10g, silver sheds nearly ₹8,800/kg as PCE data fuels December Fed rate hike bets",
-   "url": "https://www.livemint.com/market/commodities/mcx-gold-plunges-rs-4-500-10g-silver-sheds-nearly-rs-8-800-kg-as-pce-data-fuels-december-fed-rate-hike-fears-11795621934097.html",
-   "date": "2026-11-25",
-   "source": "Mint",
-   "label": "Gold & Silver",
-   "snippet": "Gold and silver extended their sharp declines as hotter-than-target US inflation strengthened expectations of Federal Reserve rate hikes and lifted the dollar. MCX gold fell 3.6% to  ₹1,17,906 per 10 grams, while silver dropped  ₹8,800 to  ₹1,36,712 per kg.",
-   "lead": "MCX gold plunges ₹4,500/10g, silver sheds nearly ₹8,500/kg as PCE data fuels December Fed rate hike fears ( AI generated image ) AI Quick Read The sell-off in precious metals, gold and silver, accelerated in Wednesday's trade as the latest PCE inflation data reinforced expectations of US Federal Reserve rate hikes in December, making non-yielding assets such as precious metals less attractive to investors. In addition, a sharp rally in ...",
-   "image": null,
-   "why": [
-    "Interest-rate decision",
-    "Precious metals",
-    "Global macro driver",
-    "Sharp market move"
-   ],
-   "tags": [
-    "Gold & Silver"
-   ],
-   "rank": 10,
    "must_read": false
   },
   {
@@ -695,7 +648,77 @@
     "Work visa",
     "Canada"
    ],
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 86,
+   "title": "RBI Rate Hike: SBI Research sees repo rate reaching 6%, warns of impact on bond yields",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNUHU5dld5MUVBd1M4Qm1BcUpmVFlZbmFEZ3pSelVKeEViNHlPODNOS0ZKYURGS2ZHUC1ZZ0hCRF9nX3F5STZlNC13LTZtUzZPekpGRERLRk01bzgyRUc4SXZ6NExPUHRqLUROOVl1YkxUS1pHNmNCelBZakMtQTV3cFEySDhycktTTWhWQ3NYVjQ4ck8tc0ZjT0dHRnF0bnI5UWlrRUxFeHg1VXlqSWVvZlhlYXp0cXp1QXBNenhTSmtDdkpjN2lrNHNfbmU1UWRGTkxaT2NBckRoWVU3QVpITzg0LVhEdUxza3dqX0pOalVCWXNkbUZoZW1uUS0xTHdVTlJMcS05RmRBOU9sWVhkYTNIeXRBYW1EbTc4Y0dvVjUwbjd0c3JJZy1PbmNXeU1UTVE?oc=5",
+   "date": "2026-11-30",
+   "source": "Zee Business",
+   "label": "Debt & Bonds",
+   "snippet": "According to SBI Research, higher interest rates could influence foreign investment flows, with overseas investors potentially showing greater interest in Indian debt instruments than equities.",
+   "lead": "The report said a larger-than-expected rate hike could create uncertainty in financial markets, as investors may see it as a sign that the RBI could raise interest rates further in the coming months. It also warned that a sharp rate increase at the beginning of a tightening cycle could raise concerns that the central bank is acting late to control inflation. According to SBI Research, higher interest rates could influence foreign ...",
+   "image": null,
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Government bond yields"
+   ],
+   "tags": [
+    "Debt & Bonds"
+   ],
+   "rank": 10,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 86,
+   "title": "RBI likely to hike repo rate by 50 bps in December, followed by extended pause: SBI Research",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdHZ5QkxIWDhYU1IwaDU5QnI3N0JEN3dtVVFmd3FuVzQyNkMwM3pLd3JOOXFPUzVNNktEMnFNNGgyUlN5R2tPX2NkWGV6SkVCZkFjaXN6dkRYbWxfbUpOYWlaQjdDck52b1pVamc5Y0RnTUdGLTJ6VC16b2pqSnV3ZUFkRWl2Qk5QUkhLd0I2aHdhUVl3d0xlX21DeG95Q0tESzRpd1J1cXZnYWp2T1poQ1dBNHJhLWViWjV0UEk2YjlnMWIySnQ3YlBlTTZPVUtLUk5NTXZzVXM3NExNTWZocmFNQXgybnZFelZDckV5Nm1YQkpnNFdF0gH8AUFVX3lxTE9vMUtUbDN2a2QyOTRfbVYxQzJQR2x2YThOT0JYaHhsX0xmTjRTZ01UZkRWZWNGZGxwUEdlQzZJWkUwbWh4a3FPbnFDNUpfcjFneHEtZEgtYklPYV9BOEtJRlQxVllxZzBlZjlzZlE5RW5lN0FlWHAyZkJjMWtJejFkNEVxMlhfTXVXVnIyOTF4ZkRsa0FPU3RWYWVlVmpBRERPbHhHa2FLOV9FX1hVQ2ZoTUtQaHNaZkp1X2ZDdUtmNUtFakxwbmN4TVU2blkwQVV2alpIU2pZVEcwdTY5aDN2NDRZUUlBZ1JRcXZDMjJUSDQzeEUyckVjaERhMA?oc=5",
+   "date": "2026-11-29",
+   "source": "The Economic Times",
+   "label": "Regulatory",
+   "snippet": "SBI Research revised its earlier projection of a 25 bps rate hike to 50 bps ahead of the Monetary Policy Committee (MPC) meeting scheduled for December 2-4, 2026.",
+   "lead": "Falling gold is only half the story for gold loan stocks. The other half is a rule that changed in April KYC and KYB: Zydus Lifesciences – From sales to profit, how Zydus earns. Part 2 of 3 How rare is Nvidia's CEO comeback, really? The record for 20 years has an answer",
+   "image": "https://img.etimg.com/thumb/msid-136268530,width-1200,height-900,imgsize-92530,overlay-economictimes/articleshow.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Also covered by 3 other outlet(s)"
+   ],
+   "tags": [
+    "Regulatory",
+    "Banks & Financials"
+   ],
    "rank": 11,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 10,
+   "priority": 83,
+   "title": "SIDBI Anchors Capria Ventures’ ₹800 Cr Fund",
+   "url": "https://inc42.com/buzz/sidbi-anchors-capria-ventures-%e2%82%b9800-cr-fund/",
+   "date": "2026-12-01",
+   "source": "Inc42",
+   "label": "India · AI & Deeptech",
+   "snippet": "Capria Ventures secures a SIDBI anchor commitment for its ₹800 crore India Fund III to back Indian AI startups across healthcare, manufacturing and enterprise operations.",
+   "lead": "The DPIIT’s Startup India Fund of Funds 2.0, managed by SIDBI, has made an anchor commitment to Capria Ventures’ third India fund. Capria is backing startups that use AI to help specialists do more across healthcare, manufacturing and enterprise operations. The fund has backed nine companies and could build a portfolio of up to 30.",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/SOC-12.jpg",
+   "why": [
+    "Funding",
+    "Sizeable deal (about $84M)"
+   ],
+   "tags": [
+    "Funding",
+    "AI & Deeptech"
+   ],
+   "rank": 12,
    "must_read": false
   },
   {
@@ -718,7 +741,7 @@
     "Funding",
     "AI & Deeptech"
    ],
-   "rank": 12,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -740,30 +763,6 @@
    ],
    "tags": [
     "Funding"
-   ],
-   "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 10,
-   "priority": 83,
-   "title": "Private credit funds seek distinct status from Sebi under AIF framework",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZHltNWNyM21MYVRCOTNHSjFMQlR0bmlNY2dlRVhyZjFWMTBpbnk1MjZLMUgwUmN2Ri1hZ0hvMTBjdDVnSVpibVBFVlFTQmFsSzBkNi0xMWdFeWhFdWFGVWpsY1hfOEs1cE5GaUdnSUxjUXVyYnMwaDQ2eXJ5eXpqMzFYTHRvOGtqbEh5NW81TkZqcVJMQUw4UjBlUk1mcWVpZVk1cWxySVZPYUtVdHYzWWdvcjJuQ0dZTjJiLUQ3MU92ZXJoOGlscVNmMy0xckNJalFmbtIB2gFBVV95cUxOMFgwbHE4V05HTU5LTUpQM2Y3U2dycU41dHNOUWw1YW12Q2VqY0ZpSkJfTFI1dm5CdDROczBrcVJWb1d0VU85NEk4VUJ6U2hGbUxqSHowU3F1cEdUZElCcEFpd1Q1WmY2Q2pRMFdhNGEtMmRDSjZYbXR5ZlYxWG12NlZtdXlRNXdsWGlZXzE0cHlRcFhkdzFLNDNTZFpEZk9BdE1obUNzZHFxS3pxYnVESzhPSjAwcDZ2MGVjZ2FzeHJxVWZqM0c0TURwYW9pTzBxbVJEY2tkY21EZw?oc=5",
-   "date": "2026-11-24",
-   "source": "Business Standard",
-   "label": "AIF",
-   "snippet": "Private credit funds want a separate Sebi category, citing restrictions on leverage and tranching under Category II AIF rules and differences in cash flows and taxation.",
-   "lead": "",
-   "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/24/thumb/fitandfill/1200X628/1795538999-5932.jpg",
-   "why": [
-    "AIF news",
-    "Regulator: SEBI or RBI",
-    "Rule or framework change",
-    "Also covered by 1 other outlet(s)"
-   ],
-   "tags": [
-    "AIF"
    ],
    "rank": 14,
    "must_read": false
@@ -813,48 +812,47 @@
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 9,
-   "priority": 82,
-   "title": "Right Wing Triumphs in Spain Election, Setting Stage for Regime Change After 8 Years Amid Housing and Immigration Issues",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XQ2lDRXEwOEZqWjBqUmJqZmJlWmZwbUxDRi1salpxaWZZWUN3SFBXSHVMd3ZleGtpcmtsR2xqZ2REamtBX2JoeW95QXB1NGJxVDY5UkpiVHlkSko5aEFsb2JpRURDWExfVzVRbkxn?oc=5",
-   "date": "2026-11-30",
-   "source": "news.sbs.co.kr",
-   "label": "Spain",
-   "snippet": "",
-   "lead": "",
-   "image": null,
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 79,
+   "title": "RBI December MPC: 25 or 50 bps? What the rate decision could mean for your EMIs, loans and savings",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObWtNa2VfVlF4d3hIOHRxLTZZVHdUUnV2SHFmQjBoOVFNbUdCNHhUcWJOZW1UREJSaVNrWExYaUxwd0ZKLVZPNGZ5NHJtMHB2T1N2NzNhcWpvQ2VWYUNsM1FYQ251OERfVlJWTG1xcm5Qb21VSElpOHc3V2NGU3ltQlIyWF9IdUpxZ09EcDlMN1dmb2N1Q0syVkJLZll3R1hzb1NaeUJ2YzI2RGttVTFnaFJtejJKaG9EMHdlUzlPd0paMk9CRXF2ZzBXVXlmYXFSdEVQRUhZOHlJYWR1TlNCTUxHdEVEMDhSZUJ4bG0wcmZUeU9mZUxFQjlFZEI?oc=5",
+   "date": "2026-12-01",
+   "source": "Upstox",
+   "label": "Regulatory",
+   "snippet": "The RBI had raised the repo rate by 25 bps in October, taking it to 5.75 per cent. This was its first rate increase in nearly four years.",
+   "lead": "Search any stock, MF (E.g: AXIS BANK) Open Demat Account Sign In Skip to main content Upstox / News / Personal Finance News / Latest Updates / RBI December MPC: 25 or 50 bps? What the rate decision could mean for your EMIs, loans and savings Personal Finance News The RBI had raised the repo rate by 25 bps in October, taking it to 5.75 per cent. This was its first rate increase in nearly four years. SBI Research believes the RBI may ...",
+   "image": "https://assets.upstox.com/content/assets/images/news/rbi-mpc-december-2026.webp",
    "why": [
-    "Political signal on immigration",
-    "Announces a change",
-    "Major story (11 headlines that day)"
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision"
    ],
    "tags": [
-    "Politics / Election",
-    "Spain"
+    "Regulatory"
    ],
    "rank": 17,
    "must_read": false
   },
   {
-   "desk": "Startups",
-   "score": 9,
-   "priority": 75,
-   "title": "US medtech major Intuitive picks TN for first India manufacturing unit, to invest over Rs 820 cr",
-   "url": "https://yourstory.com/2026/11/us-medtech-major-intuitive-picks-tn-first-india-manufacturing-unit",
-   "date": "2026-11-30",
-   "source": "YourStory",
-   "label": "India · AI & Deeptech",
-   "snippet": "The project is expected to generate high-value employment opportunities in specialised fields such as robotics, precision engineering and advanced medical device manufacturing.",
-   "lead": "US medtech major Intuitive picks TN for first India manufacturing unit, to invest over Rs 820 cr The project is expected to generate high-value employment opportunities in specialised fields such as robotics, precision engineering and advanced medical device manufacturing. Press Trust of India 11315 Stories Monday November 30, 2026 , 4 min Read US-based medical technology major Intuitive will invest over Rs 820 crore to set up its ...",
-   "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Imagetd5g-1778569357048.jpg",
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 79,
+   "title": "US Federal Reserve Rate Hike Raises FII Selling Risks India",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWlQY3VhZTR5eU1WWm01WjlHMmpSOTdfR2Z0UVJTNzdFOGlYcVJ6NEhKRy1yMzZrQzE4N2JBWmlWcjZWWWhnOWdZMlhLbUl5MWZIQmNERzNEZGt5ODhEUUZqaXR6ak80Q09PVzZfdVFrSGNHQmYxcm1UZTJaWm9SbU9KY2lhMC1aNGlzelMzV042WkdOeDBlQng5dUxYLVhy?oc=5",
+   "date": "2026-12-01",
+   "source": "Multibagg AI",
+   "label": "Global",
+   "snippet": "The US Federal Reserve raised rates by 25 basis points to 3.75%-4%, increasing risks of foreign investor outflows and volatility in Indian equities.",
+   "lead": "Reviewed by Multibagg AI Research Desk Dec 01, 2026, 08:30 AM IST • 3 min read Add as preferred source on Google Find your next multibagger Be a Pro Investor The US Federal Reserve raised its benchmark rate by 25 basis points to a 3.75%-4% target range on 16 September 2026, raising the risk of FII selling in Indian equities as higher US yields improve the relative appeal of dollar assets. The effect is not automatic, however, because ...",
+   "image": "https://multibagg.blob.core.windows.net/company-details/articles/cmx440lo9004d2hph4t329uss-1796094050615.png",
    "why": [
-    "Funding",
-    "Sizeable deal (about $86M)"
+    "Interest-rate decision",
+    "Global macro driver",
+    "Sector or flows signal",
+    "New product or fund"
    ],
    "tags": [
-    "Funding",
-    "AI & Deeptech"
+    "Global"
    ],
    "rank": 18,
    "must_read": false
