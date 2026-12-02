@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-03",
- "built": "2026-12-03 00:05 IST",
+ "built": "2026-12-03 02:54 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -28,28 +28,28 @@
    "dp": 2,
    "value": 92.97,
    "change_pct": 0.76,
-   "asof": "02 Dec 20:15 IST"
+   "asof": "03 Dec 02:36 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 92.38,
-   "change_pct": -2.54,
-   "asof": "02 Dec 23:54 IST"
+   "value": 92.91,
+   "change_pct": -1.98,
+   "asof": "03 Dec 02:43 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3678.0,
-   "change_pct": 1.39,
-   "asof": "02 Dec 23:55 IST"
+   "value": 3686.0,
+   "change_pct": 1.62,
+   "asof": "03 Dec 02:44 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 5.07,
-   "change_pct": 0.36,
-   "asof": "02 Dec 23:50 IST"
+   "value": 5.08,
+   "change_pct": 0.44,
+   "asof": "03 Dec 01:29 IST"
   }
  ],
  "features": {
@@ -257,8 +257,29 @@
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 0,
+   "new_today": 2,
    "items": [
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 60,
+     "title": "Luxembourg work permits under the new rules from 5 December",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMHR6enJfSGVTb1M3MTZoeE9EZ1VPa2VHRnVTb2tkX0t1VG9LWVRicWEyREpGMEh1LTJpM0tiaVNVVkFOYTdwMDVCOENDUno0RVl0ZVFNcE1zclh6S2cyMmJDTkhzUURuVVVhWXNRYU4ydWMtTTExQ2QxTUx1TjZFSVo3VmJaSHljUndYUU9xaEltaUtP?oc=5",
+     "date": "2026-12-01",
+     "source": "Paperjam.lu",
+     "label": "Luxembourg",
+     "snippet": "Workers from outside the EU will be able to obtain an initial Luxembourg residence and work permit valid for up to two years, double the current maximum. The law takes effect on 5 December. It shortens the decision deadline for complete applications, protects workers’ residence rights if they lose their jobs and sets new rules for changin",
+     "lead": "From 5 December, Luxembourg’s first residence and work permit for salaried workers from outside the EU will be valid for up to two years. In most cases, holders will have to spend six months with their first employer before switching jobs. (Photo: Shutterstock) Workers from outside the EU will be able to obtain an initial Luxembourg residence and work permit valid for up to two years, double the current maximum. The law takes effect on ...",
+     "image": "https://assets.paperjam.lu/images/articles/luxembourg-work-permits-under-the-new-rules-from-5-december/0.5/0.5/600/400/837342.jpg",
+     "why": [
+      "Affects work visas",
+      "Announces a change"
+     ],
+     "tags": [
+      "Work visa",
+      "Luxembourg"
+     ]
+    },
     {
      "desk": "Immigration",
      "score": 6,
@@ -317,26 +338,6 @@
      "tags": [
       "Citizenship",
       "Japan"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 60,
-     "title": "China Extends Visa-Free Entry for South Koreans Until End of 2028 : Global : JKN",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vMEg0TWROWnQ0clNFTlJxUWFEbklMOFVHMzlUeDA1Y2VpSXBYTzdJdGlFbmZqZ0R0Q0dmb2dyZkZfQlJJXzdRTEZEdV9LQkpQWUl6R3g3LTNHRUQ2WHRzd2NB?oc=5",
-     "date": "2026-12-01",
-     "source": "재경일보",
-     "label": "South Korea",
-     "snippet": "China is extending its unilateral visa-free entry policy for citizens of 49 countries, including South Korea, until 24:00 on December 31, 2028. Holders of ordinary South Korean passports may stay in China for up to 30 days for purposes of tourism, business, visiting relatives, exchanges, or transit.",
-     "lead": "China extends visa-free policy for 49 countries, including South Korea, until the end of 2028 (Photo: A travel agency in Seoul [Yonhap News file photo]) China will extend its unilateral visa-free entry policy for citizens of 49 countries, including South Korea, until 24:00 on December 31, 2028. Holders of ordinary South Korean passports may stay in China for up to 30 days for purposes including tourism, business, visiting relatives, ...",
-     "image": "https://images.jkn.co.kr/data/images/full/113/81/1138161.jpg?width=1200&height=630",
-     "why": [
-      "Announces a change",
-      "Major story (9 headlines that day)"
-     ],
-     "tags": [
-      "South Korea"
      ]
     }
    ]
@@ -661,7 +662,7 @@
    "why": [
     "Affects citizenship",
     "Announces a change",
-    "Major story (12 headlines that day)"
+    "Major story (13 headlines that day)"
    ],
    "tags": [
     "Citizenship",
@@ -788,6 +789,29 @@
    "must_read": false
   },
   {
+   "desk": "Immigration",
+   "score": 8,
+   "priority": 80,
+   "title": "South Korea extends visa fee waiver for group travel from 6 countries, including India, till December 2026",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa1JhS2IyTGw2Yl91Rm4yNWVkLW9Na1gwbmNxRVpKel85cmczV3hxcFVBWlRET1lTcUU0WkpJWjFWX0MxcmpJb3NzZWk3WkNMdWxmZTBfQ0VOMG9WOXF4TWx0UlQ5cUxHaHV1LU5nczJiNkdiWGV2ZmNaRDNULWNYdGRvc19YSkNiWmM0bEdnTThXWlJhRmhxZ2s5cmU5bEdzSHdWSEtvdXF6SFpMN2wwbDJOWDc4Z3ludFVrbnhUU3ZKLXBEdDdKOGNtMA?oc=5",
+   "date": "2026-12-01",
+   "source": "Trav Talk",
+   "label": "South Korea",
+   "snippet": "",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Announces a change",
+    "Major story (10 headlines that day)",
+    "Mentions India or Indians"
+   ],
+   "tags": [
+    "South Korea"
+   ],
+   "rank": 16,
+   "must_read": false
+  },
+  {
    "desk": "Policy",
    "score": 11,
    "priority": 69,
@@ -807,7 +831,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 16,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -830,7 +854,7 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 17,
+   "rank": 18,
    "must_read": false
   },
   {
@@ -853,7 +877,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 18,
+   "rank": 19,
    "must_read": false
   },
   {
@@ -874,29 +898,6 @@
    "tags": [
     "PR / Settlement",
     "New Zealand"
-   ],
-   "rank": 19,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 6,
-   "priority": 60,
-   "title": "Luxembourg work permits under the new rules from 5 December",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMHR6enJfSGVTb1M3MTZoeE9EZ1VPa2VHRnVTb2tkX0t1VG9LWVRicWEyREpGMEh1LTJpM0tiaVNVVkFOYTdwMDVCOENDUno0RVl0ZVFNcE1zclh6S2cyMmJDTkhzUURuVVVhWXNRYU4ydWMtTTExQ2QxTUx1TjZFSVo3VmJaSHljUndYUU9xaEltaUtP?oc=5",
-   "date": "2026-12-01",
-   "source": "Paperjam.lu",
-   "label": "Luxembourg",
-   "snippet": "Workers from outside the EU will be able to obtain an initial Luxembourg residence and work permit valid for up to two years, double the current maximum. The law takes effect on 5 December. It shortens the decision deadline for complete applications, protects workers’ residence rights if they lose their jobs and sets new rules for changin",
-   "lead": "From 5 December, Luxembourg’s first residence and work permit for salaried workers from outside the EU will be valid for up to two years. In most cases, holders will have to spend six months with their first employer before switching jobs. (Photo: Shutterstock) Workers from outside the EU will be able to obtain an initial Luxembourg residence and work permit valid for up to two years, double the current maximum. The law takes effect on ...",
-   "image": "https://assets.paperjam.lu/images/articles/luxembourg-work-permits-under-the-new-rules-from-5-december/0.5/0.5/600/400/837342.jpg",
-   "why": [
-    "Affects work visas",
-    "Announces a change"
-   ],
-   "tags": [
-    "Work visa",
-    "Luxembourg"
    ],
    "rank": 20,
    "must_read": false
