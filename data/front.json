@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-01",
- "built": "2026-12-01 22:06 IST",
+ "edition": "2026-12-02",
+ "built": "2026-12-02 13:45 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,80 +12,100 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25893.0,
-   "change_pct": -0.98,
-   "asof": "01 Dec 15:31 IST"
+   "value": 25613.0,
+   "change_pct": -1.08,
+   "asof": "02 Dec 13:45 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84483.0,
-   "change_pct": -0.63,
-   "asof": "01 Dec 15:32 IST"
+   "value": 83535.0,
+   "change_pct": -1.12,
+   "asof": "02 Dec 13:30 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.49,
-   "change_pct": -0.54,
-   "asof": "01 Dec 20:06 IST"
+   "value": 93.17,
+   "change_pct": 0.98,
+   "asof": "02 Dec 13:45 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 91.9,
-   "change_pct": -3.93,
-   "asof": "01 Dec 21:56 IST"
+   "value": 93.17,
+   "change_pct": -1.71,
+   "asof": "02 Dec 13:35 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3627.0,
-   "change_pct": -1.06,
-   "asof": "01 Dec 21:56 IST"
+   "value": 3642.0,
+   "change_pct": 0.38,
+   "asof": "02 Dec 13:35 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
    "value": 5.05,
-   "change_pct": 2.62,
-   "asof": "01 Dec 21:51 IST"
+   "change_pct": 2.66,
+   "asof": "02 Dec 01:29 IST"
   }
  ],
  "features": {
   "startup_file": {
-   "company": "Kuku Technologies (Kuku FM)",
-   "tagline": "Audio and microdrama OTT, IPO cleared by SEBI",
-   "what": "Founded in 2018 by Lal Chand Bisu, Vikas Goyal and Vinod Meena. Offers audiobooks, podcasts and original audio shows under Kuku FM, plus microdrama platform Kuku TV and microlearning platform Guru. Content library of 20,000+ titles in seven languages; it claims 1 Cr+ listeners and creators and 400 Mn app downloads across its portfolio.",
+   "company": "DheyaTech",
+   "tagline": "Bengaluru aerospace propulsion startup",
+   "what": "Founded in 2018 by aerospace engineers Gurushankara KC, Abhinav Alva and Chetan Kumar. Develops small gas turbine engines (20 kgf to 400 kgf thrust) for aerial platforms and energy systems, with the design, assembly and testing pipeline and its engine control unit built in-house. Expanding into hydrogen-based technology and distributed power generation, including a 60 kW turbogenerator with a hydrogen flexi-fuel combustor developed with IISc.",
    "how": [
-    "The article does not explain the revenue model.",
-    "Not stated: whether income comes from subscriptions, pay-per-content or ads. Check the DRHP when it becomes public."
+    "Sells engines to OEMs: the company says it already has orders from Indian and global OEMs but did not disclose names or values.",
+    "Inferred: revenue is hardware sales; the article gives no pricing or revenue figures."
    ],
-   "watch": "Fresh-issue money is planned for tech, AI infrastructure, content production and geographic expansion. Competitors named: Pocket FM, Flick TV, ReelSaga, Miniplix and OTT majors (Amazon, JioHotstar, Zee5).",
-   "sector": "Media, Gaming & Creators",
+   "watch": "Pre-revenue-scale hardware: certification timelines and first commercial deliveries are the milestones to track. Article also notes rising investor interest in aerospace and spacetech (D-Propulse Rs 25 Cr in January; InspeCity Rs 100 Cr in August).",
+   "sector": "AI & Deeptech",
    "region": "India",
-   "url": "https://inc42.com/buzz/sebi-greenlights-kuku-technologies-%e2%82%b93500-cr-ipo/"
+   "url": "https://inc42.com/buzz/dheyatech-bags-%e2%82%b943-cr-to-scale-indigenous-gas-turbine-engines/"
   },
   "country": {
-   "id": "spain",
-   "name": "Spain",
-   "trend": "Mixed",
-   "pr": "Long-term residence after 5 years of continuous legal residence.",
-   "citizenship": "10 years standard (2 years for Ibero-American nationals and a few others). Dual citizenship restricted for most nationalities (general knowledge); India requires renunciation anyway.",
-   "pro": "Spanish is a global language, giving optionality beyond Europe.",
-   "con": "10-year citizenship clock.",
-   "watch": "2026 immigration regulation changes"
+   "id": "france",
+   "name": "France",
+   "trend": "Tightening (language and civic tests)",
+   "pr": "10-year resident card after 5 years of continuous lawful residence.",
+   "citizenship": "5 years of habitual residence, B2 French in speaking and writing since 1 January 2026 (was B1), a new civic exam (40 questions, 32 correct), stable French income and a clean record. Processing takes about 18 to 24 months.",
+   "pro": "5-year citizenship clock.",
+   "con": "B2 French and a civic exam are now mandatory for citizenship.",
+   "watch": "Further tightening of integration rules"
   }
  },
  "desks": {
   "Policy": {
-   "total": 434,
-   "new_today": 9,
+   "total": 437,
+   "new_today": 3,
    "items": [
     {
      "desk": "Policy",
      "score": 8,
-     "priority": 44,
+     "priority": 47,
+     "title": "RBI publishes Payment System Report, June 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64069",
+     "date": "2026-11-30",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "The Reserve Bank has today published the half-yearly Payment System Report, June 2026 . This report, in addition to analysing the trends in payment transactions carried out using various payment systems in India during the last five calendar years up to H1:2026 i.e. first half of Calendar year (CY) 2026, covers important developments in the payment ecosystem and a detailed journey of paper-based instruments in India.",
+     "image": null,
+     "why": [
+      "Rates and liquidity",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 47,
      "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
      "date": "2026-11-27",
@@ -106,7 +126,7 @@
     {
      "desk": "Policy",
      "score": 8,
-     "priority": 44,
+     "priority": 47,
      "title": "RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’",
      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062",
      "date": "2026-11-27",
@@ -127,7 +147,7 @@
     {
      "desk": "Policy",
      "score": 8,
-     "priority": 44,
+     "priority": 47,
      "title": "Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024",
      "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/half-yearly-review-of-significant-indices-under-sebi-index-providers-regulations-2024_105853.html",
      "date": "2026-11-25",
@@ -143,48 +163,50 @@
      "tags": [
       "Markets & Regulation"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 7,
-     "priority": 39,
-     "title": "NLMC extends registration and bid submission timelines for e-auction of 5.12-acre prime land parcel at Zakhira, New Delhi, from 30th Nov. 2026 to 10th Dec. 2026; e-auction scheduled for 24 December 2026",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344231",
-     "date": "2026-12-01",
-     "source": "PIB",
-     "label": "Budget & Fiscal",
-     "snippet": "The National Land Monetization Corporation Limited (NLMC), a Government of India Enterprise under the Department of Public Enterprises, Ministry of Finance, has extended the timelines for the e-auctio",
-     "lead": "Ministry of Finance NLMC extends registration and bid submission timelines for e-auction of 5.12-acre prime land parcel at Zakhira, New Delhi, from 30th Nov. 2026 to 10th Dec. 2026; e-auction scheduled for 24 December 2026 Zakhira property is strategically located land parcel valued at ₹829.69 crore, offering significant investment opportunity for real estate developers, institutional investors and infrastructure companies seeking to ...",
-     "image": null,
-     "why": [
-      "Rule change",
-      "Ministry of Finance"
-     ],
-     "tags": [
-      "Budget & Fiscal"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 36,
+   "new_today": 12,
    "items": [
     {
      "desk": "Startups",
      "score": 10,
-     "priority": 83,
-     "title": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission",
-     "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission",
+     "priority": 77,
+     "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
      "date": "2026-12-01",
-     "source": "YourStory",
-     "label": "India · Other",
-     "snippet": "SoketAI launched its open weight model EKA-1, a 26 billion parameter foundation model that has the ability to understand over 100 languages, including Indian, global and programming languages.",
-     "lead": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission SoketAI launched its open weight model EKA-1, a 26 billion parameter foundation model that has the ability to understand over 100 languages, including Indian, global and programming languages. Team YS 17696 Stories Tuesday December 01, 2026 , 2 min Read Bengaluru-headquartered Soket AI has raised $27 million in a seed round of funding led by IndiaAI Mission, with ...",
-     "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/SoketAI-final-1796117495716.png",
+     "source": "TechCrunch Venture",
+     "label": "Global · AI & Deeptech",
+     "snippet": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+     "lead": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst Marina Temkin 12:00 AM PST · December 1, 2026 Aries Global , a UK-based startup that buys established software companies and uses AI to improve their products and profitability, has raised $500 million in non-dilutive growth financing from General Catalyst’s Customer Value Fund (CVF). Founded two years ago by Michael Mitterlehner (pictured right), ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/11/Thibaut-and-Michael-Aries.jpg?resize=1200,800",
      "why": [
       "Funding",
-      "Sizeable deal (about $27M)"
+      "Very large figure in headline (about $500M: round or valuation)"
+     ],
+     "tags": [
+      "Funding",
+      "AI & Deeptech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 77,
+     "title": "ElevenLabs in talks to raise funding at $33bn valuation, reports say",
+     "url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest/",
+     "date": "2026-11-26",
+     "source": "Sifted",
+     "label": "Global · Other",
+     "snippet": "The AI voice startup is reportedly set to kick off fundraising efforts in first quarter of 2027.",
+     "lead": "AI voice startup ElevenLabs is in early talks with investors about a new funding round that could value the company at $33bn — three times the valuation it secured at the beginning of the year.",
+     "image": "https://images.sifted.eu/cdn-cgi/image/width=975,quality=75,fit=cover,format=auto/wp-content/uploads/2026/02/04150650/251222_Eleven-Labs3655-v1-1-e1770217781484.jpg",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $33,000M: round or valuation)",
+      "Valuation, listing or profitability signal"
      ],
      "tags": [
       "Funding"
@@ -192,61 +214,39 @@
     },
     {
      "desk": "Startups",
-     "score": 10,
-     "priority": 83,
-     "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-     "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-     "date": "2026-12-01",
-     "source": "TechCrunch",
-     "label": "India · AI & Deeptech",
-     "snippet": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-     "lead": "India leads Soket’s $27M round after VCs balked at its AI model ambitions Jagmeet Singh 12:30 AM PST · December 1, 2026 As countries race to build their own artificial intelligence models and reduce reliance on U.S. and Chinese contenders, the Indian government has led a $27 million seed financing round for Bengaluru-based Soket AI , a 20-person startup pursuing the South Asian nation’s ambitions for sovereign AI. The round comprises ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/11/soket-ai-co-founders.jpg?resize=1200,800",
+     "score": 9,
+     "priority": 69,
+     "title": "PhysicsWallah To Buy Stakes In College Vidya, TeamLease EdTech For ₹134 Cr",
+     "url": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
+     "date": "2026-12-02",
+     "source": "Inc42",
+     "label": "India · Edtech & Skills",
+     "snippet": "PhysicsWallah will acquire up to 70% of College Vidya and 100% of TeamLease EdTech in phased deals worth ₹134 Cr upfront",
+     "lead": "PhysicsWallah will pay ₹134.2 Cr initially for a 30% stake in College Vidya and 51% in TeamLease EdTech The deals add admissions and degree-delivery capabilities ahead of PW Digital University’s planned July 2027 intake PhysicsWallah plans to raise its stakes in College Vidya to 70% and TeamLease EdTech to 100% through phased purchases linked to EBITDA",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/PhysicsWallah-IPO-social-2-1.jpg",
      "why": [
-      "Funding",
-      "Sizeable deal (about $27M)"
+      "Acquisition"
      ],
      "tags": [
-      "Funding",
-      "AI & Deeptech"
+      "Acquisition",
+      "Edtech & Skills"
      ]
     },
     {
      "desk": "Startups",
-     "score": 10,
-     "priority": 83,
-     "title": "SIDBI Anchors Capria Ventures’ ₹800 Cr Fund",
-     "url": "https://inc42.com/buzz/sidbi-anchors-capria-ventures-%e2%82%b9800-cr-fund/",
+     "score": 9,
+     "priority": 69,
+     "title": "Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model",
+     "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
      "date": "2026-12-01",
      "source": "Inc42",
      "label": "India · AI & Deeptech",
-     "snippet": "Capria Ventures secures a SIDBI anchor commitment for its ₹800 crore India Fund III to back Indian AI startups across healthcare, manufacturing and enterprise operations.",
-     "lead": "The DPIIT’s Startup India Fund of Funds 2.0, managed by SIDBI, has made an anchor commitment to Capria Ventures’ third India fund. Capria is backing startups that use AI to help specialists do more across healthcare, manufacturing and enterprise operations. The fund has backed nine companies and could build a portfolio of up to 30.",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/SOC-12.jpg",
+     "snippet": "Soket AI’s $27 Mn seed round includes around $21 Mn in IndiaAI Mission support and $6 Mn from Bajaj Finance, Pennant Technologies, and Finvolve.",
+     "lead": "The startup is counting ₹177 Cr (around $21 Mn) in previously announced IndiaAI Mission support towards the round. Much of this support comprises compute resources, rather than cash, with the remaining $6 Mn coming from private investors. Bajaj Finance invested $2 Mn through Finserv Intelligence, Bajaj Finserv’s applied research and innovation initiative. Pennant Technologies invested another $2 Mn, while deeptech investor Finvolve ...",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Soket-ai-social.jpg",
      "why": [
       "Funding",
-      "Sizeable deal (about $84M)"
-     ],
-     "tags": [
-      "Funding",
-      "AI & Deeptech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 83,
-     "title": "Nvidea-backed UK quantum start-up Riverlane valued at $1.2 billion after fund raising",
-     "url": "https://economictimes.indiatimes.com/tech/technology/nvidea-backed-uk-quantum-start-up-riverlane-valued-at-1-2-billion-after-fund-raising/articleshow/136288248.cms",
-     "date": "2026-11-30",
-     "source": "ET Startups",
-     "label": "Global · AI & Deeptech",
-     "snippet": "Riverlane, a pioneering quantum computing start-up based in the UK, has successfully secured $140 million in its most recent funding round. The company, founded in 2016, specializes in quantum error correction technology, vital for advancing practical quantum computing applications. With plans to strengthen operations in the US and Asia-P",
-     "lead": "",
-     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-86686,resizemode-75,msid-136288248/tech/technology/nvidea-backed-uk-quantum-start-up-riverlane-valued-at-1-2-billion-after-fund-raising.jpg",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $1,200M: round or valuation)"
+      "Sizeable deal (about $27M)"
      ],
      "tags": [
       "Funding",
@@ -257,12 +257,32 @@
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 80,
+   "new_today": 17,
    "items": [
     {
      "desk": "Immigration",
-     "score": 8,
-     "priority": 67,
+     "score": 7,
+     "priority": 64,
+     "title": "Indonesian E-Passport Holders Can Register for Japan Visa Waiver",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObkFkVkFVeFBoZVBpUzlSODR0UHJWOHR5aC1reFF3eVp2XzlkcEtXcEtjYnFFZ0hob2JvSm1XbUcxamFaZEhJRFk1ajJKS0ZZUXh6MVZzcUNhSlIyRml4UG1WeUUwS09uNW9hTWJYb3RFVGE2Sy14Qk04UFNERmZKVXpCZWpldmJETWxuUTVOcEc?oc=5",
+     "date": "2026-12-01",
+     "source": "JournalArta",
+     "label": "Japan",
+     "snippet": "Eligible Indonesian e-passport holders can register for a Japan visa waiver before travel for short visits of up to 15 days. JAKARTA — Indonesian e-passport…",
+     "lead": "Eligible Indonesian e-passport holders can register online for a visa exemption for short trips to Japan, with stays limited to 15 days. JAKARTA — Indonesian e-passport holders who meet Japan’s requirements can register before departure for a visa exemption covering short visits of up to 15 days, an option for travelers visiting for tourism, business or family trips. The exemption requires advance registration; holding an electronic ...",
+     "image": "https://journalarta.com/wp-content/uploads/2026/12/e-paspor-ri-memudahkan-autogate-dan-kunjungan-ke-jepang-c3aae0-ja-discover-1200x675.jpg",
+     "why": [
+      "Affects citizenship"
+     ],
+     "tags": [
+      "Citizenship",
+      "Japan"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 7,
+     "priority": 64,
      "title": "China Extends Visa-Free Entry for Korea, 48 Others to End-2028",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZEd0NsdXdTMjJNS1h3dXE2dnVYU0daR1lkRnBZczVRcnlzLW9GN1pCaTVMZ1k5TVlJalhiYVhoWWVsZXAtcjZyOXJoTkhtWjdhVENyczN5T1gyNWc2SE9GWTE0SUJhZUE3QzdQOFV3VGhQbW8tTkc2OFNaQkhtQmVueWpCQUNYdWpsdzVnQ09RTWpiQkVZbUtRMHpCbHc?oc=5",
      "date": "2026-12-01",
@@ -281,30 +301,10 @@
     },
     {
      "desk": "Immigration",
-     "score": 7,
-     "priority": 58,
-     "title": "Belgian passport in 7th place, Dutch in 8th: one visa-free destination makes the difference",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ2VwZlRQT3RWM2Y2ZUs2VVBTU1Jwd2l1Zm1PY3dIdkt4WktlMGEzQlY0LUNGRDBOUmlLdUlOMWptQmtGVUpHVkxvOHU0SUhUTHkzdW83Z2tBbDRnQ3B3cG5YWTh4MVRQbXVzMVZEbVpHckZZdjBPMkZuY1JyTDMwS2hnYU1ieDRvNzgzTkNpeUZmamViMjZOWDUyaXduUkJOeV9naV9fUWVDWExCMTkzZHlVTk9Sc29pcTc4UA?oc=5",
-     "date": "2026-12-01",
-     "source": "Dit is Italië",
-     "label": "Belgium",
-     "snippet": "Belgium and the Netherlands both have one of the strongest passports in the world. In the latest world rankings, they are even close to each other: Belgium occupies 7th place, with the Netherlands following in 8th. Remarkably enough, they achieve",
-     "lead": "Make This is Italy your Google favorite Belgium and the Netherlands both have one of the strongest passports in the world. In the latest global rankings, they are even very close to each other: Belgium occupies 7th place, with the Netherlands following in 8th. Remarkably, both countries achieve the same mobility score of 158 points. The difference lies in just one additional destination that Belgian citizens can visit completely ...",
-     "image": "https://www.ditisitalie.nl/wp-content/uploads/2026/12/Nl-paspoort.jpg",
-     "why": [
-      "Affects citizenship"
-     ],
-     "tags": [
-      "Citizenship",
-      "Belgium"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 7,
-     "priority": 58,
-     "title": "Sweden enforces higher salary requirement for work permit renewals",
-     "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPc013ZHVjRV9Pa3l1NlZycDBBVms0MTBtZTdnQzFGd1ZtLUVXeGVPWEV0ZHc0QzBuNmJRNWJmZ3hTRFR0dVg4S0hsLWI4aVlTWW1rNDlqeTUzc29pQVVmbUdiZDJDM1EtN2dwTWJSQU5lN0ozdVdDcWR3bXdqT1JHcTY3MUFNaHZJSThDYlJKQ2lQeWZLbHlBTjFxYVBmMUlmaUdid19DWXExZ29iRlM3aU03bUNEZkI3UGo5c2w2cnNtZVlKQWZqa1pZMTVIdFRkODRic0ZaNjd1RXNIRVdzbkJZQ0RuN0hKNW1aWDcwU1lfSExvZElJRGxxdWhWNGRfLXViUEdhY21ocGo4V19XVkxDMWxzN0JISnc5c1Z2Y01Yd2lqQWxpb1dWRm5NTS11VGt5cTc1blk1WFl1LXAwYjFsbTBmZXQ2UVoxZGZONFNGd0NiLURLTWRNMTFzbWFJdkNlRlBFUkpCZkZFNXJVempMR3JNRWxLekRJdnFicVhUcGtMOXMwVTg4Q1pqdjhXT0FvRWd5c3Fka2VnZTJGakJreFdSMUE?oc=5",
+     "score": 6,
+     "priority": 55,
+     "title": "Sweden brings in higher salary requirement for work permit renewals",
+     "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxONmo4bFBabmp3VjB3S25nczkySlFqTjhQWHVLcWdKQXY4MHVDd3RrRnhFRThjSTVjRUdlYjBWampSQVFFSkljVV9vWGpoZm9QQUJZNVR6YXZZclpkbDNwNlV0Q3lZUi1WTnpUcEtPT0N5cWNpSVVSMWhEdkV0cXZ6UlQxcVlHU3ZTZkZMYTVqaFpaWWRpak5ZUi1McFF2ZWNZUE9XaWlsWkNPdVBsMjg5bTR6b2JfS3hfYU9vOVdxZUl4S09ZMGl2NzNlZ1BIYk14dEYtV05mSFNRR2N6VUI1ejF1VTBMTkl6Z2M4U1ZrbU5EUTNOTG80NzJkLTVGeEdraExSaVRBTWN2TnhiN1ZPYVdWVFhaOEszd3JwbDN4RVpMaDlRVGxYc21BbFNkVDJuTi02cDRWTlVPT3N5MVMxR0hvQnZYQVBkOHN2bXhnV2hxUk9ZU0pXYWlqUDY4MWJuU3U1RV80OGJWRWtTOUszTUs5OWFGSmtvUjFoalp4d09qNGZaLWV1MkhWZDZwRkF1djQ4MWd4ZFdlMkhNYnVYYWZWR1dKczQ?oc=5",
      "date": "2026-12-01",
      "source": "The Local Sweden",
      "label": "Sweden",
@@ -322,33 +322,55 @@
     {
      "desk": "Immigration",
      "score": 6,
-     "priority": 50,
-     "title": "New Zealand expands post-study work visas: What Indian graduates must know",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaktLVEhHUFo3NlhicHdFVHFUVVR4SFlMb3UzaUpIdF84OHB6V09rYW5DVDYzZHBCQ1paSWZhMXNsZkhnSWc3SUlnUnBOYkEzUjQyMXJRN1JCX215X3NEVkNnOEhzajdnQ2owS21zWk5pYUtac0RMaTFoLXlUajNKYkNQT0lEV3RzT1I1Q1A2d1Q4bl9EMGlFczc2NEJqYWgzSzZwSTJINXRtdVoxNXJvc3hsNEhnUXZEUzJvQlYwVDA0UHc2UVVlNkVDbDFfd29zd2x3QlFR0gHbAUFVX3lxTE1paXZqUERFUUFPME9sVTh5UWlMVkhEMU9vVEl2WExBUHduSzBtUGhYQ2E2QTlwOFVFWV9jZzBuMHV0dzVDOWh5SEJ3ZzhxUjl6UVIwRXRmMG5WNWI4Rk14aFdzcFU0eXdqN2M0M3UwT0t2ZDNnQy1PMmdQXzVBV1lfemZIU0xlZk85ckZtYnhpUDItU1FGU2lMVnZldWlscmxpWTlkQUZXMU9iazRwVzNNNlFVUDBFN1M0bGtxQ193ekw2RXNjLU9VcGdCVWtEWGhNVzhzZmZCci1HYw?oc=5",
+     "priority": 55,
+     "title": "Belgian passport in 7th place, Dutch in 8th: one visa-free destination makes the difference",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ2VwZlRQT3RWM2Y2ZUs2VVBTU1Jwd2l1Zm1PY3dIdkt4WktlMGEzQlY0LUNGRDBOUmlLdUlOMWptQmtGVUpHVkxvOHU0SUhUTHkzdW83Z2tBbDRnQ3B3cG5YWTh4MVRQbXVzMVZEbVpHckZZdjBPMkZuY1JyTDMwS2hnYU1ieDRvNzgzTkNpeUZmamViMjZOWDUyaXduUkJOeV9naV9fUWVDWExCMTkzZHlVTk9Sc29pcTc4UA?oc=5",
      "date": "2026-12-01",
-     "source": "Business Standard",
-     "label": "New Zealand",
-     "snippet": "New Zealand expands post-study work visa eligibility, introduces a six-month graduate work visa and extends work rights for Indian PhD graduates to four years",
-     "lead": "Don't miss the most important news and views of the day. Get them on our Telegram channel",
-     "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-05/20/thumb/featurecrop/1200X628/1747726815-1548.jpg",
+     "source": "Dit is Italië",
+     "label": "Belgium",
+     "snippet": "Belgium and the Netherlands both have one of the strongest passports in the world. In the latest world rankings, they are even close to each other: Belgium occupies 7th place, with the Netherlands following in 8th. Remarkably enough, they achieve",
+     "lead": "Make This is Italy your Google favorite Belgium and the Netherlands both have one of the strongest passports in the world. In the latest global rankings, they are even very close to each other: Belgium occupies 7th place, with the Netherlands following in 8th. Remarkably, both countries achieve the same mobility score of 158 points. The difference lies in just one additional destination that Belgian citizens can visit completely ...",
+     "image": "https://www.ditisitalie.nl/wp-content/uploads/2026/12/Nl-paspoort.jpg",
      "why": [
-      "Mentions India or Indians"
+      "Affects citizenship"
      ],
      "tags": [
-      "Student / Graduate",
-      "New Zealand"
+      "Citizenship",
+      "Belgium"
      ]
     }
    ]
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 158,
+   "new_today": 0,
    "items": [
     {
      "desk": "Advisory",
-     "score": 11,
-     "priority": 79,
+     "score": 10,
+     "priority": 77,
+     "title": "US Federal Reserve Rate Hike Raises FII Selling Risks India",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWlQY3VhZTR5eU1WWm01WjlHMmpSOTdfR2Z0UVJTNzdFOGlYcVJ6NEhKRy1yMzZrQzE4N2JBWmlWcjZWWWhnOWdZMlhLbUl5MWZIQmNERzNEZGt5ODhEUUZqaXR6ak80Q09PVzZfdVFrSGNHQmYxcm1UZTJaWm9SbU9KY2lhMC1aNGlzelMzV042WkdOeDBlQng5dUxYLVhy?oc=5",
+     "date": "2026-12-01",
+     "source": "Multibagg AI",
+     "label": "Global",
+     "snippet": "The US Federal Reserve raised rates by 25 basis points to 3.75%-4%, increasing risks of foreign investor outflows and volatility in Indian equities.",
+     "lead": "Reviewed by Multibagg AI Research Desk Dec 01, 2026, 08:30 AM IST • 3 min read Add as preferred source on Google Find your next multibagger Be a Pro Investor The US Federal Reserve raised its benchmark rate by 25 basis points to a 3.75%-4% target range on 16 September 2026, raising the risk of FII selling in Indian equities as higher US yields improve the relative appeal of dollar assets. The effect is not automatic, however, because ...",
+     "image": "https://multibagg.blob.core.windows.net/company-details/articles/cmx440lo9004d2hph4t329uss-1796094050615.png",
+     "why": [
+      "Interest-rate decision",
+      "Global macro driver",
+      "Sector or flows signal",
+      "New product or fund"
+     ],
+     "tags": [
+      "Global"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 10,
+     "priority": 77,
      "title": "Fed's bigger move, January rate hike real risk for gold: Naveen Mathur",
      "url": "https://www.business-standard.com/markets/interviews/fed-s-bigger-move-january-rate-hike-real-risk-for-gold-naveen-mathur-126112700349_1.html",
      "date": "2026-12-01",
@@ -368,52 +390,8 @@
     },
     {
      "desk": "Advisory",
-     "score": 11,
-     "priority": 79,
-     "title": "MCX gold plunges ₹4,420/10g, silver sheds nearly ₹8,800/kg as PCE data fuels December Fed rate hike bets",
-     "url": "https://www.livemint.com/market/commodities/mcx-gold-plunges-rs-4-500-10g-silver-sheds-nearly-rs-8-800-kg-as-pce-data-fuels-december-fed-rate-hike-fears-11795621934097.html",
-     "date": "2026-11-25",
-     "source": "Mint",
-     "label": "Gold & Silver",
-     "snippet": "Gold and silver extended their sharp declines as hotter-than-target US inflation strengthened expectations of Federal Reserve rate hikes and lifted the dollar. MCX gold fell 3.6% to  ₹1,17,906 per 10 grams, while silver dropped  ₹8,800 to  ₹1,36,712 per kg.",
-     "lead": "MCX gold plunges ₹4,500/10g, silver sheds nearly ₹8,500/kg as PCE data fuels December Fed rate hike fears ( AI generated image ) AI Quick Read The sell-off in precious metals, gold and silver, accelerated in Wednesday's trade as the latest PCE inflation data reinforced expectations of US Federal Reserve rate hikes in December, making non-yielding assets such as precious metals less attractive to investors. In addition, a sharp rally in ...",
-     "image": null,
-     "why": [
-      "Interest-rate decision",
-      "Precious metals",
-      "Global macro driver",
-      "Sharp market move"
-     ],
-     "tags": [
-      "Gold & Silver"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 10,
-     "priority": 71,
-     "title": "Private credit funds seek distinct status from Sebi under AIF framework",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZHltNWNyM21MYVRCOTNHSjFMQlR0bmlNY2dlRVhyZjFWMTBpbnk1MjZLMUgwUmN2Ri1hZ0hvMTBjdDVnSVpibVBFVlFTQmFsSzBkNi0xMWdFeWhFdWFGVWpsY1hfOEs1cE5GaUdnSUxjUXVyYnMwaDQ2eXJ5eXpqMzFYTHRvOGtqbEh5NW81TkZqcVJMQUw4UjBlUk1mcWVpZVk1cWxySVZPYUtVdHYzWWdvcjJuQ0dZTjJiLUQ3MU92ZXJoOGlscVNmMy0xckNJalFmbtIB2gFBVV95cUxOMFgwbHE4V05HTU5LTUpQM2Y3U2dycU41dHNOUWw1YW12Q2VqY0ZpSkJfTFI1dm5CdDROczBrcVJWb1d0VU85NEk4VUJ6U2hGbUxqSHowU3F1cEdUZElCcEFpd1Q1WmY2Q2pRMFdhNGEtMmRDSjZYbXR5ZlYxWG12NlZtdXlRNXdsWGlZXzE0cHlRcFhkdzFLNDNTZFpEZk9BdE1obUNzZHFxS3pxYnVESzhPSjAwcDZ2MGVjZ2FzeHJxVWZqM0c0TURwYW9pTzBxbVJEY2tkY21EZw?oc=5",
-     "date": "2026-11-24",
-     "source": "Business Standard",
-     "label": "AIF",
-     "snippet": "Private credit funds want a separate Sebi category, citing restrictions on leverage and tranching under Category II AIF rules and differences in cash flows and taxation.",
-     "lead": "",
-     "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/24/thumb/fitandfill/1200X628/1795538999-5932.jpg",
-     "why": [
-      "AIF news",
-      "Regulator: SEBI or RBI",
-      "Rule or framework change",
-      "Also covered by 1 other outlet(s)"
-     ],
-     "tags": [
-      "AIF"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 9,
-     "priority": 64,
+     "score": 8,
+     "priority": 62,
      "title": "CBDT eases TDS on REIT, InvIT dividends; tightens disclosure norms for NDB",
      "url": "https://economictimes.indiatimes.com/markets/stocks/news/cbdt-eases-tds-on-reit-invit-dividends-tightens-disclosure-norms-for-ndb/articleshow/136311656.cms",
      "date": "2026-12-01",
@@ -430,14 +408,58 @@
      "tags": [
       "REITs & InvITs"
      ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 8,
+     "priority": 62,
+     "title": "SEBI Portfolio Managers Regulations 2026: New Derivatives, IPO And Foreign Securities Limits",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ3paN1pUdGZKN09UNUd2ZUI1bW5xMlE4MEF1QzZfWGEyQ0stcS11SXlIV3NQWkZSYURVWEVvUzNreDVfcjVwaGxuNkhDbVI5cjh6WHRvZzEwRkJjVUEzRmFRazJGUHEyb3BOSkNFZ3IwSHZ2dU9wYUd6d1JRaFZnTWRacjVaQTItQXpOS3RxcS0wQWdESjdUWV9PYlFwRmlQaGw4UDQxbFZHaUJndXQ4ZlIyNUtOS0gyOFpsU3FYajNrNzlDWVg3S3piTlo4TVgzUlBneC11STBlT2MtQThCSGk4Sy1ZSk1Yd1E?oc=5",
+     "date": "2026-11-30",
+     "source": "Legal 500",
+     "label": "PMS",
+     "snippet": "SEBI has introduced sweeping changes to portfolio management regulations that expand investment options into IPOs, derivatives, and foreign securities while…",
+     "lead": "• Full-service law firm established in 2004 by Mr. Vipul Maheshwari, headquartered in New Delhi,...",
+     "image": null,
+     "why": [
+      "PMS news",
+      "Regulator: SEBI or RBI"
+     ],
+     "tags": [
+      "PMS"
+     ]
     }
    ]
   }
  },
  "items": [
   {
+   "desk": "Startups",
+   "score": 13,
+   "priority": 100,
+   "title": "AI data startup Eon raises $250M at $7B valuation",
+   "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+   "date": "2026-12-02",
+   "source": "TechCrunch",
+   "label": "Global · AI & Deeptech",
+   "snippet": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+   "lead": "Eon, a startup that offers sophisticated data backup and recovery tools that also turns this data into AI-ready context, has raised a $250 million round at a $7 billion valuation, it announced on Tuesday. The round was led by Georgian, a firm that that only invests in six companies a year then helps them with in-house AI/ML engineers and other technical expertise. Sequoia Capital, Lightspeed Venture Partners, Greenoaks, Elad Gil, among ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Eon-Founders.jpeg?resize=1200,803",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $7,000M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding",
+    "AI & Deeptech"
+   ],
+   "rank": 1,
+   "must_read": true
+  },
+  {
    "desk": "Policy",
-   "score": 18,
+   "score": 17,
    "priority": 100,
    "title": "Cabinet-delegated alternative mechanism approves asset monetisation proposals of Central Public Sector Enterprises (CPSEs) worth over ₹1,162 crore",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344230",
@@ -455,35 +477,12 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 1,
-   "must_read": true
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 100,
-   "title": "Khosla Ventures files to raise more than $6B across three new funds",
-   "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
-   "date": "2026-12-01",
-   "source": "TechCrunch",
-   "label": "Global · Other",
-   "snippet": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
-   "lead": "Khosla Ventures files to raise more than $6B across three new funds Dominic-Madori Davis 6:20 AM PST · December 1, 2026 Khosla Ventures is raising three new venture funds, according to SEC filings. On November 30th, the firm filed to raise a $4 billion Fund X, a $1.5 billion Opportunity Fund IV , and a seed fund for $700 million. That’s $6.2 billion across three funds — higher than the “as much as” $5.5 billion Bloomberg reported the ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/10/2243821602.jpg?resize=1200,800",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $6,000M: round or valuation)",
-    "Also covered by 1 other outlet(s)"
-   ],
-   "tags": [
-    "Funding"
-   ],
    "rank": 2,
    "must_read": true
   },
   {
    "desk": "Immigration",
-   "score": 12,
+   "score": 11,
    "priority": 100,
    "title": "Guidance: UKRI endorsement: employing or hosting institutions (Global Talent visa)",
    "url": "https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa",
@@ -496,7 +495,7 @@
    "why": [
     "Affects work visas",
     "Official government notice",
-    "Major story (14 headlines that day)"
+    "Major story (18 headlines that day)"
    ],
    "tags": [
     "Work visa",
@@ -506,40 +505,17 @@
    "must_read": true
   },
   {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 100,
-   "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-   "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-   "date": "2026-11-30",
-   "source": "TechCrunch",
-   "label": "Global · Other",
-   "snippet": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-   "lead": "Next-gen CPU startup Nuvacore hits $2.2B valuation Marina Temkin 6:11 AM PST · November 30, 2026 Chip startup Nuvacore , co-founded by former Apple engineers, has raised more than $200 million in a Series A round, led by Coatue, that values the company above $2.2 billion. The startup was founded just eight months ago by Gerard Williams, John Bruno, and Ram Srinivasan, who sold their previous startup, Nuvia, to Qualcomm for $1.4 billion ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/10/GettyImages-1370479417.jpg?resize=1200,806",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $2,200M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding"
-   ],
-   "rank": 4,
-   "must_read": true
-  },
-  {
    "desk": "Advisory",
-   "score": 14,
+   "score": 13,
    "priority": 100,
    "title": "Bond yields surge in India as bets grow on larger RBI rate hike",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMzBVTUdpZFJSZGRiSzgtc2lET1hwWFJOVVIxUngtY2Y4UWcxSmpZek5WVHNCdWxpWUFBNjJTNEhYZ0FQd3F4dDMyM1l3X2N0eVVKSk1CQW5kc0JXaUVxLWZ5WEZ4T05ZUGVQYWJvcEd5a2JzQ19kWWR4YmMwZFUwR0ZCc0VpcHVfUklSdWRsUnJQTEdRZS11YXV5ZWNfM3A5bVA4M0FKVUY1RUVQX0RoZDlxMGhtdWczdG1NRC05ZE5JdFMxRXVka1JIUUbSAdIBQVVfeXFMTkxFa0g2TmRpUWZHSmJ4Sk5jNzhRSmt3Nm90RmM3dFlxLTJrNTR0WWYyOXNpZFBJQUM3cF9JOG5qV1dIQS1sV3FWQVBYLXFuT0xlYjJ5ZDVoT3BtS1lmZGRvdEI0Zk5SZWpkRWVlc3hQZWFXUVNYRU1haVl5c3FlT21GZXpuS2pVRVVQZ2RZQnU1S2lFQUVGendrUGNYM1dxUUhaeDVmdVpjUkxFbW1BMFlMR29BdEJ1QVFQcWNPQmZ0UWp0WFRoLTdveU5IaFVNeEpR?oc=5",
    "date": "2026-11-30",
    "source": "Moneycontrol.com",
    "label": "Debt & Bonds",
-   "snippet": "",
-   "lead": "",
-   "image": null,
+   "snippet": "State Bank of India now forecasts a half-percentage-point rate hike versus its previous call for a quarter-point move, marking its second revision since October.",
+   "lead": "You are using an outdated browser. Please upgrade your browser to improve your experience and security. Start --> Quotes Mutual Funds ETFs Commodities Futures & Options Unlisted Shares Currency News Topic Cryptocurrency Forum Notices Videos Glossary All My Alerts Go Ad-Free Hello, Login Hello, Login Log-in or Sign-Up My Account Discover the secret world of unlisted shares — analyse India's top pre-IPO companies and invest before they ...",
+   "image": "https://images.moneycontrol.com/static-mcnews/2025/08/20250806054020_reserve-bank-of-india-RBI.jpg",
    "why": [
     "Regulator: SEBI or RBI",
     "Interest-rate decision",
@@ -549,13 +525,13 @@
    "tags": [
     "Debt & Bonds"
    ],
-   "rank": 5,
+   "rank": 4,
    "must_read": true
   },
   {
    "desk": "Startups",
    "score": 12,
-   "priority": 100,
+   "priority": 92,
    "title": "Haleon In Talks To Acquire Controlling Stake In HealthKart At $1.4 Bn Valuation: Report",
    "url": "https://inc42.com/buzz/haleon-in-talks-to-acquire-controlling-stake-in-healthkart-at-1-4-bn-valuation-report/",
    "date": "2026-11-27",
@@ -573,13 +549,13 @@
     "Acquisition",
     "Health & Wellness"
    ],
-   "rank": 6,
-   "must_read": false
+   "rank": 5,
+   "must_read": true
   },
   {
    "desk": "Startups",
    "score": 12,
-   "priority": 100,
+   "priority": 92,
    "title": "PhonePe Revives IPO Plans, Eyes March 2027 Listing At Up To $15 Bn Valuation",
    "url": "https://inc42.com/buzz/phonepe-revives-ipo-plans-eyes-march-2027-listing-at-up-to-15-bn-valuation/",
    "date": "2026-11-25",
@@ -597,36 +573,37 @@
     "IPO & Listing",
     "Fintech"
    ],
+   "rank": 6,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 92,
+   "title": "Fed's monetary policy signals linked to rupee depreciation, higher bond yields, according to RBI...",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOc2Z5Vi1hSW5pLVhaXy1FVE1PMFN6T3BMcEpkUkdJekd5ZUJKbUZNSlFJSHQta1hTTEJiVVJUdW5uYkhsQzBNVmJQTTFMSVNSbi1UVGFWWkhvY1lfcmNnMk5zZFJfdzN5R0NMcjhPRW9CYi0yV1NzLWpMcHRDREp1X2hlV1VFM0RGaFpPWktEQmhMSGJablJtU0E4LWplT2hnZE0yOXlXX2R1VFg4eEVnX0NQU194WXd1SDVIWUdSWGozYXAzVW16MFVzWnRCU3NXbFpscnVkeDE3SHFxdzZFTmNfRnAyVlg4ZVppaDE1QzhVZ3ZOWEHSAfsBQVVfeXFMUEdsTXgxdHZTRE1mdS1lZk04R2NkWUFxTlRvTHR2N25GbzdMQk44TDRzWWk5TVVCdDdtal9ncE10empHLWlRNTdtel8ydkROMHgzZ3Vld2NBRlJ3TG5ON2p2OVlkUnV6UFhIdVhIRmYtMXlfX0M0RTZONFFzTUltMW1PMHZva0lOZnJPZFZndWh5Z3JTNHVnUlBkWkozbXVheHlsalZlQnA1UHk3N3J1MExucFlNQ3RQcU5ZTHZpdEdMVWJwV2JHNThXOFNSREE0Z2lRYWNlVDhLVFpzRVVtN080aVFxTkdxRGRWcGc3OG9VWV9acEVmeVd3UFE?oc=5",
+   "date": "2026-11-25",
+   "source": "Moneycontrol.com",
+   "label": "Debt & Bonds",
+   "snippet": "A 100-basis-point rise in US two-year Treasury yields associated with monetary policy news was linked to a 1.6 percent depreciation in the rupee",
+   "lead": "You are using an outdated browser. Please upgrade your browser to improve your experience and security. Start --> Quotes Mutual Funds ETFs Commodities Futures & Options Unlisted Shares Currency News Topic Cryptocurrency Forum Notices Videos Glossary All My Alerts Go Ad-Free Hello, Login Hello, Login Log-in or Sign-Up My Account Discover the secret world of unlisted shares — analyse India's top pre-IPO companies and invest before they ...",
+   "image": "https://images.moneycontrol.com/static-mcnews/2025/08/20250806054020_reserve-bank-of-india-RBI.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Government bond yields",
+    "Global macro driver"
+   ],
+   "tags": [
+    "Debt & Bonds"
+   ],
    "rank": 7,
    "must_read": false
   },
   {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 92,
-   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-   "date": "2026-12-01",
-   "source": "TechCrunch Venture",
-   "label": "Global · AI & Deeptech",
-   "snippet": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-   "lead": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst Marina Temkin 12:00 AM PST · December 1, 2026 Aries Global , a UK-based startup that buys established software companies and uses AI to improve their products and profitability, has raised $500 million in non-dilutive growth financing from General Catalyst’s Customer Value Fund (CVF). Founded two years ago by Michael Mitterlehner (pictured right), ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/Thibaut-and-Michael-Aries.jpg?resize=1200,800",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $500M: round or valuation)"
-   ],
-   "tags": [
-    "Funding",
-    "AI & Deeptech"
-   ],
-   "rank": 8,
-   "must_read": false
-  },
-  {
    "desk": "Immigration",
-   "score": 11,
-   "priority": 92,
+   "score": 10,
+   "priority": 91,
    "title": "Spain Could Tighten Citizenship and Residency Rules After Sanchez Election Defeat",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONjJ5ME9XbVlCM2xEZXhsRENLMncxSWZOOXc0eGVTN3hNWG1mSmZRc3pvXzR1VWVuSlFmLTd6WUFxNUwtMWlCMEF1OUMtRnFPclNUNmVWUHk1MGlET3BaWXZKVTk2NmR0WVR5M0JDUmE2d3dSUk9GSHhFb19DMDljRDJsU0czMXZ0VW5kSzA3MVlCXzF2aWo0QnBkbC1sSmdhZWNWall2Q1oxWlE2aU1uRGo5QjRaY25GMUVjdVpqMDhwZw?oc=5",
    "date": "2026-11-30",
@@ -644,13 +621,13 @@
     "Citizenship",
     "Spain"
    ],
-   "rank": 9,
+   "rank": 8,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 11,
-   "priority": 92,
+   "score": 10,
+   "priority": 91,
    "title": "Archbishop Makarios of Australia reportedly approved for Turkish citizenship",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc2pkWV9BcEItUDBJNUdxUEFNamNwU2ZORldnR2RBaTBNZmpiYUJRRkh1bG85bE1CbEJ1b3lUbENJaXV6Y2s4YU4tcFcyd3JKbmRZOURQZXQxS0VWSW1zT0xyb2lNVDFOZWxsanVVSFVmZTZBajZyU2dDTXhQQmVpWklMbG8wSm01Wmtra1BVSjFLZkh4cUZTUTBXbUw0bGlJVmlRTUR5ZndOWkNYU0MtaF9ZSmtKYlpKbW9kcVZB?oc=5",
    "date": "2026-11-30",
@@ -668,36 +645,59 @@
     "Citizenship",
     "Australia"
    ],
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 85,
+   "title": "Khosla Ventures files to raise more than $6B across three new funds",
+   "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+   "date": "2026-12-01",
+   "source": "TechCrunch",
+   "label": "Global · Other",
+   "snippet": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
+   "lead": "Khosla Ventures files to raise more than $6B across three new funds Dominic-Madori Davis 6:20 AM PST · December 1, 2026 Khosla Ventures is raising three new venture funds, according to SEC filings. On November 30th, the firm filed to raise a $4 billion Fund X, a $1.5 billion Opportunity Fund IV , and a seed fund for $700 million. That’s $6.2 billion across three funds — higher than the “as much as” $5.5 billion Bloomberg reported the ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/2243821602.jpg?resize=1200,800",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $6,000M: round or valuation)",
+    "Also covered by 1 other outlet(s)"
+   ],
+   "tags": [
+    "Funding"
+   ],
    "rank": 10,
    "must_read": false
   },
   {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 86,
-   "title": "RBI Rate Hike: SBI Research sees repo rate reaching 6%, warns of impact on bond yields",
-   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNUHU5dld5MUVBd1M4Qm1BcUpmVFlZbmFEZ3pSelVKeEViNHlPODNOS0ZKYURGS2ZHUC1ZZ0hCRF9nX3F5STZlNC13LTZtUzZPekpGRERLRk01bzgyRUc4SXZ6NExPUHRqLUROOVl1YkxUS1pHNmNCelBZakMtQTV3cFEySDhycktTTWhWQ3NYVjQ4ck8tc0ZjT0dHRnF0bnI5UWlrRUxFeHg1VXlqSWVvZlhlYXp0cXp1QXBNenhTSmtDdkpjN2lrNHNfbmU1UWRGTkxaT2NBckRoWVU3QVpITzg0LVhEdUxza3dqX0pOalVCWXNkbUZoZW1uUS0xTHdVTlJMcS05RmRBOU9sWVhkYTNIeXRBYW1EbTc4Y0dvVjUwbjd0c3JJZy1PbmNXeU1UTVE?oc=5",
+   "desk": "Startups",
+   "score": 11,
+   "priority": 85,
+   "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+   "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
    "date": "2026-11-30",
-   "source": "Zee Business",
-   "label": "Debt & Bonds",
-   "snippet": "According to SBI Research, higher interest rates could influence foreign investment flows, with overseas investors potentially showing greater interest in Indian debt instruments than equities.",
-   "lead": "The report said a larger-than-expected rate hike could create uncertainty in financial markets, as investors may see it as a sign that the RBI could raise interest rates further in the coming months. It also warned that a sharp rate increase at the beginning of a tightening cycle could raise concerns that the central bank is acting late to control inflation. According to SBI Research, higher interest rates could influence foreign ...",
-   "image": null,
+   "source": "TechCrunch",
+   "label": "Global · Other",
+   "snippet": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+   "lead": "Next-gen CPU startup Nuvacore hits $2.2B valuation Marina Temkin 6:11 AM PST · November 30, 2026 Chip startup Nuvacore , co-founded by former Apple engineers, has raised more than $200 million in a Series A round, led by Coatue, that values the company above $2.2 billion. The startup was founded just eight months ago by Gerard Williams, John Bruno, and Ram Srinivasan, who sold their previous startup, Nuvia, to Qualcomm for $1.4 billion ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/GettyImages-1370479417.jpg?resize=1200,806",
    "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Government bond yields"
+    "Funding",
+    "Very large figure in headline (about $2,200M: round or valuation)",
+    "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "Debt & Bonds"
+    "Funding"
    ],
    "rank": 11,
    "must_read": false
   },
   {
    "desk": "Advisory",
-   "score": 12,
-   "priority": 86,
+   "score": 11,
+   "priority": 85,
    "title": "RBI likely to hike repo rate by 50 bps in December, followed by extended pause: SBI Research",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdHZ5QkxIWDhYU1IwaDU5QnI3N0JEN3dtVVFmd3FuVzQyNkMwM3pLd3JOOXFPUzVNNktEMnFNNGgyUlN5R2tPX2NkWGV6SkVCZkFjaXN6dkRYbWxfbUpOYWlaQjdDck52b1pVamc5Y0RnTUdGLTJ6VC16b2pqSnV3ZUFkRWl2Qk5QUkhLd0I2aHdhUVl3d0xlX21DeG95Q0tESzRpd1J1cXZnYWp2T1poQ1dBNHJhLWViWjV0UEk2YjlnMWIySnQ3YlBlTTZPVUtLUk5NTXZzVXM3NExNTWZocmFNQXgybnZFelZDckV5Nm1YQkpnNFdF0gH8AUFVX3lxTE9vMUtUbDN2a2QyOTRfbVYxQzJQR2x2YThOT0JYaHhsX0xmTjRTZ01UZkRWZWNGZGxwUEdlQzZJWkUwbWh4a3FPbnFDNUpfcjFneHEtZEgtYklPYV9BOEtJRlQxVllxZzBlZjlzZlE5RW5lN0FlWHAyZkJjMWtJejFkNEVxMlhfTXVXVnIyOTF4ZkRsa0FPU3RWYWVlVmpBRERPbHhHa2FLOV9FX1hVQ2ZoTUtQaHNaZkp1X2ZDdUtmNUtFakxwbmN4TVU2blkwQVV2alpIU2pZVEcwdTY5aDN2NDRZUUlBZ1JRcXZDMjJUSDQzeEUyckVjaERhMA?oc=5",
    "date": "2026-11-29",
@@ -719,24 +719,24 @@
    "must_read": false
   },
   {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 83,
-   "title": "Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model",
-   "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
-   "date": "2026-12-01",
-   "source": "Inc42",
-   "label": "India · AI & Deeptech",
-   "snippet": "Soket AI’s $27 Mn seed round includes around $21 Mn in IndiaAI Mission support and $6 Mn from Bajaj Finance, Pennant Technologies, and Finvolve.",
-   "lead": "The startup is counting ₹177 Cr (around $21 Mn) in previously announced IndiaAI Mission support towards the round. Much of this support comprises compute resources, rather than cash, with the remaining $6 Mn coming from private investors. Bajaj Finance invested $2 Mn through Finserv Intelligence, Bajaj Finserv’s applied research and innovation initiative. Pennant Technologies invested another $2 Mn, while deeptech investor Finvolve ...",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Soket-ai-social.jpg",
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 85,
+   "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
+   "date": "2026-11-27",
+   "source": "RBI",
+   "label": "Regulatory",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 , where under banks have been directed to undertake diligence measures, monitor the transactions meticulously to identify the accounts, which are operated as Money ...",
+   "image": null,
    "why": [
-    "Funding",
-    "Sizeable deal (about $27M)"
+    "Regulator: SEBI or RBI",
+    "Official notice",
+    "Also covered by 3 other outlet(s)"
    ],
    "tags": [
-    "Funding",
-    "AI & Deeptech"
+    "Regulatory"
    ],
    "rank": 13,
    "must_read": false
@@ -744,119 +744,54 @@
   {
    "desk": "Advisory",
    "score": 11,
-   "priority": 79,
-   "title": "RBI December MPC: 25 or 50 bps? What the rate decision could mean for your EMIs, loans and savings",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObWtNa2VfVlF4d3hIOHRxLTZZVHdUUnV2SHFmQjBoOVFNbUdCNHhUcWJOZW1UREJSaVNrWExYaUxwd0ZKLVZPNGZ5NHJtMHB2T1N2NzNhcWpvQ2VWYUNsM1FYQ251OERfVlJWTG1xcm5Qb21VSElpOHc3V2NGU3ltQlIyWF9IdUpxZ09EcDlMN1dmb2N1Q0syVkJLZll3R1hzb1NaeUJ2YzI2RGttVTFnaFJtejJKaG9EMHdlUzlPd0paMk9CRXF2ZzBXVXlmYXFSdEVQRUhZOHlJYWR1TlNCTUxHdEVEMDhSZUJ4bG0wcmZUeU9mZUxFQjlFZEI?oc=5",
-   "date": "2026-12-01",
-   "source": "Upstox",
-   "label": "Regulatory",
-   "snippet": "The RBI had raised the repo rate by 25 bps in October, taking it to 5.75 per cent. This was its first rate increase in nearly four years.",
-   "lead": "Search any stock, MF (E.g: AXIS BANK) Open Demat Account Sign In Skip to main content Upstox / News / Personal Finance News / Latest Updates / RBI December MPC: 25 or 50 bps? What the rate decision could mean for your EMIs, loans and savings Personal Finance News The RBI had raised the repo rate by 25 bps in October, taking it to 5.75 per cent. This was its first rate increase in nearly four years. SBI Research believes the RBI may ...",
-   "image": "https://assets.upstox.com/content/assets/images/news/rbi-mpc-december-2026.webp",
+   "priority": 85,
+   "title": "MCX gold plunges ₹4,420/10g, silver sheds nearly ₹8,800/kg as PCE data fuels December Fed rate hike bets",
+   "url": "https://www.livemint.com/market/commodities/mcx-gold-plunges-rs-4-500-10g-silver-sheds-nearly-rs-8-800-kg-as-pce-data-fuels-december-fed-rate-hike-fears-11795621934097.html",
+   "date": "2026-11-25",
+   "source": "Mint",
+   "label": "Gold & Silver",
+   "snippet": "Gold and silver extended their sharp declines as hotter-than-target US inflation strengthened expectations of Federal Reserve rate hikes and lifted the dollar. MCX gold fell 3.6% to  ₹1,17,906 per 10 grams, while silver dropped  ₹8,800 to  ₹1,36,712 per kg.",
+   "lead": "MCX gold plunges ₹4,500/10g, silver sheds nearly ₹8,500/kg as PCE data fuels December Fed rate hike fears ( AI generated image ) AI Quick Read The sell-off in precious metals, gold and silver, accelerated in Wednesday's trade as the latest PCE inflation data reinforced expectations of US Federal Reserve rate hikes in December, making non-yielding assets such as precious metals less attractive to investors. In addition, a sharp rally in ...",
+   "image": null,
    "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision"
+    "Interest-rate decision",
+    "Precious metals",
+    "Global macro driver",
+    "Sharp market move"
    ],
    "tags": [
-    "Regulatory"
+    "Gold & Silver"
    ],
    "rank": 14,
    "must_read": false
   },
   {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 79,
-   "title": "US Federal Reserve Rate Hike Raises FII Selling Risks India",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWlQY3VhZTR5eU1WWm01WjlHMmpSOTdfR2Z0UVJTNzdFOGlYcVJ6NEhKRy1yMzZrQzE4N2JBWmlWcjZWWWhnOWdZMlhLbUl5MWZIQmNERzNEZGt5ODhEUUZqaXR6ak80Q09PVzZfdVFrSGNHQmYxcm1UZTJaWm9SbU9KY2lhMC1aNGlzelMzV042WkdOeDBlQng5dUxYLVhy?oc=5",
-   "date": "2026-12-01",
-   "source": "Multibagg AI",
-   "label": "Global",
-   "snippet": "The US Federal Reserve raised rates by 25 basis points to 3.75%-4%, increasing risks of foreign investor outflows and volatility in Indian equities.",
-   "lead": "Reviewed by Multibagg AI Research Desk Dec 01, 2026, 08:30 AM IST • 3 min read Add as preferred source on Google Find your next multibagger Be a Pro Investor The US Federal Reserve raised its benchmark rate by 25 basis points to a 3.75%-4% target range on 16 September 2026, raising the risk of FII selling in Indian equities as higher US yields improve the relative appeal of dollar assets. The effect is not automatic, however, because ...",
-   "image": "https://multibagg.blob.core.windows.net/company-details/articles/cmx440lo9004d2hph4t329uss-1796094050615.png",
+   "desk": "Startups",
+   "score": 10,
+   "priority": 77,
+   "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+   "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+   "date": "2026-12-02",
+   "source": "TechCrunch Venture",
+   "label": "Global · Climate & Energy",
+   "snippet": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
+   "lead": "Europe’s Planet A looks beyond climate tech with new $215M fund Anna Heim 11:00 PM PST · December 1, 2026 Berlin-based deep tech VC firm Planet A has raised a second fund that differs from its first vintage in two notable ways: it is bigger — €200 million versus €160 million, or $215 million versus $173 million at the time; and its mandate now goes beyond climate tech, TechCrunch learned exclusively. With a portfolio including electric ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Planet-A.jpeg?resize=1200,927",
    "why": [
-    "Interest-rate decision",
-    "Global macro driver",
-    "Sector or flows signal",
-    "New product or fund"
+    "Funding",
+    "Large deal (about $215M)"
    ],
    "tags": [
-    "Global"
+    "Funding",
+    "Climate & Energy"
    ],
    "rank": 15,
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 8,
-   "priority": 67,
-   "title": "‘Pending green card not enough’: US influencer’s Finnish wife held by ICE over visa overstay; DHS respond",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQjVFSWtkd0EyLWtNY1BpTC1tOHRjN3FCdFNPb0t4bU1hSkxiQUgzMFlzclQtQlVuM191V3pfNmtwVUMwS0ppOWpOQ2hNdDJYOVdDMUk3eTh1QzZMbFBFalNJN096NlZRd1JxOVE3UU5OTkNaRnRqOTl3Y3E3c3BfMDN3V1VSTGRnZUlvNjU5R3dwZXJlRWR3OW1ZaUZlU2E2S3N4eUFmUHc1XzJabTQxN214M0RuMUpjRThhT2lzdGg3VFhaVGFxamhDZm1UQmlpeG5meUtSUnlqRzhQZUZnTV93TEhCYUlyd0IzbWNHMXpDN0t2dVFmRHlqM1ZWZ0h6RFHSAYcCQVVfeXFMTkhJWnBZY2pMbU9TakFiY2RKd05RSVBld3ZDSXdvNjh2a0xhR0tTZkw1Q3RKSzdOY2U4YXk3WXBDNjVyZTNuYzluSmYxbzhlclZCeWx5OFpjTURlN3JYX0huRm9ZSTc1aTZGNkRPM3lBYzJBLUVNWk5aTzdCbkRDa3FUVGZBSnNwZ1Z4cWRmWGtVa1BULVVLWkN0WHNCcUl0ZWpsMTFtX2lsb2Zya05vSkc3QmkzSWgyNHI3T0ZrYjFVYlNiT3g0STNaUklCOTg5V1Z1SkVRSnhPdWNPUW0yVmhRZHp5TkZpWElXa29IZjhfRXUzWVRJZmdWWTVPaTJJSnYxbVlJZGM?oc=5",
-   "date": "2026-12-01",
-   "source": "The Times of India",
-   "label": "Finland",
-   "snippet": "Sanna Maarit Ordonez, an illegal alien from Finland, was arrested by @ICEgov because she overstayed her visa for almost a year and was in the United States ILLEGALLY.On October 11, 2026, ICE arrested her during a targeted enforcement operation at the John Wayne Airport in Santa Ana, California. Ordonez lawfully entered the United States o",
-   "lead": "Our Privacy Policy has been revised. Please review updated ';P+=' Privacy Policy Here ';P+='",
-   "image": "https://static.toiimg.com/thumb/msid-136324879,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "why": [
-    "Affects permanent residence"
-   ],
-   "tags": [
-    "PR / Settlement",
-    "Finland"
-   ],
-   "rank": 16,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 8,
-   "priority": 67,
-   "title": "Indonesian E-Passport Holders Can Register for Japan Visa Waiver",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObkFkVkFVeFBoZVBpUzlSODR0UHJWOHR5aC1reFF3eVp2XzlkcEtXcEtjYnFFZ0hob2JvSm1XbUcxamFaZEhJRFk1ajJKS0ZZUXh6MVZzcUNhSlIyRml4UG1WeUUwS09uNW9hTWJYb3RFVGE2Sy14Qk04UFNERmZKVXpCZWpldmJETWxuUTVOcEc?oc=5",
-   "date": "2026-12-01",
-   "source": "JournalArta",
-   "label": "Japan",
-   "snippet": "Eligible Indonesian e-passport holders can register for a Japan visa waiver before travel for short visits of up to 15 days. JAKARTA — Indonesian e-passport…",
-   "lead": "Eligible Indonesian e-passport holders can register online for a visa exemption for short trips to Japan, with stays limited to 15 days. JAKARTA — Indonesian e-passport holders who meet Japan’s requirements can register before departure for a visa exemption covering short visits of up to 15 days, an option for travelers visiting for tourism, business or family trips. The exemption requires advance registration; holding an electronic ...",
-   "image": "https://journalarta.com/wp-content/uploads/2026/12/e-paspor-ri-memudahkan-autogate-dan-kunjungan-ke-jepang-c3aae0-ja-discover-1200x675.jpg",
-   "why": [
-    "Affects citizenship"
-   ],
-   "tags": [
-    "Citizenship",
-    "Japan"
-   ],
-   "rank": 17,
-   "must_read": false
-  },
-  {
    "desk": "Policy",
    "score": 11,
-   "priority": 61,
-   "title": "TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344201",
-   "date": "2026-12-01",
-   "source": "PIB",
-   "label": "Infrastructure & Transport",
-   "snippet": "The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations,",
-   "lead": "Ministry of Communications TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026” Posted On: 01 DEC 2026 2:06PM by PIB Delhi The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”. ...",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
-    "Rule change"
-   ],
-   "tags": [
-    "Infrastructure & Transport"
-   ],
-   "rank": 18,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 11,
-   "priority": 61,
+   "priority": 65,
    "title": "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market Infrastructure Institutions (MIIs)",
    "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/clarification-on-certain-media-reports-regarding-consultation-paper-on-strengthening-the-governance-of-market-infrastructure-institutions-miis-_105978.html",
    "date": "2026-11-27",
@@ -873,13 +808,122 @@
    "tags": [
     "Markets & Regulation"
    ],
+   "rank": 16,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 64,
+   "title": "What do Austrians think about relaxing citizenship rules?",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa0g1MkNzTmVxbnpEV1JmNzJ6MVY4QWxtaXRpX2tCNThOR04zWnhnNHdSeF9UMGFGTEVOSjFpaV8tN1M4VS1IM3UxN3pWdTZ4YnlOVEJhSDh3djNSczNHc0E1V1kxQkoyZzlyVDctS1NrRDdkeEU5YjdqQ3cwZTJ1d2hMYVJpWlkzd0VnVGVjXzRBbGM?oc=5",
+   "date": "2026-12-01",
+   "source": "The Local Austria",
+   "label": "Austria",
+   "snippet": "Austria holds some of the toughest naturalisation rules in the world. While many foreign residents and campaigners have long-called for the rules to be relaxed, a new survey offers insight into what the Austrian public thinks about changing the law.",
+   "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source Austria holds some of the toughest naturalisation rules in the world. While many foreign residents and campaigners have long-called for the rules to be relaxed, a new survey offers insight into what the Austrian ...",
+   "image": null,
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "Austria"
+   ],
+   "rank": 17,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 64,
+   "title": "‘Pending green card not enough’: US influencer’s Finnish wife held by ICE over visa overstay; DHS respond",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQjVFSWtkd0EyLWtNY1BpTC1tOHRjN3FCdFNPb0t4bU1hSkxiQUgzMFlzclQtQlVuM191V3pfNmtwVUMwS0ppOWpOQ2hNdDJYOVdDMUk3eTh1QzZMbFBFalNJN096NlZRd1JxOVE3UU5OTkNaRnRqOTl3Y3E3c3BfMDN3V1VSTGRnZUlvNjU5R3dwZXJlRWR3OW1ZaUZlU2E2S3N4eUFmUHc1XzJabTQxN214M0RuMUpjRThhT2lzdGg3VFhaVGFxamhDZm1UQmlpeG5meUtSUnlqRzhQZUZnTV93TEhCYUlyd0IzbWNHMXpDN0t2dVFmRHlqM1ZWZ0h6RFHSAYcCQVVfeXFMTkhJWnBZY2pMbU9TakFiY2RKd05RSVBld3ZDSXdvNjh2a0xhR0tTZkw1Q3RKSzdOY2U4YXk3WXBDNjVyZTNuYzluSmYxbzhlclZCeWx5OFpjTURlN3JYX0huRm9ZSTc1aTZGNkRPM3lBYzJBLUVNWk5aTzdCbkRDa3FUVGZBSnNwZ1Z4cWRmWGtVa1BULVVLWkN0WHNCcUl0ZWpsMTFtX2lsb2Zya05vSkc3QmkzSWgyNHI3T0ZrYjFVYlNiT3g0STNaUklCOTg5V1Z1SkVRSnhPdWNPUW0yVmhRZHp5TkZpWElXa29IZjhfRXUzWVRJZmdWWTVPaTJJSnYxbVlJZGM?oc=5",
+   "date": "2026-12-01",
+   "source": "The Times of India",
+   "label": "Finland",
+   "snippet": "Sanna Maarit Ordonez, an illegal alien from Finland, was arrested by @ICEgov because she overstayed her visa for almost a year and was in the United States ILLEGALLY.On October 11, 2026, ICE arrested her during a targeted enforcement operation at the John Wayne Airport in Santa Ana, California. Ordonez lawfully entered the United States o",
+   "lead": "Our Privacy Policy has been revised. Please review updated ';P+=' Privacy Policy Here ';P+='",
+   "image": "https://static.toiimg.com/thumb/msid-136324879,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "why": [
+    "Affects permanent residence"
+   ],
+   "tags": [
+    "PR / Settlement",
+    "Finland"
+   ],
+   "rank": 18,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 10,
+   "priority": 59,
+   "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64099",
+   "date": "2026-12-02",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Wednesday, December 02, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
    "rank": 19,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 10,
-   "priority": 56,
+   "priority": 59,
+   "title": "TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344201",
+   "date": "2026-12-01",
+   "source": "PIB",
+   "label": "Infrastructure & Transport",
+   "snippet": "The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations,",
+   "lead": "Ministry of Communications TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026” Posted On: 01 DEC 2026 2:06PM by PIB Delhi The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”. ...",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
+    "Rule change"
+   ],
+   "tags": [
+    "Infrastructure & Transport"
+   ],
+   "rank": 20,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 53,
+   "title": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344629",
+   "date": "2026-12-02",
+   "source": "PIB",
+   "label": "Energy & Power",
+   "snippet": "The Office of the Chief Labour Commissioner (Central) [CLC(C)], Ministry of Labour & Employment (MoLE), Government of India, convened a meeting with senior officers of Hindustan Petroleum Corporation",
+   "lead": "Ministry of Labour & Employment Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation Posted On: 02 DEC 2026 12:09PM by PIB Delhi The Office of the Chief Labour Commissioner (Central) [CLC(C)] , Ministry of Labour & Employment (MoLE), Government of India, convened a meeting with senior officers of Hindustan Petroleum ...",
+   "image": null,
+   "why": [
+    "Labour and pension rule"
+   ],
+   "tags": [
+    "Energy & Power"
+   ],
+   "rank": 21,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 53,
    "title": "TRAI releases “Indian Telecom Services Performance Indicator Report” for the Quarter July - September, 2026",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344420",
    "date": "2026-12-01",
@@ -895,35 +939,13 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 20,
+   "rank": 22,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 10,
-   "priority": 56,
-   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64096",
-   "date": "2026-12-01",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 02, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 50,
+   "score": 8,
+   "priority": 47,
    "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
    "date": "2026-12-01",
@@ -938,28 +960,6 @@
    ],
    "tags": [
     "Markets & Regulation"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 50,
-   "title": "RBI publishes Payment System Report, June 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64069",
-   "date": "2026-11-30",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The Reserve Bank has today published the half-yearly Payment System Report, June 2026 . This report, in addition to analysing the trends in payment transactions carried out using various payment systems in India during the last five calendar years up to H1:2026 i.e. first half of Calendar year (CY) 2026, covers important developments in the payment ecosystem and a detailed journey of paper-based instruments in India.",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
    ],
    "rank": 23,
    "must_read": false
