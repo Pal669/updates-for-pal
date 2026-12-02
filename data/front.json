@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-02",
- "built": "2026-12-02 13:45 IST",
+ "built": "2026-12-02 19:38 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,44 +12,44 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25613.0,
-   "change_pct": -1.08,
-   "asof": "02 Dec 13:45 IST"
+   "value": 25670.0,
+   "change_pct": -0.86,
+   "asof": "02 Dec 15:31 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 83535.0,
-   "change_pct": -1.12,
-   "asof": "02 Dec 13:30 IST"
+   "value": 83631.0,
+   "change_pct": -1.01,
+   "asof": "02 Dec 15:32 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 93.17,
-   "change_pct": 0.98,
-   "asof": "02 Dec 13:45 IST"
+   "value": 92.98,
+   "change_pct": 0.77,
+   "asof": "02 Dec 15:31 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 93.17,
-   "change_pct": -1.71,
-   "asof": "02 Dec 13:35 IST"
+   "value": 92.85,
+   "change_pct": -2.05,
+   "asof": "02 Dec 19:28 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3642.0,
-   "change_pct": 0.38,
-   "asof": "02 Dec 13:35 IST"
+   "value": 3690.0,
+   "change_pct": 1.72,
+   "asof": "02 Dec 19:28 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 5.05,
-   "change_pct": 2.66,
-   "asof": "02 Dec 01:29 IST"
+   "value": 5.07,
+   "change_pct": 0.28,
+   "asof": "02 Dec 19:23 IST"
   }
  ],
  "features": {
@@ -79,9 +79,68 @@
  },
  "desks": {
   "Policy": {
-   "total": 437,
-   "new_today": 3,
+   "total": 443,
+   "new_today": 9,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 9,
+     "priority": 53,
+     "title": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344629",
+     "date": "2026-12-02",
+     "source": "PIB",
+     "label": "Energy & Power",
+     "snippet": "The Office of the Chief Labour Commissioner (Central) [CLC(C)], Ministry of Labour & Employment (MoLE), Government of India, convened a meeting with senior officers of Hindustan Petroleum Corporation",
+     "lead": "Ministry of Labour & Employment Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation Posted On: 02 DEC 2026 12:09PM by PIB Delhi The Office of the Chief Labour Commissioner (Central) [CLC(C)] , Ministry of Labour & Employment (MoLE), Government of India, convened a meeting with senior officers of Hindustan Petroleum ...",
+     "image": null,
+     "why": [
+      "Labour and pension rule"
+     ],
+     "tags": [
+      "Energy & Power"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 9,
+     "priority": 53,
+     "title": "TRAI releases “Indian Telecom Services Performance Indicator Report” for the Quarter July - September, 2026",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344420",
+     "date": "2026-12-01",
+     "source": "PIB",
+     "label": "Banking & Rates",
+     "snippet": "TRAI today has released the “Indian Telecom Services Performance Indicator Report” for the quarter ending 30th September 2026. This Report provides a broad perspective of the Telecom Services in India",
+     "lead": "Ministry of Communications TRAI releases “Indian Telecom Services Performance Indicator Report” for the Quarter July - September, 2026 Posted On: 01 DEC 2026 6:04PM by PIB Delhi TRAI today has released the “ Indian Telecom Services Performance Indicator Report” for the quarter ending 30 th September 2026. This Report provides a broad perspective of the Telecom Services in India and presents the key parameters and growth trends of the ...",
+     "image": null,
+     "why": [
+      "Rates and liquidity",
+      "Rule change"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 47,
+     "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+     "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
+     "date": "2026-12-01",
+     "source": "SEBI",
+     "label": "Markets & Regulation",
+     "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
+     "lead": "",
+     "image": null,
+     "why": [
+      "Subsidy or incentive",
+      "Regulator: SEBI"
+     ],
+     "tags": [
+      "Markets & Regulation"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 8,
@@ -101,75 +160,34 @@
      "tags": [
       "Banking & Rates"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 8,
-     "priority": 47,
-     "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
-     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
-     "date": "2026-11-27",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Notifications - Reserve Bank of India",
-     "lead": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 , where under banks have been directed to undertake diligence measures, monitor the transactions meticulously to identify the accounts, which are operated as Money ...",
-     "image": null,
-     "why": [
-      "Regulator rulebook change",
-      "Rule change",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 8,
-     "priority": 47,
-     "title": "RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062",
-     "date": "2026-11-27",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "The Reserve Bank had issued the draft Reserve Bank of India (Know Your Customer) Amendment Directions, 2026 on September 11, 2026, for seeking feedback from stakeholders. The draft Amendment Directions proposed a Standard Operating Procedure (SOP) laying down a uniform, time-bound procedure for banks to suo moto place temporary debit holds on amounts or accounts suspected to be linked to money mule activity and cyber-enabled financial ...",
-     "image": null,
-     "why": [
-      "Regulator rulebook change",
-      "Rule change",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 8,
-     "priority": 47,
-     "title": "Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024",
-     "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/half-yearly-review-of-significant-indices-under-sebi-index-providers-regulations-2024_105853.html",
-     "date": "2026-11-25",
-     "source": "SEBI",
-     "label": "Markets & Regulation",
-     "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
-     "lead": "",
-     "image": null,
-     "why": [
-      "Regulator rulebook change",
-      "Regulator: SEBI"
-     ],
-     "tags": [
-      "Markets & Regulation"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 12,
+   "new_today": 24,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 77,
+     "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+     "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+     "date": "2026-12-02",
+     "source": "TechCrunch Venture",
+     "label": "Global · Climate & Energy",
+     "snippet": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
+     "lead": "Europe’s Planet A looks beyond climate tech with new $215M fund Anna Heim 11:00 PM PST · December 1, 2026 Berlin-based deep tech VC firm Planet A has raised a second fund that differs from its first vintage in two notable ways: it is bigger — €200 million versus €160 million, or $215 million versus $173 million at the time; and its mandate now goes beyond climate tech, TechCrunch learned exclusively. With a portfolio including electric ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Planet-A.jpeg?resize=1200,927",
+     "why": [
+      "Funding",
+      "Large deal (about $215M)"
+     ],
+     "tags": [
+      "Funding",
+      "Climate & Energy"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 10,
@@ -231,33 +249,12 @@
       "Acquisition",
       "Edtech & Skills"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 9,
-     "priority": 69,
-     "title": "Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model",
-     "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
-     "date": "2026-12-01",
-     "source": "Inc42",
-     "label": "India · AI & Deeptech",
-     "snippet": "Soket AI’s $27 Mn seed round includes around $21 Mn in IndiaAI Mission support and $6 Mn from Bajaj Finance, Pennant Technologies, and Finvolve.",
-     "lead": "The startup is counting ₹177 Cr (around $21 Mn) in previously announced IndiaAI Mission support towards the round. Much of this support comprises compute resources, rather than cash, with the remaining $6 Mn coming from private investors. Bajaj Finance invested $2 Mn through Finserv Intelligence, Bajaj Finserv’s applied research and innovation initiative. Pennant Technologies invested another $2 Mn, while deeptech investor Finvolve ...",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Soket-ai-social.jpg",
-     "why": [
-      "Funding",
-      "Sizeable deal (about $27M)"
-     ],
-     "tags": [
-      "Funding",
-      "AI & Deeptech"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 17,
+   "new_today": 34,
    "items": [
     {
      "desk": "Immigration",
@@ -343,12 +340,77 @@
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 0,
+   "new_today": 395,
    "items": [
     {
      "desk": "Advisory",
+     "score": 11,
+     "priority": 79,
+     "title": "MCX gold prices rise Rs 800/10g, silver gains Rs 1,100/kg despite US Fed rate hike bets. Key levels to tra",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVXNZOWxGa1hXYkk3R3NjMXZCbUl0Nk1SZzNWNnBfTzNmZkp4YnVlakptbmFIZVJuOGZBRTNPR21fekthTjEwN3dzel95YVhycV9tSjktSlRCSmdFLVdjTVBfemhTbTRCaWwxT1loWnJQaFFfUWNWemF6bWJtQzlRazVXLWJVZ0VfOXNxMXJBbzdRNFkyeEVMeFc2N19WdlRBVmpvUGt2aU9lWkxDRTJScnNockNMTDUtdDJNSUd3Rk9GZHUzVUxWTm5lT052UGZnTXVHODdad0lwUE5QLVc2UnBVUEdLcGwxWTU3bUJ3T3RNZENSeFhIalhndHBCSm05ZTE4VzZmQVZBcE3SAZACQVVfeXFMUE5NdzRKbFlDUHlRR19iZGhsOUlGMjh6UlNucndER28yVlE3Y0FNTVBTRURwYUJtcVdBUjNaeHdWRUhrTzBva282WHJ6dlRmbDN3Nzc2ajBXMVBUaUVGb1JRZDlfbXlIOWY0c3NaTk95Zk5UNW1mOEthWEtOdGhueWY4R2pIblJNWnVmZk9mSTZmOVFjSTFCWWpJZ2ZETXByTktnVmxrNTNrS0RtSXd4NzV6LWpoZ0J0LWNsVjZkUU9NY2RZU2U2Wkcya2ZuT08yQkVKbGZvekdMSHRJV1Z0dDhlUUdIOHFWS2ktb013THdYVUtVRkZ0TzdReEg4ZzBTRmt1bnY3QVFicVNYZlFDQng?oc=5",
+     "date": "2026-12-02",
+     "source": "The Economic Times",
+     "label": "Gold & Silver",
+     "snippet": "Gold and silver prices opened higher on MCX despite a firm US dollar and rising expectations of a Federal Reserve rate hike. Investors tracked US employment data for policy cues, while UBS lowered its 2026 gold price target amid near-term uncertainty.",
+     "lead": "Gold and silver open higher on MCX even as global bullion prices remain under pressure. Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price",
+     "image": "https://img.etimg.com/thumb/msid-136360233,width-1200,height-900,imgsize-157652,overlay-etmarkets/articleshow.jpg",
+     "why": [
+      "Interest-rate decision",
+      "Precious metals",
+      "Global macro driver"
+     ],
+     "tags": [
+      "Gold & Silver"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 11,
+     "priority": 79,
+     "title": "SEBI working to cut public issue listing timelines for REITs, InvITs to T+3 days: Chairman",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/sebi-working-to-cut-public-issue-listing-timelines-for-reits-invits-to-t3-days-chairman/article71764247.ece",
+     "date": "2026-12-01",
+     "source": "BusinessLine",
+     "label": "REITs & InvITs",
+     "snippet": "SEBI aims to shorten listing timelines to three working days for REITs/InvITs and streamline rights issues, as the sector expands with ₹10.5 lakh crore AUM and growing distributions.",
+     "lead": "' blCenterIconDiv.innerHTML = spanSvg blLoaderDiv.appendChild(blCenterLoadDiv) blLoaderDiv.appendChild(blCenterIconDiv) divInner.appendChild(blLoaderDiv) div.appendChild(divInner) var bodyIntravel = setInterval(() => { if(window.document.body) { clearInterval(bodyIntravel) window.document.body.insertBefore(div, window.document.body.firstChild) } }, 100) function addStyle(styles) { var css = document.createElement('style'); css.type = ...",
+     "image": "https://bl-i.thgim.com/public/incoming/cc3235/article71764436.ece/alternates/LANDSCAPE_1200/PTI10_24_2026_000088B.jpg",
+     "why": [
+      "REIT / InvIT news",
+      "Regulator: SEBI or RBI",
+      "New debt issue",
+      "Also covered by 1 other outlet(s)"
+     ],
+     "tags": [
+      "REITs & InvITs"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 11,
+     "priority": 79,
+     "title": "MCX gold plunges ₹4,420/10g, silver sheds nearly ₹8,800/kg as PCE data fuels December Fed rate hike bets",
+     "url": "https://www.livemint.com/market/commodities/mcx-gold-plunges-rs-4-500-10g-silver-sheds-nearly-rs-8-800-kg-as-pce-data-fuels-december-fed-rate-hike-fears-11795621934097.html",
+     "date": "2026-11-25",
+     "source": "Mint",
+     "label": "Gold & Silver",
+     "snippet": "Gold and silver extended their sharp declines as hotter-than-target US inflation strengthened expectations of Federal Reserve rate hikes and lifted the dollar. MCX gold fell 3.6% to  ₹1,17,906 per 10 grams, while silver dropped  ₹8,800 to  ₹1,36,712 per kg.",
+     "lead": "MCX gold plunges ₹4,500/10g, silver sheds nearly ₹8,500/kg as PCE data fuels December Fed rate hike fears ( AI generated image ) AI Quick Read The sell-off in precious metals, gold and silver, accelerated in Wednesday's trade as the latest PCE inflation data reinforced expectations of US Federal Reserve rate hikes in December, making non-yielding assets such as precious metals less attractive to investors. In addition, a sharp rally in ...",
+     "image": null,
+     "why": [
+      "Interest-rate decision",
+      "Precious metals",
+      "Global macro driver",
+      "Sharp market move"
+     ],
+     "tags": [
+      "Gold & Silver"
+     ]
+    },
+    {
+     "desk": "Advisory",
      "score": 10,
-     "priority": 77,
+     "priority": 71,
      "title": "US Federal Reserve Rate Hike Raises FII Selling Risks India",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWlQY3VhZTR5eU1WWm01WjlHMmpSOTdfR2Z0UVJTNzdFOGlYcVJ6NEhKRy1yMzZrQzE4N2JBWmlWcjZWWWhnOWdZMlhLbUl5MWZIQmNERzNEZGt5ODhEUUZqaXR6ak80Q09PVzZfdVFrSGNHQmYxcm1UZTJaWm9SbU9KY2lhMC1aNGlzelMzV042WkdOeDBlQng5dUxYLVhy?oc=5",
      "date": "2026-12-01",
@@ -365,68 +427,6 @@
      ],
      "tags": [
       "Global"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 10,
-     "priority": 77,
-     "title": "Fed's bigger move, January rate hike real risk for gold: Naveen Mathur",
-     "url": "https://www.business-standard.com/markets/interviews/fed-s-bigger-move-january-rate-hike-real-risk-for-gold-naveen-mathur-126112700349_1.html",
-     "date": "2026-12-01",
-     "source": "Business Standard",
-     "label": "Gold & Silver",
-     "snippet": "A bigger move, or another hike in January, is the real risk. Silver feels this twice, through rates and through weaker growth, said Naveen Mathur, director commodity & currencies Anand Rathi",
-     "lead": "Naveen Mathur, Director of Commodity & Currencies at Anand Rathi Share & Stock Brokers Limited Margin calls are being triggered on gold; how is that impacting the price outlook? Don't miss the most important news and views of the day. Get them on our Telegram channel",
-     "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/27/thumb/fitandfill/1200X628/1795764878-08.jpeg",
-     "why": [
-      "Interest-rate decision",
-      "Precious metals",
-      "Global macro driver"
-     ],
-     "tags": [
-      "Gold & Silver"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 8,
-     "priority": 62,
-     "title": "CBDT eases TDS on REIT, InvIT dividends; tightens disclosure norms for NDB",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/cbdt-eases-tds-on-reit-invit-dividends-tightens-disclosure-norms-for-ndb/articleshow/136311656.cms",
-     "date": "2026-12-01",
-     "source": "Economic Times",
-     "label": "REITs & InvITs",
-     "snippet": "In a  notification issued Monday, the Central Board of Direct Taxes (CBDT) exempted dividend income distributed by business trusts from TDS where the underlying special purpose vehicle (SPV) has exercised the concessional tax option under Section 200 of the Income-tax Act, 2025.",
-     "lead": "The relief is limited to eligible SPV-linked dividends and does not amount to a blanket exemption from income tax. Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price",
-     "image": "https://img.etimg.com/thumb/msid-136306182,width-1200,height-900,imgsize-42218,overlay-etmarkets/articleshow.jpg",
-     "why": [
-      "REIT / InvIT news",
-      "Rule or framework change",
-      "Also covered by 1 other outlet(s)"
-     ],
-     "tags": [
-      "REITs & InvITs"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 8,
-     "priority": 62,
-     "title": "SEBI Portfolio Managers Regulations 2026: New Derivatives, IPO And Foreign Securities Limits",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ3paN1pUdGZKN09UNUd2ZUI1bW5xMlE4MEF1QzZfWGEyQ0stcS11SXlIV3NQWkZSYURVWEVvUzNreDVfcjVwaGxuNkhDbVI5cjh6WHRvZzEwRkJjVUEzRmFRazJGUHEyb3BOSkNFZ3IwSHZ2dU9wYUd6d1JRaFZnTWRacjVaQTItQXpOS3RxcS0wQWdESjdUWV9PYlFwRmlQaGw4UDQxbFZHaUJndXQ4ZlIyNUtOS0gyOFpsU3FYajNrNzlDWVg3S3piTlo4TVgzUlBneC11STBlT2MtQThCSGk4Sy1ZSk1Yd1E?oc=5",
-     "date": "2026-11-30",
-     "source": "Legal 500",
-     "label": "PMS",
-     "snippet": "SEBI has introduced sweeping changes to portfolio management regulations that expand investment options into IPOs, derivatives, and foreign securities while…",
-     "lead": "• Full-service law firm established in 2004 by Mr. Vipul Maheshwari, headquartered in New Delhi,...",
-     "image": null,
-     "why": [
-      "PMS news",
-      "Regulator: SEBI or RBI"
-     ],
-     "tags": [
-      "PMS"
      ]
     }
    ]
@@ -458,6 +458,53 @@
    "must_read": true
   },
   {
+   "desk": "Immigration",
+   "score": 11,
+   "priority": 100,
+   "title": "UK Visa Changes: Bricklayers, Artists and 21 Other Jobs to Lose Salary Concessions in 2027",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVlFnZVk3R0t1OWF4QnJwQkNIV0dVcDNVV3NRc1pINEtfWFBqblE0REJackYyUmJlcWlWWG1KSmRNbkNLOExIUnNTMWQ2TEl3YURRYVJuOG5kelM3SkQ0YjhVbnZHT21xYzZLQXNwb0FjLVVSaktvNUFqSWhjRjBSS3B4NDdZaWtjQ1ZLc1c5bjFpcld6X3dfdkg5NFNxWW0yZXpzWTJYbFE1bjRxWURWZmswMlduWjh1X3JNcQ?oc=5",
+   "date": "2026-12-02",
+   "source": "Opinion Nigeria",
+   "label": "United Kingdom",
+   "snippet": "The UK will remove 23 occupations, including bricklayers, artists and carpenters, from its Immigration Salary List from January 2027. See the full list.",
+   "lead": "The UK will remove 23 occupations, including bricklayers, artists and carpenters, from its Immigration Salary List from January 2027. See the full list. To prevent the ballot becoming a bloodbath, Nigerian security agencies must up their game. But how can security agencies, which... The path to perdition begins when threats become political slogans, intimidation becomes an instrument of governance and violence becomes an...",
+   "image": "https://www.opinionnigeria.com/wp-content/uploads/2026/11/UK-VISA.webp",
+   "why": [
+    "Salary threshold change",
+    "Announces a change",
+    "Major story (13 headlines that day)"
+   ],
+   "tags": [
+    "Salary threshold",
+    "United Kingdom"
+   ],
+   "rank": 2,
+   "must_read": true
+  },
+  {
+   "desk": "Advisory",
+   "score": 14,
+   "priority": 100,
+   "title": "RBI MPC begins three-day review amid divided calls for 25-50 bps rate hike",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORW9USWtMX3l2Y1JjRDFXZjQzNjN0bWVKRS03WFdLQWJoQWctZ1FCV0xsZ204NVF5cGZUZG5fXzZKOVVNTXhtOGU3UEJjdkpDVnpoNXVneWFBdURVYU1nZ2VyOW9nMklIQ1RsX0gyVHdkRXhqZlJCZDBHZGdramtMU1Nza0l0S242RG5xN0Ryb1k5NVhUNDJTNW1VMEVJVFY4aUJnbVhNdDZ2c1JXdlBGWGRETnAtU3pON19Pb3Q1ZmJ1VXFqQy1XNl9fSDg2Qmc0UkJz0gHYAUFVX3lxTE5GemRaVVgyc1pKdU13YWhUYnh2LTYwTTM0WDZ3ZHlZTkRoVkxLN2pEX2pJN3NCZm9aZXl6N1JkUktiZ3ozTjk0QngwNGdwOWpCN1U2MjBCWS05X3JITVUzdlFmbmJJM3p2U3J1a3hCQTc4aldycDd1XzVjY0FQMHVoRDBlNm1ZQzNmQWwtN3V5V2lETl9oVm4tdHQ4UjR1ZUFBaEdKUm1VYzN3SDFwSzYteHpXOUJuZWJTblFDd0RXYXVOWDBKMmtYQ1ZrREJCU2MtRnRScFJtRA?oc=5",
+   "date": "2026-12-02",
+   "source": "ETCFO.com",
+   "label": "Regulatory",
+   "snippet": "The Reserve Bank of India's (RBI) Monetary Policy Committee (MPC) began its three-day policy review on Wednesday amid differing expectations among economists over the quantum of a possible interest rate hike, as strong economic growth and rising inflation put monetary policy under pressure.",
+   "lead": "",
+   "image": "https://etimg.etb2bimg.com/thumb/msid-136362921,imgsize-138195,width-1200,height=627,overlay-etcfo,resizemode-75/policy/rbi-mpc-begins-three-day-review-amid-divided-calls-for-25-50-bps-rate-hike.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Also covered by 4 other outlet(s)"
+   ],
+   "tags": [
+    "Regulatory"
+   ],
+   "rank": 3,
+   "must_read": true
+  },
+  {
    "desk": "Policy",
    "score": 17,
    "priority": 100,
@@ -477,37 +524,36 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 2,
-   "must_read": true
-  },
-  {
-   "desk": "Immigration",
-   "score": 11,
-   "priority": 100,
-   "title": "Guidance: UKRI endorsement: employing or hosting institutions (Global Talent visa)",
-   "url": "https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa",
-   "date": "2026-12-01",
-   "source": "GOV.UK (UK Visas and Immigration)",
-   "label": "United Kingdom",
-   "snippet": "A list of employing or hosting institutions approved by UK Research and Innovation (UKRI) for Global Talent.",
-   "lead": "Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and living abroad Visas and immigration Working, jobs and pensions ...",
-   "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-   "why": [
-    "Affects work visas",
-    "Official government notice",
-    "Major story (18 headlines that day)"
-   ],
-   "tags": [
-    "Work visa",
-    "United Kingdom"
-   ],
-   "rank": 3,
+   "rank": 4,
    "must_read": true
   },
   {
    "desk": "Advisory",
    "score": 13,
-   "priority": 100,
+   "priority": 93,
+   "title": "India bonds fall as Treasury selloff adds to caution before RBI decision",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY05YNGRhZ1lJMzd5NGxjclQxUk01cGJVblZjWThGejlhYTcyY29rZFI4aEZ2SlpLR24xMkFkS1Z0Wm1lQmpBaEpVa3RTUzFKbnFQSUZUajU4WF9WWnRQdFNCcGNIcGtiSlNzeU9pUFZCM3g5cmZ6ckw1QjVYOFdwX2NuTHp1RXNRenpPZ1dxRlZYQ3hIWFAzbkU2TFljUDNJODdLZkw3VlUwN20yNXpmcHNBMW1sZw?oc=5",
+   "date": "2026-12-02",
+   "source": "Investify",
+   "label": "Debt & Bonds",
+   "snippet": "Indian government debt prices weakened in Wednesday’s early session as higher US Treasury yields added to concern ahead of the Reserve Bank of India’s policy announcemen...",
+   "lead": "Add as preferred source on Google X f Indian government debt prices weakened in Wednesday’s early session as higher US Treasury yields added to concern ahead of the Reserve Bank of India’s policy announcement on Friday. Business Recorder reported that the yield on India’s 6.94% 2036 bond reached 7.3057% at 09:45 a.m., compared with a Tuesday close of 7.2884%. Some analysts are calling for a larger-than-usual increase in the policy rate.",
+   "image": "https://i.brecorder.com/large/2026/10/161136359842b40.webp",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Sharp market move",
+    "Also covered by 3 other outlet(s)"
+   ],
+   "tags": [
+    "Debt & Bonds"
+   ],
+   "rank": 5,
+   "must_read": true
+  },
+  {
+   "desk": "Advisory",
+   "score": 13,
+   "priority": 93,
    "title": "Bond yields surge in India as bets grow on larger RBI rate hike",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMzBVTUdpZFJSZGRiSzgtc2lET1hwWFJOVVIxUngtY2Y4UWcxSmpZek5WVHNCdWxpWUFBNjJTNEhYZ0FQd3F4dDMyM1l3X2N0eVVKSk1CQW5kc0JXaUVxLWZ5WEZ4T05ZUGVQYWJvcEd5a2JzQ19kWWR4YmMwZFUwR0ZCc0VpcHVfUklSdWRsUnJQTEdRZS11YXV5ZWNfM3A5bVA4M0FKVUY1RUVQX0RoZDlxMGhtdWczdG1NRC05ZE5JdFMxRXVka1JIUUbSAdIBQVVfeXFMTkxFa0g2TmRpUWZHSmJ4Sk5jNzhRSmt3Nm90RmM3dFlxLTJrNTR0WWYyOXNpZFBJQUM3cF9JOG5qV1dIQS1sV3FWQVBYLXFuT0xlYjJ5ZDVoT3BtS1lmZGRvdEI0Zk5SZWpkRWVlc3hQZWFXUVNYRU1haVl5c3FlT21GZXpuS2pVRVVQZ2RZQnU1S2lFQUVGendrUGNYM1dxUUhaeDVmdVpjUkxFbW1BMFlMR29BdEJ1QVFQcWNPQmZ0UWp0WFRoLTdveU5IaFVNeEpR?oc=5",
    "date": "2026-11-30",
@@ -525,8 +571,8 @@
    "tags": [
     "Debt & Bonds"
    ],
-   "rank": 4,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Startups",
@@ -549,8 +595,8 @@
     "Acquisition",
     "Health & Wellness"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 7,
+   "must_read": false
   },
   {
    "desk": "Startups",
@@ -573,31 +619,7 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 6,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 92,
-   "title": "Fed's monetary policy signals linked to rupee depreciation, higher bond yields, according to RBI...",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOc2Z5Vi1hSW5pLVhaXy1FVE1PMFN6T3BMcEpkUkdJekd5ZUJKbUZNSlFJSHQta1hTTEJiVVJUdW5uYkhsQzBNVmJQTTFMSVNSbi1UVGFWWkhvY1lfcmNnMk5zZFJfdzN5R0NMcjhPRW9CYi0yV1NzLWpMcHRDREp1X2hlV1VFM0RGaFpPWktEQmhMSGJablJtU0E4LWplT2hnZE0yOXlXX2R1VFg4eEVnX0NQU194WXd1SDVIWUdSWGozYXAzVW16MFVzWnRCU3NXbFpscnVkeDE3SHFxdzZFTmNfRnAyVlg4ZVppaDE1QzhVZ3ZOWEHSAfsBQVVfeXFMUEdsTXgxdHZTRE1mdS1lZk04R2NkWUFxTlRvTHR2N25GbzdMQk44TDRzWWk5TVVCdDdtal9ncE10empHLWlRNTdtel8ydkROMHgzZ3Vld2NBRlJ3TG5ON2p2OVlkUnV6UFhIdVhIRmYtMXlfX0M0RTZONFFzTUltMW1PMHZva0lOZnJPZFZndWh5Z3JTNHVnUlBkWkozbXVheHlsalZlQnA1UHk3N3J1MExucFlNQ3RQcU5ZTHZpdEdMVWJwV2JHNThXOFNSREE0Z2lRYWNlVDhLVFpzRVVtN080aVFxTkdxRGRWcGc3OG9VWV9acEVmeVd3UFE?oc=5",
-   "date": "2026-11-25",
-   "source": "Moneycontrol.com",
-   "label": "Debt & Bonds",
-   "snippet": "A 100-basis-point rise in US two-year Treasury yields associated with monetary policy news was linked to a 1.6 percent depreciation in the rupee",
-   "lead": "You are using an outdated browser. Please upgrade your browser to improve your experience and security. Start --> Quotes Mutual Funds ETFs Commodities Futures & Options Unlisted Shares Currency News Topic Cryptocurrency Forum Notices Videos Glossary All My Alerts Go Ad-Free Hello, Login Hello, Login Log-in or Sign-Up My Account Discover the secret world of unlisted shares — analyse India's top pre-IPO companies and invest before they ...",
-   "image": "https://images.moneycontrol.com/static-mcnews/2025/08/20250806054020_reserve-bank-of-india-RBI.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Government bond yields",
-    "Global macro driver"
-   ],
-   "tags": [
-    "Debt & Bonds"
-   ],
-   "rank": 7,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -621,7 +643,7 @@
     "Citizenship",
     "Spain"
    ],
-   "rank": 8,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -645,7 +667,77 @@
     "Citizenship",
     "Australia"
    ],
-   "rank": 9,
+   "rank": 10,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 86,
+   "title": "Nifty’s 25,500 Test: RBI Rate Split and Fed Hike Bets Threaten December Rally",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONmpMNS1pM1hHdnpvM1BoZ3FXOUFZOGp4YmkxYnZ0NWlHdXJ2dHl1MDY4OVFlTm9DY0tsQXBPV2lxUnV4VkhMY0wzRF85VFRDb1VnX05rOWR5ZkJpZFd6N2hlMlBweU9Ydk13UmxKUi1rMGkwQWVNZEJMcHNENlhfdjZ1dw?oc=5",
+   "date": "2026-12-02",
+   "source": "NiftyTrader",
+   "label": "Regulatory",
+   "snippet": "Niftys 25500 Test puts the December rally in focus as RBI rate hike forecasts split, Fed hike bets rise, and elevated crude prices add to risks.",
+   "lead": "Synopsis: Nifty’s 13.4% November rally faces a fresh test as economists remain divided over a 25 or 50-basis-point RBI rate hike. With Brent crude at $95.69, the rupee weakening past 93 and markets pricing in a US Fed hike, investors are closely watching the 25,500 support zone. Dalal Street’s biggest concern this December is whether the RBI and US Federal Reserve will tighten monetary policy more aggressively than markets already ...",
+   "image": "https://trending.niftytrader.in/wp-content/uploads/2026/12/Niftys-25500-Test_-RBI-Rate-Split-and-Fed-Hike-Bets-Threaten-December-Rally.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Global macro driver",
+    "Sharp market move"
+   ],
+   "tags": [
+    "Regulatory"
+   ],
+   "rank": 11,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 86,
+   "title": "SEBI working to strengthen regulatory framework for REITs and InvITs: Chairman Pandey",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZ2F1YUpnMUh1RFN6QTMyMUJzZUJ1V05wdG5YczhUNFdFQ3FDengtMDB3aDhyLWVKSXJQQWpSMkRzN1Z6UjJyZW9JenJPdGx6Zk5ZUlFBNjdMM0k1SHhRUUFZQkxOZ1J6RVBrcFRCZ2MyV01tdXQ0QU9FaFVjQ25qLXZPSGgwMVZhTklacGVsaWxxNkdJZXAybFV5VllBcFd0Tk45U1ZrNlFLbEpfaGp3NUc3MGlfVGRYaUUwazlYamIwZ0hTUUpzRkhxTHh5TzBYZjNHd0UwcXBkMFJpV1FHbXo5cmNRWmlI0gHuAUFVX3lxTFAwV1pIUjB0OUVELVN5ZHN3NE9GNmExNlpRUkZwNmViRFBjRTRicE00dFpncG1QclZqVHZMYUt0SjVPaFNVYkRwUXU0TTZJbDM5WTF4aGRRUm5UZEtvVTFOM2ZQV1UwMmh5TW5fWXJISzNQX0J1UlZUTjh5cXFQOVlIUmN4YURUaDNHU21hMENHeVRYQ2ZuZlI0X3AzTEszSDl4bjB4UGxtb0ppUC00NzlQTDVBdC1ISTBoWTcwY2tFUEJGNEZoNHlSUzF3dkdPNG9DZXJwb2d1Y09xNkNWek1jTWZsXzZfRHhoTldLbEE?oc=5",
+   "date": "2026-12-01",
+   "source": "ETLegalWorld.com",
+   "label": "REITs & InvITs",
+   "snippet": "Securities and Exchange Board of India (SEBI) Chairman Tuhin Kanta Pandey on Tuesday said the market regulator is working on further strengthening the regulatory framework for Real Estate Investment Trusts (REITs) and Infrastructure Investment Trusts (InvITs) to improve market efficiency, encourage asset monetisation and widen investor pa",
+   "lead": "",
+   "image": "https://etimg.etb2bimg.com/thumb/msid-136329590,imgsize-5347083,width-1200,height=627,overlay-etlegal,resizemode-75/regulators/sebi-working-to-strengthen-regulatory-framework-for-reits-and-invits-chairman-pandey.jpg",
+   "why": [
+    "REIT / InvIT news",
+    "Regulator: SEBI or RBI",
+    "Rule or framework change",
+    "Also covered by 2 other outlet(s)"
+   ],
+   "tags": [
+    "REITs & InvITs"
+   ],
+   "rank": 12,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 85,
+   "title": "Anthropic’s CFO Krishna Rao Nets $75.2 Mn In Post-IPO Share Sale",
+   "url": "https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale/",
+   "date": "2026-12-02",
+   "source": "Inc42",
+   "label": "India · AI & Deeptech",
+   "snippet": "His remaining equity holdings, including stock options and unvested awards, are estimated to be worth $1.61 Bn",
+   "lead": "Anthropic CFO Krishna Rao sold 830,000 shares worth over $75 Mn after exercising stock options at $1.299 apiece Rao made an estimated $74.1 Mn after accounting for the cost of exercising the options, before taxes His remaining equity holdings, including stock options and unvested awards, are estimated to be worth $1.61 Bn",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/social.jpg",
+   "why": [
+    "IPO & Listing",
+    "Sizeable deal (about $75M)"
+   ],
+   "tags": [
+    "IPO & Listing",
+    "AI & Deeptech"
+   ],
+   "rank": 13,
    "must_read": false
   },
   {
@@ -668,7 +760,7 @@
    "tags": [
     "Funding"
    ],
-   "rank": 10,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -691,101 +783,53 @@
    "tags": [
     "Funding"
    ],
-   "rank": 11,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 85,
-   "title": "RBI likely to hike repo rate by 50 bps in December, followed by extended pause: SBI Research",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdHZ5QkxIWDhYU1IwaDU5QnI3N0JEN3dtVVFmd3FuVzQyNkMwM3pLd3JOOXFPUzVNNktEMnFNNGgyUlN5R2tPX2NkWGV6SkVCZkFjaXN6dkRYbWxfbUpOYWlaQjdDck52b1pVamc5Y0RnTUdGLTJ6VC16b2pqSnV3ZUFkRWl2Qk5QUkhLd0I2aHdhUVl3d0xlX21DeG95Q0tESzRpd1J1cXZnYWp2T1poQ1dBNHJhLWViWjV0UEk2YjlnMWIySnQ3YlBlTTZPVUtLUk5NTXZzVXM3NExNTWZocmFNQXgybnZFelZDckV5Nm1YQkpnNFdF0gH8AUFVX3lxTE9vMUtUbDN2a2QyOTRfbVYxQzJQR2x2YThOT0JYaHhsX0xmTjRTZ01UZkRWZWNGZGxwUEdlQzZJWkUwbWh4a3FPbnFDNUpfcjFneHEtZEgtYklPYV9BOEtJRlQxVllxZzBlZjlzZlE5RW5lN0FlWHAyZkJjMWtJejFkNEVxMlhfTXVXVnIyOTF4ZkRsa0FPU3RWYWVlVmpBRERPbHhHa2FLOV9FX1hVQ2ZoTUtQaHNaZkp1X2ZDdUtmNUtFakxwbmN4TVU2blkwQVV2alpIU2pZVEcwdTY5aDN2NDRZUUlBZ1JRcXZDMjJUSDQzeEUyckVjaERhMA?oc=5",
-   "date": "2026-11-29",
-   "source": "The Economic Times",
-   "label": "Regulatory",
-   "snippet": "SBI Research revised its earlier projection of a 25 bps rate hike to 50 bps ahead of the Monetary Policy Committee (MPC) meeting scheduled for December 2-4, 2026.",
-   "lead": "Falling gold is only half the story for gold loan stocks. The other half is a rule that changed in April KYC and KYB: Zydus Lifesciences – From sales to profit, how Zydus earns. Part 2 of 3 How rare is Nvidia's CEO comeback, really? The record for 20 years has an answer",
-   "image": "https://img.etimg.com/thumb/msid-136268530,width-1200,height-900,imgsize-92530,overlay-economictimes/articleshow.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Also covered by 3 other outlet(s)"
-   ],
-   "tags": [
-    "Regulatory",
-    "Banks & Financials"
-   ],
-   "rank": 12,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 85,
-   "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
-   "date": "2026-11-27",
-   "source": "RBI",
-   "label": "Regulatory",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 , where under banks have been directed to undertake diligence measures, monitor the transactions meticulously to identify the accounts, which are operated as Money ...",
-   "image": null,
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Official notice",
-    "Also covered by 3 other outlet(s)"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
-   "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 85,
-   "title": "MCX gold plunges ₹4,420/10g, silver sheds nearly ₹8,800/kg as PCE data fuels December Fed rate hike bets",
-   "url": "https://www.livemint.com/market/commodities/mcx-gold-plunges-rs-4-500-10g-silver-sheds-nearly-rs-8-800-kg-as-pce-data-fuels-december-fed-rate-hike-fears-11795621934097.html",
-   "date": "2026-11-25",
-   "source": "Mint",
-   "label": "Gold & Silver",
-   "snippet": "Gold and silver extended their sharp declines as hotter-than-target US inflation strengthened expectations of Federal Reserve rate hikes and lifted the dollar. MCX gold fell 3.6% to  ₹1,17,906 per 10 grams, while silver dropped  ₹8,800 to  ₹1,36,712 per kg.",
-   "lead": "MCX gold plunges ₹4,500/10g, silver sheds nearly ₹8,500/kg as PCE data fuels December Fed rate hike fears ( AI generated image ) AI Quick Read The sell-off in precious metals, gold and silver, accelerated in Wednesday's trade as the latest PCE inflation data reinforced expectations of US Federal Reserve rate hikes in December, making non-yielding assets such as precious metals less attractive to investors. In addition, a sharp rally in ...",
-   "image": null,
-   "why": [
-    "Interest-rate decision",
-    "Precious metals",
-    "Global macro driver",
-    "Sharp market move"
-   ],
-   "tags": [
-    "Gold & Silver"
-   ],
-   "rank": 14,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 77,
-   "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
-   "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
-   "date": "2026-12-02",
-   "source": "TechCrunch Venture",
-   "label": "Global · Climate & Energy",
-   "snippet": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
-   "lead": "Europe’s Planet A looks beyond climate tech with new $215M fund Anna Heim 11:00 PM PST · December 1, 2026 Berlin-based deep tech VC firm Planet A has raised a second fund that differs from its first vintage in two notable ways: it is bigger — €200 million versus €160 million, or $215 million versus $173 million at the time; and its mandate now goes beyond climate tech, TechCrunch learned exclusively. With a portfolio including electric ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Planet-A.jpeg?resize=1200,927",
-   "why": [
-    "Funding",
-    "Large deal (about $215M)"
-   ],
-   "tags": [
-    "Funding",
-    "Climate & Energy"
-   ],
    "rank": 15,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 12,
+   "priority": 71,
+   "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
+   "date": "2026-12-02",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "The Reserve Bank of India released the Annual Report of the Ombudsman Scheme for the period April 1, 2025 to March 31, 2026 . The Annual Report covers the activities under the RB-IOS, 2021 as well as major developments during the year in consumer education and protection and the way forward. This year’s report is accompanied by a supplement covering the findings of a ‘Study on Complaint Typologies’ carried out by the Consumer Education ...",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 16,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 11,
+   "priority": 65,
+   "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
+   "date": "2026-12-02",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "The Reserve Bank of India has today released the following draft Amendment Directions for seeking public comments: Draft Reserve Bank of India (Non-Banking Financial Companies – Acceptance of Public Deposits) Amendment Directions, 2026 Draft Reserve Bank of India (Housing Finance Companies) Fourth Amendment Directions, 2026 .",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 17,
    "must_read": false
   },
   {
@@ -808,7 +852,7 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 16,
+   "rank": 18,
    "must_read": false
   },
   {
@@ -830,7 +874,7 @@
     "Citizenship",
     "Austria"
    ],
-   "rank": 17,
+   "rank": 19,
    "must_read": false
   },
   {
@@ -852,20 +896,20 @@
     "PR / Settlement",
     "Finland"
    ],
-   "rank": 18,
+   "rank": 20,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 10,
    "priority": 59,
-   "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64099",
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 03, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64106",
    "date": "2026-12-02",
    "source": "RBI",
    "label": "Banking & Rates",
    "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Wednesday, December 02, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Thursday, December 03, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
    "image": null,
    "why": [
     "Rates and liquidity",
@@ -874,7 +918,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 19,
+   "rank": 21,
    "must_read": false
   },
   {
@@ -896,70 +940,27 @@
    "tags": [
     "Infrastructure & Transport"
    ],
-   "rank": 20,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 53,
-   "title": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344629",
-   "date": "2026-12-02",
-   "source": "PIB",
-   "label": "Energy & Power",
-   "snippet": "The Office of the Chief Labour Commissioner (Central) [CLC(C)], Ministry of Labour & Employment (MoLE), Government of India, convened a meeting with senior officers of Hindustan Petroleum Corporation",
-   "lead": "Ministry of Labour & Employment Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation Posted On: 02 DEC 2026 12:09PM by PIB Delhi The Office of the Chief Labour Commissioner (Central) [CLC(C)] , Ministry of Labour & Employment (MoLE), Government of India, convened a meeting with senior officers of Hindustan Petroleum ...",
-   "image": null,
-   "why": [
-    "Labour and pension rule"
-   ],
-   "tags": [
-    "Energy & Power"
-   ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 53,
-   "title": "TRAI releases “Indian Telecom Services Performance Indicator Report” for the Quarter July - September, 2026",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344420",
-   "date": "2026-12-01",
-   "source": "PIB",
-   "label": "Banking & Rates",
-   "snippet": "TRAI today has released the “Indian Telecom Services Performance Indicator Report” for the quarter ending 30th September 2026. This Report provides a broad perspective of the Telecom Services in India",
-   "lead": "Ministry of Communications TRAI releases “Indian Telecom Services Performance Indicator Report” for the Quarter July - September, 2026 Posted On: 01 DEC 2026 6:04PM by PIB Delhi TRAI today has released the “ Indian Telecom Services Performance Indicator Report” for the quarter ending 30 th September 2026. This Report provides a broad perspective of the Telecom Services in India and presents the key parameters and growth trends of the ...",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Rule change"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
    "rank": 22,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 8,
-   "priority": 47,
-   "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
-   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
-   "date": "2026-12-01",
-   "source": "SEBI",
-   "label": "Markets & Regulation",
-   "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
+   "score": 9,
+   "priority": 53,
+   "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102",
+   "date": "2026-12-02",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
    "lead": "",
    "image": null,
    "why": [
-    "Subsidy or incentive",
-    "Regulator: SEBI"
+    "New law or act",
+    "Regulator: RBI"
    ],
    "tags": [
-    "Markets & Regulation"
+    "Banking & Rates"
    ],
    "rank": 23,
    "must_read": false
