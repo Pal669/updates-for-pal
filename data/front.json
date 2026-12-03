@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-03",
- "built": "2026-12-03 18:24 IST",
+ "edition": "2026-12-04",
+ "built": "2026-12-04 00:02 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,80 +12,121 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25648.0,
-   "change_pct": -0.08,
+   "value": 25670.0,
+   "change_pct": -0.86,
    "asof": "03 Dec 15:31 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 83367.0,
-   "change_pct": -0.31,
+   "value": 83631.0,
+   "change_pct": -1.01,
    "asof": "03 Dec 15:32 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.96,
-   "change_pct": 0.47,
-   "asof": "03 Dec 16:45 IST"
+   "value": 92.87,
+   "change_pct": 0.38,
+   "asof": "03 Dec 21:54 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 91.23,
-   "change_pct": -4.3,
-   "asof": "03 Dec 18:13 IST"
+   "value": 90.74,
+   "change_pct": -4.81,
+   "asof": "03 Dec 23:52 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3780.0,
-   "change_pct": 2.73,
-   "asof": "03 Dec 18:14 IST"
+   "value": 3766.0,
+   "change_pct": 2.36,
+   "asof": "03 Dec 23:52 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 5.08,
-   "change_pct": 0.44,
-   "asof": "03 Dec 01:29 IST"
+   "value": 5.09,
+   "change_pct": 0.2,
+   "asof": "03 Dec 23:46 IST"
   }
  ],
  "features": {
   "startup_file": {
-   "company": "Aakash Educational Services",
-   "tagline": "Test-prep coaching chain owned by BYJU'S parent",
-   "what": "Gurugram-based test-prep brand for engineering and medical entrance exams, owned by BYJU'S parent Think & Learn since its 2021 acquisition.",
+   "company": "Curefoods and Rebel Foods",
+   "tagline": "Cloud-kitchen and restaurant-brand operators",
+   "what": "Curefoods runs brands such as EatFit, Nomad Pizza, Sharief Bhai Biryani, CakeZone, Frozen Bottle and Krispy Kreme (India rights acquired last year), with 500+ kitchens in 70 cities. Rebel Foods runs Faasos, Behrouz Biryani, Oven Story, Sweet Truth and 20+ other brands across 10 countries.",
    "how": [
-    "Coaching fees: Rs 1,956.2 Cr of Rs 2,040.5 Cr operating revenue in FY26 (about 96%, computed).",
-    "Franchisee revenue: Rs 84.4 Cr, up 4% (about 4%, computed)."
+    "Both report 'operating revenue' from operating cloud kitchens and restaurant chains, i.e. selling food under their own brands.",
+    "The article gives no split between delivery, dine-in or other channels."
    ],
-   "watch": "The smaller loss came from one-off accounting gains, not from the business growing: revenue is flat. Ownership is entangled in the BYJU'S group's disputes: Byju Raveendran proposed relinquishing his claimed interest in 17.89 Mn Aakash shares to settle Qatar Holding's arbitration claim of over $235 Mn; lenders (Global TLB lenders via GLAS Trust) are reportedly in advanced talks for a 30% stake valuing Aakash at about $2 Bn.",
-   "sector": "Edtech & Skills",
+   "watch": "Growth is above 20% but both still lose money. Rebel is narrowing losses; Curefoods' loss grew in absolute terms.",
+   "sector": "Commerce & D2C",
    "region": "India",
-   "url": "https://inc42.com/buzz/aakash-trims-fy26-loss-by-16-to-%e2%82%b9186-5-cr-top-line-flat-at-%e2%82%b92040-cr/"
+   "url": "https://economictimes.indiatimes.com/tech/technology/curefoods-revenue-grows-23-yoy-rebel-foods-revenue-up-20/articleshow/134338278.cms"
   },
   "country": {
-   "id": "japan",
-   "name": "Japan",
-   "trend": "Mixed (fast PR, slower citizenship)",
-   "pr": "PR after 3 years at 70 points, or 1 year at 80 points. J-Skip: PR after 1 year with a master's or 10+ years of experience and annual income of at least JPY 20 million.",
-   "citizenship": "One source reports naturalisation now needs 10 years of residence from April 2026 (verify). Requires giving up the original nationality, adequate Japanese, and a clean tax and pension record.",
-   "pro": "Fastest PR on this list for high scorers: 1 to 3 years.",
-   "con": "Citizenship reportedly 10 years plus renunciation.",
-   "watch": "Confirm the April 2026 naturalisation change"
+   "id": "korea",
+   "name": "South Korea",
+   "trend": "Stable (not verified in detail)",
+   "pr": "F-5 permanent residence after 5 consecutive years on qualifying work or resident visas, or after 3+ years on F-2-7. Requires KIIP level 5 or a score of 60+ on the PR comprehensive evaluation.",
+   "citizenship": "Naturalisation after at least 3 years on F-5 (so 8 years or more overall); renunciation of original citizenship within 1 year is generally required.",
+   "pro": "Clear points-based PR route.",
+   "con": "Korean is single-country and hard.",
+   "watch": "Points-table changes"
   }
  },
  "desks": {
   "Policy": {
-   "total": 449,
-   "new_today": 4,
+   "total": 454,
+   "new_today": 0,
    "items": [
     {
      "desk": "Policy",
      "score": 8,
-     "priority": 50,
+     "priority": 53,
+     "title": "RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062",
+     "date": "2026-11-27",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "The Reserve Bank had issued the draft Reserve Bank of India (Know Your Customer) Amendment Directions, 2026 on September 11, 2026, for seeking feedback from stakeholders. The draft Amendment Directions proposed a Standard Operating Procedure (SOP) laying down a uniform, time-bound procedure for banks to suo moto place temporary debit holds on amounts or accounts suspected to be linked to money mule activity and cyber-enabled financial ...",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 7,
+     "priority": 47,
+     "title": "Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345030",
+     "date": "2026-12-03",
+     "source": "PIB",
+     "label": "Tax, Duties & Trade",
+     "snippet": "A delegation from the Office of the United States Trade Representative (USTR), headed by its Chief Negotiator, Mr. Brendan Lynch, was in India from 30th November to 2nd December 2026 for advancing the",
+     "lead": "Ministry of Commerce & Industry Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi Posted On: 03 DEC 2026 11:38AM by PIB Delhi A delegation from the Office of the United States Trade Representative (USTR), headed by its Chief Negotiator, Mr. Brendan Lynch, was in India from 30th November to 2nd December 2026 for advancing the discussions on the India-U.S. Bilateral Trade Agreement (BTA). ...",
+     "image": null,
+     "why": [
+      "Trade agreement",
+      "Commerce"
+     ],
+     "tags": [
+      "Tax, Duties & Trade"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 7,
+     "priority": 47,
      "title": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on December 04, 2026",
      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64110",
      "date": "2026-12-03",
@@ -104,8 +145,8 @@
     },
     {
      "desk": "Policy",
-     "score": 8,
-     "priority": 50,
+     "score": 7,
+     "priority": 47,
      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102",
      "date": "2026-12-02",
@@ -121,56 +162,59 @@
      "tags": [
       "Banking & Rates"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 8,
-     "priority": 50,
-     "title": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344629",
-     "date": "2026-12-02",
-     "source": "PIB",
-     "label": "Energy & Power",
-     "snippet": "The Office of the Chief Labour Commissioner (Central) [CLC(C)], Ministry of Labour & Employment (MoLE), Government of India, convened a meeting with senior officers of Hindustan Petroleum Corporation",
-     "lead": "Ministry of Labour & Employment Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation Posted On: 02 DEC 2026 12:09PM by PIB Delhi The Office of the Chief Labour Commissioner (Central) [CLC(C)] , Ministry of Labour & Employment (MoLE), Government of India, convened a meeting with senior officers of Hindustan Petroleum ...",
-     "image": null,
-     "why": [
-      "Labour and pension rule"
-     ],
-     "tags": [
-      "Energy & Power"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 8,
-     "priority": 50,
-     "title": "TRAI releases “Indian Telecom Services Performance Indicator Report” for the Quarter July - September, 2026",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344420",
-     "date": "2026-12-01",
-     "source": "PIB",
-     "label": "Banking & Rates",
-     "snippet": "TRAI today has released the “Indian Telecom Services Performance Indicator Report” for the quarter ending 30th September 2026. This Report provides a broad perspective of the Telecom Services in India",
-     "lead": "Ministry of Communications TRAI releases “Indian Telecom Services Performance Indicator Report” for the Quarter July - September, 2026 Posted On: 01 DEC 2026 6:04PM by PIB Delhi TRAI today has released the “ Indian Telecom Services Performance Indicator Report” for the quarter ending 30 th September 2026. This Report provides a broad perspective of the Telecom Services in India and presents the key parameters and growth trends of the ...",
-     "image": null,
-     "why": [
-      "Rates and liquidity",
-      "Rule change"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 31,
+   "new_today": 0,
    "items": [
     {
      "desk": "Startups",
      "score": 11,
-     "priority": 73,
+     "priority": 79,
+     "title": "AI data startup Eon raises $250M at $7B valuation",
+     "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+     "date": "2026-12-02",
+     "source": "TechCrunch",
+     "label": "Global · AI & Deeptech",
+     "snippet": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+     "lead": "Eon, a startup that offers sophisticated data backup and recovery tools that also turns this data into AI-ready context, has raised a $250 million round at a $7 billion valuation, it announced on Tuesday. The round was led by Georgian, a firm that that only invests in six companies a year then helps them with in-house AI/ML engineers and other technical expertise. Sequoia Capital, Lightspeed Venture Partners, Greenoaks, Elad Gil, among ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Eon-Founders.jpeg?resize=1200,803",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $7,000M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding",
+      "AI & Deeptech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 71,
+     "title": "Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO",
+     "url": "https://inc42.com/buzz/travelstack-raises-%e2%82%b9298-cr-from-anchor-investors-ahead-of-ipo/",
+     "date": "2026-12-03",
+     "source": "Inc42",
+     "label": "India · Other",
+     "snippet": "Travel tech company Travelstack Tech has netted ₹298.2 Cr from anchor investors ahead of opening its IPO for bidding tomorrow (December 4).",
+     "lead": "The travel tech startup allotted 1.7 Cr shares to 18 anchor investors at ₹174 apiece ahead of opening its IPO Of the total anchor allocation, 1.17 Cr shares, or 68.75%, were allotted to five domestic mutual funds through a total of 13 schemes HDFC Mutual Fund lapped up over 25% of the anchor round, investing about ₹75 Cr",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/12/Travel-Plus-social.jpg",
+     "why": [
+      "IPO & Listing",
+      "Sizeable deal (about $31M)"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 71,
      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
      "date": "2026-12-03",
@@ -189,8 +233,8 @@
     },
     {
      "desk": "Startups",
-     "score": 11,
-     "priority": 73,
+     "score": 10,
+     "priority": 71,
      "title": "SoftBank Mints Over ₹3,700 Cr From Meesho, Lenskart Stake Sale",
      "url": "https://inc42.com/buzz/softbank-mints-over-%e2%82%b93700-cr-from-meesho-lenskart-stake-sale/",
      "date": "2026-12-02",
@@ -207,59 +251,17 @@
       "Acquisition",
       "Fintech"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 73,
-     "title": "Azim Premji Commits $1.5 Bn To Premji Invest’s New AI Fund",
-     "url": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/",
-     "date": "2026-12-02",
-     "source": "Inc42",
-     "label": "India · AI & Deeptech",
-     "snippet": "Wipro founder Azim Premji has committed $1.5 Bn (over ₹13,959 Cr) from his endowment to the fifth fund of investment firm, Premji Invest",
-     "lead": "Wipro founder Azim Premji has committed $1.5 Bn (over ₹13,959 Cr) from his endowment to the fifth fund of investment firm, Premji Invest The capital commitment will aid Premji Invest in its bid to increase the firm’s exposure to emerging technologies, particularly AI and the hardware infrastructure The new fund plans to back around 25 companies across early-stage, growth-stage and public markets, as per a Bloomberg report",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Azim-Premji-SM.png",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $1,500M: round or valuation)"
-     ],
-     "tags": [
-      "Funding",
-      "AI & Deeptech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 67,
-     "title": "FarMart Nets $35 Mn To Scale AI Stack",
-     "url": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/",
-     "date": "2026-12-03",
-     "source": "Inc42",
-     "label": "India · AI & Deeptech",
-     "snippet": "FarMart raised $35 Mn in a Series C funding round led by IFDK, Orios Capital, BIO, General Catalyst, Omidyar Network and Z47.",
-     "lead": "FarMart raised $35 Mn in a Series C funding round led by IFDK, Orios Capital, and BIO with General Catalyst, Omidyar Network and Z47 also participating The startup claims it is EBITDA profitable with around $500 Mn GOV run rate It will use the capital to scale its AI stack, expand its asset-light supply network, and grow its branded food business",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/farmart-ftr.png",
-     "why": [
-      "Funding",
-      "Sizeable deal (about $35M)"
-     ],
-     "tags": [
-      "Funding",
-      "AI & Deeptech"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 16,
+   "new_today": 0,
    "items": [
     {
      "desk": "Immigration",
-     "score": 7,
-     "priority": 70,
+     "score": 6,
+     "priority": 55,
      "title": "New Zealand Permanent Resident Visa: NZ$1m Investment Route Ends May 2027",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdy1tMWJDdlYxOG02cUFsLW1QalVNYXdfYk1PckVJOUhpZ0c4cV85S0ZKVm5sZlJvT2F0OXRVZXlLRXBEUE02YjZSblExUnpWMnVPekZOY0NsOGdFdC1vZ1ZtS2JJSGF0Q01GZ1R5NG0ySURXQ0FEVWZlUjJtdzRxWkxhcFc4ZWtVUnkxdmhXRUxkREFPQ2FpbU1IdzFIODB0WWlKTGx2OA?oc=5",
      "date": "2026-12-03",
@@ -278,8 +280,8 @@
     },
     {
      "desk": "Immigration",
-     "score": 7,
-     "priority": 70,
+     "score": 6,
+     "priority": 55,
      "title": "Citizenship: Luxembourg suspends Picuso case pending Servaso",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uNzFzRFFnRHkxWl8zeU1UZUs5SXFfbW1ZTU9UV0pCT3FESTBkay1nV0YydHNJdWNveHl4NExiQzNGTjY1ZE8xNjhaZE1GLTgzUFZveHBsUEFWakx6SkRBRXplRF9KOUNKai04dHUzM2JHZw?oc=5",
      "date": "2026-12-03",
@@ -299,21 +301,22 @@
     {
      "desk": "Immigration",
      "score": 6,
-     "priority": 60,
-     "title": "‘Pending green card not enough’: US influencer’s Finnish wife held by ICE over visa overstay; DHS respond",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQjVFSWtkd0EyLWtNY1BpTC1tOHRjN3FCdFNPb0t4bU1hSkxiQUgzMFlzclQtQlVuM191V3pfNmtwVUMwS0ppOWpOQ2hNdDJYOVdDMUk3eTh1QzZMbFBFalNJN096NlZRd1JxOVE3UU5OTkNaRnRqOTl3Y3E3c3BfMDN3V1VSTGRnZUlvNjU5R3dwZXJlRWR3OW1ZaUZlU2E2S3N4eUFmUHc1XzJabTQxN214M0RuMUpjRThhT2lzdGg3VFhaVGFxamhDZm1UQmlpeG5meUtSUnlqRzhQZUZnTV93TEhCYUlyd0IzbWNHMXpDN0t2dVFmRHlqM1ZWZ0h6RFHSAYcCQVVfeXFMTkhJWnBZY2pMbU9TakFiY2RKd05RSVBld3ZDSXdvNjh2a0xhR0tTZkw1Q3RKSzdOY2U4YXk3WXBDNjVyZTNuYzluSmYxbzhlclZCeWx5OFpjTURlN3JYX0huRm9ZSTc1aTZGNkRPM3lBYzJBLUVNWk5aTzdCbkRDa3FUVGZBSnNwZ1Z4cWRmWGtVa1BULVVLWkN0WHNCcUl0ZWpsMTFtX2lsb2Zya05vSkc3QmkzSWgyNHI3T0ZrYjFVYlNiT3g0STNaUklCOTg5V1Z1SkVRSnhPdWNPUW0yVmhRZHp5TkZpWElXa29IZjhfRXUzWVRJZmdWWTVPaTJJSnYxbVlJZGM?oc=5",
-     "date": "2026-12-01",
-     "source": "The Times of India",
-     "label": "Finland",
-     "snippet": "Sanna Maarit Ordonez, an illegal alien from Finland, was arrested by @ICEgov because she overstayed her visa for almost a year and was in the United States ILLEGALLY.On October 11, 2026, ICE arrested her during a targeted enforcement operation at the John Wayne Airport in Santa Ana, California. Ordonez lawfully entered the United States o",
-     "lead": "Our Privacy Policy has been revised. Please review updated ';P+=' Privacy Policy Here ';P+='",
-     "image": "https://static.toiimg.com/thumb/msid-136324879,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+     "priority": 55,
+     "title": "94 percent of Albanians from Kosovo with dual citizenship have obtained their Swiss passport through naturalization",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaGtXS3hIZ2pxdVNBZFBvUGdDQl9OYTc1MUU1eHAtb2FfX0psQUxuUDR2eGY0VmU3TTNuZ1kzcGdHS3JyMXBTUzdVQndKeFFQbEM2bVhsdzhWM2xzalhZWEUxQXlpWFl2QnE1YVhsZl93Zlg0cFktcGgxME5wMXZtV0FxVXo1Nm9IU1Z5NXd4Tk0xcVBpMS1xTEJkN0VtRWxFa0NjN01RZmZFZTd3a0J0VmFJdTNMWDJWVHE3Z1k0TW93UnFnNHhQT0U5ZFlHSFlTTDNrempwNmNPT1QwQXE0RjUxa0lUcV9SY1E?oc=5",
+     "date": "2026-11-28",
+     "source": "Bota Sot",
+     "label": "Switzerland",
+     "snippet": "The Federal Statistical Office has published the annual structural survey this week. This is the largest population and household structure survey conducted in...",
+     "lead": "Shqip sq Shqip en English de Deutsch fr Français it Italiano es Español sv Svenska ballina News World Sporti Opinions Diaspora Albania Showbiz Finances Rubric Home News CHRONICLE Top Story Politics exclusive Social History Curiosities World Europe America Azia Sporti football basketball Handball volley-ball Judo Formula 1 Boxing Athletics Tennis Skiing cycling Opinions Comment Editorial column Analysis interview Diaspora America ...",
+     "image": "https://cdn.botasot.info/botasot.info/images/2023/November/13/zvicer1699881705.png?width=851&enlarge=1",
      "why": [
-      "Affects permanent residence"
+      "Affects citizenship",
+      "Announces a change"
      ],
      "tags": [
-      "PR / Settlement",
-      "Finland"
+      "Citizenship",
+      "Switzerland"
      ]
     }
    ]
@@ -324,63 +327,64 @@
    "items": [
     {
      "desk": "Advisory",
-     "score": 10,
-     "priority": 77,
-     "title": "MCX gold prices rise Rs 800/10g, silver gains Rs 1,100/kg despite US Fed rate hike bets. Key levels to tra",
-     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVXNZOWxGa1hXYkk3R3NjMXZCbUl0Nk1SZzNWNnBfTzNmZkp4YnVlakptbmFIZVJuOGZBRTNPR21fekthTjEwN3dzel95YVhycV9tSjktSlRCSmdFLVdjTVBfemhTbTRCaWwxT1loWnJQaFFfUWNWemF6bWJtQzlRazVXLWJVZ0VfOXNxMXJBbzdRNFkyeEVMeFc2N19WdlRBVmpvUGt2aU9lWkxDRTJScnNockNMTDUtdDJNSUd3Rk9GZHUzVUxWTm5lT052UGZnTXVHODdad0lwUE5QLVc2UnBVUEdLcGwxWTU3bUJ3T3RNZENSeFhIalhndHBCSm05ZTE4VzZmQVZBcE3SAZACQVVfeXFMUE5NdzRKbFlDUHlRR19iZGhsOUlGMjh6UlNucndER28yVlE3Y0FNTVBTRURwYUJtcVdBUjNaeHdWRUhrTzBva282WHJ6dlRmbDN3Nzc2ajBXMVBUaUVGb1JRZDlfbXlIOWY0c3NaTk95Zk5UNW1mOEthWEtOdGhueWY4R2pIblJNWnVmZk9mSTZmOVFjSTFCWWpJZ2ZETXByTktnVmxrNTNrS0RtSXd4NzV6LWpoZ0J0LWNsVjZkUU9NY2RZU2U2Wkcya2ZuT08yQkVKbGZvekdMSHRJV1Z0dDhlUUdIOHFWS2ktb013THdYVUtVRkZ0TzdReEg4ZzBTRmt1bnY3QVFicVNYZlFDQng?oc=5",
-     "date": "2026-12-02",
-     "source": "The Economic Times",
-     "label": "Gold & Silver",
-     "snippet": "Gold and silver prices opened higher on MCX despite a firm US dollar and rising expectations of a Federal Reserve rate hike. Investors tracked US employment data for policy cues, while UBS lowered its 2026 gold price target amid near-term uncertainty.",
-     "lead": "Gold and silver open higher on MCX even as global bullion prices remain under pressure. Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price",
-     "image": "https://img.etimg.com/thumb/msid-136360233,width-1200,height-900,imgsize-157652,overlay-etmarkets/articleshow.jpg",
+     "score": 12,
+     "priority": 92,
+     "title": "Bond yields surge in India as bets grow on larger RBI rate hike",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMzBVTUdpZFJSZGRiSzgtc2lET1hwWFJOVVIxUngtY2Y4UWcxSmpZek5WVHNCdWxpWUFBNjJTNEhYZ0FQd3F4dDMyM1l3X2N0eVVKSk1CQW5kc0JXaUVxLWZ5WEZ4T05ZUGVQYWJvcEd5a2JzQ19kWWR4YmMwZFUwR0ZCc0VpcHVfUklSdWRsUnJQTEdRZS11YXV5ZWNfM3A5bVA4M0FKVUY1RUVQX0RoZDlxMGhtdWczdG1NRC05ZE5JdFMxRXVka1JIUUbSAdIBQVVfeXFMTkxFa0g2TmRpUWZHSmJ4Sk5jNzhRSmt3Nm90RmM3dFlxLTJrNTR0WWYyOXNpZFBJQUM3cF9JOG5qV1dIQS1sV3FWQVBYLXFuT0xlYjJ5ZDVoT3BtS1lmZGRvdEI0Zk5SZWpkRWVlc3hQZWFXUVNYRU1haVl5c3FlT21GZXpuS2pVRVVQZ2RZQnU1S2lFQUVGendrUGNYM1dxUUhaeDVmdVpjUkxFbW1BMFlMR29BdEJ1QVFQcWNPQmZ0UWp0WFRoLTdveU5IaFVNeEpR?oc=5",
+     "date": "2026-11-30",
+     "source": "Moneycontrol.com",
+     "label": "Debt & Bonds",
+     "snippet": "State Bank of India now forecasts a half-percentage-point rate hike versus its previous call for a quarter-point move, marking its second revision since October.",
+     "lead": "You are using an outdated browser. Please upgrade your browser to improve your experience and security. Start --> Quotes Mutual Funds ETFs Commodities Futures & Options Unlisted Shares Currency News Topic Cryptocurrency Forum Notices Videos Glossary All My Alerts Go Ad-Free Hello, Login Hello, Login Log-in or Sign-Up My Account Discover the secret world of unlisted shares — analyse India's top pre-IPO companies and invest before they ...",
+     "image": "https://images.moneycontrol.com/static-mcnews/2025/08/20250806054020_reserve-bank-of-india-RBI.jpg",
      "why": [
+      "Regulator: SEBI or RBI",
       "Interest-rate decision",
-      "Precious metals",
-      "Global macro driver"
+      "Government bond yields",
+      "Sharp market move"
      ],
      "tags": [
-      "Gold & Silver"
+      "Debt & Bonds"
      ]
     },
     {
      "desk": "Advisory",
-     "score": 10,
-     "priority": 77,
-     "title": "SEBI working to cut public issue listing timelines for REITs, InvITs to T+3 days: Chairman",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/sebi-working-to-cut-public-issue-listing-timelines-for-reits-invits-to-t3-days-chairman/article71764247.ece",
-     "date": "2026-12-01",
-     "source": "BusinessLine",
-     "label": "REITs & InvITs",
-     "snippet": "SEBI aims to shorten listing timelines to three working days for REITs/InvITs and streamline rights issues, as the sector expands with ₹10.5 lakh crore AUM and growing distributions.",
-     "lead": "' blCenterIconDiv.innerHTML = spanSvg blLoaderDiv.appendChild(blCenterLoadDiv) blLoaderDiv.appendChild(blCenterIconDiv) divInner.appendChild(blLoaderDiv) div.appendChild(divInner) var bodyIntravel = setInterval(() => { if(window.document.body) { clearInterval(bodyIntravel) window.document.body.insertBefore(div, window.document.body.firstChild) } }, 100) function addStyle(styles) { var css = document.createElement('style'); css.type = ...",
-     "image": "https://bl-i.thgim.com/public/incoming/cc3235/article71764436.ece/alternates/LANDSCAPE_1200/PTI10_24_2026_000088B.jpg",
+     "score": 11,
+     "priority": 85,
+     "title": "Debt mutual funds: Align your fund choice with your time horizon as RBI rate hike looms, says Praveen Jain of HDFC AMC",
+     "url": "https://www.livemint.com/money/personal-finance/debt-mutual-funds-align-your-fund-choice-with-your-time-horizon-as-rbi-rate-hike-looms-says-praveen-jain-of-hdfc-amc-11796297262143.html",
+     "date": "2026-12-03",
+     "source": "Mint",
+     "label": "Mutual Funds",
+     "snippet": "Fund manager Praveen Jain explains why investors should look beyond historical returns, which debt mutual fund categories may suit different investment horizons and what to expect from the bond market amid RBI rate hikes.",
+     "lead": "Jain discusses the RBI's interest-rate outlook, the prospects for government bond yields, debt mutual fund categories that investors can consider across different time horizons and the common mistake of exiting debt funds when yields are elevated. AI Quick Read With inflation remaining elevated and the market divided between a 25-basis-point and 50-basis-point RBI rate hike, debt mutual fund investors may need to reassess their ...",
+     "image": null,
      "why": [
-      "REIT / InvIT news",
       "Regulator: SEBI or RBI",
-      "New debt issue",
+      "Interest-rate decision",
       "Also covered by 1 other outlet(s)"
      ],
      "tags": [
-      "REITs & InvITs"
+      "Mutual Funds"
      ]
     },
     {
      "desk": "Advisory",
-     "score": 9,
-     "priority": 69,
-     "title": "MCX Gold rates crash from ₹1.8 lakh in Jan to ₹1.25 lakh/10 gms. Can it fall below ₹1 lakh? What 50 yrs of history say?",
-     "url": "https://www.livemint.com/market/commodities/mcx-gold-rates-crash-from-1-8-lakh-in-jan-to-1-25-lakh-10-gms-can-it-fall-below-1-lakh-what-50-yrs-of-history-say-11796179908032.html",
-     "date": "2026-12-02",
+     "score": 11,
+     "priority": 85,
+     "title": "Gold, silver price prediction: 25 bps or 50 bps — what US Fed rate hike means for rates movement |Experts share strategy",
+     "url": "https://www.livemint.com/market/stock-market-news/gold-silver-price-prediction-25-bps-or-50-bps-what-us-fed-rate-hike-means-for-rates-movement-experts-share-strategy-11796270052319.html",
+     "date": "2026-12-03",
      "source": "Mint",
      "label": "Gold & Silver",
-     "snippet": "MCX gold has fallen nearly 31% from its January 2026 record, prompting concerns it could slip below  ₹1 lakh per 10 grams. Analysts say that scenario is possible but not the immediate base case, citing global gold prices, the US dollar, Treasury yields, Fed policy and the rupee as key drivers.",
-     "lead": "Dhanya Nagasundaram Published 2 Dec 2026, 12:22 PM IST Prefer Livemint on Google MCX Gold prices have witnessed a sharp correction after scaling record highs earlier this year, raising concerns about how much further bullion rates could fall. After crossing ₹ 1.80 lakh per 10 grams in January 2026, domestic gold prices slipped to around ₹ 1.25 lakh by 27 November, wiping out nearly 31% of their peak value in less than a year. The steep ...",
+     "snippet": "Gold and silver prices remain volatile as investors await the Federal Reserve’s December decision, with its guidance on possible rate hikes into 2027 seen as more important than the widely expected 25-basis-point increase. Analysts advise cautious, and staggered buying.",
+     "lead": "Gold and silver prices remain volatile as investors await the Federal Reserve’s December decision ( Photo: AI generated ) AI Quick Read Gold and silver prices remain on investors’ radar as markets assess the US Federal Reserve’s next policy move and the possibility of further monetary tightening into 2027. While expectations of a 25-basis-point rate hike have largely been factored in, the bigger question for bullion investors is ...",
      "image": null,
      "why": [
+      "Interest-rate decision",
       "Precious metals",
-      "Sharp market move",
-      "Also covered by 2 other outlet(s)"
+      "Global macro driver",
+      "Also covered by 1 other outlet(s)"
      ],
      "tags": [
       "Gold & Silver"
@@ -388,24 +392,23 @@
     },
     {
      "desk": "Advisory",
-     "score": 9,
-     "priority": 69,
-     "title": "US Federal Reserve Rate Hike Raises FII Selling Risks India",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWlQY3VhZTR5eU1WWm01WjlHMmpSOTdfR2Z0UVJTNzdFOGlYcVJ6NEhKRy1yMzZrQzE4N2JBWmlWcjZWWWhnOWdZMlhLbUl5MWZIQmNERzNEZGt5ODhEUUZqaXR6ak80Q09PVzZfdVFrSGNHQmYxcm1UZTJaWm9SbU9KY2lhMC1aNGlzelMzV042WkdOeDBlQng5dUxYLVhy?oc=5",
-     "date": "2026-12-01",
-     "source": "Multibagg AI",
-     "label": "Global",
-     "snippet": "The US Federal Reserve raised rates by 25 basis points to 3.75%-4%, increasing risks of foreign investor outflows and volatility in Indian equities.",
-     "lead": "Reviewed by Multibagg AI Research Desk Dec 01, 2026, 08:30 AM IST • 3 min read Add as preferred source on Google Find your next multibagger Be a Pro Investor The US Federal Reserve raised its benchmark rate by 25 basis points to a 3.75%-4% target range on 16 September 2026, raising the risk of FII selling in Indian equities as higher US yields improve the relative appeal of dollar assets. The effect is not automatic, however, because ...",
-     "image": "https://multibagg.blob.core.windows.net/company-details/articles/cmx440lo9004d2hph4t329uss-1796094050615.png",
+     "score": 11,
+     "priority": 85,
+     "title": "SEBI clarifies norms for dual directorships on AMC and sponsor group company boards",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOElSb0g1bjlxQ1JfY0JYYTJEam1Fd1hTRk84WVBUaXdPZHBTREFoeDJ0akU1djIzV2VBREN6akkzR0NWT1dYZ0hYb1FoTVFmVFB3eFBsYTVOZVpuQzlzLUM3c1hwQVNwbDlVLXhhU1RkTHAtRVV5eE4wRV9WUlVLUDJYS2dCYmJEVTlYZFVOSzFYNXBQS013SnFBZlRGcm5oRzFQS25KSWJxVVpOMkluVm1OaTZrdlV0ckZfZ3EwQ2dpRDdtdG9aLVdiZHdFQWtrOEQtWVU0bGd1UWphdlE2RW14bVlRR1HSAewBQVVfeXFMTU15Vl9yQmFxRWFsSXlMd0FWQmlGdTZYTHJ2MDdBTXpqUTJpaExqTkpwS3V1a0c5b21udmNEOEwwWEVYX25lM3lidHFWdG5zS1VOUzdraTVSdDI4N0tfdDI4SlNrUXpWTWFJY1hhZS1CSlc2aTVLaEFwWkRNU1hQV3NLdndQa25vajIyQTRJTHAzbE5SeExJODlhdDYyc1dlQURMM3c5WUtxQU1XUmVJRl9zcUpTelYyNnFkMUdfcS13YUI0Zk9qbmJJTEhrY2I3bkY1VlJCeWtrWi0xSE9kdWV0X0RHYlBxcDR6a2o?oc=5",
+     "date": "2026-12-02",
+     "source": "ETLegalWorld.com",
+     "label": "Mutual Funds",
+     "snippet": "The Securities and Exchange Board of India (SEBI) has clarified that independent directors on the boards of asset management companies (AMCs) can also serve as independent directors on the boards of their mutual fund sponsors' group companies, subject to compliance with existing regulatory provisions and independence criteria.",
+     "lead": "\";inherits:false;initial-value:100%}@property --tw-inset-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000}@property --tw-inset-shadow-color{syntax:\"*\";inherits:false}@property --tw-inset-shadow-alpha{syntax:\" \";inherits:false;initial-value:100%}@property --tw-ring-color{syntax:\"*\";inherits:false}@property --tw-ring-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000}@property ...",
+     "image": "https://etimg.etb2bimg.com/thumb/msid-136385912,imgsize-49164,width-1200,height=627,overlay-etlegal,resizemode-75/regulators/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards.jpg",
      "why": [
-      "Interest-rate decision",
-      "Global macro driver",
-      "Sector or flows signal",
-      "New product or fund"
+      "Regulator: SEBI or RBI",
+      "Rule or framework change",
+      "Also covered by 4 other outlet(s)"
      ],
      "tags": [
-      "Global"
+      "Mutual Funds"
      ]
     }
    ]
@@ -414,7 +417,7 @@
  "items": [
   {
    "desk": "Startups",
-   "score": 15,
+   "score": 14,
    "priority": 100,
    "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
    "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
@@ -438,23 +441,23 @@
   },
   {
    "desk": "Immigration",
-   "score": 10,
+   "score": 11,
    "priority": 100,
-   "title": "UK Visa Changes: Bricklayers, Artists and 21 Other Jobs to Lose Salary Concessions in 2027",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVlFnZVk3R0t1OWF4QnJwQkNIV0dVcDNVV3NRc1pINEtfWFBqblE0REJackYyUmJlcWlWWG1KSmRNbkNLOExIUnNTMWQ2TEl3YURRYVJuOG5kelM3SkQ0YjhVbnZHT21xYzZLQXNwb0FjLVVSaktvNUFqSWhjRjBSS3B4NDdZaWtjQ1ZLc1c5bjFpcld6X3dfdkg5NFNxWW0yZXpzWTJYbFE1bjRxWURWZmswMlduWjh1X3JNcQ?oc=5",
-   "date": "2026-12-02",
-   "source": "Opinion Nigeria",
+   "title": "Care Talk Business: What the UK’s Earned Settlement Reforms Mean for Social Care Providers",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNlA0d2Y1UlBPaWx4VlpzclBmTHdwbTBXT1lnZXNWM2ptYTRUZmxwYXI4a3dfTktvb21nU2x3U3hyRHRVLUM2LTk5WGpNMzJUa1Exb3lXblYtZTU4S19iMjVtUDY1SVhsSTd5ak9TNEZuTWJNLXU1dk1Sd05ENThsNEh4cHdMY3JWSXNkbzdRbjVoQ0RIa0FlNHoyV0REbVNaY1RTTXAzcEtXUzJsQ1JMbWtEWng2ODZtNWZmU1BDc0xaVVUxMXc?oc=5",
+   "date": "2026-12-03",
+   "source": "Fragomen",
    "label": "United Kingdom",
-   "snippet": "The UK will remove 23 occupations, including bricklayers, artists and carpenters, from its Immigration Salary List from January 2027. See the full list.",
-   "lead": "The UK will remove 23 occupations, including bricklayers, artists and carpenters, from its Immigration Salary List from January 2027. See the full list. To prevent the ballot becoming a bloodbath, Nigerian security agencies must up their game. But how can security agencies, which... The path to perdition begins when threats become political slogans, intimidation becomes an instrument of governance and violence becomes an...",
-   "image": "https://www.opinionnigeria.com/wp-content/uploads/2026/11/UK-VISA.webp",
+   "snippet": "Director Kate Hooper and Immigration Consultant Inderjit Kaur examine how changes to the UK’s earned settlement framework affect care workers and the recruitment, retention and compliance considerations for social care providers.",
+   "lead": "The UK’s earned settlement reforms introduce new considerations for social care providers seeking to retain experienced overseas workers. In an op-ed for Care Talk Business , Director Kate Hooper and Immigration Consultant Inderjit Kaur examine the implications for care workers, workforce planning and sponsor licence compliance. Partner Rick Lamanna examines the role of strategic economic immigration in addressing Canada’s demographic ...",
+   "image": "https://www.fragomen.com/a/web/bgTEg8Fm4Q1fVV5yszpZRB/eH4nZk/care-talk-business_-what-the-uks-earned-settlement-reforms-mean-for-social-care-providers-open-graph-1.jpg",
    "why": [
-    "Salary threshold change",
+    "Affects permanent residence",
     "Announces a change",
-    "Major story (19 headlines that day)"
+    "Major story (11 headlines that day)"
    ],
    "tags": [
-    "Salary threshold",
+    "PR / Settlement",
     "United Kingdom"
    ],
    "rank": 2,
@@ -464,28 +467,77 @@
    "desk": "Advisory",
    "score": 13,
    "priority": 100,
-   "title": "RBI MPC begins three-day review amid divided calls for 25-50 bps rate hike",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORW9USWtMX3l2Y1JjRDFXZjQzNjN0bWVKRS03WFdLQWJoQWctZ1FCV0xsZ204NVF5cGZUZG5fXzZKOVVNTXhtOGU3UEJjdkpDVnpoNXVneWFBdURVYU1nZ2VyOW9nMklIQ1RsX0gyVHdkRXhqZlJCZDBHZGdramtMU1Nza0l0S242RG5xN0Ryb1k5NVhUNDJTNW1VMEVJVFY4aUJnbVhNdDZ2c1JXdlBGWGRETnAtU3pON19Pb3Q1ZmJ1VXFqQy1XNl9fSDg2Qmc0UkJz0gHYAUFVX3lxTE5GemRaVVgyc1pKdU13YWhUYnh2LTYwTTM0WDZ3ZHlZTkRoVkxLN2pEX2pJN3NCZm9aZXl6N1JkUktiZ3ozTjk0QngwNGdwOWpCN1U2MjBCWS05X3JITVUzdlFmbmJJM3p2U3J1a3hCQTc4aldycDd1XzVjY0FQMHVoRDBlNm1ZQzNmQWwtN3V5V2lETl9oVm4tdHQ4UjR1ZUFBaEdKUm1VYzN3SDFwSzYteHpXOUJuZWJTblFDd0RXYXVOWDBKMmtYQ1ZrREJCU2MtRnRScFJtRA?oc=5",
-   "date": "2026-12-02",
-   "source": "ETCFO.com",
-   "label": "Regulatory",
-   "snippet": "The Reserve Bank of India's (RBI) Monetary Policy Committee (MPC) began its three-day policy review on Wednesday amid differing expectations among economists over the quantum of a possible interest rate hike, as strong economic growth and rising inflation put monetary policy under pressure.",
-   "lead": "",
-   "image": "https://etimg.etb2bimg.com/thumb/msid-136362921,imgsize-138195,width-1200,height=627,overlay-etcfo,resizemode-75/policy/rbi-mpc-begins-three-day-review-amid-divided-calls-for-25-50-bps-rate-hike.jpg",
+   "title": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUdIB5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUQ?oc=5",
+   "date": "2026-12-03",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "label": "REITs & InvITs",
+   "snippet": "SEBI has revised the approval norms for privately listed InvITs, facilitating an easier conversion to public InvITs. The 75% approval requirement now pertains to total votes cast, enhancing unitholder participation.",
+   "lead": "We encourage you to review our Terms of Service , and Privacy Policy . By continuing, you agree to the Terms listed here. In case you want to opt out, please click \"Do Not Sell or Share My Personal Information\" link in the footer of this page. We won't sell or share your personal information to inform the ads you see. You may still see interest-based ads if your information is sold or shared by other companies or was sold or shared ...",
+   "image": "https://etimg.etb2bimg.com/thumb/msid-136420468,imgsize-49164,width-1200,height=627,overlay-etbfsi,resizemode-75/articles/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits.jpg",
    "why": [
+    "REIT / InvIT news",
     "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Also covered by 4 other outlet(s)"
+    "Rule or framework change",
+    "Also covered by 3 other outlet(s)"
    ],
    "tags": [
-    "Regulatory"
+    "REITs & InvITs"
    ],
    "rank": 3,
    "must_read": true
   },
   {
+   "desk": "Advisory",
+   "score": 13,
+   "priority": 100,
+   "title": "RBI suspense: Can Indian markets afford a surprise 50-bps rate hike after their strongest rally in years?",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-suspense-can-indian-markets-afford-a-surprise-50-bps-rate-hike-after-their-strongest-rally-in-years/articleshow/136400932.cms",
+   "date": "2026-12-03",
+   "source": "Economic Times",
+   "label": "Regulatory",
+   "snippet": "The Niftys sharp November rally faces a key test as the RBI prepares to announce its December 4 policy decision. Nomura expects a 50-basis-point repo rate hike to 6%, citing persistent food inflation, rising price pressures and resilient growth. The brokerage assigns a 60% probability to a 50-basis-point increase, against 40% for a 25-bas",
+   "lead": "Nomura has raised its forecast for RBI’s December policy meeting to a 50-basis-point increase, double its earlier expectation of 25 basis points. Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price",
+   "image": "https://img.etimg.com/thumb/msid-136401005,width-1200,height-900,imgsize-186894,overlay-etmarkets/articleshow.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Sharp market move",
+    "Also covered by 1 other outlet(s)"
+   ],
+   "tags": [
+    "Regulatory"
+   ],
+   "rank": 4,
+   "must_read": true
+  },
+  {
+   "desk": "Advisory",
+   "score": 13,
+   "priority": 100,
+   "title": "RBI may deliver 50 bps rate hike; 10-year yield seen at 7.10-7.50% through March: Kotak MF's Deepak Agrawal",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY2poT01jTWwtSGNkYUs3R2QwM3p5LTFodS0ya242anJfeURRNFJUN2x3bzRLUjdGRU5rOHFLMkFFMk9lUlc2dUVQUmxFOFJURFpSdG9mdnBxUXdaTU1lbUs5alZWbTlhcUw0WjR6Q0c0UVVPdjFfUWF2ZldtRElwbEpZTXk4OUlFUVBqTHlIeEczU09qQkxIU2JjSmNBeTg4TE5DcFMyOGd4ZnlzZjlMeGIwa0ZmSkRTTHNWZHRrUEUxaXVkTWZtX3lJXzcwd1BCbDc4blhPOWpsRGxrV3hSOVhsdXMxRVJLVDM1aTVzWElEZXRHcm9talNXazRISkxKYmUxRXIxQncyVFlOblN3YWJCTQ?oc=5",
+   "date": "2026-12-02",
+   "source": "Dailyhunt",
+   "label": "Debt & Bonds",
+   "snippet": "",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Government bond yields",
+    "Also covered by 2 other outlet(s)"
+   ],
+   "tags": [
+    "Debt & Bonds"
+   ],
+   "rank": 5,
+   "must_read": true
+  },
+  {
    "desk": "Policy",
-   "score": 16,
+   "score": 15,
    "priority": 100,
    "title": "Cabinet-delegated alternative mechanism approves asset monetisation proposals of Central Public Sector Enterprises (CPSEs) worth over ₹1,162 crore",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344230",
@@ -503,12 +555,12 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 4,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 14,
+   "score": 13,
    "priority": 93,
    "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
    "url": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/",
@@ -527,107 +579,84 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 5,
-   "must_read": true
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 92,
-   "title": "India bonds fall as Treasury selloff adds to caution before RBI decision",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY05YNGRhZ1lJMzd5NGxjclQxUk01cGJVblZjWThGejlhYTcyY29rZFI4aEZ2SlpLR24xMkFkS1Z0Wm1lQmpBaEpVa3RTUzFKbnFQSUZUajU4WF9WWnRQdFNCcGNIcGtiSlNzeU9pUFZCM3g5cmZ6ckw1QjVYOFdwX2NuTHp1RXNRenpPZ1dxRlZYQ3hIWFAzbkU2TFljUDNJODdLZkw3VlUwN20yNXpmcHNBMW1sZw?oc=5",
-   "date": "2026-12-02",
-   "source": "Investify",
-   "label": "Debt & Bonds",
-   "snippet": "Indian government debt prices weakened in Wednesday’s early session as higher US Treasury yields added to concern ahead of the Reserve Bank of India’s policy announcemen...",
-   "lead": "Add as preferred source on Google X f Indian government debt prices weakened in Wednesday’s early session as higher US Treasury yields added to concern ahead of the Reserve Bank of India’s policy announcement on Friday. Business Recorder reported that the yield on India’s 6.94% 2036 bond reached 7.3057% at 09:45 a.m., compared with a Tuesday close of 7.2884%. Some analysts are calling for a larger-than-usual increase in the policy rate.",
-   "image": "https://i.brecorder.com/large/2026/10/161136359842b40.webp",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Sharp market move",
-    "Also covered by 3 other outlet(s)"
-   ],
-   "tags": [
-    "Debt & Bonds"
-   ],
-   "rank": 6,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 92,
-   "title": "Bond yields surge in India as bets grow on larger RBI rate hike",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMzBVTUdpZFJSZGRiSzgtc2lET1hwWFJOVVIxUngtY2Y4UWcxSmpZek5WVHNCdWxpWUFBNjJTNEhYZ0FQd3F4dDMyM1l3X2N0eVVKSk1CQW5kc0JXaUVxLWZ5WEZ4T05ZUGVQYWJvcEd5a2JzQ19kWWR4YmMwZFUwR0ZCc0VpcHVfUklSdWRsUnJQTEdRZS11YXV5ZWNfM3A5bVA4M0FKVUY1RUVQX0RoZDlxMGhtdWczdG1NRC05ZE5JdFMxRXVka1JIUUbSAdIBQVVfeXFMTkxFa0g2TmRpUWZHSmJ4Sk5jNzhRSmt3Nm90RmM3dFlxLTJrNTR0WWYyOXNpZFBJQUM3cF9JOG5qV1dIQS1sV3FWQVBYLXFuT0xlYjJ5ZDVoT3BtS1lmZGRvdEI0Zk5SZWpkRWVlc3hQZWFXUVNYRU1haVl5c3FlT21GZXpuS2pVRVVQZ2RZQnU1S2lFQUVGendrUGNYM1dxUUhaeDVmdVpjUkxFbW1BMFlMR29BdEJ1QVFQcWNPQmZ0UWp0WFRoLTdveU5IaFVNeEpR?oc=5",
-   "date": "2026-11-30",
-   "source": "Moneycontrol.com",
-   "label": "Debt & Bonds",
-   "snippet": "State Bank of India now forecasts a half-percentage-point rate hike versus its previous call for a quarter-point move, marking its second revision since October.",
-   "lead": "You are using an outdated browser. Please upgrade your browser to improve your experience and security. Start --> Quotes Mutual Funds ETFs Commodities Futures & Options Unlisted Shares Currency News Topic Cryptocurrency Forum Notices Videos Glossary All My Alerts Go Ad-Free Hello, Login Hello, Login Log-in or Sign-Up My Account Discover the secret world of unlisted shares — analyse India's top pre-IPO companies and invest before they ...",
-   "image": "https://images.moneycontrol.com/static-mcnews/2025/08/20250806054020_reserve-bank-of-india-RBI.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Government bond yields",
-    "Sharp market move"
-   ],
-   "tags": [
-    "Debt & Bonds"
-   ],
    "rank": 7,
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 9,
-   "priority": 90,
-   "title": "Australia introduces Rs 92,000 additional visa fee: Will Indian students and applicants be affected?",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdVgzRUpEWTY2eEx6WHJINk1PaTVFMjB2dkRVU19ISkZna2NRaUxZZTlKMlJYcVdzSVk4YWhYTDZxaGVaQlc2emF5Ukt2c1F2T0h0TlAtcmV0bldXTnhwUThHWDhSbDJYU0N5dUJDYXl3elI4WlY5OEF4LVUyMGttWGo4UThDZUtvcUZhcFVmQTZIT1AzNmRSY2o4ajBPWDVlNGVTUkdaX3ZkTDlTcjQ1Z2JmSnZrU3FlUVVRbnBzZjVza1BBNlF2Y0Zwd0tIWmtBbDZPWlpnekswSjFYOEotTDYxWEYyOThGWnRZ0gHwAUFVX3lxTE90d1JpejM1bHJsU3p3dUJOMXllaWVtbnhocTlONXhmSmpSNGRsTG1lME9BdVBhS3lxT0xkaHhEVEdZVElLY2cxZ3VaaFhPaVEwZnhKS3BlakpZcFZmek5DZlpfQ1I2WnowVW1EVVRFaEd5WEtQM1ZlWUpvSFVFdnl0dkpyeUR0RXBLeVE2RzYtTTNWUkJhSzFyaDByMXN5RTBBaU9hSmNoX0c2bXhVMmV1bXhLZmxvajFsNVdBTi1TNXIxdlVPbzZfWmF1dzdMc1lfTUNIdVpwaWNKa3dKc09ZUGk0R3BuekJRMXVFeWN6WQ?oc=5",
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 92,
+   "title": "RBI Monetary Policy December 2026 Meeting: How does repo rate impact gold prices? Experts decode hike decision impact",
+   "url": "https://www.livemint.com/money/personal-finance/rbi-monetary-policy-december-2026-meeting-how-does-repo-rate-impact-gold-prices-experts-decode-hike-decision-impact-11796288912209.html",
    "date": "2026-12-03",
-   "source": "Moneycontrol.com",
-   "label": "Australia",
-   "snippet": "Indian students and graduates applying for certain Australian visas from within the country could now face an additional A$1,500 bill. Here is who will have to pay, which applicants are exempt and why universities have criticised the move.",
-   "lead": "You are using an outdated browser. Please upgrade your browser to improve your experience and security. Start --> Quotes Mutual Funds ETFs Commodities Futures & Options Unlisted Shares Currency News Topic Cryptocurrency Forum Notices Videos Glossary All My Alerts Go Ad-Free Hello, Login Hello, Login Log-in or Sign-Up My Account Discover the secret world of unlisted shares — analyse India's top pre-IPO companies and invest before they ...",
-   "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261203114359_australia-visa-2.jpg",
+   "source": "Mint",
+   "label": "Gold & Silver",
+   "snippet": "The RBI's December policy decision could influence gold prices through interest rates, bond yields and rupee movements. Experts explain how a rate hike could affect domestic gold prices and what investors can expect on policy day.",
+   "lead": "RBI Monetary Policy December 2026 Meeting: How does repo rate impact gold prices? Experts decode hike decision impact. (AI-generated image for representational purposes only) AI Quick Read The Reserve Bank of India's ( RBI ) repo rate influences not just your fixed deposit returns and home loan EMIs but also domestic gold prices. The central bank raised the repo rate by 25 basis points to 5.50% in October 2026, its first hike since ...",
+   "image": null,
    "why": [
-    "Announces a change",
-    "Mentions India or Indians"
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Precious metals",
+    "Also covered by 1 other outlet(s)"
    ],
    "tags": [
-    "Student / Graduate",
-    "Australia"
+    "Gold & Silver"
    ],
    "rank": 8,
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 9,
-   "priority": 90,
-   "title": "Spain Could Tighten Citizenship and Residency Rules After Sanchez Election Defeat",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONjJ5ME9XbVlCM2xEZXhsRENLMncxSWZOOXc0eGVTN3hNWG1mSmZRc3pvXzR1VWVuSlFmLTd6WUFxNUwtMWlCMEF1OUMtRnFPclNUNmVWUHk1MGlET3BaWXZKVTk2NmR0WVR5M0JDUmE2d3dSUk9GSHhFb19DMDljRDJsU0czMXZ0VW5kSzA3MVlCXzF2aWo0QnBkbC1sSmdhZWNWall2Q1oxWlE2aU1uRGo5QjRaY25GMUVjdVpqMDhwZw?oc=5",
-   "date": "2026-11-30",
-   "source": "Rus Tourism News",
-   "label": "Spain",
-   "snippet": "Spain could tighten citizenship and residency requirements after the November 29 election, with stricter language tests and integration rules under discussion.",
-   "lead": "Spanish citizenship requirements could become significantly stricter following the November 29, 2026, general election, in which the conservative Popular Party (PP) and far-right Vox secured a combined parliamentary majority, ending Pedro Sanchez’s eight years in power. The PP secured 132 of the 350 parliamentary seats, while Vox won 52 and the Socialist Party retained 116. Together, PP and Vox hold 184 seats, exceeding the 176 ...",
-   "image": "https://www.rustourismnews.com/wp-content/uploads/2026/08/Valencia.jpg",
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 92,
+   "title": "RBI MPC Preview: Sensex, Nifty Fell On Five Of Nine Rate Hikes. Could A 50-Bps Shock Trigger Another Selloff?",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWWtVRDlSRnA4SDJhejAteEpkU28wbGR6cW1qREl4TU5ZVE5KeVFxYVNTN0pNamNGN3A2SlBBRDNUY0FhYUZpZUcxdVFTaXltUEhDdE9TdGNHY3hMd0NDRmpJbTZ3dlZFeUtJRUU1Nll4WUJZREt1cjlOMmFmaG5yVmRIanhkYVJSdWVTTWVoNUViQl84b3dJWXNubEZXaWYwRzlaUUMtREZ2YjdYdDZVMHJvWFpiOVl5UXFDVC1RSjRIdlZxQ05NMWgxdzIzZUtKeGJFR3FUa1NUNWV0aFdKbmZIY3ByVmpBY29MWmlSZG96cElUNS0wLWU5RzdZVXlIdDhGTlU5NXFsanlGMnpLc3RmWU11V3VNN1hrYzUxY9IBpwJBVV95cUxPRzk1dVBVbnVEa016bEt5YVE0MENNaE5XTmJ2U0M5QTZZZ2Q4ZTZSLWt1MlRMazY1RnRMcFJzUU1vWEpYYzdnZFZaay1xOUMtVHJTcWxhYXdVaHpuNnZ2N1ptUHFnZnE3eHhIVTdrczFjY3FfYUZSZkdILWxfU295cGZLaXN3M2ZKQXhLMVJsWmFpck5Ba29yTjg4NWtaUHFLcGhvTWpQR3VwbVZpem51R08yNXIwMDZyR0Fsa2RPN3h4YV9kU3RCM3I0aW9wYWVkaUFBZXV3N19jV1dHcHlYcUNDZWo3bV9DR1FqMGtfVmRiWUcwWFpETm1oZmROZ1o4QTdGbTQ2WDJQbjZZRjlDdGgyaWtxVXZ6czBHSlAwcGNRU2NKaHlv?oc=5",
+   "date": "2026-12-03",
+   "source": "NDTV Profit",
+   "label": "Regulatory",
+   "snippet": "",
+   "lead": "",
+   "image": null,
    "why": [
-    "Affects citizenship",
-    "Announces a change",
-    "Major story (13 headlines that day)"
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Sharp market move"
    ],
    "tags": [
-    "Citizenship",
-    "Spain"
+    "Regulatory"
    ],
    "rank": 9,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 13,
-   "priority": 87,
+   "score": 12,
+   "priority": 86,
+   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "date": "2026-12-03",
+   "source": "TechCrunch",
+   "label": "Global · SaaS & Enterprise",
+   "snippet": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+   "lead": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup Jagmeet Singh 8:27 AM PST · December 3, 2026 Aikido Security , a Belgium-based startup offering AI-powered security tools, announced Thursday that it raised $370 million in a new funding round, valuing it at $4 billion and making it Europe’s most valuable cybersecurity startup. Led by existing investor PSG Equity, a U.S. private equity firm, ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $4,000M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding",
+    "SaaS & Enterprise"
+   ],
+   "rank": 10,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 86,
    "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
    "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
    "date": "2026-12-03",
@@ -644,151 +673,13 @@
    "tags": [
     "Funding"
    ],
-   "rank": 10,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 85,
-   "title": "Nifty’s 25,500 Test: RBI Rate Split and Fed Hike Bets Threaten December Rally",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONmpMNS1pM1hHdnpvM1BoZ3FXOUFZOGp4YmkxYnZ0NWlHdXJ2dHl1MDY4OVFlTm9DY0tsQXBPV2lxUnV4VkhMY0wzRF85VFRDb1VnX05rOWR5ZkJpZFd6N2hlMlBweU9Ydk13UmxKUi1rMGkwQWVNZEJMcHNENlhfdjZ1dw?oc=5",
-   "date": "2026-12-02",
-   "source": "NiftyTrader",
-   "label": "Regulatory",
-   "snippet": "Niftys 25500 Test puts the December rally in focus as RBI rate hike forecasts split, Fed hike bets rise, and elevated crude prices add to risks.",
-   "lead": "Synopsis: Nifty’s 13.4% November rally faces a fresh test as economists remain divided over a 25 or 50-basis-point RBI rate hike. With Brent crude at $95.69, the rupee weakening past 93 and markets pricing in a US Fed hike, investors are closely watching the 25,500 support zone. Dalal Street’s biggest concern this December is whether the RBI and US Federal Reserve will tighten monetary policy more aggressively than markets already ...",
-   "image": "https://trending.niftytrader.in/wp-content/uploads/2026/12/Niftys-25500-Test_-RBI-Rate-Split-and-Fed-Hike-Bets-Threaten-December-Rally.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Global macro driver",
-    "Sharp market move"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
    "rank": 11,
    "must_read": false
   },
   {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 85,
-   "title": "SEBI working to strengthen regulatory framework for REITs and InvITs: Chairman Pandey",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZ2F1YUpnMUh1RFN6QTMyMUJzZUJ1V05wdG5YczhUNFdFQ3FDengtMDB3aDhyLWVKSXJQQWpSMkRzN1Z6UjJyZW9JenJPdGx6Zk5ZUlFBNjdMM0k1SHhRUUFZQkxOZ1J6RVBrcFRCZ2MyV01tdXQ0QU9FaFVjQ25qLXZPSGgwMVZhTklacGVsaWxxNkdJZXAybFV5VllBcFd0Tk45U1ZrNlFLbEpfaGp3NUc3MGlfVGRYaUUwazlYamIwZ0hTUUpzRkhxTHh5TzBYZjNHd0UwcXBkMFJpV1FHbXo5cmNRWmlI0gHuAUFVX3lxTFAwV1pIUjB0OUVELVN5ZHN3NE9GNmExNlpRUkZwNmViRFBjRTRicE00dFpncG1QclZqVHZMYUt0SjVPaFNVYkRwUXU0TTZJbDM5WTF4aGRRUm5UZEtvVTFOM2ZQV1UwMmh5TW5fWXJISzNQX0J1UlZUTjh5cXFQOVlIUmN4YURUaDNHU21hMENHeVRYQ2ZuZlI0X3AzTEszSDl4bjB4UGxtb0ppUC00NzlQTDVBdC1ISTBoWTcwY2tFUEJGNEZoNHlSUzF3dkdPNG9DZXJwb2d1Y09xNkNWek1jTWZsXzZfRHhoTldLbEE?oc=5",
-   "date": "2026-12-01",
-   "source": "ETLegalWorld.com",
-   "label": "REITs & InvITs",
-   "snippet": "Securities and Exchange Board of India (SEBI) Chairman Tuhin Kanta Pandey on Tuesday said the market regulator is working on further strengthening the regulatory framework for Real Estate Investment Trusts (REITs) and Infrastructure Investment Trusts (InvITs) to improve market efficiency, encourage asset monetisation and widen investor pa",
-   "lead": "",
-   "image": "https://etimg.etb2bimg.com/thumb/msid-136329590,imgsize-5347083,width-1200,height=627,overlay-etlegal,resizemode-75/regulators/sebi-working-to-strengthen-regulatory-framework-for-reits-and-invits-chairman-pandey.jpg",
-   "why": [
-    "REIT / InvIT news",
-    "Regulator: SEBI or RBI",
-    "Rule or framework change",
-    "Also covered by 2 other outlet(s)"
-   ],
-   "tags": [
-    "REITs & InvITs"
-   ],
-   "rank": 12,
-   "must_read": false
-  },
-  {
    "desk": "Startups",
    "score": 12,
-   "priority": 80,
-   "title": "Equity Payday: 1,825+ Startup Employees Unlocked $212 Mn In 2026",
-   "url": "https://inc42.com/buzz/equity-payday-1825-startup-employees-unlocked-212-mn-in-2026/",
-   "date": "2026-12-03",
-   "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "Fifteen Indian startups conducted ESOP buybacks this year, helping more than 1,800 employees unlock wealth worth over ₹1,975 Cr",
-   "lead": "15 Indian startups rolled ESOP buybacks and liquidity programmes worth $212.4 Mn in 2026, covering 1,825+ employees The programmes offered employees a route to monetise their equity holdings without waiting for an IPO Programme values rose 40% from 2025 in rupee terms, though the 2026 total includes BrowserStack’s undisclosed investor liquidity component",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ESOP-Buybacks-Soc-100.jpg",
-   "why": [
-    "IPO & Listing",
-    "Large deal (about $212M)"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 8,
-   "priority": 80,
-   "title": "Potapova controversy: Who can get Austrian citizenship without living in Austria or speaking German?",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRG9KSlFUdE8wb0Q3VklodGpjUVhBa09XX0lPUTJwWDNJSnV3YUJvTUk4SVdGQmdQVXRiWWtCck1PNzhXcGdhZXNIekNGdzMyR2FHM2p2LVZESFRRdHBDOGNHYmxDdTJWZm04MDF0U2hram52Zy1hSTk3VmpfNTE1ZWdTZzFtTDFTTFlJbFFIQ2IybHY2WS10aUx1enNlQ3BuOHJvU0U1Zktjb3lRMEpN?oc=5",
-   "date": "2026-12-03",
-   "source": "The Local Austria",
-   "label": "Austria",
-   "snippet": "For the vast majority of foreigners, becoming Austrian involves being a resident for many years, proving their German-language skills and giving up their original nationality. A small number of applicants are exempt from all three requirements.",
-   "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source For the vast majority of foreigners, becoming Austrian involves being a resident for many years, proving their German-language skills and giving up their original nationality. A small number of applicants are exempt ...",
-   "image": null,
-   "why": [
-    "Affects citizenship"
-   ],
-   "tags": [
-    "Citizenship",
-    "Austria"
-   ],
-   "rank": 14,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 80,
-   "title": "AI data startup Eon raises $250M at $7B valuation",
-   "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-   "date": "2026-12-02",
-   "source": "TechCrunch",
-   "label": "Global · AI & Deeptech",
-   "snippet": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
-   "lead": "Eon, a startup that offers sophisticated data backup and recovery tools that also turns this data into AI-ready context, has raised a $250 million round at a $7 billion valuation, it announced on Tuesday. The round was led by Georgian, a firm that that only invests in six companies a year then helps them with in-house AI/ML engineers and other technical expertise. Sequoia Capital, Lightspeed Venture Partners, Greenoaks, Elad Gil, among ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Eon-Founders.jpeg?resize=1200,803",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $7,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding",
-    "AI & Deeptech"
-   ],
-   "rank": 15,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 8,
-   "priority": 80,
-   "title": "South Korea extends visa fee waiver for group travel from 6 countries, including India, till December 2026",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa1JhS2IyTGw2Yl91Rm4yNWVkLW9Na1gwbmNxRVpKel85cmczV3hxcFVBWlRET1lTcUU0WkpJWjFWX0MxcmpJb3NzZWk3WkNMdWxmZTBfQ0VOMG9WOXF4TWx0UlQ5cUxHaHV1LU5nczJiNkdiWGV2ZmNaRDNULWNYdGRvc19YSkNiWmM0bEdnTThXWlJhRmhxZ2s5cmU5bEdzSHdWSEtvdXF6SFpMN2wwbDJOWDc4Z3ludFVrbnhUU3ZKLXBEdDdKOGNtMA?oc=5",
-   "date": "2026-12-01",
-   "source": "Trav Talk",
-   "label": "South Korea",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Announces a change",
-    "Major story (10 headlines that day)",
-    "Mentions India or Indians"
-   ],
-   "tags": [
-    "South Korea"
-   ],
-   "rank": 16,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 80,
+   "priority": 86,
    "title": "Haleon In Talks To Acquire Controlling Stake In HealthKart At $1.4 Bn Valuation: Report",
    "url": "https://inc42.com/buzz/haleon-in-talks-to-acquire-controlling-stake-in-healthkart-at-1-4-bn-valuation-report/",
    "date": "2026-11-27",
@@ -806,36 +697,83 @@
     "Acquisition",
     "Health & Wellness"
    ],
-   "rank": 17,
+   "rank": 12,
    "must_read": false
   },
   {
-   "desk": "Policy",
-   "score": 11,
-   "priority": 69,
-   "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
-   "date": "2026-12-02",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The Reserve Bank of India released the Annual Report of the Ombudsman Scheme for the period April 1, 2025 to March 31, 2026 . The Annual Report covers the activities under the RB-IOS, 2021 as well as major developments during the year in consumer education and protection and the way forward. This year’s report is accompanied by a supplement covering the findings of a ‘Study on Complaint Typologies’ carried out by the Consumer Education ...",
-   "image": null,
+   "desk": "Immigration",
+   "score": 9,
+   "priority": 82,
+   "title": "Spain Could Tighten Citizenship and Residency Rules After Sanchez Election Defeat",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONjJ5ME9XbVlCM2xEZXhsRENLMncxSWZOOXc0eGVTN3hNWG1mSmZRc3pvXzR1VWVuSlFmLTd6WUFxNUwtMWlCMEF1OUMtRnFPclNUNmVWUHk1MGlET3BaWXZKVTk2NmR0WVR5M0JDUmE2d3dSUk9GSHhFb19DMDljRDJsU0czMXZ0VW5kSzA3MVlCXzF2aWo0QnBkbC1sSmdhZWNWall2Q1oxWlE2aU1uRGo5QjRaY25GMUVjdVpqMDhwZw?oc=5",
+   "date": "2026-11-30",
+   "source": "Rus Tourism News",
+   "label": "Spain",
+   "snippet": "Spain could tighten citizenship and residency requirements after the November 29 election, with stricter language tests and integration rules under discussion.",
+   "lead": "Spanish citizenship requirements could become significantly stricter following the November 29, 2026, general election, in which the conservative Popular Party (PP) and far-right Vox secured a combined parliamentary majority, ending Pedro Sanchez’s eight years in power. The PP secured 132 of the 350 parliamentary seats, while Vox won 52 and the Socialist Party retained 116. Together, PP and Vox hold 184 seats, exceeding the 176 ...",
+   "image": "https://www.rustourismnews.com/wp-content/uploads/2026/08/Valencia.jpg",
    "why": [
-    "Rates and liquidity",
-    "Rule change",
-    "Regulator: RBI"
+    "Affects citizenship",
+    "Announces a change",
+    "Major story (13 headlines that day)"
    ],
    "tags": [
-    "Banking & Rates"
+    "Citizenship",
+    "Spain"
    ],
-   "rank": 18,
+   "rank": 13,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 9,
+   "priority": 82,
+   "title": "Archbishop Makarios of Australia reportedly approved for Turkish citizenship",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc2pkWV9BcEItUDBJNUdxUEFNamNwU2ZORldnR2RBaTBNZmpiYUJRRkh1bG85bE1CbEJ1b3lUbENJaXV6Y2s4YU4tcFcyd3JKbmRZOURQZXQxS0VWSW1zT0xyb2lNVDFOZWxsanVVSFVmZTZBajZyU2dDTXhQQmVpWklMbG8wSm01Wmtra1BVSjFLZkh4cUZTUTBXbUw0bGlJVmlRTUR5ZndOWkNYU0MtaF9ZSmtKYlpKbW9kcVZB?oc=5",
+   "date": "2026-11-30",
+   "source": "The Greek Herald",
+   "label": "Australia",
+   "snippet": "Archbishop Makarios of Australia's application for Turkish citizenship has reportedly received approval from the Turkish Presidency.",
+   "lead": "His Eminence Archbishop Makarios of Australia is among a group of Ecumenical Patriarchate hierarchs and clergy whose applications for Turkish citizenship have reportedly received approval from the Turkish Presidency. The development follows Archbishop Makarios’ acquisition of Australian citizenship at a ceremony in Sydney involving Home Affairs Minister Tony Burke , as previously reported by The Greek Herald. Born in Heraklion, Crete, ...",
+   "image": "https://greekherald.com.au/wp-content/uploads/2026/11/archbishop-makarios-turkish-citizenship.jpeg",
+   "why": [
+    "Affects citizenship",
+    "Announces a change",
+    "Major story (24 headlines that day)"
+   ],
+   "tags": [
+    "Citizenship",
+    "Australia"
+   ],
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 79,
+   "title": "Equity Payday: 1,825+ Startup Employees Unlocked $212 Mn In 2026",
+   "url": "https://inc42.com/buzz/equity-payday-1825-startup-employees-unlocked-212-mn-in-2026/",
+   "date": "2026-12-03",
+   "source": "Inc42",
+   "label": "India · Other",
+   "snippet": "Fifteen Indian startups conducted ESOP buybacks this year, helping more than 1,800 employees unlock wealth worth over ₹1,975 Cr",
+   "lead": "15 Indian startups rolled ESOP buybacks and liquidity programmes worth $212.4 Mn in 2026, covering 1,825+ employees The programmes offered employees a route to monetise their equity holdings without waiting for an IPO Programme values rose 40% from 2025 in rupee terms, though the 2026 total includes BrowserStack’s undisclosed investor liquidity component",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ESOP-Buybacks-Soc-100.jpg",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $212M)"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 15,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 11,
-   "priority": 69,
+   "priority": 73,
    "title": "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market Infrastructure Institutions (MIIs)",
    "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/clarification-on-certain-media-reports-regarding-consultation-paper-on-strengthening-the-governance-of-market-infrastructure-institutions-miis-_105978.html",
    "date": "2026-11-27",
@@ -852,13 +790,103 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 19,
+   "rank": 16,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 10,
-   "priority": 62,
+   "priority": 67,
+   "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
+   "date": "2026-12-02",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "The Reserve Bank of India released the Annual Report of the Ombudsman Scheme for the period April 1, 2025 to March 31, 2026 . The Annual Report covers the activities under the RB-IOS, 2021 as well as major developments during the year in consumer education and protection and the way forward. This year’s report is accompanied by a supplement covering the findings of a ‘Study on Complaint Typologies’ carried out by the Consumer Education ...",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 17,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 64,
+   "title": "Potapova controversy: Who can get Austrian citizenship without living in Austria or speaking German?",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRG9KSlFUdE8wb0Q3VklodGpjUVhBa09XX0lPUTJwWDNJSnV3YUJvTUk4SVdGQmdQVXRiWWtCck1PNzhXcGdhZXNIekNGdzMyR2FHM2p2LVZESFRRdHBDOGNHYmxDdTJWZm04MDF0U2hram52Zy1hSTk3VmpfNTE1ZWdTZzFtTDFTTFlJbFFIQ2IybHY2WS10aUx1enNlQ3BuOHJvU0U1Zktjb3lRMEpN?oc=5",
+   "date": "2026-12-03",
+   "source": "The Local Austria",
+   "label": "Austria",
+   "snippet": "For the vast majority of foreigners, becoming Austrian involves being a resident for many years, proving their German-language skills and giving up their original nationality. A small number of applicants are exempt from all three requirements.",
+   "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source For the vast majority of foreigners, becoming Austrian involves being a resident for many years, proving their German-language skills and giving up their original nationality. A small number of applicants are exempt ...",
+   "image": null,
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "Austria"
+   ],
+   "rank": 18,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 64,
+   "title": "South Korea extends visa fee waiver for group travel from 6 countries, including India, till December 2026",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa1JhS2IyTGw2Yl91Rm4yNWVkLW9Na1gwbmNxRVpKel85cmczV3hxcFVBWlRET1lTcUU0WkpJWjFWX0MxcmpJb3NzZWk3WkNMdWxmZTBfQ0VOMG9WOXF4TWx0UlQ5cUxHaHV1LU5nczJiNkdiWGV2ZmNaRDNULWNYdGRvc19YSkNiWmM0bEdnTThXWlJhRmhxZ2s5cmU5bEdzSHdWSEtvdXF6SFpMN2wwbDJOWDc4Z3ludFVrbnhUU3ZKLXBEdDdKOGNtMA?oc=5",
+   "date": "2026-12-01",
+   "source": "Trav Talk",
+   "label": "South Korea",
+   "snippet": "",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Announces a change",
+    "Major story (10 headlines that day)",
+    "Mentions India or Indians"
+   ],
+   "tags": [
+    "South Korea"
+   ],
+   "rank": 19,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 60,
+   "title": "RBI to conduct 3-day Variable Rate Repo (VRR) auction under LAF on December 04, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64114",
+   "date": "2026-12-03",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Friday, December 04, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 20,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 60,
    "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
    "date": "2026-12-02",
@@ -875,35 +903,13 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 20,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 56,
-   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 03, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64106",
-   "date": "2026-12-02",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Thursday, December 03, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
    "rank": 21,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 9,
-   "priority": 56,
+   "score": 8,
+   "priority": 53,
    "title": "TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344201",
    "date": "2026-12-01",
@@ -925,21 +931,22 @@
   {
    "desk": "Policy",
    "score": 8,
-   "priority": 50,
-   "title": "Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345030",
-   "date": "2026-12-03",
-   "source": "PIB",
-   "label": "Tax, Duties & Trade",
-   "snippet": "A delegation from the Office of the United States Trade Representative (USTR), headed by its Chief Negotiator, Mr. Brendan Lynch, was in India from 30th November to 2nd December 2026 for advancing the",
-   "lead": "Ministry of Commerce & Industry Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi Posted On: 03 DEC 2026 11:38AM by PIB Delhi A delegation from the Office of the United States Trade Representative (USTR), headed by its Chief Negotiator, Mr. Brendan Lynch, was in India from 30th November to 2nd December 2026 for advancing the discussions on the India-U.S. Bilateral Trade Agreement (BTA). ...",
+   "priority": 53,
+   "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
+   "date": "2026-11-27",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 , where under banks have been directed to undertake diligence measures, monitor the transactions meticulously to identify the accounts, which are operated as Money ...",
    "image": null,
    "why": [
-    "Trade agreement",
-    "Commerce"
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
    ],
    "tags": [
-    "Tax, Duties & Trade"
+    "Banking & Rates"
    ],
    "rank": 23,
    "must_read": false
