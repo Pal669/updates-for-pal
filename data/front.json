@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-03",
- "built": "2026-12-03 03:31 IST",
+ "built": "2026-12-03 18:24 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25893.0,
-   "change_pct": -0.98,
-   "asof": "02 Dec 15:31 IST"
+   "value": 25648.0,
+   "change_pct": -0.08,
+   "asof": "03 Dec 15:31 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84483.0,
-   "change_pct": -0.63,
-   "asof": "02 Dec 15:32 IST"
+   "value": 83367.0,
+   "change_pct": -0.31,
+   "asof": "03 Dec 15:32 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.97,
-   "change_pct": 0.76,
-   "asof": "03 Dec 02:36 IST"
+   "value": 92.96,
+   "change_pct": 0.47,
+   "asof": "03 Dec 16:45 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 93.03,
-   "change_pct": -1.86,
-   "asof": "03 Dec 03:18 IST"
+   "value": 91.23,
+   "change_pct": -4.3,
+   "asof": "03 Dec 18:13 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3688.0,
-   "change_pct": 1.65,
-   "asof": "03 Dec 03:21 IST"
+   "value": 3780.0,
+   "change_pct": 2.73,
+   "asof": "03 Dec 18:14 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,9 +79,49 @@
  },
  "desks": {
   "Policy": {
-   "total": 445,
-   "new_today": 0,
+   "total": 449,
+   "new_today": 4,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 50,
+     "title": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on December 04, 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64110",
+     "date": "2026-12-03",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 04, 2026 (Friday). As per the extant scheme of underwriting commitment notified on November 14, 2007, the amounts of Minimum Underwriting Commitment (MUC) and the minimum bidding commitment under Additional Competitive Underwriting (ACU) auction, applicable to each Primary Dealer (PD), are as under: ...",
+     "image": null,
+     "why": [
+      "Regulator: RBI",
+      "Large outlay (Rs 10,000 Cr or more)"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 50,
+     "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102",
+     "date": "2026-12-02",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "",
+     "image": null,
+     "why": [
+      "New law or act",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 8,
@@ -120,71 +160,28 @@
      "tags": [
       "Banking & Rates"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 8,
-     "priority": 50,
-     "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
-     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
-     "date": "2026-11-27",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Notifications - Reserve Bank of India",
-     "lead": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 , where under banks have been directed to undertake diligence measures, monitor the transactions meticulously to identify the accounts, which are operated as Money ...",
-     "image": null,
-     "why": [
-      "Regulator rulebook change",
-      "Rule change",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 8,
-     "priority": 50,
-     "title": "RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062",
-     "date": "2026-11-27",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "The Reserve Bank had issued the draft Reserve Bank of India (Know Your Customer) Amendment Directions, 2026 on September 11, 2026, for seeking feedback from stakeholders. The draft Amendment Directions proposed a Standard Operating Procedure (SOP) laying down a uniform, time-bound procedure for banks to suo moto place temporary debit holds on amounts or accounts suspected to be linked to money mule activity and cyber-enabled financial ...",
-     "image": null,
-     "why": [
-      "Regulator rulebook change",
-      "Rule change",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 1,
+   "new_today": 31,
    "items": [
     {
      "desk": "Startups",
-     "score": 10,
-     "priority": 83,
-     "title": "Khosla Ventures files to raise more than $6B across three new funds",
-     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
-     "date": "2026-12-01",
+     "score": 11,
+     "priority": 73,
+     "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+     "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+     "date": "2026-12-03",
      "source": "TechCrunch",
      "label": "Global · Other",
-     "snippet": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
-     "lead": "Khosla Ventures files to raise more than $6B across three new funds Dominic-Madori Davis 6:20 AM PST · December 1, 2026 Khosla Ventures is raising three new venture funds, according to SEC filings. On November 30th, the firm filed to raise a $4 billion Fund X, a $1.5 billion Opportunity Fund IV , and a seed fund for $700 million. That’s $6.2 billion across three funds — higher than the “as much as” $5.5 billion Bloomberg reported the ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2025/10/2243821602.jpg?resize=1200,800",
+     "snippet": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+     "lead": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed Julie Bort 1:42 PM PST · December 2, 2026 Google’s famed former chief scientist Jeff Dean shocked Silicon Valley in August when he left the search giant and launched a startup with a handful of other top researchers. On Wednesday, Dean announced that his startup, Discovery Loop, has now raised a jaw-dropping $1.2 billion seed round for his company. The round was led by ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014",
      "why": [
       "Funding",
-      "Very large figure in headline (about $6,000M: round or valuation)",
-      "Also covered by 1 other outlet(s)"
+      "Very large figure in headline (about $1,200M: round or valuation)"
      ],
      "tags": [
       "Funding"
@@ -192,112 +189,111 @@
     },
     {
      "desk": "Startups",
-     "score": 10,
-     "priority": 83,
-     "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-     "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-     "date": "2026-11-30",
-     "source": "TechCrunch",
-     "label": "Global · Other",
-     "snippet": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-     "lead": "Next-gen CPU startup Nuvacore hits $2.2B valuation Marina Temkin 6:11 AM PST · November 30, 2026 Chip startup Nuvacore , co-founded by former Apple engineers, has raised more than $200 million in a Series A round, led by Coatue, that values the company above $2.2 billion. The startup was founded just eight months ago by Gerard Williams, John Bruno, and Ram Srinivasan, who sold their previous startup, Nuvia, to Qualcomm for $1.4 billion ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2025/10/GettyImages-1370479417.jpg?resize=1200,806",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $2,200M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 83,
-     "title": "ElevenLabs in talks to raise funding at $33bn valuation, reports say",
-     "url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest/",
-     "date": "2026-11-26",
-     "source": "Sifted",
-     "label": "Global · Other",
-     "snippet": "The AI voice startup is reportedly set to kick off fundraising efforts in first quarter of 2027.",
-     "lead": "AI voice startup ElevenLabs is in early talks with investors about a new funding round that could value the company at $33bn — three times the valuation it secured at the beginning of the year.",
-     "image": "https://images.sifted.eu/cdn-cgi/image/width=975,quality=75,fit=cover,format=auto/wp-content/uploads/2026/02/04150650/251222_Eleven-Labs3655-v1-1-e1770217781484.jpg",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $33,000M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 9,
-     "priority": 75,
-     "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
-     "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+     "score": 11,
+     "priority": 73,
+     "title": "SoftBank Mints Over ₹3,700 Cr From Meesho, Lenskart Stake Sale",
+     "url": "https://inc42.com/buzz/softbank-mints-over-%e2%82%b93700-cr-from-meesho-lenskart-stake-sale/",
      "date": "2026-12-02",
-     "source": "TechCrunch Venture",
-     "label": "Global · Climate & Energy",
-     "snippet": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
-     "lead": "Europe’s Planet A looks beyond climate tech with new $215M fund Anna Heim 11:00 PM PST · December 1, 2026 Berlin-based deep tech VC firm Planet A has raised a second fund that differs from its first vintage in two notable ways: it is bigger — €200 million versus €160 million, or $215 million versus $173 million at the time; and its mandate now goes beyond climate tech, TechCrunch learned exclusively. With a portfolio including electric ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Planet-A.jpeg?resize=1200,927",
+     "source": "Inc42",
+     "label": "India · Fintech",
+     "snippet": "The global investment firm has now offloaded stake in each of these two new-age listed companies for a third time this year.",
+     "lead": "SoftBank sold 7.35 Cr shares of Meesho, worth ₹1,881.6 Cr, and 2.62 Cr shares of Lenskart, making ₹1,849.9 Cr The global investment firm has now offloaded stake in each of these two new-age listed companies for a third time this year Motilal Oswal, the Government of Singapore, Societe Generale, BNP Paribas, and Goldman Sachs were among those buying Meesho shares sold by SoftBank",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2024/08/softbank-delhivery-social-.png",
+     "why": [
+      "Acquisition",
+      "Large deal (about $389M)"
+     ],
+     "tags": [
+      "Acquisition",
+      "Fintech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 73,
+     "title": "Azim Premji Commits $1.5 Bn To Premji Invest’s New AI Fund",
+     "url": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/",
+     "date": "2026-12-02",
+     "source": "Inc42",
+     "label": "India · AI & Deeptech",
+     "snippet": "Wipro founder Azim Premji has committed $1.5 Bn (over ₹13,959 Cr) from his endowment to the fifth fund of investment firm, Premji Invest",
+     "lead": "Wipro founder Azim Premji has committed $1.5 Bn (over ₹13,959 Cr) from his endowment to the fifth fund of investment firm, Premji Invest The capital commitment will aid Premji Invest in its bid to increase the firm’s exposure to emerging technologies, particularly AI and the hardware infrastructure The new fund plans to back around 25 companies across early-stage, growth-stage and public markets, as per a Bloomberg report",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Azim-Premji-SM.png",
      "why": [
       "Funding",
-      "Large deal (about $215M)"
+      "Very large figure in headline (about $1,500M: round or valuation)"
      ],
      "tags": [
       "Funding",
-      "Climate & Energy"
+      "AI & Deeptech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 67,
+     "title": "FarMart Nets $35 Mn To Scale AI Stack",
+     "url": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/",
+     "date": "2026-12-03",
+     "source": "Inc42",
+     "label": "India · AI & Deeptech",
+     "snippet": "FarMart raised $35 Mn in a Series C funding round led by IFDK, Orios Capital, BIO, General Catalyst, Omidyar Network and Z47.",
+     "lead": "FarMart raised $35 Mn in a Series C funding round led by IFDK, Orios Capital, and BIO with General Catalyst, Omidyar Network and Z47 also participating The startup claims it is EBITDA profitable with around $500 Mn GOV run rate It will use the capital to scale its AI stack, expand its asset-light supply network, and grow its branded food business",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/farmart-ftr.png",
+     "why": [
+      "Funding",
+      "Sizeable deal (about $35M)"
+     ],
+     "tags": [
+      "Funding",
+      "AI & Deeptech"
      ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 2,
+   "new_today": 16,
    "items": [
     {
      "desk": "Immigration",
-     "score": 6,
-     "priority": 60,
-     "title": "Luxembourg work permits under the new rules from 5 December",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMHR6enJfSGVTb1M3MTZoeE9EZ1VPa2VHRnVTb2tkX0t1VG9LWVRicWEyREpGMEh1LTJpM0tiaVNVVkFOYTdwMDVCOENDUno0RVl0ZVFNcE1zclh6S2cyMmJDTkhzUURuVVVhWXNRYU4ydWMtTTExQ2QxTUx1TjZFSVo3VmJaSHljUndYUU9xaEltaUtP?oc=5",
-     "date": "2026-12-01",
-     "source": "Paperjam.lu",
-     "label": "Luxembourg",
-     "snippet": "Workers from outside the EU will be able to obtain an initial Luxembourg residence and work permit valid for up to two years, double the current maximum. The law takes effect on 5 December. It shortens the decision deadline for complete applications, protects workers’ residence rights if they lose their jobs and sets new rules for changin",
-     "lead": "From 5 December, Luxembourg’s first residence and work permit for salaried workers from outside the EU will be valid for up to two years. In most cases, holders will have to spend six months with their first employer before switching jobs. (Photo: Shutterstock) Workers from outside the EU will be able to obtain an initial Luxembourg residence and work permit valid for up to two years, double the current maximum. The law takes effect on ...",
-     "image": "https://assets.paperjam.lu/images/articles/luxembourg-work-permits-under-the-new-rules-from-5-december/0.5/0.5/600/400/837342.jpg",
+     "score": 7,
+     "priority": 70,
+     "title": "New Zealand Permanent Resident Visa: NZ$1m Investment Route Ends May 2027",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdy1tMWJDdlYxOG02cUFsLW1QalVNYXdfYk1PckVJOUhpZ0c4cV85S0ZKVm5sZlJvT2F0OXRVZXlLRXBEUE02YjZSblExUnpWMnVPekZOY0NsOGdFdC1vZ1ZtS2JJSGF0Q01GZ1R5NG0ySURXQ0FEVWZlUjJtdzRxWkxhcFc4ZWtVUnkxdmhXRUxkREFPQ2FpbU1IdzFIODB0WWlKTGx2OA?oc=5",
+     "date": "2026-12-03",
+     "source": "IMI Daily",
+     "label": "New Zealand",
+     "snippet": "New Zealand will suspend the NZ$1m investment and business routes to permanent residence on May 30, 2027. Australia also tightened rules for former PRs.",
+     "lead": "Australia also shut an onshore route back to permanent residence for some former residents from November 28, 2026. Copy link Australian citizens and permanent residents (PRs) who enter New Zealand are treated as New Zealand residents. For years, they could turn that into New Zealand permanent residence by investing NZ$1 million there for two years. Immigration New Zealand (INZ) will suspend that route and a second one for business ...",
+     "image": "https://www.imidaily.com/wp-content/uploads/2026/11/beehive-wellington-nz-pr-route.jpg",
      "why": [
-      "Affects work visas",
-      "Announces a change"
+      "Affects permanent residence"
      ],
      "tags": [
-      "Work visa",
-      "Luxembourg"
+      "PR / Settlement",
+      "New Zealand"
      ]
     },
     {
      "desk": "Immigration",
-     "score": 6,
-     "priority": 60,
-     "title": "What do Austrians think about relaxing citizenship rules?",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa0g1MkNzTmVxbnpEV1JmNzJ6MVY4QWxtaXRpX2tCNThOR04zWnhnNHdSeF9UMGFGTEVOSjFpaV8tN1M4VS1IM3UxN3pWdTZ4YnlOVEJhSDh3djNSczNHc0E1V1kxQkoyZzlyVDctS1NrRDdkeEU5YjdqQ3cwZTJ1d2hMYVJpWlkzd0VnVGVjXzRBbGM?oc=5",
-     "date": "2026-12-01",
-     "source": "The Local Austria",
-     "label": "Austria",
-     "snippet": "Austria holds some of the toughest naturalisation rules in the world. While many foreign residents and campaigners have long-called for the rules to be relaxed, a new survey offers insight into what the Austrian public thinks about changing the law.",
-     "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source Austria holds some of the toughest naturalisation rules in the world. While many foreign residents and campaigners have long-called for the rules to be relaxed, a new survey offers insight into what the Austrian ...",
-     "image": null,
+     "score": 7,
+     "priority": 70,
+     "title": "Citizenship: Luxembourg suspends Picuso case pending Servaso",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uNzFzRFFnRHkxWl8zeU1UZUs5SXFfbW1ZTU9UV0pCT3FESTBkay1nV0YydHNJdWNveHl4NExiQzNGTjY1ZE8xNjhaZE1GLTgzUFZveHBsUEFWakx6SkRBRXplRF9KOUNKai04dHUzM2JHZw?oc=5",
+     "date": "2026-12-03",
+     "source": "Insieme",
+     "label": "Luxembourg",
+     "snippet": "The president of the Court of Justice of the European Union has issued a decision that, in the defense attorneys’ view, strengthens the prospect of a joint examination of two cases challenging Italy’s citizenship reform The president of the Court of Justice of the European Union (CJEU) ordered the suspension of case C-816/26, known as […]",
+     "lead": "T he president of the Court of Justice of the European Union (CJEU) ordered the suspension of case C-816/26, known as Picuso , on Tuesday, December 1, until the written phase of case C-1083/26, Servaso , has concluded. The decision, communicated to attorneys Alfonso Celotto and Maria Stella La Malfa, establishes a direct link between two cases that reached Luxembourg through different routes but both challenge the effects of Italy’s ...",
+     "image": "https://www.insieme.com.br/wp-content/uploads/2026/12/picuso_servaso_pastas_illustracao.jpg",
      "why": [
       "Affects citizenship"
      ],
      "tags": [
       "Citizenship",
-      "Austria"
+      "Luxembourg"
      ]
     },
     {
@@ -318,26 +314,6 @@
      "tags": [
       "PR / Settlement",
       "Finland"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 60,
-     "title": "Indonesian E-Passport Holders Can Register for Japan Visa Waiver",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObkFkVkFVeFBoZVBpUzlSODR0UHJWOHR5aC1reFF3eVp2XzlkcEtXcEtjYnFFZ0hob2JvSm1XbUcxamFaZEhJRFk1ajJKS0ZZUXh6MVZzcUNhSlIyRml4UG1WeUUwS09uNW9hTWJYb3RFVGE2Sy14Qk04UFNERmZKVXpCZWpldmJETWxuUTVOcEc?oc=5",
-     "date": "2026-12-01",
-     "source": "JournalArta",
-     "label": "Japan",
-     "snippet": "Eligible Indonesian e-passport holders can register for a Japan visa waiver before travel for short visits of up to 15 days. JAKARTA — Indonesian e-passport…",
-     "lead": "Eligible Indonesian e-passport holders can register online for a visa exemption for short trips to Japan, with stays limited to 15 days. JAKARTA — Indonesian e-passport holders who meet Japan’s requirements can register before departure for a visa exemption covering short visits of up to 15 days, an option for travelers visiting for tourism, business or family trips. The exemption requires advance registration; holding an electronic ...",
-     "image": "https://journalarta.com/wp-content/uploads/2026/12/e-paspor-ri-memudahkan-autogate-dan-kunjungan-ke-jepang-c3aae0-ja-discover-1200x675.jpg",
-     "why": [
-      "Affects citizenship"
-     ],
-     "tags": [
-      "Citizenship",
-      "Japan"
      ]
     }
    ]
@@ -438,24 +414,24 @@
  "items": [
   {
    "desk": "Startups",
-   "score": 12,
+   "score": 15,
    "priority": 100,
-   "title": "AI data startup Eon raises $250M at $7B valuation",
-   "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-   "date": "2026-12-02",
-   "source": "TechCrunch",
-   "label": "Global · AI & Deeptech",
-   "snippet": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
-   "lead": "Eon, a startup that offers sophisticated data backup and recovery tools that also turns this data into AI-ready context, has raised a $250 million round at a $7 billion valuation, it announced on Tuesday. The round was led by Georgian, a firm that that only invests in six companies a year then helps them with in-house AI/ML engineers and other technical expertise. Sequoia Capital, Lightspeed Venture Partners, Greenoaks, Elad Gil, among ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Eon-Founders.jpeg?resize=1200,803",
+   "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
+   "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
+   "date": "2026-12-03",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares.",
+   "lead": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares. Team YS 17720 Stories Thursday December 03, 2026 , 2 min Read Fintech company Razorpay aims to raise Rs 2,700 crore through a fresh issue of shares in its upcoming initial public offering (IPO), following the filing of its updated ...",
+   "image": "https://images.yourstory.com/cs/286/d99b1110116911ed9e63f54395117598/RazorpayCEO1600x900-1787059930676.jpg",
    "why": [
-    "Funding",
-    "Very large figure in headline (about $7,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
+    "IPO & Listing",
+    "Large deal (about $284M)",
+    "Valuation, listing or profitability signal",
+    "Also covered by 1 other outlet(s)"
    ],
    "tags": [
-    "Funding",
-    "AI & Deeptech"
+    "IPO & Listing"
    ],
    "rank": 1,
    "must_read": true
@@ -532,95 +508,27 @@
   },
   {
    "desk": "Startups",
-   "score": 12,
-   "priority": 100,
-   "title": "Haleon In Talks To Acquire Controlling Stake In HealthKart At $1.4 Bn Valuation: Report",
-   "url": "https://inc42.com/buzz/haleon-in-talks-to-acquire-controlling-stake-in-healthkart-at-1-4-bn-valuation-report/",
-   "date": "2026-11-27",
+   "score": 14,
+   "priority": 93,
+   "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
+   "url": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/",
+   "date": "2026-12-03",
    "source": "Inc42",
-   "label": "India · Health & Wellness",
-   "snippet": "Haleon is reportedly in talks to acquire a controlling stake in HealthKart at a $1.4 Bn valuation, as the nutrition startup weighs an IPO.",
-   "lead": "UK-based consumer healthcare major Haleon is reportedly in early talks to acquire a controlling stake in HealthKart at a valuation of $1.2 Bn to $1.4 Bn A deal would give Haleon control of nutrition brands including MuscleBlaze, HK Vitals, and Gritzo, alongside HealthKart’s online marketplace and offline retail network HealthKart is also exploring an IPO through a dual-track process. A complete sale is under consideration, with the ...",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2024/04/healthkart.png",
+   "label": "India · Fintech",
+   "snippet": "Razorpay has filed its UDP-I for a ₹2,700 Cr fresh issue and an OFS of 30.64 Cr shares, with Tiger Global and Ribbit Capital among the sellers",
+   "lead": "Razorpay’s UDRHP proposes a ₹2,700 Cr fresh issue and an OFS of up to 30.6 Cr shares, including sales by both cofounders The fintech plans to fund cloud infrastructure, AI tools, international expansion, and brand building with IPO proceeds H1 FY27 operating revenue rose 9.8% YoY to ₹2,408 Cr, while consolidated net loss narrowed 24.4% to ₹169.9 Cr",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Razorpay-IPO-social.jpg",
    "why": [
-    "Acquisition",
-    "Very large figure in headline (about $1,400M: round or valuation)",
+    "IPO & Listing",
+    "Large deal (about $284M)",
     "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "Acquisition",
-    "Health & Wellness"
+    "IPO & Listing",
+    "Fintech"
    ],
    "rank": 5,
    "must_read": true
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 92,
-   "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-   "date": "2026-12-03",
-   "source": "TechCrunch",
-   "label": "Global · Other",
-   "snippet": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
-   "lead": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed Julie Bort 1:42 PM PST · December 2, 2026 Google’s famed former chief scientist Jeff Dean shocked Silicon Valley in August when he left the search giant and launched a startup with a handful of other top researchers. On Wednesday, Dean announced that his startup, Discovery Loop, has now raised a jaw-dropping $1.2 billion seed round for his company. The round was led by ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $1,200M: round or valuation)"
-   ],
-   "tags": [
-    "Funding"
-   ],
-   "rank": 6,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 92,
-   "title": "SoftBank Mints Over ₹3,700 Cr From Meesho, Lenskart Stake Sale",
-   "url": "https://inc42.com/buzz/softbank-mints-over-%e2%82%b93700-cr-from-meesho-lenskart-stake-sale/",
-   "date": "2026-12-02",
-   "source": "Inc42",
-   "label": "India · Fintech",
-   "snippet": "The global investment firm has now offloaded stake in each of these two new-age listed companies for a third time this year.",
-   "lead": "SoftBank sold 7.35 Cr shares of Meesho, worth ₹1,881.6 Cr, and 2.62 Cr shares of Lenskart, making ₹1,849.9 Cr The global investment firm has now offloaded stake in each of these two new-age listed companies for a third time this year Motilal Oswal, the Government of Singapore, Societe Generale, BNP Paribas, and Goldman Sachs were among those buying Meesho shares sold by SoftBank",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2024/08/softbank-delhivery-social-.png",
-   "why": [
-    "Acquisition",
-    "Large deal (about $389M)"
-   ],
-   "tags": [
-    "Acquisition",
-    "Fintech"
-   ],
-   "rank": 7,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 92,
-   "title": "Azim Premji Commits $1.5 Bn To Premji Invest’s New AI Fund",
-   "url": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/",
-   "date": "2026-12-02",
-   "source": "Inc42",
-   "label": "India · AI & Deeptech",
-   "snippet": "Wipro founder Azim Premji has committed $1.5 Bn (over ₹13,959 Cr) from his endowment to the fifth fund of investment firm, Premji Invest",
-   "lead": "Wipro founder Azim Premji has committed $1.5 Bn (over ₹13,959 Cr) from his endowment to the fifth fund of investment firm, Premji Invest The capital commitment will aid Premji Invest in its bid to increase the firm’s exposure to emerging technologies, particularly AI and the hardware infrastructure The new fund plans to back around 25 companies across early-stage, growth-stage and public markets, as per a Bloomberg report",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Azim-Premji-SM.png",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $1,500M: round or valuation)"
-   ],
-   "tags": [
-    "Funding",
-    "AI & Deeptech"
-   ],
-   "rank": 8,
-   "must_read": false
   },
   {
    "desk": "Advisory",
@@ -642,7 +550,7 @@
    "tags": [
     "Debt & Bonds"
    ],
-   "rank": 9,
+   "rank": 6,
    "must_read": false
   },
   {
@@ -666,7 +574,30 @@
    "tags": [
     "Debt & Bonds"
    ],
-   "rank": 10,
+   "rank": 7,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 9,
+   "priority": 90,
+   "title": "Australia introduces Rs 92,000 additional visa fee: Will Indian students and applicants be affected?",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdVgzRUpEWTY2eEx6WHJINk1PaTVFMjB2dkRVU19ISkZna2NRaUxZZTlKMlJYcVdzSVk4YWhYTDZxaGVaQlc2emF5Ukt2c1F2T0h0TlAtcmV0bldXTnhwUThHWDhSbDJYU0N5dUJDYXl3elI4WlY5OEF4LVUyMGttWGo4UThDZUtvcUZhcFVmQTZIT1AzNmRSY2o4ajBPWDVlNGVTUkdaX3ZkTDlTcjQ1Z2JmSnZrU3FlUVVRbnBzZjVza1BBNlF2Y0Zwd0tIWmtBbDZPWlpnekswSjFYOEotTDYxWEYyOThGWnRZ0gHwAUFVX3lxTE90d1JpejM1bHJsU3p3dUJOMXllaWVtbnhocTlONXhmSmpSNGRsTG1lME9BdVBhS3lxT0xkaHhEVEdZVElLY2cxZ3VaaFhPaVEwZnhKS3BlakpZcFZmek5DZlpfQ1I2WnowVW1EVVRFaEd5WEtQM1ZlWUpvSFVFdnl0dkpyeUR0RXBLeVE2RzYtTTNWUkJhSzFyaDByMXN5RTBBaU9hSmNoX0c2bXhVMmV1bXhLZmxvajFsNVdBTi1TNXIxdlVPbzZfWmF1dzdMc1lfTUNIdVpwaWNKa3dKc09ZUGk0R3BuekJRMXVFeWN6WQ?oc=5",
+   "date": "2026-12-03",
+   "source": "Moneycontrol.com",
+   "label": "Australia",
+   "snippet": "Indian students and graduates applying for certain Australian visas from within the country could now face an additional A$1,500 bill. Here is who will have to pay, which applicants are exempt and why universities have criticised the move.",
+   "lead": "You are using an outdated browser. Please upgrade your browser to improve your experience and security. Start --> Quotes Mutual Funds ETFs Commodities Futures & Options Unlisted Shares Currency News Topic Cryptocurrency Forum Notices Videos Glossary All My Alerts Go Ad-Free Hello, Login Hello, Login Log-in or Sign-Up My Account Discover the secret world of unlisted shares — analyse India's top pre-IPO companies and invest before they ...",
+   "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261203114359_australia-visa-2.jpg",
+   "why": [
+    "Announces a change",
+    "Mentions India or Indians"
+   ],
+   "tags": [
+    "Student / Graduate",
+    "Australia"
+   ],
+   "rank": 8,
    "must_read": false
   },
   {
@@ -690,31 +621,30 @@
     "Citizenship",
     "Spain"
    ],
-   "rank": 11,
+   "rank": 9,
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 9,
-   "priority": 90,
-   "title": "Archbishop Makarios of Australia reportedly approved for Turkish citizenship",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc2pkWV9BcEItUDBJNUdxUEFNamNwU2ZORldnR2RBaTBNZmpiYUJRRkh1bG85bE1CbEJ1b3lUbENJaXV6Y2s4YU4tcFcyd3JKbmRZOURQZXQxS0VWSW1zT0xyb2lNVDFOZWxsanVVSFVmZTZBajZyU2dDTXhQQmVpWklMbG8wSm01Wmtra1BVSjFLZkh4cUZTUTBXbUw0bGlJVmlRTUR5ZndOWkNYU0MtaF9ZSmtKYlpKbW9kcVZB?oc=5",
-   "date": "2026-11-30",
-   "source": "The Greek Herald",
-   "label": "Australia",
-   "snippet": "Archbishop Makarios of Australia's application for Turkish citizenship has reportedly received approval from the Turkish Presidency.",
-   "lead": "His Eminence Archbishop Makarios of Australia is among a group of Ecumenical Patriarchate hierarchs and clergy whose applications for Turkish citizenship have reportedly received approval from the Turkish Presidency. The development follows Archbishop Makarios’ acquisition of Australian citizenship at a ceremony in Sydney involving Home Affairs Minister Tony Burke , as previously reported by The Greek Herald. Born in Heraklion, Crete, ...",
-   "image": "https://greekherald.com.au/wp-content/uploads/2026/11/archbishop-makarios-turkish-citizenship.jpeg",
+   "desk": "Startups",
+   "score": 13,
+   "priority": 87,
+   "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+   "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+   "date": "2026-12-03",
+   "source": "TechCrunch",
+   "label": "India · Other",
+   "snippet": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+   "lead": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut Jagmeet Singh 9:00 PM PST · December 2, 2026 Tiger Global is in talks to lead a new funding round for fintech BharatPe at a steep discount to its peak valuation, TechCrunch has learned. This would mark a rare investment by the New York-based firm into an Indian startup. BharatPe is looking to raise around $100 million in a round that would value the New Delhi-based ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/bharatpe-app.jpg?resize=1200,800",
    "why": [
-    "Affects citizenship",
-    "Announces a change",
-    "Major story (24 headlines that day)"
+    "Funding",
+    "Large deal (about $100M)",
+    "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "Citizenship",
-    "Australia"
+    "Funding"
    ],
-   "rank": 12,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -737,7 +667,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 13,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -761,27 +691,72 @@
    "tags": [
     "REITs & InvITs"
    ],
+   "rank": 12,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 80,
+   "title": "Equity Payday: 1,825+ Startup Employees Unlocked $212 Mn In 2026",
+   "url": "https://inc42.com/buzz/equity-payday-1825-startup-employees-unlocked-212-mn-in-2026/",
+   "date": "2026-12-03",
+   "source": "Inc42",
+   "label": "India · Other",
+   "snippet": "Fifteen Indian startups conducted ESOP buybacks this year, helping more than 1,800 employees unlock wealth worth over ₹1,975 Cr",
+   "lead": "15 Indian startups rolled ESOP buybacks and liquidity programmes worth $212.4 Mn in 2026, covering 1,825+ employees The programmes offered employees a route to monetise their equity holdings without waiting for an IPO Programme values rose 40% from 2025 in rupee terms, though the 2026 total includes BrowserStack’s undisclosed investor liquidity component",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ESOP-Buybacks-Soc-100.jpg",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $212M)"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 13,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 8,
+   "priority": 80,
+   "title": "Potapova controversy: Who can get Austrian citizenship without living in Austria or speaking German?",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRG9KSlFUdE8wb0Q3VklodGpjUVhBa09XX0lPUTJwWDNJSnV3YUJvTUk4SVdGQmdQVXRiWWtCck1PNzhXcGdhZXNIekNGdzMyR2FHM2p2LVZESFRRdHBDOGNHYmxDdTJWZm04MDF0U2hram52Zy1hSTk3VmpfNTE1ZWdTZzFtTDFTTFlJbFFIQ2IybHY2WS10aUx1enNlQ3BuOHJvU0U1Zktjb3lRMEpN?oc=5",
+   "date": "2026-12-03",
+   "source": "The Local Austria",
+   "label": "Austria",
+   "snippet": "For the vast majority of foreigners, becoming Austrian involves being a resident for many years, proving their German-language skills and giving up their original nationality. A small number of applicants are exempt from all three requirements.",
+   "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source For the vast majority of foreigners, becoming Austrian involves being a resident for many years, proving their German-language skills and giving up their original nationality. A small number of applicants are exempt ...",
+   "image": null,
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "Austria"
+   ],
    "rank": 14,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 10,
-   "priority": 83,
-   "title": "Anthropic’s CFO Krishna Rao Nets $75.2 Mn In Post-IPO Share Sale",
-   "url": "https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale/",
+   "score": 12,
+   "priority": 80,
+   "title": "AI data startup Eon raises $250M at $7B valuation",
+   "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
    "date": "2026-12-02",
-   "source": "Inc42",
-   "label": "India · AI & Deeptech",
-   "snippet": "His remaining equity holdings, including stock options and unvested awards, are estimated to be worth $1.61 Bn",
-   "lead": "Anthropic CFO Krishna Rao sold 830,000 shares worth over $75 Mn after exercising stock options at $1.299 apiece Rao made an estimated $74.1 Mn after accounting for the cost of exercising the options, before taxes His remaining equity holdings, including stock options and unvested awards, are estimated to be worth $1.61 Bn",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/social.jpg",
+   "source": "TechCrunch",
+   "label": "Global · AI & Deeptech",
+   "snippet": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+   "lead": "Eon, a startup that offers sophisticated data backup and recovery tools that also turns this data into AI-ready context, has raised a $250 million round at a $7 billion valuation, it announced on Tuesday. The round was led by Georgian, a firm that that only invests in six companies a year then helps them with in-house AI/ML engineers and other technical expertise. Sequoia Capital, Lightspeed Venture Partners, Greenoaks, Elad Gil, among ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Eon-Founders.jpeg?resize=1200,803",
    "why": [
-    "IPO & Listing",
-    "Sizeable deal (about $75M)"
+    "Funding",
+    "Very large figure in headline (about $7,000M: round or valuation)",
+    "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "IPO & Listing",
+    "Funding",
     "AI & Deeptech"
    ],
    "rank": 15,
@@ -811,6 +786,30 @@
    "must_read": false
   },
   {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 80,
+   "title": "Haleon In Talks To Acquire Controlling Stake In HealthKart At $1.4 Bn Valuation: Report",
+   "url": "https://inc42.com/buzz/haleon-in-talks-to-acquire-controlling-stake-in-healthkart-at-1-4-bn-valuation-report/",
+   "date": "2026-11-27",
+   "source": "Inc42",
+   "label": "India · Health & Wellness",
+   "snippet": "Haleon is reportedly in talks to acquire a controlling stake in HealthKart at a $1.4 Bn valuation, as the nutrition startup weighs an IPO.",
+   "lead": "UK-based consumer healthcare major Haleon is reportedly in early talks to acquire a controlling stake in HealthKart at a valuation of $1.2 Bn to $1.4 Bn A deal would give Haleon control of nutrition brands including MuscleBlaze, HK Vitals, and Gritzo, alongside HealthKart’s online marketplace and offline retail network HealthKart is also exploring an IPO through a dual-track process. A complete sale is under consideration, with the ...",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2024/04/healthkart.png",
+   "why": [
+    "Acquisition",
+    "Very large figure in headline (about $1,400M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Acquisition",
+    "Health & Wellness"
+   ],
+   "rank": 17,
+   "must_read": false
+  },
+  {
    "desk": "Policy",
    "score": 11,
    "priority": 69,
@@ -830,7 +829,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 17,
+   "rank": 18,
    "must_read": false
   },
   {
@@ -853,7 +852,7 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 18,
+   "rank": 19,
    "must_read": false
   },
   {
@@ -875,28 +874,6 @@
    ],
    "tags": [
     "Banking & Rates"
-   ],
-   "rank": 19,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 6,
-   "priority": 60,
-   "title": "New Zealand Suspends Two Permanent Resident Visa Pathways",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ2djNGVXcTNVYWktY01Kc0FkbUxIZHFMeDVZQTlEZ01SbkRuQThfc3BEYzNHZENXMmsxWEhqejc0cVJSTmZlSkhYLXpYTml3Q0VzcEJaWFBWQXlOUmVVaDh5OWdaLXdKc19fZi1BRjNqajVOOGNsd2xTdnFYdS1Ba3Ewaw?oc=5",
-   "date": "2026-12-02",
-   "source": "Erickson Immigration Group",
-   "label": "New Zealand",
-   "snippet": "From May 30, 2027, New Zealand will suspend the investment and business ways of showing commitment for Permanent Resident Visas.",
-   "lead": "",
-   "image": "https://eiglaw.com/wp-content/uploads/2023/08/New-Zealand.png",
-   "why": [
-    "Affects permanent residence"
-   ],
-   "tags": [
-    "PR / Settlement",
-    "New Zealand"
    ],
    "rank": 20,
    "must_read": false
@@ -949,20 +926,20 @@
    "desk": "Policy",
    "score": 8,
    "priority": 50,
-   "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102",
-   "date": "2026-12-02",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "",
+   "title": "Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345030",
+   "date": "2026-12-03",
+   "source": "PIB",
+   "label": "Tax, Duties & Trade",
+   "snippet": "A delegation from the Office of the United States Trade Representative (USTR), headed by its Chief Negotiator, Mr. Brendan Lynch, was in India from 30th November to 2nd December 2026 for advancing the",
+   "lead": "Ministry of Commerce & Industry Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi Posted On: 03 DEC 2026 11:38AM by PIB Delhi A delegation from the Office of the United States Trade Representative (USTR), headed by its Chief Negotiator, Mr. Brendan Lynch, was in India from 30th November to 2nd December 2026 for advancing the discussions on the India-U.S. Bilateral Trade Agreement (BTA). ...",
    "image": null,
    "why": [
-    "New law or act",
-    "Regulator: RBI"
+    "Trade agreement",
+    "Commerce"
    ],
    "tags": [
-    "Banking & Rates"
+    "Tax, Duties & Trade"
    ],
    "rank": 23,
    "must_read": false
