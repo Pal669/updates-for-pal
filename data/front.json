@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "built": "2026-12-04 03:52 IST",
+ "built": "2026-12-04 06:28 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -26,23 +26,23 @@
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.87,
-   "change_pct": 0.38,
+   "value": 92.99,
+   "change_pct": 0.5,
    "asof": "04 Dec 03:00 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 90.15,
-   "change_pct": -5.43,
-   "asof": "04 Dec 03:29 IST"
+   "value": 90.18,
+   "change_pct": -5.4,
+   "asof": "04 Dec 06:05 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3759.0,
-   "change_pct": 2.16,
-   "asof": "04 Dec 03:29 IST"
+   "value": 3763.0,
+   "change_pct": 2.28,
+   "asof": "04 Dec 06:18 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -167,8 +167,51 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 1,
+   "new_today": 4,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 86,
+     "title": "Haleon In Talks To Acquire Controlling Stake In HealthKart At $1.4 Bn Valuation: Report",
+     "url": "https://inc42.com/buzz/haleon-in-talks-to-acquire-controlling-stake-in-healthkart-at-1-4-bn-valuation-report/",
+     "date": "2026-11-27",
+     "source": "Inc42",
+     "label": "India · Health & Wellness",
+     "snippet": "Haleon is reportedly in talks to acquire a controlling stake in HealthKart at a $1.4 Bn valuation, as the nutrition startup weighs an IPO.",
+     "lead": "UK-based consumer healthcare major Haleon is reportedly in early talks to acquire a controlling stake in HealthKart at a valuation of $1.2 Bn to $1.4 Bn A deal would give Haleon control of nutrition brands including MuscleBlaze, HK Vitals, and Gritzo, alongside HealthKart’s online marketplace and offline retail network HealthKart is also exploring an IPO through a dual-track process. A complete sale is under consideration, with the ...",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2024/04/healthkart.png",
+     "why": [
+      "Acquisition",
+      "Very large figure in headline (about $1,400M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Acquisition",
+      "Health & Wellness"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 79,
+     "title": "T. Rowe Price raises $880M for late-stage startups",
+     "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+     "date": "2026-12-04",
+     "source": "TechCrunch Venture",
+     "label": "Global · Fintech",
+     "snippet": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+     "lead": "T. Rowe Price, the 89-year-old Baltimore company best known for mutual funds, has been writing checks to startups for years; now it has a fund dedicated to the more established ones. The firm said Thursday that it closed its Private Opportunities Fund with about $880 million from clients worldwide. T. Rowe says its the firm’s first dedicated vehicle for late-stage private investments. It’s a surprising revelation, given startup funding ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $880M: round or valuation)"
+     ],
+     "tags": [
+      "Funding",
+      "Fintech"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 11,
@@ -210,52 +253,12 @@
       "Funding",
       "AI & Deeptech"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 71,
-     "title": "Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO",
-     "url": "https://inc42.com/buzz/travelstack-raises-%e2%82%b9298-cr-from-anchor-investors-ahead-of-ipo/",
-     "date": "2026-12-03",
-     "source": "Inc42",
-     "label": "India · Other",
-     "snippet": "Travel tech company Travelstack Tech has netted ₹298.2 Cr from anchor investors ahead of opening its IPO for bidding tomorrow (December 4).",
-     "lead": "The travel tech startup allotted 1.7 Cr shares to 18 anchor investors at ₹174 apiece ahead of opening its IPO Of the total anchor allocation, 1.17 Cr shares, or 68.75%, were allotted to five domestic mutual funds through a total of 13 schemes HDFC Mutual Fund lapped up over 25% of the anchor round, investing about ₹75 Cr",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/12/Travel-Plus-social.jpg",
-     "why": [
-      "IPO & Listing",
-      "Sizeable deal (about $31M)"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 71,
-     "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-     "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-     "date": "2026-12-03",
-     "source": "TechCrunch",
-     "label": "Global · Other",
-     "snippet": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
-     "lead": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed Julie Bort 1:42 PM PST · December 2, 2026 Google’s famed former chief scientist Jeff Dean shocked Silicon Valley in August when he left the search giant and launched a startup with a handful of other top researchers. On Wednesday, Dean announced that his startup, Discovery Loop, has now raised a jaw-dropping $1.2 billion seed round for his company. The round was led by ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $1,200M: round or valuation)"
-     ],
-     "tags": [
-      "Funding"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 1,
+   "new_today": 3,
    "items": [
     {
      "desk": "Immigration",
@@ -498,9 +501,9 @@
    "date": "2026-12-02",
    "source": "Dailyhunt",
    "label": "Debt & Bonds",
-   "snippet": "",
-   "lead": "",
-   "image": null,
+   "snippet": "Mumbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary poli",
+   "lead": "M umbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary policy review as part of an expected 50-75 bps tightening cycle over the next six months, while the 10-year government bond yield is expected to remain range-bound between 7.10 per cent and 7.50 per cent through March, Deepak Agrawal, CIO-Debt at Kotak Mutual Fund, said in an ...",
+   "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/fe/79/a3/fe79a3bc1586785654045e633ef9f037b12c53fec33c5251c3605b34c6ecede6.webp",
    "why": [
     "Regulator: SEBI or RBI",
     "Interest-rate decision",
@@ -540,6 +543,29 @@
    "desk": "Startups",
    "score": 13,
    "priority": 93,
+   "title": "Inference startup Baseten raises $3B at $30B valuation",
+   "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+   "date": "2026-12-04",
+   "source": "TechCrunch",
+   "label": "Global · Other",
+   "snippet": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+   "lead": "AI inference startup Baseten has raised a $3 billion Series G across two tranches, one at a $26 billion valuation and another at a $30 billion valuation. The round was led by Sands Capital and Altimeter Capital. This new raise comes just six months after it nabbed $1.5 billion in two tranches at $11 billion and $13 billion valuations in June. That previous round was also led by Altimeter Capital, along with Conviction, Spark Capital, ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $30,000M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding"
+   ],
+   "rank": 7,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 13,
+   "priority": 93,
    "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
    "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
    "date": "2026-12-04",
@@ -556,7 +582,7 @@
    "tags": [
     "Funding"
    ],
-   "rank": 7,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -580,7 +606,7 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 8,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -604,7 +630,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 9,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -627,7 +653,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 10,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -651,7 +677,7 @@
     "Funding",
     "SaaS & Enterprise"
    ],
-   "rank": 11,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -673,30 +699,6 @@
    ],
    "tags": [
     "Funding"
-   ],
-   "rank": 12,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 86,
-   "title": "Haleon In Talks To Acquire Controlling Stake In HealthKart At $1.4 Bn Valuation: Report",
-   "url": "https://inc42.com/buzz/haleon-in-talks-to-acquire-controlling-stake-in-healthkart-at-1-4-bn-valuation-report/",
-   "date": "2026-11-27",
-   "source": "Inc42",
-   "label": "India · Health & Wellness",
-   "snippet": "Haleon is reportedly in talks to acquire a controlling stake in HealthKart at a $1.4 Bn valuation, as the nutrition startup weighs an IPO.",
-   "lead": "UK-based consumer healthcare major Haleon is reportedly in early talks to acquire a controlling stake in HealthKart at a valuation of $1.2 Bn to $1.4 Bn A deal would give Haleon control of nutrition brands including MuscleBlaze, HK Vitals, and Gritzo, alongside HealthKart’s online marketplace and offline retail network HealthKart is also exploring an IPO through a dual-track process. A complete sale is under consideration, with the ...",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2024/04/healthkart.png",
-   "why": [
-    "Acquisition",
-    "Very large figure in headline (about $1,400M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Acquisition",
-    "Health & Wellness"
    ],
    "rank": 13,
    "must_read": false
