@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "built": "2026-12-04 06:58 IST",
+ "built": "2026-12-04 17:14 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,43 +12,43 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25670.0,
-   "change_pct": -0.86,
-   "asof": "03 Dec 15:31 IST"
+   "value": 25699.0,
+   "change_pct": 0.2,
+   "asof": "04 Dec 15:31 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 83631.0,
-   "change_pct": -1.01,
-   "asof": "03 Dec 15:32 IST"
+   "value": 83797.0,
+   "change_pct": 0.52,
+   "asof": "04 Dec 15:32 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.99,
-   "change_pct": 0.5,
-   "asof": "04 Dec 03:00 IST"
+   "value": 92.97,
+   "change_pct": -0.02,
+   "asof": "04 Dec 15:31 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 90.36,
-   "change_pct": -5.21,
-   "asof": "04 Dec 06:48 IST"
+   "value": 90.83,
+   "change_pct": -2.27,
+   "asof": "04 Dec 17:04 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3758.0,
-   "change_pct": 2.14,
-   "asof": "04 Dec 06:48 IST"
+   "value": 3679.0,
+   "change_pct": -2.43,
+   "asof": "04 Dec 17:04 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
    "value": 5.08,
-   "change_pct": -0.0,
+   "change_pct": 0.0,
    "asof": "04 Dec 01:29 IST"
   }
  ],
@@ -79,9 +79,50 @@
  },
  "desks": {
   "Policy": {
-   "total": 454,
-   "new_today": 0,
+   "total": 461,
+   "new_today": 7,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 53,
+     "title": "TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344201",
+     "date": "2026-12-01",
+     "source": "PIB",
+     "label": "Infrastructure & Transport",
+     "snippet": "The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations,",
+     "lead": "Ministry of Communications TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026” Posted On: 01 DEC 2026 2:06PM by PIB Delhi The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”. ...",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Rule change"
+     ],
+     "tags": [
+      "Infrastructure & Transport"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 53,
+     "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
+     "date": "2026-11-27",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Notifications - Reserve Bank of India",
+     "lead": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 , where under banks have been directed to undertake diligence measures, monitor the transactions meticulously to identify the accounts, which are operated as Money ...",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 8,
@@ -107,56 +148,16 @@
      "desk": "Policy",
      "score": 7,
      "priority": 47,
-     "title": "Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345030",
-     "date": "2026-12-03",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "A delegation from the Office of the United States Trade Representative (USTR), headed by its Chief Negotiator, Mr. Brendan Lynch, was in India from 30th November to 2nd December 2026 for advancing the",
-     "lead": "Ministry of Commerce & Industry Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi Posted On: 03 DEC 2026 11:38AM by PIB Delhi A delegation from the Office of the United States Trade Representative (USTR), headed by its Chief Negotiator, Mr. Brendan Lynch, was in India from 30th November to 2nd December 2026 for advancing the discussions on the India-U.S. Bilateral Trade Agreement (BTA). ...",
-     "image": null,
-     "why": [
-      "Trade agreement",
-      "Commerce"
-     ],
-     "tags": [
-      "Tax, Duties & Trade"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 7,
-     "priority": 47,
-     "title": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on December 04, 2026",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64110",
-     "date": "2026-12-03",
+     "title": "RBI releases the results of Forward Looking Surveys",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64123",
+     "date": "2026-12-04",
      "source": "RBI",
      "label": "Banking & Rates",
      "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 04, 2026 (Friday). As per the extant scheme of underwriting commitment notified on November 14, 2007, the amounts of Minimum Underwriting Commitment (MUC) and the minimum bidding commitment under Additional Competitive Underwriting (ACU) auction, applicable to each Primary Dealer (PD), are as under: ...",
+     "lead": "The Reserve Bank of India today released on its website the results of the following Surveys: Survey of Professional Forecasters on Macroeconomic Indicators – Results of the 103rd Round 1 The Survey results are based on the feedback received from the respondents to the Surveys and do not necessarily reflect the views of the Reserve Bank of India.",
      "image": null,
      "why": [
-      "Regulator: RBI",
-      "Large outlay (Rs 10,000 Cr or more)"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 7,
-     "priority": 47,
-     "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102",
-     "date": "2026-12-02",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "",
-     "image": null,
-     "why": [
-      "New law or act",
+      "Rule change",
       "Regulator: RBI"
      ],
      "tags": [
@@ -167,116 +168,117 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 4,
+   "new_today": 20,
    "items": [
     {
      "desk": "Startups",
      "score": 12,
-     "priority": 86,
-     "title": "Haleon In Talks To Acquire Controlling Stake In HealthKart At $1.4 Bn Valuation: Report",
-     "url": "https://inc42.com/buzz/haleon-in-talks-to-acquire-controlling-stake-in-healthkart-at-1-4-bn-valuation-report/",
-     "date": "2026-11-27",
-     "source": "Inc42",
-     "label": "India · Health & Wellness",
-     "snippet": "Haleon is reportedly in talks to acquire a controlling stake in HealthKart at a $1.4 Bn valuation, as the nutrition startup weighs an IPO.",
-     "lead": "UK-based consumer healthcare major Haleon is reportedly in early talks to acquire a controlling stake in HealthKart at a valuation of $1.2 Bn to $1.4 Bn A deal would give Haleon control of nutrition brands including MuscleBlaze, HK Vitals, and Gritzo, alongside HealthKart’s online marketplace and offline retail network HealthKart is also exploring an IPO through a dual-track process. A complete sale is under consideration, with the ...",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2024/04/healthkart.png",
-     "why": [
-      "Acquisition",
-      "Very large figure in headline (about $1,400M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Acquisition",
-      "Health & Wellness"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 79,
-     "title": "T. Rowe Price raises $880M for late-stage startups",
-     "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+     "priority": 80,
+     "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
+     "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
      "date": "2026-12-04",
-     "source": "TechCrunch Venture",
-     "label": "Global · Fintech",
-     "snippet": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-     "lead": "T. Rowe Price, the 89-year-old Baltimore company best known for mutual funds, has been writing checks to startups for years; now it has a fund dedicated to the more established ones. The firm said Thursday that it closed its Private Opportunities Fund with about $880 million from clients worldwide. T. Rowe says its the firm’s first dedicated vehicle for late-stage private investments. It’s a surprising revelation, given startup funding ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $880M: round or valuation)"
-     ],
-     "tags": [
-      "Funding",
-      "Fintech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 79,
-     "title": "Equity Payday: 1,825+ Startup Employees Unlocked $212 Mn In 2026",
-     "url": "https://inc42.com/buzz/equity-payday-1825-startup-employees-unlocked-212-mn-in-2026/",
-     "date": "2026-12-03",
      "source": "Inc42",
-     "label": "India · Other",
-     "snippet": "Fifteen Indian startups conducted ESOP buybacks this year, helping more than 1,800 employees unlock wealth worth over ₹1,975 Cr",
-     "lead": "15 Indian startups rolled ESOP buybacks and liquidity programmes worth $212.4 Mn in 2026, covering 1,825+ employees The programmes offered employees a route to monetise their equity holdings without waiting for an IPO Programme values rose 40% from 2025 in rupee terms, though the 2026 total includes BrowserStack’s undisclosed investor liquidity component",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ESOP-Buybacks-Soc-100.jpg",
-     "why": [
-      "IPO & Listing",
-      "Large deal (about $212M)"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 79,
-     "title": "AI data startup Eon raises $250M at $7B valuation",
-     "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-     "date": "2026-12-02",
-     "source": "TechCrunch",
-     "label": "Global · AI & Deeptech",
-     "snippet": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
-     "lead": "Eon, a startup that offers sophisticated data backup and recovery tools that also turns this data into AI-ready context, has raised a $250 million round at a $7 billion valuation, it announced on Tuesday. The round was led by Georgian, a firm that that only invests in six companies a year then helps them with in-house AI/ML engineers and other technical expertise. Sequoia Capital, Lightspeed Venture Partners, Greenoaks, Elad Gil, among ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Eon-Founders.jpeg?resize=1200,803",
+     "label": "India · AI & Deeptech",
+     "snippet": "Munjal’s latest venture follows upGrad’s acquisition of Unacademy for just over $200 Mn, a decline of more than 90% from its peak valuation of $3.5 Bn in 2021",
+     "lead": "Unacademy cofounder Gaurav Munjal has raised $11 Mn (₹102 Cr) for his consumer AI startup Magic Inc at a post-money valuation of $55 Mn, in a round led by Peak XV Partners The fundraise marks Munjal’s return to entrepreneurship weeks after upGrad acquired Unacademy for just over $200 Mn, down more than 90% from its peak valuation Magic Inc is also expected to acquire language-learning app Airlearn from upGrad",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Jio-Accenture-soc-1.png",
      "why": [
       "Funding",
-      "Very large figure in headline (about $7,000M: round or valuation)",
+      "Sizeable deal (about $55M)",
       "Valuation, listing or profitability signal"
      ],
      "tags": [
       "Funding",
       "AI & Deeptech"
      ]
+    },
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 80,
+     "title": "AI rollup Aries Global eyes US acquisitions after $500m raise",
+     "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
+     "date": "2026-12-04",
+     "source": "Sifted",
+     "label": "Global · AI & Deeptech",
+     "snippet": "The British startup’s CEO says cybersecurity is also a key focus amid increasing attacks",
+     "lead": "London-based startup Aries Global , which acquires software businesses and revamps them with AI, is setting its sights on the US following its $500m raise this week.",
+     "image": "https://images.sifted.eu/cdn-cgi/image/width=1503,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/03145246/assets_MS2044734_000001_Thibaut-and-Michael-Brick-Wall-scaled-e1796309604112.jpg",
+     "why": [
+      "Acquisition",
+      "Very large figure in headline (about $500M: round or valuation)"
+     ],
+     "tags": [
+      "Acquisition",
+      "AI & Deeptech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 80,
+     "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+     "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+     "date": "2026-12-03",
+     "source": "TechCrunch",
+     "label": "Global · SaaS & Enterprise",
+     "snippet": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+     "lead": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup Jagmeet Singh 8:27 AM PST · December 3, 2026 Aikido Security , a Belgium-based startup offering AI-powered security tools, announced Thursday that it raised $370 million in a new funding round, valuing it at $4 billion and making it Europe’s most valuable cybersecurity startup. Led by existing investor PSG Equity, a U.S. private equity firm, ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $4,000M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding",
+      "SaaS & Enterprise"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 80,
+     "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+     "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+     "date": "2026-12-03",
+     "source": "TechCrunch",
+     "label": "India · Other",
+     "snippet": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+     "lead": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut Jagmeet Singh 9:00 PM PST · December 2, 2026 Tiger Global is in talks to lead a new funding round for fintech BharatPe at a steep discount to its peak valuation, TechCrunch has learned. This would mark a rare investment by the New York-based firm into an Indian startup. BharatPe is looking to raise around $100 million in a round that would value the New Delhi-based ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/bharatpe-app.jpg?resize=1200,800",
+     "why": [
+      "Funding",
+      "Large deal (about $100M)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding"
+     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 4,
+   "new_today": 17,
    "items": [
     {
      "desk": "Immigration",
      "score": 6,
      "priority": 50,
-     "title": "New Zealand Permanent Resident Visa: NZ$1m Investment Route Ends May 2027",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdy1tMWJDdlYxOG02cUFsLW1QalVNYXdfYk1PckVJOUhpZ0c4cV85S0ZKVm5sZlJvT2F0OXRVZXlLRXBEUE02YjZSblExUnpWMnVPekZOY0NsOGdFdC1vZ1ZtS2JJSGF0Q01GZ1R5NG0ySURXQ0FEVWZlUjJtdzRxWkxhcFc4ZWtVUnkxdmhXRUxkREFPQ2FpbU1IdzFIODB0WWlKTGx2OA?oc=5",
-     "date": "2026-12-03",
-     "source": "IMI Daily",
+     "title": "Man used asylum claim to get a work visa, then withdrew it. Now he must leave NZ",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeEVSWHV1eHJ1ZzFJeGoyMmRBemxvbk1wTU9xUjE2d2U1RTN3WUh1TERJWk8tWE84ZmNZejZIeUtOd212cEdpWkdmVmZsTTM0WmVjSExseUZ4eS1RT1FyMnpkcUhVSUlsNjVVdmstLU1JWEdKR3A3cG9RN0wtSExsYnU3bE9BQXdNOVJaVzl2QlZHQ1FKMzZJRzVxMVc5ZjZhbjgyMFJCRms2WkxPU0RtZ0pHYXNTUQ?oc=5",
+     "date": "2026-12-04",
+     "source": "https://awaaz.co.nz/",
      "label": "New Zealand",
-     "snippet": "New Zealand will suspend the NZ$1m investment and business routes to permanent residence on May 30, 2027. Australia also tightened rules for former PRs.",
-     "lead": "Australia also shut an onshore route back to permanent residence for some former residents from November 28, 2026. Copy link Australian citizens and permanent residents (PRs) who enter New Zealand are treated as New Zealand residents. For years, they could turn that into New Zealand permanent residence by investing NZ$1 million there for two years. Immigration New Zealand (INZ) will suspend that route and a second one for business ...",
-     "image": "https://www.imidaily.com/wp-content/uploads/2026/11/beehive-wellington-nz-pr-route.jpg",
+     "snippet": "Ravish's boss offered him a $30-an-hour promotion, but his bid for a new work visa prompted officials to revisit his immigration history.",
+     "lead": "s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > FACEBOOK s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > TWITTER ...",
+     "image": "https://prod-awaaz-mediatech-dam-assets.s3.ap-southeast-2.amazonaws.com/492d1415-2be9-4495-a837-354ab97ec933-social_preview_516191d9-824d-4a68-8aa1-b06bba57f618_1796354805876.jpg",
      "why": [
-      "Affects permanent residence"
+      "Affects work visas"
      ],
      "tags": [
-      "PR / Settlement",
+      "Work visa",
       "New Zealand"
      ]
     },
@@ -398,24 +400,24 @@
  "items": [
   {
    "desk": "Startups",
-   "score": 14,
+   "score": 15,
    "priority": 100,
-   "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
-   "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
-   "date": "2026-12-03",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares.",
-   "lead": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares. Team YS 17720 Stories Thursday December 03, 2026 , 2 min Read Fintech company Razorpay aims to raise Rs 2,700 crore through a fresh issue of shares in its upcoming initial public offering (IPO), following the filing of its updated ...",
-   "image": "https://images.yourstory.com/cs/286/d99b1110116911ed9e63f54395117598/RazorpayCEO1600x900-1787059930676.jpg",
+   "title": "InCred Sets ₹123-₹130 IPO Price Band, Eyes $1 Bn Valuation",
+   "url": "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation/",
+   "date": "2026-12-04",
+   "source": "Inc42",
+   "label": "India · Fintech",
+   "snippet": "InCred Holdings has fixed the price band for its ₹1,494 Cr IPO at ₹123-130 per share, taking its post-issue valuation to ₹9,475 Cr",
+   "lead": "InCred Holdings has set its IPO price band at ₹123-₹130 per share, valuing it at about ₹9,475 Cr at the upper end The fresh issue will give InCred Finance more capital to expand lending, while the OFS will provide liquidity to existing shareholders The ₹1,494 Cr public issue will open on December 9 and close on December 11, with shares expected to list on the exchanges on December 16",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/11/InCred-Social.jpg",
    "why": [
     "IPO & Listing",
-    "Large deal (about $284M)",
-    "Valuation, listing or profitability signal",
-    "Also covered by 1 other outlet(s)"
+    "Very large figure in headline (about $1,000M: round or valuation)",
+    "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "IPO & Listing"
+    "IPO & Listing",
+    "Fintech"
    ],
    "rank": 1,
    "must_read": true
@@ -517,72 +519,50 @@
   },
   {
    "desk": "Startups",
-   "score": 13,
+   "score": 14,
    "priority": 93,
-   "title": "Inference startup Baseten raises $3B at $30B valuation",
-   "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+   "title": "ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report",
+   "url": "https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/",
    "date": "2026-12-04",
-   "source": "TechCrunch",
-   "label": "Global · Other",
-   "snippet": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
-   "lead": "AI inference startup Baseten has raised a $3 billion Series G across two tranches, one at a $26 billion valuation and another at a $30 billion valuation. The round was led by Sands Capital and Altimeter Capital. This new raise comes just six months after it nabbed $1.5 billion in two tranches at $11 billion and $13 billion valuations in June. That previous round was also led by Altimeter Capital, along with Conviction, Spark Capital, ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900",
+   "source": "Inc42",
+   "label": "India · Commerce & D2C",
+   "snippet": "ITC is reportedly in advanced talks to acquire premium tea brand Vahdam India for ₹1,200 Cr, marking its entry into the craft tea segment",
+   "lead": "ITC is in advanced talks to acquire tea and wellness brand Vahdam India at a valuation of about ₹1,200 Cr. A deal would give ITC a global tea and wellness brand, with North America, the UK, and Europe contributing about 90% of Vahdam’s revenue. ITC has signed an exclusivity pact with Vahdam, with a definitive agreement expected within a month.",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2022/09/Vahdam-Expansion_Social-Image.jpg",
    "why": [
-    "Funding",
-    "Very large figure in headline (about $30,000M: round or valuation)",
+    "Acquisition",
+    "Large deal (about $126M)",
     "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "Funding"
+    "Acquisition",
+    "Commerce & D2C"
    ],
    "rank": 6,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 13,
+   "score": 14,
    "priority": 93,
-   "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-   "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-   "date": "2026-12-04",
-   "source": "TechCrunch",
-   "label": "Global · Other",
-   "snippet": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
-   "lead": "AI coding startup Cognition, maker of the coding agent Devin, announced on Thursday that it has raised over $3 billion in fresh funding at a $78 billion valuation. The round included Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir. The numbers alone would be jaw-dropping, but what makes this raise even more astounding is that it comes just three months after Cognition raised $2 billion at a $48 billion ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $78,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding"
-   ],
-   "rank": 7,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 13,
-   "priority": 93,
-   "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
-   "url": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/",
+   "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
+   "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
    "date": "2026-12-03",
-   "source": "Inc42",
-   "label": "India · Fintech",
-   "snippet": "Razorpay has filed its UDP-I for a ₹2,700 Cr fresh issue and an OFS of 30.64 Cr shares, with Tiger Global and Ribbit Capital among the sellers",
-   "lead": "Razorpay’s UDRHP proposes a ₹2,700 Cr fresh issue and an OFS of up to 30.6 Cr shares, including sales by both cofounders The fintech plans to fund cloud infrastructure, AI tools, international expansion, and brand building with IPO proceeds H1 FY27 operating revenue rose 9.8% YoY to ₹2,408 Cr, while consolidated net loss narrowed 24.4% to ₹169.9 Cr",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Razorpay-IPO-social.jpg",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares.",
+   "lead": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares. Team YS 17720 Stories Thursday December 03, 2026 , 2 min Read Fintech company Razorpay aims to raise Rs 2,700 crore through a fresh issue of shares in its upcoming initial public offering (IPO), following the filing of its updated ...",
+   "image": "https://images.yourstory.com/cs/286/d99b1110116911ed9e63f54395117598/RazorpayCEO1600x900-1787059930676.jpg",
    "why": [
     "IPO & Listing",
     "Large deal (about $284M)",
-    "Valuation, listing or profitability signal"
+    "Valuation, listing or profitability signal",
+    "Also covered by 1 other outlet(s)"
    ],
    "tags": [
-    "IPO & Listing",
-    "Fintech"
+    "IPO & Listing"
    ],
-   "rank": 8,
+   "rank": 7,
    "must_read": false
   },
   {
@@ -600,13 +580,13 @@
    "why": [
     "Affects permanent residence",
     "Announces a change",
-    "Major story (11 headlines that day)"
+    "Major story (12 headlines that day)"
    ],
    "tags": [
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 9,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -630,7 +610,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 10,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -653,54 +633,123 @@
    "tags": [
     "Regulatory"
    ],
+   "rank": 10,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 13,
+   "priority": 87,
+   "title": "Inference startup Baseten raises $3B at $30B valuation",
+   "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+   "date": "2026-12-04",
+   "source": "TechCrunch",
+   "label": "Global · Other",
+   "snippet": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+   "lead": "AI inference startup Baseten has raised a $3 billion Series G across two tranches, one at a $26 billion valuation and another at a $30 billion valuation. The round was led by Sands Capital and Altimeter Capital. This new raise comes just six months after it nabbed $1.5 billion in two tranches at $11 billion and $13 billion valuations in June. That previous round was also led by Altimeter Capital, along with Conviction, Spark Capital, ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $30,000M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding"
+   ],
    "rank": 11,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 12,
-   "priority": 86,
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-   "date": "2026-12-03",
+   "score": 13,
+   "priority": 87,
+   "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+   "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+   "date": "2026-12-04",
    "source": "TechCrunch",
-   "label": "Global · SaaS & Enterprise",
-   "snippet": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-   "lead": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup Jagmeet Singh 8:27 AM PST · December 3, 2026 Aikido Security , a Belgium-based startup offering AI-powered security tools, announced Thursday that it raised $370 million in a new funding round, valuing it at $4 billion and making it Europe’s most valuable cybersecurity startup. Led by existing investor PSG Equity, a U.S. private equity firm, ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800",
+   "label": "Global · Other",
+   "snippet": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+   "lead": "AI coding startup Cognition, maker of the coding agent Devin, announced on Thursday that it has raised over $3 billion in fresh funding at a $78 billion valuation. The round included Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir. The numbers alone would be jaw-dropping, but what makes this raise even more astounding is that it comes just three months after Cognition raised $2 billion at a $48 billion ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
    "why": [
     "Funding",
-    "Very large figure in headline (about $4,000M: round or valuation)",
+    "Very large figure in headline (about $78,000M: round or valuation)",
     "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "Funding",
-    "SaaS & Enterprise"
+    "Funding"
    ],
    "rank": 12,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 12,
-   "priority": 86,
-   "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
-   "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+   "score": 13,
+   "priority": 87,
+   "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
+   "url": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/",
    "date": "2026-12-03",
-   "source": "TechCrunch",
-   "label": "India · Other",
-   "snippet": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
-   "lead": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut Jagmeet Singh 9:00 PM PST · December 2, 2026 Tiger Global is in talks to lead a new funding round for fintech BharatPe at a steep discount to its peak valuation, TechCrunch has learned. This would mark a rare investment by the New York-based firm into an Indian startup. BharatPe is looking to raise around $100 million in a round that would value the New Delhi-based ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/bharatpe-app.jpg?resize=1200,800",
+   "source": "Inc42",
+   "label": "India · Fintech",
+   "snippet": "Razorpay has filed its UDP-I for a ₹2,700 Cr fresh issue and an OFS of 30.64 Cr shares, with Tiger Global and Ribbit Capital among the sellers",
+   "lead": "Razorpay’s UDRHP proposes a ₹2,700 Cr fresh issue and an OFS of up to 30.6 Cr shares, including sales by both cofounders The fintech plans to fund cloud infrastructure, AI tools, international expansion, and brand building with IPO proceeds H1 FY27 operating revenue rose 9.8% YoY to ₹2,408 Cr, while consolidated net loss narrowed 24.4% to ₹169.9 Cr",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Razorpay-IPO-social.jpg",
    "why": [
-    "Funding",
-    "Large deal (about $100M)",
+    "IPO & Listing",
+    "Large deal (about $284M)",
     "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "Funding"
+    "IPO & Listing",
+    "Fintech"
    ],
    "rank": 13,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 10,
+   "priority": 83,
+   "title": "Australia introduces Rs 92,000 additional visa fee: Will Indian students and applicants be affected?",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdVgzRUpEWTY2eEx6WHJINk1PaTVFMjB2dkRVU19ISkZna2NRaUxZZTlKMlJYcVdzSVk4YWhYTDZxaGVaQlc2emF5Ukt2c1F2T0h0TlAtcmV0bldXTnhwUThHWDhSbDJYU0N5dUJDYXl3elI4WlY5OEF4LVUyMGttWGo4UThDZUtvcUZhcFVmQTZIT1AzNmRSY2o4ajBPWDVlNGVTUkdaX3ZkTDlTcjQ1Z2JmSnZrU3FlUVVRbnBzZjVza1BBNlF2Y0Zwd0tIWmtBbDZPWlpnekswSjFYOEotTDYxWEYyOThGWnRZ0gHwAUFVX3lxTE90d1JpejM1bHJsU3p3dUJOMXllaWVtbnhocTlONXhmSmpSNGRsTG1lME9BdVBhS3lxT0xkaHhEVEdZVElLY2cxZ3VaaFhPaVEwZnhKS3BlakpZcFZmek5DZlpfQ1I2WnowVW1EVVRFaEd5WEtQM1ZlWUpvSFVFdnl0dkpyeUR0RXBLeVE2RzYtTTNWUkJhSzFyaDByMXN5RTBBaU9hSmNoX0c2bXhVMmV1bXhLZmxvajFsNVdBTi1TNXIxdlVPbzZfWmF1dzdMc1lfTUNIdVpwaWNKa3dKc09ZUGk0R3BuekJRMXVFeWN6WQ?oc=5",
+   "date": "2026-12-03",
+   "source": "Moneycontrol.com",
+   "label": "Australia",
+   "snippet": "Indian students and graduates applying for certain Australian visas from within the country could now face an additional A$1,500 bill. Here is who will have to pay, which applicants are exempt and why universities have criticised the move.",
+   "lead": "You are using an outdated browser. Please upgrade your browser to improve your experience and security. Start --> Quotes Mutual Funds ETFs Commodities Futures & Options Unlisted Shares Currency News Topic Cryptocurrency Forum Notices Videos Glossary All My Alerts Go Ad-Free Hello, Login Hello, Login Log-in or Sign-Up My Account Discover the secret world of unlisted shares — analyse India's top pre-IPO companies and invest before they ...",
+   "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261203114359_australia-visa-2.jpg",
+   "why": [
+    "Announces a change",
+    "Major story (8 headlines that day)",
+    "Mentions India or Indians"
+   ],
+   "tags": [
+    "Student / Graduate",
+    "Australia"
+   ],
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 12,
+   "priority": 80,
+   "title": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee December 2 to 4, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "The Monetary Policy Committee (MPC) held its 64th meeting from December 2 to 4, 2026, under the chairmanship of Shri Sanjay Malhotra, Governor, Reserve Bank of India. The MPC members Dr. Nagesh Kumar, Shri Saugata Bhattacharya, Prof. Ram Singh, Dr. Poonam Gupta and Shri Indranil Bhattacharyya attended the meeting. 2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to ...",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 15,
    "must_read": false
   },
   {
@@ -724,31 +773,7 @@
     "Citizenship",
     "Spain"
    ],
-   "rank": 14,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 9,
-   "priority": 75,
-   "title": "Archbishop Makarios of Australia reportedly approved for Turkish citizenship",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc2pkWV9BcEItUDBJNUdxUEFNamNwU2ZORldnR2RBaTBNZmpiYUJRRkh1bG85bE1CbEJ1b3lUbENJaXV6Y2s4YU4tcFcyd3JKbmRZOURQZXQxS0VWSW1zT0xyb2lNVDFOZWxsanVVSFVmZTZBajZyU2dDTXhQQmVpWklMbG8wSm01Wmtra1BVSjFLZkh4cUZTUTBXbUw0bGlJVmlRTUR5ZndOWkNYU0MtaF9ZSmtKYlpKbW9kcVZB?oc=5",
-   "date": "2026-11-30",
-   "source": "The Greek Herald",
-   "label": "Australia",
-   "snippet": "Archbishop Makarios of Australia's application for Turkish citizenship has reportedly received approval from the Turkish Presidency.",
-   "lead": "His Eminence Archbishop Makarios of Australia is among a group of Ecumenical Patriarchate hierarchs and clergy whose applications for Turkish citizenship have reportedly received approval from the Turkish Presidency. The development follows Archbishop Makarios’ acquisition of Australian citizenship at a ceremony in Sydney involving Home Affairs Minister Tony Burke , as previously reported by The Greek Herald. Born in Heraklion, Crete, ...",
-   "image": "https://greekherald.com.au/wp-content/uploads/2026/11/archbishop-makarios-turkish-citizenship.jpeg",
-   "why": [
-    "Affects citizenship",
-    "Announces a change",
-    "Major story (25 headlines that day)"
-   ],
-   "tags": [
-    "Citizenship",
-    "Australia"
-   ],
-   "rank": 15,
+   "rank": 16,
    "must_read": false
   },
   {
@@ -771,7 +796,29 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 16,
+   "rank": 17,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 10,
+   "priority": 67,
+   "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate Please refer to our circular DoR.RET.REC.239/12.01.001/2026-27 dated October 07, 2026 on the captioned subject. 2. As announced in the Monetary Policy Statement 2026-27 dated December 04, 2026 , the Bank Rate is revised upwards by 50 basis points from 5.75 per cent to 6.25 per cent with immediate effect. Accordingly, all penal interest rates on shortfall in ...",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 18,
    "must_read": false
   },
   {
@@ -794,7 +841,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 17,
+   "rank": 19,
    "must_read": false
   },
   {
@@ -816,7 +863,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 18,
+   "rank": 20,
    "must_read": false
   },
   {
@@ -839,7 +886,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 19,
+   "rank": 21,
    "must_read": false
   },
   {
@@ -861,7 +908,7 @@
     "Citizenship",
     "Austria"
    ],
-   "rank": 20,
+   "rank": 22,
    "must_read": false
   },
   {
@@ -883,51 +930,6 @@
    ],
    "tags": [
     "South Korea"
-   ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 53,
-   "title": "TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344201",
-   "date": "2026-12-01",
-   "source": "PIB",
-   "label": "Infrastructure & Transport",
-   "snippet": "The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations,",
-   "lead": "Ministry of Communications TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026” Posted On: 01 DEC 2026 2:06PM by PIB Delhi The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”. ...",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
-    "Rule change"
-   ],
-   "tags": [
-    "Infrastructure & Transport"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 53,
-   "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
-   "date": "2026-11-27",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 , where under banks have been directed to undertake diligence measures, monitor the transactions meticulously to identify the accounts, which are operated as Money ...",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
-    "Rule change",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
    ],
    "rank": 23,
    "must_read": false
