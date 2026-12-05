@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-05",
- "built": "2026-12-05 13:53 IST",
+ "edition": "2026-12-06",
+ "built": "2026-12-06 00:29 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -54,27 +54,27 @@
  ],
  "features": {
   "startup_file": {
-   "company": "Angle Health",
-   "tagline": "US health-insurance startup for small businesses (YC winter 2020)",
-   "what": "AI-powered platform that helps small businesses choose and manage 'level-funded' health plans, integrating with payroll and HR systems. Level-funded sits between fully insured (carrier bears all risk, higher and predictable cost) and self-funded (employer bears cost, unpredictable): the business makes predictable payments, is insured against unusually high costs, and may get a share of the surplus back if claims stay low.",
+   "company": "Innov8 Workspaces",
+   "tagline": "Premium flexible office space operator",
+   "what": "Runs premium flexible and managed workspace centres across India. It had 58 operating centres at the end of FY26 and 72 by July 2026.",
    "how": [
-    "The article does not say how Angle itself earns its revenue.",
-    "It says the startup serves 5,000+ businesses and is profitable."
+    "Rent from customers who use its centres: Rs 173.6 Cr of Rs 201.3 Cr operating revenue in FY26, about 86%.",
+    "Other operational income (ancillary services): Rs 27.6 Cr, up from Rs 5.4 Cr."
    ],
-   "watch": "A profitable, non-'AI agent' company raising a large Series C is unusual per TechCrunch. The tender offer is liquidity for staff, not money into the company.",
-   "sector": "Fintech",
-   "region": "Global",
-   "url": "https://techcrunch.com/2026/09/18/y-combinator-insurance-tech-alum-angle-health-hits-2-7b-valuation/"
+   "watch": "Profit quality: other income was Rs 38.9 Cr, including a Rs 36.7 Cr gain on terminating lease contracts. Without that gain the profit jump would look much smaller. The article gives growth drivers as more centres, higher occupancy and better pricing.",
+   "sector": "Real Estate & Workspaces",
+   "region": "India",
+   "url": "https://inc42.com/buzz/innov8s-fy26-profit-zooms-multifold-to-%e2%82%b913-7-cr-revenue-crosses-%e2%82%b9200-cr-mark/"
   },
   "country": {
-   "id": "germany",
-   "name": "Germany",
-   "trend": "Stable law, rising political risk",
-   "pr": "Settlement permit after 27 months on a Blue Card with A1 German, or 21 months with B1 German.",
-   "citizenship": "5 years of lawful residence, roughly B1 German, financial independence. The 3-year fast track was abolished on 30 October 2025. Dual citizenship is permitted by Germany.",
-   "pro": "Fastest realistic settlement on this list for a Blue Card holder: 21 to 27 months.",
-   "con": "Political risk: the AfD won 44% in Saxony-Anhalt (early September 2026) and polled around 37% ahead of the 20 September votes in Mecklenburg-Vorpommern and Berlin. Its manifesto calls for a points system with German-language criteria and quotas for non-EU skilled workers, and mass deportations.",
-   "watch": "Outcome of the 20 September regional elections"
+   "id": "uk",
+   "name": "United Kingdom",
+   "trend": "Tightening",
+   "pr": "Indefinite leave to remain (ILR) is still 5 years for Skilled Workers today (B1 English, Life in the UK test, fee GBP 3,226). The government proposes an 'earned settlement' model with a 10-year baseline, reducible or extendable by contribution, integration and compliance. It is NOT yet in force; the government said it would legislate around autumn 2026. Consultation closed 12 February 2026.",
+   "citizenship": "Citizenship usually follows ILR by about a year (general knowledge). If the 10-year baseline arrives, the total clock could roughly double. The UK allows dual citizenship.",
+   "pro": "English-speaking, no language exam beyond visa English.",
+   "con": "Real chance the settlement clock moves from 5 to 10 years, and the government signalled it may apply to people already in the UK who are not yet settled.",
+   "watch": "Autumn 2026 legislation on earned settlement"
   }
  },
  "desks": {
@@ -124,54 +124,75 @@
     },
     {
      "desk": "Policy",
-     "score": 7,
-     "priority": 47,
-     "title": "DGGI Patna Zonal Unit unearths GST refund fraud exceeding ₹88 crore in tobacco sector; Cigarettes valued at over ₹150 crore placed under prohibition",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343025",
-     "date": "2026-11-28",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "Continuing its sustained efforts to curb tax evasion in the tobacco sector, the Patna Zonal Unit of Directorate General of GST Intelligence (DGGI) has unearthed a syndicate engaged in fraudulent avail",
-     "lead": "Ministry of Finance DGGI Patna Zonal Unit unearths GST refund fraud exceeding ₹88 crore in tobacco sector; Cigarettes valued at over ₹150 crore placed under prohibition Posted On: 28 NOV 2026 3:36PM by PIB Delhi Continuing its sustained efforts to curb tax evasion in the tobacco sector, the Patna Zonal Unit of Directorate General of GST Intelligence (DGGI) has unearthed a syndicate engaged in fraudulent availment of GST refunds. ...",
+     "score": 6,
+     "priority": 40,
+     "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102",
+     "date": "2026-12-02",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "",
      "image": null,
      "why": [
-      "GST change",
-      "Ministry of Finance"
+      "New law or act",
+      "Regulator: RBI"
      ],
      "tags": [
-      "Tax, Duties & Trade"
+      "Banking & Rates"
      ]
     },
     {
      "desk": "Policy",
      "score": 6,
      "priority": 40,
-     "title": "RBI releases the results of Forward Looking Surveys",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64123",
-     "date": "2026-12-04",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "The Reserve Bank of India today released on its website the results of the following Surveys: Survey of Professional Forecasters on Macroeconomic Indicators – Results of the 103rd Round 1 The Survey results are based on the feedback received from the respondents to the Surveys and do not necessarily reflect the views of the Reserve Bank of India.",
+     "title": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344629",
+     "date": "2026-12-02",
+     "source": "PIB",
+     "label": "Energy & Power",
+     "snippet": "The Office of the Chief Labour Commissioner (Central) [CLC(C)], Ministry of Labour & Employment (MoLE), Government of India, convened a meeting with senior officers of Hindustan Petroleum Corporation",
+     "lead": "Ministry of Labour & Employment Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation Posted On: 02 DEC 2026 12:09PM by PIB Delhi The Office of the Chief Labour Commissioner (Central) [CLC(C)] , Ministry of Labour & Employment (MoLE), Government of India, convened a meeting with senior officers of Hindustan Petroleum ...",
      "image": null,
      "why": [
-      "Rule change",
-      "Regulator: RBI"
+      "Labour and pension rule"
      ],
      "tags": [
-      "Banking & Rates"
+      "Energy & Power"
      ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 5,
+   "new_today": 0,
    "items": [
     {
      "desk": "Startups",
      "score": 11,
-     "priority": 79,
+     "priority": 85,
+     "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
+     "url": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/",
+     "date": "2026-12-03",
+     "source": "Inc42",
+     "label": "India · Fintech",
+     "snippet": "Razorpay has filed its UDP-I for a ₹2,700 Cr fresh issue and an OFS of 30.64 Cr shares, with Tiger Global and Ribbit Capital among the sellers",
+     "lead": "Razorpay’s UDRHP proposes a ₹2,700 Cr fresh issue and an OFS of up to 30.6 Cr shares, including sales by both cofounders The fintech plans to fund cloud infrastructure, AI tools, international expansion, and brand building with IPO proceeds H1 FY27 operating revenue rose 9.8% YoY to ₹2,408 Cr, while consolidated net loss narrowed 24.4% to ₹169.9 Cr",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Razorpay-IPO-social.jpg",
+     "why": [
+      "IPO & Listing",
+      "Large deal (about $284M)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "IPO & Listing",
+      "Fintech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 77,
      "title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week",
      "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
      "date": "2026-12-05",
@@ -190,8 +211,8 @@
     },
     {
      "desk": "Startups",
-     "score": 11,
-     "priority": 79,
+     "score": 10,
+     "priority": 77,
      "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
      "url": "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december",
      "date": "2026-12-04",
@@ -210,8 +231,8 @@
     },
     {
      "desk": "Startups",
-     "score": 11,
-     "priority": 79,
+     "score": 10,
+     "priority": 77,
      "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
      "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
      "date": "2026-12-04",
@@ -229,38 +250,37 @@
       "Funding",
       "AI & Deeptech"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 79,
-     "title": "AI rollup Aries Global eyes US acquisitions after $500m raise",
-     "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
-     "date": "2026-12-04",
-     "source": "Sifted",
-     "label": "Global · AI & Deeptech",
-     "snippet": "The British startup’s CEO says cybersecurity is also a key focus amid increasing attacks",
-     "lead": "London-based startup Aries Global , which acquires software businesses and revamps them with AI, is setting its sights on the US following its $500m raise this week.",
-     "image": "https://images.sifted.eu/cdn-cgi/image/width=1503,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/03145246/assets_MS2044734_000001_Thibaut-and-Michael-Brick-Wall-scaled-e1796309604112.jpg",
-     "why": [
-      "Acquisition",
-      "Very large figure in headline (about $500M: round or valuation)"
-     ],
-     "tags": [
-      "Acquisition",
-      "AI & Deeptech"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 6,
+   "new_today": 0,
    "items": [
     {
      "desk": "Immigration",
-     "score": 6,
-     "priority": 55,
+     "score": 5,
+     "priority": 50,
+     "title": "Sweden work permit: SEK 34,470 salary, SEK 2,200 fee",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWw0NFFHc0ZUdE5JU3BzZHhMQnV4N0Y0TXVmU3dZbWNJYXJXblZwVk83MTJaMnRfYVBCS0E0NGgxSDV1SzJhVWVqY004RGJnejdlSlNfNGVCdXprU1RfSHZ6ZFJCMDBTbEhtQjlZOWxadlhvTE9RRDM5VG1KNm1rdFhsZkkzb0tCVW00dV9sWjRfTW9Wc0tXYWZSUzdLZ0V6VjBmcjZ0SEpkSF90bkJyRXhVcFR4c2pUNUE?oc=5",
+     "date": "2026-12-05",
+     "source": "TheRadar",
+     "label": "Sweden",
+     "snippet": "Sweden's work permit now needs 90% of the median salary, SEK 34,470 a month (about ₦4.77m). The SEK 2,200 fee, 75% exemptions and wait times for Nigerians.",
+     "lead": "Menu Search Login Create Account Share on Share on Facebook Share on X Share on Pinterest Share on WhatsApp Copy Link Lifestyle A Swedish work permit now needs SEK 34,470 a month, and extensions caught up on 2 December Prince Adeoluwa 43 minutes ago 5 min read Share on Share on Facebook Share on X Share on Pinterest Share on WhatsApp Copy Link Likes Comment Save The Swedish Migration Agency's offices in Solna, near Stockholm. Photo: ...",
+     "image": "https://theradar.ng/api/images/62-hero-1796378966666-62160893.jpg?w=1200",
+     "why": [
+      "Salary threshold change"
+     ],
+     "tags": [
+      "Salary threshold",
+      "Sweden"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 5,
+     "priority": 50,
      "title": "New Zealand to Suspend Two Permanent Residency Options in May 2027",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdXRtYUVJUlBXeDFpN0tEYXBMcklzaDJkQ2FaZmZmTVQxXzgxMW5MYU1WRVlCazI5Y0NlNFdxQTFLbUJ6OEJVR1p2RXJLWnBGMmdvNGRpWV9rY0FRcGU1azYxbjl0LWV3UkFHY1VLSXlKMktjMnBqcmg1MWw2R2wwNlFjX1ZJYjJNRkdtWTNBU1UzbU9sYWkweDFxSldGeGVIUWJlcHhUMEVyZw?oc=5",
      "date": "2026-12-04",
@@ -279,8 +299,8 @@
     },
     {
      "desk": "Immigration",
-     "score": 6,
-     "priority": 55,
+     "score": 5,
+     "priority": 50,
      "title": "Tampered passport, false visa claim: Belgian state struggles to justify Rwandan dancer’s ordeal that destroyed his life",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcmp3TjFMckVfSlZuM3VLTnJxbTktdlExMUtpaWhhZV80emZnNXo0clJReVlrVzRIbTRIRWVFNVhCTnFIbFpKazNiZzRuOGVaY3pnMTUyWHIxaTA3eFBFMjgzdURBOElhbU9pSEFMMXhPd1BWY3R1djRvNXg0NDc1N05XaEkwTzZZVGNHb2x0ckZCOEtNaFlXZGNUNGVMVWdHaloyeW43RUE0cVZkUDdtajc5dzNJdnhfcmtZdFdPX0J2d1ZFb3FxVExDdDAzNmFzMFEtRFM2endZOXppU0hHUA?oc=5",
      "date": "2026-12-04",
@@ -296,37 +316,39 @@
       "Citizenship",
       "Belgium"
      ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 55,
-     "title": "Potapova controversy: Who can get Austrian citizenship without living in Austria or speaking German?",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRG9KSlFUdE8wb0Q3VklodGpjUVhBa09XX0lPUTJwWDNJSnV3YUJvTUk4SVdGQmdQVXRiWWtCck1PNzhXcGdhZXNIekNGdzMyR2FHM2p2LVZESFRRdHBDOGNHYmxDdTJWZm04MDF0U2hram52Zy1hSTk3VmpfNTE1ZWdTZzFtTDFTTFlJbFFIQ2IybHY2WS10aUx1enNlQ3BuOHJvU0U1Zktjb3lRMEpN?oc=5",
-     "date": "2026-12-03",
-     "source": "The Local Austria",
-     "label": "Austria",
-     "snippet": "For the vast majority of foreigners, becoming Austrian involves being a resident for many years, proving their German-language skills and giving up their original nationality. A small number of applicants are exempt from all three requirements.",
-     "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source For the vast majority of foreigners, becoming Austrian involves being a resident for many years, proving their German-language skills and giving up their original nationality. A small number of applicants are exempt ...",
-     "image": null,
-     "why": [
-      "Affects citizenship"
-     ],
-     "tags": [
-      "Citizenship",
-      "Austria"
-     ]
     }
    ]
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 27,
+   "new_today": 0,
    "items": [
     {
      "desk": "Advisory",
-     "score": 12,
-     "priority": 86,
+     "score": 11,
+     "priority": 85,
+     "title": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact",
+     "url": "https://www.livemint.com/money/personal-finance/rbi-raises-repo-rate-by-50-bps-to-6-will-your-mutual-fund-portfolio-gain-or-lose-experts-decode-the-likely-impact-11796371919412.html",
+     "date": "2026-12-04",
+     "source": "Mint",
+     "label": "Mutual Funds",
+     "snippet": "The RBI's 50-bps repo rate hike to 6% could affect your equity, debt and hybrid mutual fund investments differently. Experts explain which fund categories may benefit or face pressure and whether investors should review their portfolios.",
+     "lead": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact. (AI-generated image for representational purposes only) Today, the RBI 's Monetary Policy Committee (MPC) raised the repo rate by 50 basis points (bps), from 5.5% to 6%. However, the rate hike does not affect only your home loan EMIs or fixed deposit (FD) returns; it can also influence your mutual fund portfolio and ...",
+     "image": null,
+     "why": [
+      "Regulator: SEBI or RBI",
+      "Interest-rate decision",
+      "New product or fund",
+      "Also covered by 1 other outlet(s)"
+     ],
+     "tags": [
+      "Mutual Funds"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 11,
+     "priority": 85,
      "title": "Real Estate And AIF Quotes On RBI MPC Announcement Today.",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeUdnQU1CQVhOaWdtbllxT2hjZXJ1dmRuZTA3RFhRR0RlbG45RFBfbTJJQm5xOGZ1SnA5ajlaMjFUSkJKRUtZN3gtczZxQkd1ckhkVmY0cm0yWW1fMmpaZEhkbmNQSFQ5SUtXNThLVDJjTTFpU3YtUjVieGpncW1Od2RNbDdGSVYxYjlfckVfbmJIUU0?oc=5",
      "date": "2026-12-04",
@@ -346,29 +368,8 @@
     },
     {
      "desk": "Advisory",
-     "score": 12,
-     "priority": 86,
-     "title": "RBI's 50-bps rate hike puts bond yields in focus; further tightening, duration risks keep debt markets on",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOOU9GMnRyRWd6MU4yS2RmRktuS1NLLUZxM1ZOTV9tdUp6ZnlHTWJmcDR6dGtkS1g0Mm1IQXpGMkRFelFmZGZKd3Zzd3J0VHUwZjJ6eTUwemwtQWVZeXJ2eEpyS1A2YmgwTzZCdmRhaTY1RGJmNW52b0dOUTBGSWR3TTVOOUdOYmhia3NYS0tCV1J5Tmk0Zm1PR085cVRtelVoSW41cDFldjFDWXFGdkViNllwYVBtMW8tUU5QVThNOTlua1hQX0Z6dS1qTkFyNmRLSzR4TnNob1V4bGtuRE50dllraWhvM1YwbGJFRkhxNHlIWHpod2I5c2JWbUc5MHRaNG50MnFB0gGLAkFVX3lxTE1XLVdHVFVXeXg0cGxnTzdFRk84b3hmYXNMZ0NuTGI1RWVYb3owa2NKeXA3ZEs1SDBGTEdKUGFaNGhIT1NiQ3RMbXkweEJUQm1iYnZFYmpJOVl4UThCc3FieWVYckRGZmNOTEJRSTM5MGZ4T2RwS0tKOWRsREo3T0cweEI5N1V1d3JhbjBnWVlRQS1kTnlUV2daX1h5Y09kdmNMenFZMmlhX09SRk1GYmpBT0xqUk5KOU5ac3JnVW1tSkZvMGkxdjZLaTVlNnpjS0lSQXRsUVMzcmJzcFR4V21qMVotdzhJTVd0dnIzNDFDRmUxMTd3YjBWa0VwVGlLWnMzODVhaWRXLU51bw?oc=5",
-     "date": "2026-12-04",
-     "source": "The Economic Times",
-     "label": "Debt & Bonds",
-     "snippet": "The RBI",
-     "lead": "The Reserve Bank of India has proposed allowing banks to issue general-purpose bonds domestically to raise funds for lending and manage liquidity. The move will provide an alternative to deposits and existing infrastructure bonds. However, borrowing costs, investor demand and the proposed treatment under CRR and SLR requirements remain key considerations. Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share ...",
-     "image": "https://img.etimg.com/thumb/msid-136446225,width-1200,height-900,imgsize-199770,overlay-etmarkets/articleshow.jpg",
-     "why": [
-      "Regulator: SEBI or RBI",
-      "Interest-rate decision",
-      "Government bond yields"
-     ],
-     "tags": [
-      "Debt & Bonds"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 12,
-     "priority": 86,
+     "score": 11,
+     "priority": 85,
      "title": "RBI MPC decision: 50 bps repo rate hike to 6% — what does it mean for your equity investments and gold returns?",
      "url": "https://www.livemint.com/money/personal-finance/rbi-mpc-decision-50-bps-repo-rate-hike-to-6-what-does-it-mean-for-your-equity-investments-and-gold-returns-11796362580103.html",
      "date": "2026-12-04",
@@ -389,8 +390,8 @@
     },
     {
      "desk": "Advisory",
-     "score": 12,
-     "priority": 86,
+     "score": 11,
+     "priority": 85,
      "title": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUdIB5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUQ?oc=5",
      "date": "2026-12-03",
@@ -415,7 +416,7 @@
  "items": [
   {
    "desk": "Startups",
-   "score": 14,
+   "score": 13,
    "priority": 100,
    "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
    "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
@@ -438,7 +439,7 @@
   },
   {
    "desk": "Immigration",
-   "score": 11,
+   "score": 10,
    "priority": 100,
    "title": "Earned Settlement: A New ILR System, An Old Legal Question",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX3I1MHpiMmwxQUctMTI0QzVrdFp0eFBGRlp1aEVDMW1QaDRTM015QjZkMDJxdi1UUTV1RFpLdDVocjNqM2Z3NjFnRmxVcHZJV29IaU9oUzJCSml2MFRCOWFwQmJEc01ORUpCUFpOd1VvNUJBWnZxcUdBYUY1TzBiUXlYMWNiLWJpM3BYb01yV3BwRmhvd0VQM2Jfd0p4dzltR1VpLXdrMFRvT2thOEw1clc0RXNvbjBOTFBER05n?oc=5",
@@ -462,7 +463,7 @@
   },
   {
    "desk": "Advisory",
-   "score": 14,
+   "score": 13,
    "priority": 100,
    "title": "RBI Raises Repo Rate by 50bps to 6%, Retains Calibrated Tightening Stance",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYUtNa18zMWkxWTBqRXI0MFVxVWl2ZVNtbml6NUYweHhoTkYxR3JQWXptSGs4RFJwT1dZRWNvRkpCYWRkYlVmOTBYZmE1djFPaHZhUFJ0cUhSU0tCVjdUWi1YV210X1pTMFFMOFAtZXF4TkxMM2xJbks3S2xLcWlFT0tRS1diOGVadkJrM3pRM25RbjQ4czlGV2VDMzIxNlgzNXNVRXlVNGQwSzk2aW8wQ2Fvc2l6dUszSE9uZFc1UW9EWGpx?oc=5",
@@ -486,7 +487,7 @@
   },
   {
    "desk": "Advisory",
-   "score": 14,
+   "score": 13,
    "priority": 100,
    "title": "Market wrap: Sensex climbs 430 points, Nifty closes near 25,700 as bank stocks rally after RBI MPC raises repo rate by 50 bps",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-mpc-rate-hike-impact-sensex-jumps-1000-pts-from-days-low-nifty-above-25700-bank-stocks-rally/articleshow/136440769.cms",
@@ -534,8 +535,8 @@
   },
   {
    "desk": "Startups",
-   "score": 13,
-   "priority": 93,
+   "score": 12,
+   "priority": 92,
    "title": "ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report",
    "url": "https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/",
    "date": "2026-12-04",
@@ -558,8 +559,8 @@
   },
   {
    "desk": "Advisory",
-   "score": 13,
-   "priority": 93,
+   "score": 12,
+   "priority": 92,
    "title": "Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3BOZ3FmRW5nU2NLdnZHYmZMNGlxczRYMFljc2ZWVFZXbXNwZ0h4dEVBblpGZ19ORE85b2Zwdm5uZW1TbDVUVHd3dUoxMHIxWFlYT1VXOVpCdzJxMFpxY2lWbXN5ckszckstRmxBSnhJM2poX2d1WjNUbWJZQlVQQ3hFVEFDZGRHOF9EcHZfTHN1QnpocW9SZ0lJZTg4VEx5dlE?oc=5",
    "date": "2026-12-04",
@@ -582,8 +583,8 @@
   },
   {
    "desk": "Advisory",
-   "score": 13,
-   "priority": 93,
+   "score": 12,
+   "priority": 92,
    "title": "RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQdIB-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQQ?oc=5",
    "date": "2026-12-04",
@@ -606,8 +607,8 @@
   },
   {
    "desk": "Startups",
-   "score": 13,
-   "priority": 93,
+   "score": 12,
+   "priority": 92,
    "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
    "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
    "date": "2026-12-03",
@@ -629,127 +630,33 @@
    "must_read": false
   },
   {
-   "desk": "Startups",
+   "desk": "Advisory",
    "score": 12,
-   "priority": 86,
-   "title": "Inference startup Baseten raises $3B at $30B valuation",
-   "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-   "date": "2026-12-04",
-   "source": "TechCrunch",
-   "label": "Global · Other",
-   "snippet": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
-   "lead": "AI inference startup Baseten has raised a $3 billion Series G across two tranches, one at a $26 billion valuation and another at a $30 billion valuation. The round was led by Sands Capital and Altimeter Capital. This new raise comes just six months after it nabbed $1.5 billion in two tranches at $11 billion and $13 billion valuations in June. That previous round was also led by Altimeter Capital, along with Conviction, Spark Capital, ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900",
+   "priority": 92,
+   "title": "RBI may deliver 50 bps rate hike; 10-year yield seen at 7.10-7.50% through March: Kotak MF's Deepak Agrawal",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY2poT01jTWwtSGNkYUs3R2QwM3p5LTFodS0ya242anJfeURRNFJUN2x3bzRLUjdGRU5rOHFLMkFFMk9lUlc2dUVQUmxFOFJURFpSdG9mdnBxUXdaTU1lbUs5alZWbTlhcUw0WjR6Q0c0UVVPdjFfUWF2ZldtRElwbEpZTXk4OUlFUVBqTHlIeEczU09qQkxIU2JjSmNBeTg4TE5DcFMyOGd4ZnlzZjlMeGIwa0ZmSkRTTHNWZHRrUEUxaXVkTWZtX3lJXzcwd1BCbDc4blhPOWpsRGxrV3hSOVhsdXMxRVJLVDM1aTVzWElEZXRHcm9talNXazRISkxKYmUxRXIxQncyVFlOblN3YWJCTQ?oc=5",
+   "date": "2026-12-02",
+   "source": "Dailyhunt",
+   "label": "Debt & Bonds",
+   "snippet": "Mumbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary poli",
+   "lead": "M umbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary policy review as part of an expected 50-75 bps tightening cycle over the next six months, while the 10-year government bond yield is expected to remain range-bound between 7.10 per cent and 7.50 per cent through March, Deepak Agrawal, CIO-Debt at Kotak Mutual Fund, said in an ...",
+   "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/fe/79/a3/fe79a3bc1586785654045e633ef9f037b12c53fec33c5251c3605b34c6ecede6.webp",
    "why": [
-    "Funding",
-    "Very large figure in headline (about $30,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Government bond yields",
+    "Also covered by 2 other outlet(s)"
    ],
    "tags": [
-    "Funding"
+    "Debt & Bonds"
    ],
    "rank": 10,
    "must_read": false
   },
   {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 86,
-   "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-   "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-   "date": "2026-12-04",
-   "source": "TechCrunch",
-   "label": "Global · Other",
-   "snippet": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
-   "lead": "AI coding startup Cognition, maker of the coding agent Devin, announced on Thursday that it has raised over $3 billion in fresh funding at a $78 billion valuation. The round included Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir. The numbers alone would be jaw-dropping, but what makes this raise even more astounding is that it comes just three months after Cognition raised $2 billion at a $48 billion ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $78,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding"
-   ],
-   "rank": 11,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 86,
-   "title": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact",
-   "url": "https://www.livemint.com/money/personal-finance/rbi-raises-repo-rate-by-50-bps-to-6-will-your-mutual-fund-portfolio-gain-or-lose-experts-decode-the-likely-impact-11796371919412.html",
-   "date": "2026-12-04",
-   "source": "Mint",
-   "label": "Mutual Funds",
-   "snippet": "The RBI's 50-bps repo rate hike to 6% could affect your equity, debt and hybrid mutual fund investments differently. Experts explain which fund categories may benefit or face pressure and whether investors should review their portfolios.",
-   "lead": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact. (AI-generated image for representational purposes only) Today, the RBI 's Monetary Policy Committee (MPC) raised the repo rate by 50 basis points (bps), from 5.5% to 6%. However, the rate hike does not affect only your home loan EMIs or fixed deposit (FD) returns; it can also influence your mutual fund portfolio and ...",
-   "image": null,
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "New product or fund",
-    "Also covered by 1 other outlet(s)"
-   ],
-   "tags": [
-    "Mutual Funds"
-   ],
-   "rank": 12,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 86,
-   "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
-   "url": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/",
-   "date": "2026-12-03",
-   "source": "Inc42",
-   "label": "India · Fintech",
-   "snippet": "Razorpay has filed its UDP-I for a ₹2,700 Cr fresh issue and an OFS of 30.64 Cr shares, with Tiger Global and Ribbit Capital among the sellers",
-   "lead": "Razorpay’s UDRHP proposes a ₹2,700 Cr fresh issue and an OFS of up to 30.6 Cr shares, including sales by both cofounders The fintech plans to fund cloud infrastructure, AI tools, international expansion, and brand building with IPO proceeds H1 FY27 operating revenue rose 9.8% YoY to ₹2,408 Cr, while consolidated net loss narrowed 24.4% to ₹169.9 Cr",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Razorpay-IPO-social.jpg",
-   "why": [
-    "IPO & Listing",
-    "Large deal (about $284M)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "IPO & Listing",
-    "Fintech"
-   ],
-   "rank": 13,
-   "must_read": false
-  },
-  {
    "desk": "Immigration",
    "score": 9,
-   "priority": 82,
-   "title": "Australia introduces Rs 92,000 additional visa fee: Will Indian students and applicants be affected?",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdVgzRUpEWTY2eEx6WHJINk1PaTVFMjB2dkRVU19ISkZna2NRaUxZZTlKMlJYcVdzSVk4YWhYTDZxaGVaQlc2emF5Ukt2c1F2T0h0TlAtcmV0bldXTnhwUThHWDhSbDJYU0N5dUJDYXl3elI4WlY5OEF4LVUyMGttWGo4UThDZUtvcUZhcFVmQTZIT1AzNmRSY2o4ajBPWDVlNGVTUkdaX3ZkTDlTcjQ1Z2JmSnZrU3FlUVVRbnBzZjVza1BBNlF2Y0Zwd0tIWmtBbDZPWlpnekswSjFYOEotTDYxWEYyOThGWnRZ0gHwAUFVX3lxTE90d1JpejM1bHJsU3p3dUJOMXllaWVtbnhocTlONXhmSmpSNGRsTG1lME9BdVBhS3lxT0xkaHhEVEdZVElLY2cxZ3VaaFhPaVEwZnhKS3BlakpZcFZmek5DZlpfQ1I2WnowVW1EVVRFaEd5WEtQM1ZlWUpvSFVFdnl0dkpyeUR0RXBLeVE2RzYtTTNWUkJhSzFyaDByMXN5RTBBaU9hSmNoX0c2bXhVMmV1bXhLZmxvajFsNVdBTi1TNXIxdlVPbzZfWmF1dzdMc1lfTUNIdVpwaWNKa3dKc09ZUGk0R3BuekJRMXVFeWN6WQ?oc=5",
-   "date": "2026-12-03",
-   "source": "Moneycontrol.com",
-   "label": "Australia",
-   "snippet": "Indian students and graduates applying for certain Australian visas from within the country could now face an additional A$1,500 bill. Here is who will have to pay, which applicants are exempt and why universities have criticised the move.",
-   "lead": "You are using an outdated browser. Please upgrade your browser to improve your experience and security. Start --> Quotes Mutual Funds ETFs Commodities Futures & Options Unlisted Shares Currency News Topic Cryptocurrency Forum Notices Videos Glossary All My Alerts Go Ad-Free Hello, Login Hello, Login Log-in or Sign-Up My Account Discover the secret world of unlisted shares — analyse India's top pre-IPO companies and invest before they ...",
-   "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261203114359_australia-visa-2.jpg",
-   "why": [
-    "Announces a change",
-    "Major story (8 headlines that day)",
-    "Mentions India or Indians"
-   ],
-   "tags": [
-    "Student / Graduate",
-    "Australia"
-   ],
-   "rank": 14,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 9,
-   "priority": 82,
+   "priority": 90,
    "title": "Spain Could Tighten Citizenship and Residency Rules After Sanchez Election Defeat",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONjJ5ME9XbVlCM2xEZXhsRENLMncxSWZOOXc0eGVTN3hNWG1mSmZRc3pvXzR1VWVuSlFmLTd6WUFxNUwtMWlCMEF1OUMtRnFPclNUNmVWUHk1MGlET3BaWXZKVTk2NmR0WVR5M0JDUmE2d3dSUk9GSHhFb19DMDljRDJsU0czMXZ0VW5kSzA3MVlCXzF2aWo0QnBkbC1sSmdhZWNWall2Q1oxWlE2aU1uRGo5QjRaY25GMUVjdVpqMDhwZw?oc=5",
    "date": "2026-11-30",
@@ -767,35 +674,107 @@
     "Citizenship",
     "Spain"
    ],
-   "rank": 15,
+   "rank": 11,
    "must_read": false
   },
   {
-   "desk": "Policy",
-   "score": 11,
-   "priority": 73,
-   "title": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee December 2 to 4, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
-   "date": "2026-12-04",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The Monetary Policy Committee (MPC) held its 64th meeting from December 2 to 4, 2026, under the chairmanship of Shri Sanjay Malhotra, Governor, Reserve Bank of India. The MPC members Dr. Nagesh Kumar, Shri Saugata Bhattacharya, Prof. Ram Singh, Dr. Poonam Gupta and Shri Indranil Bhattacharyya attended the meeting. 2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to ...",
-   "image": null,
+   "desk": "Immigration",
+   "score": 9,
+   "priority": 90,
+   "title": "Archbishop Makarios of Australia reportedly approved for Turkish citizenship",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc2pkWV9BcEItUDBJNUdxUEFNamNwU2ZORldnR2RBaTBNZmpiYUJRRkh1bG85bE1CbEJ1b3lUbENJaXV6Y2s4YU4tcFcyd3JKbmRZOURQZXQxS0VWSW1zT0xyb2lNVDFOZWxsanVVSFVmZTZBajZyU2dDTXhQQmVpWklMbG8wSm01Wmtra1BVSjFLZkh4cUZTUTBXbUw0bGlJVmlRTUR5ZndOWkNYU0MtaF9ZSmtKYlpKbW9kcVZB?oc=5",
+   "date": "2026-11-30",
+   "source": "The Greek Herald",
+   "label": "Australia",
+   "snippet": "Archbishop Makarios of Australia's application for Turkish citizenship has reportedly received approval from the Turkish Presidency.",
+   "lead": "His Eminence Archbishop Makarios of Australia is among a group of Ecumenical Patriarchate hierarchs and clergy whose applications for Turkish citizenship have reportedly received approval from the Turkish Presidency. The development follows Archbishop Makarios’ acquisition of Australian citizenship at a ceremony in Sydney involving Home Affairs Minister Tony Burke , as previously reported by The Greek Herald. Born in Heraklion, Crete, ...",
+   "image": "https://greekherald.com.au/wp-content/uploads/2026/11/archbishop-makarios-turkish-citizenship.jpeg",
    "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
+    "Affects citizenship",
+    "Announces a change",
+    "Major story (25 headlines that day)"
    ],
    "tags": [
-    "Banking & Rates"
+    "Citizenship",
+    "Australia"
    ],
-   "rank": 16,
+   "rank": 12,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 85,
+   "title": "InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion",
+   "url": "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion/",
+   "date": "2026-12-05",
+   "source": "Inc42",
+   "label": "India · Fintech",
+   "snippet": "InCred Holdings’ H1 FY27 net profit rose 65.4% to ₹320.5 Cr as it steps up focus on secured lending and improved asset quality",
+   "lead": "InCred Holdings’ consolidated net profit rose 65.4% YoY to ₹320.5 Cr in H1 FY27, while operating revenue grew 33.4% Expanding secured lending could offset slower student loan growth and reduce InCred Finance’s reliance on unsecured personal loans Group CEO Bhupinder Singh expects LAP and school financing to reach around 20% of AUM over the next couple of years",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-1-1.jpg",
+   "why": [
+    "Funding",
+    "Sizeable deal (about $34M)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding",
+    "Fintech"
+   ],
+   "rank": 13,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 85,
+   "title": "Inference startup Baseten raises $3B at $30B valuation",
+   "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+   "date": "2026-12-04",
+   "source": "TechCrunch",
+   "label": "Global · Other",
+   "snippet": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+   "lead": "AI inference startup Baseten has raised a $3 billion Series G across two tranches, one at a $26 billion valuation and another at a $30 billion valuation. The round was led by Sands Capital and Altimeter Capital. This new raise comes just six months after it nabbed $1.5 billion in two tranches at $11 billion and $13 billion valuations in June. That previous round was also led by Altimeter Capital, along with Conviction, Spark Capital, ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $30,000M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding"
+   ],
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 85,
+   "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+   "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+   "date": "2026-12-04",
+   "source": "TechCrunch",
+   "label": "Global · Other",
+   "snippet": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+   "lead": "AI coding startup Cognition, maker of the coding agent Devin, announced on Thursday that it has raised over $3 billion in fresh funding at a $78 billion valuation. The round included Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir. The numbers alone would be jaw-dropping, but what makes this raise even more astounding is that it comes just three months after Cognition raised $2 billion at a $48 billion ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $78,000M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding"
+   ],
+   "rank": 15,
    "must_read": false
   },
   {
    "desk": "Immigration",
    "score": 7,
-   "priority": 64,
+   "priority": 70,
    "title": "South Korea extends visa fee waiver for group travel from 6 countries, including India, till December 2026",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa1JhS2IyTGw2Yl91Rm4yNWVkLW9Na1gwbmNxRVpKel85cmczV3hxcFVBWlRET1lTcUU0WkpJWjFWX0MxcmpJb3NzZWk3WkNMdWxmZTBfQ0VOMG9WOXF4TWx0UlQ5cUxHaHV1LU5nczJiNkdiWGV2ZmNaRDNULWNYdGRvc19YSkNiWmM0bEdnTThXWlJhRmhxZ2s5cmU5bEdzSHdWSEtvdXF6SFpMN2wwbDJOWDc4Z3ludFVrbnhUU3ZKLXBEdDdKOGNtMA?oc=5",
    "date": "2026-12-01",
@@ -812,20 +791,20 @@
    "tags": [
     "South Korea"
    ],
-   "rank": 17,
+   "rank": 16,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 9,
-   "priority": 60,
-   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
+   "score": 10,
+   "priority": 67,
+   "title": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee December 2 to 4, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
    "date": "2026-12-04",
    "source": "RBI",
    "label": "Banking & Rates",
    "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 07, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+   "lead": "The Monetary Policy Committee (MPC) held its 64th meeting from December 2 to 4, 2026, under the chairmanship of Shri Sanjay Malhotra, Governor, Reserve Bank of India. The MPC members Dr. Nagesh Kumar, Shri Saugata Bhattacharya, Prof. Ram Singh, Dr. Poonam Gupta and Shri Indranil Bhattacharyya attended the meeting. 2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to ...",
    "image": null,
    "why": [
     "Rates and liquidity",
@@ -834,29 +813,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 18,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 60,
-   "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
-   "date": "2026-12-04",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate Please refer to our circular DoR.RET.REC.239/12.01.001/2026-27 dated October 07, 2026 on the captioned subject. 2. As announced in the Monetary Policy Statement 2026-27 dated December 04, 2026 , the Bank Rate is revised upwards by 50 basis points from 5.75 per cent to 6.25 per cent with immediate effect. Accordingly, all penal interest rates on shortfall in ...",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 19,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -879,29 +836,51 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 20,
+   "rank": 18,
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 6,
-   "priority": 55,
-   "title": "Sweden work permit: SEK 34,470 salary, SEK 2,200 fee",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWw0NFFHc0ZUdE5JU3BzZHhMQnV4N0Y0TXVmU3dZbWNJYXJXblZwVk83MTJaMnRfYVBCS0E0NGgxSDV1SzJhVWVqY004RGJnejdlSlNfNGVCdXprU1RfSHZ6ZFJCMDBTbEhtQjlZOWxadlhvTE9RRDM5VG1KNm1rdFhsZkkzb0tCVW00dV9sWjRfTW9Wc0tXYWZSUzdLZ0V6VjBmcjZ0SEpkSF90bkJyRXhVcFR4c2pUNUE?oc=5",
-   "date": "2026-12-05",
-   "source": "TheRadar",
-   "label": "Sweden",
-   "snippet": "Sweden's work permit now needs 90% of the median salary, SEK 34,470 a month (about ₦4.77m). The SEK 2,200 fee, 75% exemptions and wait times for Nigerians.",
-   "lead": "Menu Search Login Create Account Share on Share on Facebook Share on X Share on Pinterest Share on WhatsApp Copy Link Lifestyle A Swedish work permit now needs SEK 34,470 a month, and extensions caught up on 2 December Prince Adeoluwa 43 minutes ago 5 min read Share on Share on Facebook Share on X Share on Pinterest Share on WhatsApp Copy Link Likes Comment Save The Swedish Migration Agency's offices in Solna, near Stockholm. Photo: ...",
-   "image": "https://theradar.ng/api/images/62-hero-1796378966666-62160893.jpg?w=1200",
+   "desk": "Policy",
+   "score": 8,
+   "priority": 53,
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 07, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+   "image": null,
    "why": [
-    "Salary threshold change"
+    "Rates and liquidity",
+    "Regulator: RBI"
    ],
    "tags": [
-    "Salary threshold",
-    "Sweden"
+    "Banking & Rates"
    ],
-   "rank": 21,
+   "rank": 19,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 8,
+   "priority": 53,
+   "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate Please refer to our circular DoR.RET.REC.239/12.01.001/2026-27 dated October 07, 2026 on the captioned subject. 2. As announced in the Monetary Policy Statement 2026-27 dated December 04, 2026 , the Bank Rate is revised upwards by 50 basis points from 5.75 per cent to 6.25 per cent with immediate effect. Accordingly, all penal interest rates on shortfall in ...",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 20,
    "must_read": false
   },
   {
@@ -924,7 +903,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 22,
+   "rank": 21,
    "must_read": false
   },
   {
@@ -945,6 +924,27 @@
    ],
    "tags": [
     "Infrastructure & Transport"
+   ],
+   "rank": 22,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 5,
+   "priority": 50,
+   "title": "Switzerland visa for Indians in 2026; Fees, documents and new European border rules | Travel",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVVBUUUJnSXcyM1VxSlA1d0dtLXVIYUhfV3AtTzZfZW9ZZF9LVmY1ekhNYlZOTnczbWZPLXlWU1R4cV9JdXNWeVgxNU5RaklEc0xtYnd1MzdqbWZFU2JMOGRsZnBVZGFSMlNxT1haZVp3N2Y5a3ppNXJ0STdpblZTakdiSGx5MzV4Q05tZHFpTlp2V3R0QWZJalhmTlB3YmhqbmhpelZud2o2WUo0WTJZNDRfNUktU0dVUzJETFVKNEZ1ZThHb1pMaVBVNUg3NmtuTmVKZlMyUjZQVEJVZGNEWGVsN2TSAeoBQVVfeXFMT3JYR2lCWHZTenVDdUNKaWUxNlVCVy1DX19qR2xpd3ZVLVFwYWtkekJDOEp3blEtRG1CZ3NLcVgzUFR0YUNXdzY0N0RhTU9HeE1XLXM3Zno0ZVY2Z2lqSC1WZmctLWprb004dkFoSVFibUduX1FpamFSQk13NFltNTU0SEZldXpEQWNHcFgyc0hQRDFWVm93S05WcUtZLTJTTEE0Ym9OMWxfMXA1WlFxX3BmcTRkRjB0N01qRHpRQmJpRGRLNkY3MkZmclJZc3lwbl9Wd1N1d1l5ZVFaVDdVUlB0RDRQU3pvZWh3?oc=5",
+   "date": "2026-12-05",
+   "source": "Hindustan Times",
+   "label": "Switzerland",
+   "snippet": "Indian travellers need a Schengen visa for Switzerland in 2026. Check visa fees, required documents, application steps and new European border rules.  | Travel",
+   "lead": "Neha Khandelwal Content Lead, HT Travel | Travel & Lifestyle Journalist With over 10 years of content writing experience, Neha Khandelwal is a lifestyle journalist and the Content Lead at HT Travel. She specialises in destinations, hotels, aviation, luggage, travel gear, and practical guides that help readers plan smarter and travel better. Her work combines first-hand experience, expert insights, and extensive research to create ...",
+   "image": null,
+   "why": [
+    "Mentions India or Indians"
+   ],
+   "tags": [
+    "Switzerland"
    ],
    "rank": 23,
    "must_read": false
