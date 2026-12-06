@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-06",
- "built": "2026-12-06 13:36 IST",
+ "edition": "2026-12-07",
+ "built": "2026-12-07 00:24 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -26,9 +26,9 @@
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.98,
-   "change_pct": 0.79,
-   "asof": "06 Dec 09:00 IST"
+   "value": 92.96,
+   "change_pct": 0.77,
+   "asof": "06 Dec 23:17 IST"
   },
   {
    "name": "Brent (USD)",
@@ -54,27 +54,27 @@
  ],
  "features": {
   "startup_file": {
-   "company": "Innov8 Workspaces",
-   "tagline": "Premium flexible office space operator",
-   "what": "Runs premium flexible and managed workspace centres across India. It had 58 operating centres at the end of FY26 and 72 by July 2026.",
+   "company": "Kissht",
+   "tagline": "Listed digital lender (NBFC)",
+   "what": "Lending-tech platform founded in 2015 by Ranvir Singh and Krishnan Vishwanathan. Offers digital personal and business loans up to Rs 5 lakh, health-related insurance products and secured loans against property. Got regulatory approval in July 2026 to distribute mutual funds through subsidiary Invincible Minds.",
    "how": [
-    "Rent from customers who use its centres: Rs 173.6 Cr of Rs 201.3 Cr operating revenue in FY26, about 86%.",
-    "Other operational income (ancillary services): Rs 27.6 Cr, up from Rs 5.4 Cr."
+    "The article does not give a revenue split.",
+    "Inferred, not from the article: as an NBFC, its core income is interest and fees on the loans it makes; insurance and mutual fund distribution would add commissions."
    ],
-   "watch": "Profit quality: other income was Rs 38.9 Cr, including a Rs 36.7 Cr gain on terminating lease contracts. Without that gain the profit jump would look much smaller. The article gives growth drivers as more centres, higher occupancy and better pricing.",
-   "sector": "Real Estate & Workspaces",
+   "watch": "The company did not say how it will use the money. Fresh capital for a lender usually funds loan growth, but that is inference.",
+   "sector": "Fintech",
    "region": "India",
-   "url": "https://inc42.com/buzz/innov8s-fy26-profit-zooms-multifold-to-%e2%82%b913-7-cr-revenue-crosses-%e2%82%b9200-cr-mark/"
+   "url": "https://inc42.com/buzz/kissht-gets-board-nod-to-raise-%e2%82%b9832-cr-via-preferential-issue/"
   },
   "country": {
-   "id": "uk",
-   "name": "United Kingdom",
-   "trend": "Tightening",
-   "pr": "Indefinite leave to remain (ILR) is still 5 years for Skilled Workers today (B1 English, Life in the UK test, fee GBP 3,226). The government proposes an 'earned settlement' model with a 10-year baseline, reducible or extendable by contribution, integration and compliance. It is NOT yet in force; the government said it would legislate around autumn 2026. Consultation closed 12 February 2026.",
-   "citizenship": "Citizenship usually follows ILR by about a year (general knowledge). If the 10-year baseline arrives, the total clock could roughly double. The UK allows dual citizenship.",
-   "pro": "English-speaking, no language exam beyond visa English.",
-   "con": "Real chance the settlement clock moves from 5 to 10 years, and the government signalled it may apply to people already in the UK who are not yet settled.",
-   "watch": "Autumn 2026 legislation on earned settlement"
+   "id": "canada",
+   "name": "Canada",
+   "trend": "Tightening on temporary; PR volumes steady",
+   "pr": "PR is granted on arrival through Express Entry or a provincial nomination (general knowledge). Levels plan 2026-2028: 380,000 new permanent residents a year; economic share rising to 64% in 2027-2028. A one-time measure fast-tracks PR for up to 33,000 temporary workers in 2026-2027.",
+   "citizenship": "About 3 years of physical presence within 5 years (general knowledge, not re-verified). Dual citizenship allowed.",
+   "pro": "Only country on this list where you can apply for PR from outside without an employer.",
+   "con": "New temporary arrivals cut to 385,000 in 2026 (study permits about 49% lower, worker permits about 37% lower); goal is temporary residents under 5% of population by end-2027.",
+   "watch": "Express Entry draw scores and categories"
   }
  },
  "desks": {
@@ -165,33 +165,12 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 3,
+   "new_today": 0,
    "items": [
     {
      "desk": "Startups",
      "score": 11,
-     "priority": 85,
-     "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-     "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-     "date": "2026-12-04",
-     "source": "TechCrunch",
-     "label": "Global · Other",
-     "snippet": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
-     "lead": "AI coding startup Cognition, maker of the coding agent Devin, announced on Thursday that it has raised over $3 billion in fresh funding at a $78 billion valuation. The round included Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir. The numbers alone would be jaw-dropping, but what makes this raise even more astounding is that it comes just three months after Cognition raised $2 billion at a $48 billion ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $78,000M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
+     "priority": 92,
      "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
      "url": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/",
      "date": "2026-12-03",
@@ -213,53 +192,76 @@
     {
      "desk": "Startups",
      "score": 10,
-     "priority": 77,
-     "title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week",
-     "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
-     "date": "2026-12-05",
-     "source": "Inc42",
+     "priority": 83,
+     "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
+     "url": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
+     "date": "2026-12-06",
+     "source": "YourStory",
      "label": "India · Other",
-     "snippet": "Indian startups raised around $219 Mn between November 30 and December 4, up 49% from the $147 Mn raised in the preceding week.",
-     "lead": "Indian startups raised around $219 Mn between November 30 and December 4, up 49% from the $147 Mn raised in the preceding week Advanced hardware and technology startups bagged $75 Mn across just two deals this week. With this, it emerged as the most funded sector this week Early-stage startups raised $33.4 Mn this week, a sharp increase from the $820K raised in the preceding week",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Funding-Galore_Dec-04-Soc-100.jpg",
+     "snippet": "Brainbees Solutions Ltd, the parent company of FirstCry, has reduced the initial public offering (IPO) size of its subsidiary Swara Baby Products to Rs 631.69 crore from the proposed Rs 800 crore after the issue received 66 per cent subscription on the final day.",
+     "lead": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr Brainbees Solutions Ltd, the parent company of FirstCry, has reduced the initial public offering (IPO) size of its subsidiary Swara Baby Products to Rs 631.69 crore from the proposed Rs 800 crore after the issue received 66 per cent subscription on the final day. Press Trust of India 11329 Stories Sunday December 06, 2026 , 2 min Read Brainbees Solutions ...",
+     "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/IPOStock31600x900-1791787437744.jpg",
      "why": [
-      "Funding",
-      "Large deal (about $219M)"
+      "IPO & Listing",
+      "Sizeable deal (about $84M)"
      ],
      "tags": [
-      "Funding"
+      "IPO & Listing"
      ]
     },
     {
      "desk": "Startups",
      "score": 10,
-     "priority": 77,
-     "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
-     "url": "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december",
-     "date": "2026-12-04",
-     "source": "YourStory",
-     "label": "India · Other",
-     "snippet": "The Initial Public Offering (IPO) will comprise a fresh issue of up to Rs 3,350 crore, with no Offer For Sale (OFS) by existing shareholders.",
-     "lead": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources The Initial Public Offering (IPO) will comprise a fresh issue of up to Rs 3,350 crore, with no Offer For Sale (OFS) by existing shareholders. Press Trust of India 11326 Stories Friday December 04, 2026 , 3 min Read OYO-parent PRISM is set to file its Red Herring Prospectus (RHP) with market regulator Sebi next week, with the travel tech unicorn eyeing an ...",
-     "image": "https://images.yourstory.com/cs/2/e641e900925711e9926177f451727da9/Image4wf2-1738646823855.jpg",
+     "priority": 83,
+     "title": "InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion",
+     "url": "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion/",
+     "date": "2026-12-05",
+     "source": "Inc42",
+     "label": "India · Fintech",
+     "snippet": "InCred Holdings’ H1 FY27 net profit rose 65.4% to ₹320.5 Cr as it steps up focus on secured lending and improved asset quality",
+     "lead": "InCred Holdings’ consolidated net profit rose 65.4% YoY to ₹320.5 Cr in H1 FY27, while operating revenue grew 33.4% Expanding secured lending could offset slower student loan growth and reduce InCred Finance’s reliance on unsecured personal loans Group CEO Bhupinder Singh expects LAP and school financing to reach around 20% of AUM over the next couple of years",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-1-1.jpg",
      "why": [
-      "IPO & Listing",
-      "Large deal (about $353M)"
+      "Funding",
+      "Sizeable deal (about $34M)",
+      "Valuation, listing or profitability signal"
      ],
      "tags": [
-      "IPO & Listing"
+      "Funding",
+      "Fintech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 83,
+     "title": "Inference startup Baseten raises $3B at $30B valuation",
+     "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+     "date": "2026-12-04",
+     "source": "TechCrunch",
+     "label": "Global · Other",
+     "snippet": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+     "lead": "AI inference startup Baseten has raised a $3 billion Series G across two tranches, one at a $26 billion valuation and another at a $30 billion valuation. The round was led by Sands Capital and Altimeter Capital. This new raise comes just six months after it nabbed $1.5 billion in two tranches at $11 billion and $13 billion valuations in June. That previous round was also led by Altimeter Capital, along with Conviction, Spark Capital, ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $30,000M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding"
      ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 7,
+   "new_today": 0,
    "items": [
     {
      "desk": "Immigration",
-     "score": 6,
-     "priority": 60,
+     "score": 5,
+     "priority": 50,
      "title": "Finland work permit for Nigerians: €1,600 salary, €750 fee",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNFEzQVJHWE9tb1hUMDJQbHNlTW1Ma18yQTFwcUR6RXBoZzMzRFpVRy1JZy1vVGJlMVozX3NmMWJ6ajQxM0V3d1Eyc0U0a3RiN1h0bUpiQmNzcmJlRW92MUZoY2lvTi1QN3FXTEc1cmhPdUtjZ1RyeWR4WlRMTlI1VlY3T3d4bFpkXzZOaEhzVEUyR01Jb3ZQc2tpQk9wVDFEOGttcDQxa0ljanB6UnJBb1JYdEFOblhobVE?oc=5",
      "date": "2026-12-06",
@@ -275,58 +277,61 @@
       "Salary threshold",
       "Finland"
      ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 5,
-     "priority": 50,
-     "title": "Switzerland visa for Indians in 2026; Fees, documents and new European border rules | Travel",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVVBUUUJnSXcyM1VxSlA1d0dtLXVIYUhfV3AtTzZfZW9ZZF9LVmY1ekhNYlZOTnczbWZPLXlWU1R4cV9JdXNWeVgxNU5RaklEc0xtYnd1MzdqbWZFU2JMOGRsZnBVZGFSMlNxT1haZVp3N2Y5a3ppNXJ0STdpblZTakdiSGx5MzV4Q05tZHFpTlp2V3R0QWZJalhmTlB3YmhqbmhpelZud2o2WUo0WTJZNDRfNUktU0dVUzJETFVKNEZ1ZThHb1pMaVBVNUg3NmtuTmVKZlMyUjZQVEJVZGNEWGVsN2TSAeoBQVVfeXFMT3JYR2lCWHZTenVDdUNKaWUxNlVCVy1DX19qR2xpd3ZVLVFwYWtkekJDOEp3blEtRG1CZ3NLcVgzUFR0YUNXdzY0N0RhTU9HeE1XLXM3Zno0ZVY2Z2lqSC1WZmctLWprb004dkFoSVFibUduX1FpamFSQk13NFltNTU0SEZldXpEQWNHcFgyc0hQRDFWVm93S05WcUtZLTJTTEE0Ym9OMWxfMXA1WlFxX3BmcTRkRjB0N01qRHpRQmJpRGRLNkY3MkZmclJZc3lwbl9Wd1N1d1l5ZVFaVDdVUlB0RDRQU3pvZWh3?oc=5",
-     "date": "2026-12-05",
-     "source": "Hindustan Times",
-     "label": "Switzerland",
-     "snippet": "Indian travellers need a Schengen visa for Switzerland in 2026. Check visa fees, required documents, application steps and new European border rules.  | Travel",
-     "lead": "Neha Khandelwal Content Lead, HT Travel | Travel & Lifestyle Journalist With over 10 years of content writing experience, Neha Khandelwal is a lifestyle journalist and the Content Lead at HT Travel. She specialises in destinations, hotels, aviation, luggage, travel gear, and practical guides that help readers plan smarter and travel better. Her work combines first-hand experience, expert insights, and extensive research to create ...",
-     "image": null,
-     "why": [
-      "Mentions India or Indians"
-     ],
-     "tags": [
-      "Switzerland"
-     ]
     }
    ]
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 7,
+   "new_today": 0,
    "items": [
     {
      "desk": "Advisory",
-     "score": 12,
+     "score": 11,
      "priority": 92,
-     "title": "RBI may deliver 50 bps rate hike; 10-year yield seen at 7.10-7.50% through March: Kotak MF's Deepak Agrawal",
-     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY2poT01jTWwtSGNkYUs3R2QwM3p5LTFodS0ya242anJfeURRNFJUN2x3bzRLUjdGRU5rOHFLMkFFMk9lUlc2dUVQUmxFOFJURFpSdG9mdnBxUXdaTU1lbUs5alZWbTlhcUw0WjR6Q0c0UVVPdjFfUWF2ZldtRElwbEpZTXk4OUlFUVBqTHlIeEczU09qQkxIU2JjSmNBeTg4TE5DcFMyOGd4ZnlzZjlMeGIwa0ZmSkRTTHNWZHRrUEUxaXVkTWZtX3lJXzcwd1BCbDc4blhPOWpsRGxrV3hSOVhsdXMxRVJLVDM1aTVzWElEZXRHcm9talNXazRISkxKYmUxRXIxQncyVFlOblN3YWJCTQ?oc=5",
-     "date": "2026-12-02",
-     "source": "Dailyhunt",
-     "label": "Debt & Bonds",
-     "snippet": "Mumbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary poli",
-     "lead": "M umbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary policy review as part of an expected 50-75 bps tightening cycle over the next six months, while the 10-year government bond yield is expected to remain range-bound between 7.10 per cent and 7.50 per cent through March, Deepak Agrawal, CIO-Debt at Kotak Mutual Fund, said in an ...",
-     "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/fe/79/a3/fe79a3bc1586785654045e633ef9f037b12c53fec33c5251c3605b34c6ecede6.webp",
+     "title": "Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3BOZ3FmRW5nU2NLdnZHYmZMNGlxczRYMFljc2ZWVFZXbXNwZ0h4dEVBblpGZ19ORE85b2Zwdm5uZW1TbDVUVHd3dUoxMHIxWFlYT1VXOVpCdzJxMFpxY2lWbXN5ckszckstRmxBSnhJM2poX2d1WjNUbWJZQlVQQ3hFVEFDZGRHOF9EcHZfTHN1QnpocW9SZ0lJZTg4VEx5dlE?oc=5",
+     "date": "2026-12-04",
+     "source": "https://ascendants.in/",
+     "label": "Gold & Silver",
+     "snippet": "Gold falls over ₹3,500 and silver drops nearly ₹9,500 per kg as RBI's rate hike and a stronger dollar pressure bullion prices.",
+     "lead": "Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion Om Singh | December 4 | My Money , Spotlight Share Gold and silver prices witnessed a sharp decline in domestic and international markets, with gold falling more than ₹3,500 and silver losing nearly ₹9,500 per kg on the Multi Commodity Exchange (MCX). The sell-off followed the Reserve Bank of India’s (RBI) 50-basis-point repo rate hike and a ...",
+     "image": "https://ascendants.in/wp-content/uploads/2026/12/gold-and-silver.jpg",
      "why": [
       "Regulator: SEBI or RBI",
       "Interest-rate decision",
-      "Government bond yields",
-      "Also covered by 2 other outlet(s)"
+      "Precious metals",
+      "Sharp market move"
      ],
      "tags": [
-      "Debt & Bonds"
+      "Gold & Silver"
      ]
     },
     {
      "desk": "Advisory",
      "score": 11,
-     "priority": 85,
+     "priority": 92,
+     "title": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUdIB5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUQ?oc=5",
+     "date": "2026-12-03",
+     "source": "bfsi.economictimes.indiatimes.com",
+     "label": "REITs & InvITs",
+     "snippet": "SEBI has revised the approval norms for privately listed InvITs, facilitating an easier conversion to public InvITs. The 75% approval requirement now pertains to total votes cast, enhancing unitholder participation.",
+     "lead": "We encourage you to review our Terms of Service , and Privacy Policy . By continuing, you agree to the Terms listed here. In case you want to opt out, please click \"Do Not Sell or Share My Personal Information\" link in the footer of this page. We won't sell or share your personal information to inform the ads you see. You may still see interest-based ads if your information is sold or shared by other companies or was sold or shared ...",
+     "image": "https://etimg.etb2bimg.com/thumb/msid-136420468,imgsize-49164,width-1200,height=627,overlay-etbfsi,resizemode-75/articles/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits.jpg",
+     "why": [
+      "REIT / InvIT news",
+      "Regulator: SEBI or RBI",
+      "Rule or framework change",
+      "Also covered by 3 other outlet(s)"
+     ],
+     "tags": [
+      "REITs & InvITs"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 10,
+     "priority": 83,
      "title": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact",
      "url": "https://www.livemint.com/money/personal-finance/rbi-raises-repo-rate-by-50-bps-to-6-will-your-mutual-fund-portfolio-gain-or-lose-experts-decode-the-likely-impact-11796371919412.html",
      "date": "2026-12-04",
@@ -347,8 +352,8 @@
     },
     {
      "desk": "Advisory",
-     "score": 11,
-     "priority": 85,
+     "score": 10,
+     "priority": 83,
      "title": "Real Estate And AIF Quotes On RBI MPC Announcement Today.",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeUdnQU1CQVhOaWdtbllxT2hjZXJ1dmRuZTA3RFhRR0RlbG45RFBfbTJJQm5xOGZ1SnA5ajlaMjFUSkJKRUtZN3gtczZxQkd1ckhkVmY0cm0yWW1fMmpaZEhkbmNQSFQ5SUtXNThLVDJjTTFpU3YtUjVieGpncW1Od2RNbDdGSVYxYjlfckVfbmJIUU0?oc=5",
      "date": "2026-12-04",
@@ -365,36 +370,37 @@
      "tags": [
       "AIF"
      ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 11,
-     "priority": 85,
-     "title": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUdIB5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUQ?oc=5",
-     "date": "2026-12-03",
-     "source": "bfsi.economictimes.indiatimes.com",
-     "label": "REITs & InvITs",
-     "snippet": "SEBI has revised the approval norms for privately listed InvITs, facilitating an easier conversion to public InvITs. The 75% approval requirement now pertains to total votes cast, enhancing unitholder participation.",
-     "lead": "We encourage you to review our Terms of Service , and Privacy Policy . By continuing, you agree to the Terms listed here. In case you want to opt out, please click \"Do Not Sell or Share My Personal Information\" link in the footer of this page. We won't sell or share your personal information to inform the ads you see. You may still see interest-based ads if your information is sold or shared by other companies or was sold or shared ...",
-     "image": "https://etimg.etb2bimg.com/thumb/msid-136420468,imgsize-49164,width-1200,height=627,overlay-etbfsi,resizemode-75/articles/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits.jpg",
-     "why": [
-      "REIT / InvIT news",
-      "Regulator: SEBI or RBI",
-      "Rule or framework change",
-      "Also covered by 3 other outlet(s)"
-     ],
-     "tags": [
-      "REITs & InvITs"
-     ]
     }
    ]
   }
  },
  "items": [
   {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 100,
+   "title": "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources",
+   "url": "https://yourstory.com/2026/12/oyo-parent-prism-eyes-enterprise-value-of-rs-27000-cr-for-ipo-sources",
+   "date": "2026-12-06",
+   "source": "YourStory",
+   "label": "India · SaaS & Enterprise",
+   "snippet": "The enterprise value is about 9 times the Rs 3,000 crore EBITDA the company expects to deliver in the current financial year, and about 10 times the Rs 2,594 crore EBITDA it reported for FY26, sources told PTI.",
+   "lead": "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources The enterprise value is about 9 times the Rs 3,000 crore EBITDA the company expects to deliver in the current financial year, and about 10 times the Rs 2,594 crore EBITDA it reported for FY26, sources told PTI. Press Trust of India 11329 Stories Sunday December 06, 2026 , 3 min Read OYO's parent, PRISM, is set to price its initial public offering at an enterprise ...",
+   "image": "https://images.yourstory.com/cs/2/51937da0260011eebbfe67c5178cf4be/IPOGenericImages-04-1734081216950.jpg",
+   "why": [
+    "IPO & Listing",
+    "Very large figure in headline (about $2,842M: round or valuation)"
+   ],
+   "tags": [
+    "IPO & Listing",
+    "SaaS & Enterprise"
+   ],
+   "rank": 1,
+   "must_read": true
+  },
+  {
    "desk": "Advisory",
-   "score": 13,
+   "score": 12,
    "priority": 100,
    "title": "RBI Governor's policy tone softens despite 50 bps rate hike, signalling possible pause: SBI Research",
    "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-governors-policy-tone-softens-despite-50-bps-rate-hike-signalling-possible-pause-sbi-research/article71780443.ece",
@@ -413,12 +419,12 @@
     "Regulatory",
     "Banks & Financials"
    ],
-   "rank": 1,
+   "rank": 2,
    "must_read": true
   },
   {
    "desk": "Startups",
-   "score": 13,
+   "score": 12,
    "priority": 100,
    "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
    "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
@@ -436,36 +442,12 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 2,
-   "must_read": true
-  },
-  {
-   "desk": "Immigration",
-   "score": 10,
-   "priority": 100,
-   "title": "Earned Settlement: A New ILR System, An Old Legal Question",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX3I1MHpiMmwxQUctMTI0QzVrdFp0eFBGRlp1aEVDMW1QaDRTM015QjZkMDJxdi1UUTV1RFpLdDVocjNqM2Z3NjFnRmxVcHZJV29IaU9oUzJCSml2MFRCOWFwQmJEc01ORUpCUFpOd1VvNUJBWnZxcUdBYUY1TzBiUXlYMWNiLWJpM3BYb01yV3BwRmhvd0VQM2Jfd0p4dzltR1VpLXdrMFRvT2thOEw1clc0RXNvbjBOTFBER05n?oc=5",
-   "date": "2026-12-04",
-   "source": "Legal 500",
-   "label": "United Kingdom",
-   "snippet": "The UK Government's proposed earned-settlement reforms would extend the standard qualifying period for indefinite leave to remain from five to ten years…",
-   "lead": "",
-   "image": "https://www.legal500.com/assets/dynamic/2f0e4ac0177699d9a489b012fe99e879a172da7cd245d090233e023d4dda0861/2272.jpg",
-   "why": [
-    "Affects permanent residence",
-    "Announces a change",
-    "Major story (8 headlines that day)"
-   ],
-   "tags": [
-    "PR / Settlement",
-    "United Kingdom"
-   ],
    "rank": 3,
    "must_read": true
   },
   {
    "desk": "Advisory",
-   "score": 13,
+   "score": 12,
    "priority": 100,
    "title": "RBI Raises Repo Rate by 50bps to 6%, Retains Calibrated Tightening Stance",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYUtNa18zMWkxWTBqRXI0MFVxVWl2ZVNtbml6NUYweHhoTkYxR3JQWXptSGs4RFJwT1dZRWNvRkpCYWRkYlVmOTBYZmE1djFPaHZhUFJ0cUhSU0tCVjdUWi1YV210X1pTMFFMOFAtZXF4TkxMM2xJbks3S2xLcWlFT0tRS1diOGVadkJrM3pRM25RbjQ4czlGV2VDMzIxNlgzNXNVRXlVNGQwSzk2aW8wQ2Fvc2l6dUszSE9uZFc1UW9EWGpx?oc=5",
@@ -488,6 +470,54 @@
    "must_read": true
   },
   {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 100,
+   "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
+   "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
+   "date": "2026-12-03",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares.",
+   "lead": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares. Team YS 17720 Stories Thursday December 03, 2026 , 2 min Read Fintech company Razorpay aims to raise Rs 2,700 crore through a fresh issue of shares in its upcoming initial public offering (IPO), following the filing of its updated ...",
+   "image": "https://images.yourstory.com/cs/286/d99b1110116911ed9e63f54395117598/RazorpayCEO1600x900-1787059930676.jpg",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $284M)",
+    "Valuation, listing or profitability signal",
+    "Also covered by 1 other outlet(s)"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 5,
+   "must_read": true
+  },
+  {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 100,
+   "title": "RBI may deliver 50 bps rate hike; 10-year yield seen at 7.10-7.50% through March: Kotak MF's Deepak Agrawal",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY2poT01jTWwtSGNkYUs3R2QwM3p5LTFodS0ya242anJfeURRNFJUN2x3bzRLUjdGRU5rOHFLMkFFMk9lUlc2dUVQUmxFOFJURFpSdG9mdnBxUXdaTU1lbUs5alZWbTlhcUw0WjR6Q0c0UVVPdjFfUWF2ZldtRElwbEpZTXk4OUlFUVBqTHlIeEczU09qQkxIU2JjSmNBeTg4TE5DcFMyOGd4ZnlzZjlMeGIwa0ZmSkRTTHNWZHRrUEUxaXVkTWZtX3lJXzcwd1BCbDc4blhPOWpsRGxrV3hSOVhsdXMxRVJLVDM1aTVzWElEZXRHcm9talNXazRISkxKYmUxRXIxQncyVFlOblN3YWJCTQ?oc=5",
+   "date": "2026-12-02",
+   "source": "Dailyhunt",
+   "label": "Debt & Bonds",
+   "snippet": "Mumbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary poli",
+   "lead": "M umbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary policy review as part of an expected 50-75 bps tightening cycle over the next six months, while the 10-year government bond yield is expected to remain range-bound between 7.10 per cent and 7.50 per cent through March, Deepak Agrawal, CIO-Debt at Kotak Mutual Fund, said in an ...",
+   "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/fe/79/a3/fe79a3bc1586785654045e633ef9f037b12c53fec33c5251c3605b34c6ecede6.webp",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Government bond yields",
+    "Also covered by 2 other outlet(s)"
+   ],
+   "tags": [
+    "Debt & Bonds"
+   ],
+   "rank": 6,
+   "must_read": false
+  },
+  {
    "desk": "Policy",
    "score": 15,
    "priority": 100,
@@ -507,12 +537,58 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 7,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 100,
+   "title": "Bond yields surge in India as bets grow on larger RBI rate hike",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMzBVTUdpZFJSZGRiSzgtc2lET1hwWFJOVVIxUngtY2Y4UWcxSmpZek5WVHNCdWxpWUFBNjJTNEhYZ0FQd3F4dDMyM1l3X2N0eVVKSk1CQW5kc0JXaUVxLWZ5WEZ4T05ZUGVQYWJvcEd5a2JzQ19kWWR4YmMwZFUwR0ZCc0VpcHVfUklSdWRsUnJQTEdRZS11YXV5ZWNfM3A5bVA4M0FKVUY1RUVQX0RoZDlxMGhtdWczdG1NRC05ZE5JdFMxRXVka1JIUUbSAdIBQVVfeXFMTkxFa0g2TmRpUWZHSmJ4Sk5jNzhRSmt3Nm90RmM3dFlxLTJrNTR0WWYyOXNpZFBJQUM3cF9JOG5qV1dIQS1sV3FWQVBYLXFuT0xlYjJ5ZDVoT3BtS1lmZGRvdEI0Zk5SZWpkRWVlc3hQZWFXUVNYRU1haVl5c3FlT21GZXpuS2pVRVVQZ2RZQnU1S2lFQUVGendrUGNYM1dxUUhaeDVmdVpjUkxFbW1BMFlMR29BdEJ1QVFQcWNPQmZ0UWp0WFRoLTdveU5IaFVNeEpR?oc=5",
+   "date": "2026-11-30",
+   "source": "Moneycontrol.com",
+   "label": "Debt & Bonds",
+   "snippet": "State Bank of India now forecasts a half-percentage-point rate hike versus its previous call for a quarter-point move, marking its second revision since October.",
+   "lead": "You are using an outdated browser. Please upgrade your browser to improve your experience and security. Start --> Quotes Mutual Funds ETFs Commodities Futures & Options Unlisted Shares Currency News Topic Cryptocurrency Forum Notices Videos Glossary All My Alerts Go Ad-Free Hello, Login Hello, Login Log-in or Sign-Up My Account Discover the secret world of unlisted shares — analyse India's top pre-IPO companies and invest before they ...",
+   "image": "https://images.moneycontrol.com/static-mcnews/2025/08/20250806054020_reserve-bank-of-india-RBI.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Government bond yields",
+    "Sharp market move"
+   ],
+   "tags": [
+    "Debt & Bonds"
+   ],
+   "rank": 8,
+   "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 12,
+   "score": 11,
+   "priority": 92,
+   "title": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
+   "url": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr",
+   "date": "2026-12-06",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "The investment will double its cargo-handling capacity and strengthen its presence in the strategically important Mumbai harbour region.",
+   "lead": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai The investment will double its cargo-handling capacity and strengthen its presence in the strategically important Mumbai harbour region. Press Trust of India 11329 Stories Sunday December 06, 2026 , 4 min Read Adani Ports and Special Economic Zone Ltd (APSEZ) has acquired the 5-million-tonne-a-year Karanja Terminal in Maharashtra for Rs 682.01 ...",
+   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/Image8xe6-1627385001592.jpg",
+   "why": [
+    "Acquisition",
+    "Large deal (about $211M)"
+   ],
+   "tags": [
+    "Acquisition"
+   ],
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
    "priority": 92,
    "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
    "url": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
@@ -529,12 +605,12 @@
    "tags": [
     "Funding"
    ],
-   "rank": 6,
+   "rank": 10,
    "must_read": false
   },
   {
    "desk": "Advisory",
-   "score": 12,
+   "score": 11,
    "priority": 92,
    "title": "Gold price over ₹1.30 lakh: How RBI's interest rate hike impacts gold cost; check other factors affecting precious metal",
    "url": "https://www.livemint.com/money/gold-price-1-30-lakh-india-how-rbi-interest-rate-decision-impact-gold-cost-precious-metal-other-factors-us-fed-inflation-11796450733536.html",
@@ -553,12 +629,12 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 7,
+   "rank": 11,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 12,
+   "score": 11,
    "priority": 92,
    "title": "ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report",
    "url": "https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/",
@@ -577,79 +653,31 @@
     "Acquisition",
     "Commerce & D2C"
    ],
-   "rank": 8,
+   "rank": 12,
    "must_read": false
   },
   {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 92,
-   "title": "Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3BOZ3FmRW5nU2NLdnZHYmZMNGlxczRYMFljc2ZWVFZXbXNwZ0h4dEVBblpGZ19ORE85b2Zwdm5uZW1TbDVUVHd3dUoxMHIxWFlYT1VXOVpCdzJxMFpxY2lWbXN5ckszckstRmxBSnhJM2poX2d1WjNUbWJZQlVQQ3hFVEFDZGRHOF9EcHZfTHN1QnpocW9SZ0lJZTg4VEx5dlE?oc=5",
+   "desk": "Immigration",
+   "score": 9,
+   "priority": 90,
+   "title": "Earned Settlement: A New ILR System, An Old Legal Question",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX3I1MHpiMmwxQUctMTI0QzVrdFp0eFBGRlp1aEVDMW1QaDRTM015QjZkMDJxdi1UUTV1RFpLdDVocjNqM2Z3NjFnRmxVcHZJV29IaU9oUzJCSml2MFRCOWFwQmJEc01ORUpCUFpOd1VvNUJBWnZxcUdBYUY1TzBiUXlYMWNiLWJpM3BYb01yV3BwRmhvd0VQM2Jfd0p4dzltR1VpLXdrMFRvT2thOEw1clc0RXNvbjBOTFBER05n?oc=5",
    "date": "2026-12-04",
-   "source": "https://ascendants.in/",
-   "label": "Gold & Silver",
-   "snippet": "Gold falls over ₹3,500 and silver drops nearly ₹9,500 per kg as RBI's rate hike and a stronger dollar pressure bullion prices.",
-   "lead": "Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion Om Singh | December 4 | My Money , Spotlight Share Gold and silver prices witnessed a sharp decline in domestic and international markets, with gold falling more than ₹3,500 and silver losing nearly ₹9,500 per kg on the Multi Commodity Exchange (MCX). The sell-off followed the Reserve Bank of India’s (RBI) 50-basis-point repo rate hike and a ...",
-   "image": "https://ascendants.in/wp-content/uploads/2026/12/gold-and-silver.jpg",
+   "source": "Legal 500",
+   "label": "United Kingdom",
+   "snippet": "The UK Government's proposed earned-settlement reforms would extend the standard qualifying period for indefinite leave to remain from five to ten years…",
+   "lead": "",
+   "image": "https://www.legal500.com/assets/dynamic/2f0e4ac0177699d9a489b012fe99e879a172da7cd245d090233e023d4dda0861/2272.jpg",
    "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Precious metals",
-    "Sharp market move"
+    "Affects permanent residence",
+    "Announces a change",
+    "Major story (8 headlines that day)"
    ],
    "tags": [
-    "Gold & Silver"
+    "PR / Settlement",
+    "United Kingdom"
    ],
-   "rank": 9,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 92,
-   "title": "RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQdIB-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQQ?oc=5",
-   "date": "2026-12-04",
-   "source": "The Tribune",
-   "label": "Debt & Bonds",
-   "snippet": "Home, auto and education loans are likely to become costlier following the Reserve Bank of Indias (RBI) 50 basis point repo rate hike, while the 10-year government security (G-Sec) yield could rise to 7.35-7.40 per cent amid persistent inflationary pressures, Madhavankutty G, Chief Economist, Canara Bank, said.",
-   "lead": "\"The transmission is getting faster and faster. You will see that home loans, vehicle loans, education loans and all these components of retail lending will become costlier. They will become much more expensive,\" he said. He noted that retail-linked loans account for close to 60 per cent of the banking sector's lending, although the share varies across banks. \"In short, G-Sec yields will continue to have a hardening bias and the ...",
-   "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWM1OTk5YjAwLWVmZWEtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Government bond yields",
-    "Also covered by 1 other outlet(s)"
-   ],
-   "tags": [
-    "Debt & Bonds"
-   ],
-   "rank": 10,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 92,
-   "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
-   "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
-   "date": "2026-12-03",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares.",
-   "lead": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares. Team YS 17720 Stories Thursday December 03, 2026 , 2 min Read Fintech company Razorpay aims to raise Rs 2,700 crore through a fresh issue of shares in its upcoming initial public offering (IPO), following the filing of its updated ...",
-   "image": "https://images.yourstory.com/cs/286/d99b1110116911ed9e63f54395117598/RazorpayCEO1600x900-1787059930676.jpg",
-   "why": [
-    "IPO & Listing",
-    "Large deal (about $284M)",
-    "Valuation, listing or profitability signal",
-    "Also covered by 1 other outlet(s)"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 11,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -673,7 +701,7 @@
     "Citizenship",
     "Spain"
    ],
-   "rank": 12,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -697,68 +725,21 @@
     "Citizenship",
     "Australia"
    ],
-   "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion",
-   "url": "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion/",
-   "date": "2026-12-05",
-   "source": "Inc42",
-   "label": "India · Fintech",
-   "snippet": "InCred Holdings’ H1 FY27 net profit rose 65.4% to ₹320.5 Cr as it steps up focus on secured lending and improved asset quality",
-   "lead": "InCred Holdings’ consolidated net profit rose 65.4% YoY to ₹320.5 Cr in H1 FY27, while operating revenue grew 33.4% Expanding secured lending could offset slower student loan growth and reduce InCred Finance’s reliance on unsecured personal loans Group CEO Bhupinder Singh expects LAP and school financing to reach around 20% of AUM over the next couple of years",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-1-1.jpg",
-   "why": [
-    "Funding",
-    "Sizeable deal (about $34M)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding",
-    "Fintech"
-   ],
-   "rank": 14,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "Inference startup Baseten raises $3B at $30B valuation",
-   "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-   "date": "2026-12-04",
-   "source": "TechCrunch",
-   "label": "Global · Other",
-   "snippet": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
-   "lead": "AI inference startup Baseten has raised a $3 billion Series G across two tranches, one at a $26 billion valuation and another at a $30 billion valuation. The round was led by Sands Capital and Altimeter Capital. This new raise comes just six months after it nabbed $1.5 billion in two tranches at $11 billion and $13 billion valuations in June. That previous round was also led by Altimeter Capital, along with Conviction, Spark Capital, ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $30,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding"
-   ],
    "rank": 15,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 8,
-   "priority": 80,
-   "title": "Denmark to open new work permit scheme for Indians from January 2027",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNFFFTjIyaEhvUDdVX2pqdUtnZVhXRUlOUVh5d2xEdE5QOVNVemZTckFUTWh3MzdSNzV5VUZsU2hRRVJ3YWFjdWNnbW5ld3VYTGlyVHQxaG9zYVVjdXhqTU5zOTFrbXh1VDBURnNqZldGaTNIUF9ZWUhGS0JNWTJDcGh6QVktRVhfSTU2WHU2TWRUTk9MaVN0dDdpUmRzZW9hUVpscWNlNXVyanFJMWJ0OXkwUWt0LW9SVmVDMWtzZTF1dWVhU2EyZjNnb9IB0AFBVV95cUxPUkp4VnI5elgwT0IzMnZlZ0ozRVZYa28weFk2Wm5MbUFTRGQ0RE9QM3B2ZnhhUkdyX3RVekEwRUdMTDlDQUo1Q1JTZTY0SjFpM2E4QlJucUEybmlzeHRVTk1DNVVjVEo4QzZGVU45SU1fbGlNOHNkTmZzVFdPRFRTQWxhVWdoUUl2Q3cycEVJdjFRbFZxdkFBb3hPQ0RKcHJrSDJGdDIyWi02ekZGZm5DQTU1bnRTZVNKcjR4X0ZYcnhURENEMFcwRW1mRzhtcWYt?oc=5",
+   "score": 7,
+   "priority": 70,
+   "title": "Denmark launching new work permit scheme for Indians from 2027",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkpydFlCYUZWYmZVWmdIa2dsbmJYVnpBYlRmSjlyU2t2elBmYjlGTm11UXdfcmNTdmgzOXJrZUtmc2ZEdzk5eURGdXI4a1FSUlNGUTNvUHdWcENNYkQ3cXNJVGJ2WkZVU3lSWXp5NW9FY0g1a1BJNnlwWDF5bGhyWTZURC12dEtxZnB6VDV3S0ZrZHFVdGVyT0ZkY1o3Vm91MjhsWnBTZVp1RFR0Nmc?oc=5",
    "date": "2026-12-06",
-   "source": "The Economic Times",
+   "source": "NewsBytes",
    "label": "Denmark",
-   "snippet": "Denmark will introduce a new work permit pathway from January 1, 2027, allowing eligible employers to hire foreign nationals from 16 countries, including India. Under the Collective Agreement-Based Business Scheme, the minimum annual salary will be DKK 322,000, lower than the salary thresholds under other common Danish work permit routes.",
-   "lead": "Listen Denmark will introduce a new work permit pathway from January 1, 2027, allowing eligible employers to recruit foreign nationals, including Indian workers , at a minimum annual salary of DKK 322,000. Under the new Collective Agreement-Based Business Scheme , Danish companies will be able to hire workers from 16 specified countries. These include India, the United States, the United Kingdom, Canada, Australia, Japan, China, ...",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1786772,resizemode-75,msid-136493631/nri/work/denmark-to-open-new-work-permit-scheme-for-indians-from-january-2027.jpg",
+   "snippet": "",
+   "lead": "",
+   "image": null,
    "why": [
     "Affects work visas",
     "Mentions India or Indians"
@@ -795,8 +776,8 @@
   },
   {
    "desk": "Policy",
-   "score": 10,
-   "priority": 67,
+   "score": 9,
+   "priority": 60,
    "title": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee December 2 to 4, 2026",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
    "date": "2026-12-04",
@@ -842,50 +823,6 @@
    "desk": "Policy",
    "score": 8,
    "priority": 53,
-   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
-   "date": "2026-12-04",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 07, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 20,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 53,
-   "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
-   "date": "2026-12-04",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate Please refer to our circular DoR.RET.REC.239/12.01.001/2026-27 dated October 07, 2026 on the captioned subject. 2. As announced in the Monetary Policy Statement 2026-27 dated December 04, 2026 , the Bank Rate is revised upwards by 50 basis points from 5.75 per cent to 6.25 per cent with immediate effect. Accordingly, all penal interest rates on shortfall in ...",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 53,
    "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
    "date": "2026-12-02",
@@ -902,7 +839,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 22,
+   "rank": 20,
    "must_read": false
   },
   {
@@ -923,6 +860,50 @@
    ],
    "tags": [
     "Infrastructure & Transport"
+   ],
+   "rank": 21,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 7,
+   "priority": 47,
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 07, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 22,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 7,
+   "priority": 47,
+   "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate Please refer to our circular DoR.RET.REC.239/12.01.001/2026-27 dated October 07, 2026 on the captioned subject. 2. As announced in the Monetary Policy Statement 2026-27 dated December 04, 2026 , the Bank Rate is revised upwards by 50 basis points from 5.75 per cent to 6.25 per cent with immediate effect. Accordingly, all penal interest rates on shortfall in ...",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
    ],
    "rank": 23,
    "must_read": false
