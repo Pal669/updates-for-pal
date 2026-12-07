@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-07",
- "built": "2026-12-07 04:27 IST",
+ "built": "2026-12-07 10:12 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25699.0,
-   "change_pct": 0.2,
-   "asof": "04 Dec 15:31 IST"
+   "value": 25729.0,
+   "change_pct": 0.12,
+   "asof": "07 Dec 10:12 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 83797.0,
-   "change_pct": 0.52,
-   "asof": "04 Dec 15:32 IST"
+   "value": 83933.0,
+   "change_pct": 0.16,
+   "asof": "07 Dec 09:57 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.96,
-   "change_pct": 0.77,
-   "asof": "07 Dec 02:56 IST"
+   "value": 92.86,
+   "change_pct": 0.66,
+   "asof": "07 Dec 10:12 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 91.63,
-   "change_pct": -1.41,
-   "asof": "05 Dec 03:29 IST"
+   "value": 92.99,
+   "change_pct": 1.48,
+   "asof": "07 Dec 10:01 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3783.0,
-   "change_pct": 0.33,
-   "asof": "05 Dec 03:29 IST"
+   "value": 3793.0,
+   "change_pct": 0.26,
+   "asof": "07 Dec 10:02 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -165,12 +165,32 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 1,
+   "new_today": 8,
    "items": [
     {
      "desk": "Startups",
      "score": 11,
-     "priority": 92,
+     "priority": 73,
+     "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
+     "url": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
+     "date": "2026-12-06",
+     "source": "YourStory",
+     "label": "India · Other",
+     "snippet": "The companies include Gujarat Victory Forgings, InCred Holdings and Veritas Finance.",
+     "lead": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr The companies include Gujarat Victory Forgings, InCred Holdings and Veritas Finance. Rekha Balakrishnan 2152 Stories Sunday December 06, 2026 , 4 min Read Seven companies, including InCred Holdings and Veritas Finance, are set to launch their initial public offerings (IPOs) next week to raise nearly Rs 6,000 crore, amid sustained fundraising activity in the primary market. ...",
+     "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/Imageim8a-1795954531327.jpg",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $632M: round or valuation)"
+     ],
+     "tags": [
+      "Funding"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 73,
      "title": "ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report",
      "url": "https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/",
      "date": "2026-12-04",
@@ -192,7 +212,7 @@
     {
      "desk": "Startups",
      "score": 11,
-     "priority": 92,
+     "priority": 73,
      "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
      "url": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/",
      "date": "2026-12-03",
@@ -214,7 +234,7 @@
     {
      "desk": "Startups",
      "score": 10,
-     "priority": 83,
+     "priority": 67,
      "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
      "url": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
      "date": "2026-12-06",
@@ -230,35 +250,33 @@
      "tags": [
       "IPO & Listing"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 83,
-     "title": "InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion",
-     "url": "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion/",
-     "date": "2026-12-05",
-     "source": "Inc42",
-     "label": "India · Fintech",
-     "snippet": "InCred Holdings’ H1 FY27 net profit rose 65.4% to ₹320.5 Cr as it steps up focus on secured lending and improved asset quality",
-     "lead": "InCred Holdings’ consolidated net profit rose 65.4% YoY to ₹320.5 Cr in H1 FY27, while operating revenue grew 33.4% Expanding secured lending could offset slower student loan growth and reduce InCred Finance’s reliance on unsecured personal loans Group CEO Bhupinder Singh expects LAP and school financing to reach around 20% of AUM over the next couple of years",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-1-1.jpg",
-     "why": [
-      "Funding",
-      "Sizeable deal (about $34M)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding",
-      "Fintech"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 0,
+   "new_today": 2,
    "items": [
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 60,
+     "title": "Luxembourg Work Permit Rules: New Rights for Foreign Workers From December 2026",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xdnVrWS03RzU2NGJ3ejdRcmxZbGRxWGxGeU02MTVEdzhyX2FtT28zLTVnMmxnSnFpekdFaHB0NjE0a2hRS0xIWFZBQzZGdHFybnN0ZEVWX2tKcnYtdVkzUTFmaEhoOWRPQkx3NXpPT01tMlk?oc=5",
+     "date": "2026-12-07",
+     "source": "Diplomacy and Law",
+     "label": "Luxembourg",
+     "snippet": "Luxembourg",
+     "lead": "Introduction Luxembourg's new work permit rules, effective December 5, 2026, increase the maximum validity of initial residence permits for salaried foreign workers to two years and subsequent renewals to four years. The legislation also shortens administrative decision periods, establishes protections during unemployment, and guarantees continued lawful residence while renewal applications are being considered. The Law of November 18, ...",
+     "image": "https://static.wixstatic.com/media/aa0720_b9ce9852511f495cbd5242d7204bacf9~mv2.png/v1/fill/w_1672,h_941,al_c,q_90/aa0720_b9ce9852511f495cbd5242d7204bacf9~mv2.png",
+     "why": [
+      "Affects work visas"
+     ],
+     "tags": [
+      "Work visa",
+      "Luxembourg"
+     ]
+    },
     {
      "desk": "Immigration",
      "score": 5,
@@ -268,9 +286,9 @@
      "date": "2026-12-06",
      "source": "theradar.ng",
      "label": "Finland",
-     "snippet": "",
-     "lead": "",
-     "image": null,
+     "snippet": "Finland's employed person permit needs a confirmed job paying €1,600 a month and costs €750 online. Where Nigerians apply in Abuja, VFS fees and processing times.",
+     "lead": "Menu Search Login Create Account Share on Share on Facebook Share on X Share on Pinterest Share on WhatsApp Copy Link Lifestyle Finland's work permit needs a €1,600 monthly salary and costs a Nigerian €750 online Prince Adeoluwa 6 Dec 2026 5 min read Share on Share on Facebook Share on X Share on Pinterest Share on WhatsApp Copy Link Likes Comment Save Helsinki Cathedral above the city's South Harbour and Market Square, seen from a ...",
+     "image": "https://theradar.ng/api/images/38-hero-1796476225800-754287535.jpg?w=1200",
      "why": [
       "Salary threshold change"
      ],
@@ -378,49 +396,26 @@
  "items": [
   {
    "desk": "Startups",
-   "score": 12,
+   "score": 15,
    "priority": 100,
-   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "title": "OYO Parent PRISM Sets ₹12-13 IPO Price Band, Eyes ₹23,000 Cr Valuation",
+   "url": "https://inc42.com/buzz/oyo-parent-prism-sets-%e2%82%b912-13-ipo-price-band-eyes-%e2%82%b923000-cr-valuation/",
    "date": "2026-12-07",
-   "source": "TechCrunch",
-   "label": "Global · AI & Deeptech",
-   "snippet": "Anything is recommending that its app-building customers migrate to rival Replit.",
-   "lead": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation Jagmeet Singh 1:42 PM PST · December 6, 2026 Anything , a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation . The startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+   "source": "Inc42",
+   "label": "India · Health & Wellness",
+   "snippet": "OYO Rooms operator PRISM reported higher revenue and profitability in FY26, supported by its expanding international portfolio.",
+   "lead": "OYO parent PRISM has set a ₹12-₹13 price band for its ₹3,350 Cr IPO, which will open on December 11. The fresh issue will help repay its Singapore subsidiary’s borrowings, with ₹2,512.5 Cr earmarked for this purpose. The IPO values PRISM at nearly ₹23,000 Cr at the upper end. Anchor bidding will take place on December 10.",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/09/OYO-FY25-social.jpg",
    "why": [
-    "Shutdown & Layoffs",
-    "Large deal (about $100M)",
+    "IPO & Listing",
+    "Very large figure in headline (about $2,421M: round or valuation)",
     "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "Shutdown & Layoffs",
-    "AI & Deeptech"
+    "IPO & Listing",
+    "Health & Wellness"
    ],
    "rank": 1,
-   "must_read": true
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 100,
-   "title": "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources",
-   "url": "https://yourstory.com/2026/12/oyo-parent-prism-eyes-enterprise-value-of-rs-27000-cr-for-ipo-sources",
-   "date": "2026-12-06",
-   "source": "YourStory",
-   "label": "India · SaaS & Enterprise",
-   "snippet": "The enterprise value is about 9 times the Rs 3,000 crore EBITDA the company expects to deliver in the current financial year, and about 10 times the Rs 2,594 crore EBITDA it reported for FY26, sources told PTI.",
-   "lead": "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources The enterprise value is about 9 times the Rs 3,000 crore EBITDA the company expects to deliver in the current financial year, and about 10 times the Rs 2,594 crore EBITDA it reported for FY26, sources told PTI. Press Trust of India 11329 Stories Sunday December 06, 2026 , 3 min Read OYO's parent, PRISM, is set to price its initial public offering at an enterprise ...",
-   "image": "https://images.yourstory.com/cs/2/51937da0260011eebbfe67c5178cf4be/IPOGenericImages-04-1734081216950.jpg",
-   "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $2,842M: round or valuation)"
-   ],
-   "tags": [
-    "IPO & Listing",
-    "SaaS & Enterprise"
-   ],
-   "rank": 2,
    "must_read": true
   },
   {
@@ -444,7 +439,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 3,
+   "rank": 2,
    "must_read": true
   },
   {
@@ -468,30 +463,7 @@
     "Regulatory",
     "Banks & Financials"
    ],
-   "rank": 4,
-   "must_read": true
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 100,
-   "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
-   "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
-   "date": "2026-12-04",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion.",
-   "lead": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion. Team YS 17727 Stories Friday December 04, 2026 , 3 min Read InCred Holdings, the parent company of lending unicorn InCred Finance, has fixed the price band for its initial public offering (IPO) at Rs 123-130 per share, seeking ...",
-   "image": "https://images.yourstory.com/cs/wordpress/2017/06/Bhupi_1.jpg",
-   "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $1,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 5,
+   "rank": 3,
    "must_read": true
   },
   {
@@ -515,32 +487,8 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 6,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 100,
-   "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
-   "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
-   "date": "2026-12-03",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares.",
-   "lead": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares. Team YS 17720 Stories Thursday December 03, 2026 , 2 min Read Fintech company Razorpay aims to raise Rs 2,700 crore through a fresh issue of shares in its upcoming initial public offering (IPO), following the filing of its updated ...",
-   "image": "https://images.yourstory.com/cs/286/d99b1110116911ed9e63f54395117598/RazorpayCEO1600x900-1787059930676.jpg",
-   "why": [
-    "IPO & Listing",
-    "Large deal (about $284M)",
-    "Valuation, listing or profitability signal",
-    "Also covered by 1 other outlet(s)"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 7,
-   "must_read": false
+   "rank": 4,
+   "must_read": true
   },
   {
    "desk": "Advisory",
@@ -563,8 +511,8 @@
    "tags": [
     "Debt & Bonds"
    ],
-   "rank": 8,
-   "must_read": false
+   "rank": 5,
+   "must_read": true
   },
   {
    "desk": "Policy",
@@ -586,51 +534,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 9,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 92,
-   "title": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
-   "url": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr",
-   "date": "2026-12-06",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "The investment will double its cargo-handling capacity and strengthen its presence in the strategically important Mumbai harbour region.",
-   "lead": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai The investment will double its cargo-handling capacity and strengthen its presence in the strategically important Mumbai harbour region. Press Trust of India 11329 Stories Sunday December 06, 2026 , 4 min Read Adani Ports and Special Economic Zone Ltd (APSEZ) has acquired the 5-million-tonne-a-year Karanja Terminal in Maharashtra for Rs 682.01 ...",
-   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/Image8xe6-1627385001592.jpg",
-   "why": [
-    "Acquisition",
-    "Large deal (about $211M)"
-   ],
-   "tags": [
-    "Acquisition"
-   ],
-   "rank": 10,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 92,
-   "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
-   "url": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
-   "date": "2026-12-06",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "The companies include Gujarat Victory Forgings, InCred Holdings and Veritas Finance.",
-   "lead": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr The companies include Gujarat Victory Forgings, InCred Holdings and Veritas Finance. Rekha Balakrishnan 2152 Stories Sunday December 06, 2026 , 4 min Read Seven companies, including InCred Holdings and Veritas Finance, are set to launch their initial public offerings (IPOs) next week to raise nearly Rs 6,000 crore, amid sustained fundraising activity in the primary market. ...",
-   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/Imageim8a-1795954531327.jpg",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $632M: round or valuation)"
-   ],
-   "tags": [
-    "Funding"
-   ],
-   "rank": 11,
+   "rank": 6,
    "must_read": false
   },
   {
@@ -654,7 +558,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 12,
+   "rank": 7,
    "must_read": false
   },
   {
@@ -678,7 +582,7 @@
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 13,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -702,7 +606,7 @@
     "Citizenship",
     "Spain"
    ],
-   "rank": 14,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -725,6 +629,121 @@
    "tags": [
     "Citizenship",
     "Australia"
+   ],
+   "rank": 10,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 80,
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "date": "2026-12-07",
+   "source": "TechCrunch",
+   "label": "Global · AI & Deeptech",
+   "snippet": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "lead": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation Jagmeet Singh 1:42 PM PST · December 6, 2026 Anything , a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation . The startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+   "why": [
+    "Shutdown & Layoffs",
+    "Large deal (about $100M)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Shutdown & Layoffs",
+    "AI & Deeptech"
+   ],
+   "rank": 11,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 80,
+   "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
+   "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
+   "date": "2026-12-04",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion.",
+   "lead": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion. Team YS 17727 Stories Friday December 04, 2026 , 3 min Read InCred Holdings, the parent company of lending unicorn InCred Finance, has fixed the price band for its initial public offering (IPO) at Rs 123-130 per share, seeking ...",
+   "image": "https://images.yourstory.com/cs/wordpress/2017/06/Bhupi_1.jpg",
+   "why": [
+    "IPO & Listing",
+    "Very large figure in headline (about $1,000M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 12,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 80,
+   "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
+   "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
+   "date": "2026-12-03",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares.",
+   "lead": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares. Team YS 17720 Stories Thursday December 03, 2026 , 2 min Read Fintech company Razorpay aims to raise Rs 2,700 crore through a fresh issue of shares in its upcoming initial public offering (IPO), following the filing of its updated ...",
+   "image": "https://images.yourstory.com/cs/286/d99b1110116911ed9e63f54395117598/RazorpayCEO1600x900-1787059930676.jpg",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $284M)",
+    "Valuation, listing or profitability signal",
+    "Also covered by 1 other outlet(s)"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 13,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 73,
+   "title": "Atomberg’s IPO To Open On December 11, Fresh Issue Cut To ₹425 Cr",
+   "url": "https://inc42.com/buzz/atombergs-ipo-to-open-on-december-11-fresh-issue-cut-to-%e2%82%b9425-cr/",
+   "date": "2026-12-07",
+   "source": "Inc42",
+   "label": "India · Other",
+   "snippet": "Atomberg’s ₹425 Cr IPO will open on December 11, with the consumer appliances maker trimming its fresh issue and OFS size ahead of the IPO.",
+   "lead": "Atomberg’s IPO will open on December 11, with a ₹425 Cr fresh issue and an OFS of up to 7.12 Cr shares. The offer will fund debt repayment, marketing, and R&D, while allowing seven existing investors to sell shares. The fresh issue size has been cut ₹25 Cr from the DRHP, while the OFS has been trimmed 6.9%.",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Atomberg-Financials-social-1.png",
+   "why": [
+    "IPO & Listing",
+    "Sizeable deal (about $45M)"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 73,
+   "title": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
+   "url": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr",
+   "date": "2026-12-06",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "The investment will double its cargo-handling capacity and strengthen its presence in the strategically important Mumbai harbour region.",
+   "lead": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai The investment will double its cargo-handling capacity and strengthen its presence in the strategically important Mumbai harbour region. Press Trust of India 11329 Stories Sunday December 06, 2026 , 4 min Read Adani Ports and Special Economic Zone Ltd (APSEZ) has acquired the 5-million-tonne-a-year Karanja Terminal in Maharashtra for Rs 682.01 ...",
+   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/Image8xe6-1627385001592.jpg",
+   "why": [
+    "Acquisition",
+    "Large deal (about $211M)"
+   ],
+   "tags": [
+    "Acquisition"
    ],
    "rank": 15,
    "must_read": false
