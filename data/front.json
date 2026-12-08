@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-08",
- "built": "2026-12-08 05:34 IST",
+ "built": "2026-12-08 10:56 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25699.0,
-   "change_pct": 0.2,
-   "asof": "07 Dec 15:41 IST"
+   "value": 26092.0,
+   "change_pct": 0.66,
+   "asof": "08 Dec 10:56 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 83797.0,
-   "change_pct": 0.52,
-   "asof": "07 Dec 15:42 IST"
+   "value": 84989.0,
+   "change_pct": 0.61,
+   "asof": "08 Dec 10:41 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.97,
-   "change_pct": 0.78,
-   "asof": "08 Dec 04:36 IST"
+   "value": 92.51,
+   "change_pct": -0.5,
+   "asof": "08 Dec 10:56 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 89.4,
-   "change_pct": -2.43,
-   "asof": "08 Dec 05:22 IST"
+   "value": 89.69,
+   "change_pct": -0.22,
+   "asof": "08 Dec 10:46 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3804.0,
-   "change_pct": 0.55,
-   "asof": "08 Dec 05:24 IST"
+   "value": 3799.0,
+   "change_pct": 0.38,
+   "asof": "08 Dec 10:46 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,9 +79,29 @@
  },
  "desks": {
   "Policy": {
-   "total": 468,
-   "new_today": 0,
+   "total": 471,
+   "new_today": 1,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 7,
+     "priority": 47,
+     "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+     "date": "2026-12-04",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Notifications - Reserve Bank of India",
+     "lead": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate Please refer to our circular DoR.RET.REC.239/12.01.001/2026-27 dated October 07, 2026 on the captioned subject. 2. As announced in the Monetary Policy Statement 2026-27 dated December 04, 2026 , the Bank Rate is revised upwards by 50 basis points from 5.75 per cent to 6.25 per cent with immediate effect. Accordingly, all penal interest rates on shortfall in ...",
+     "image": null,
+     "why": [
+      "Rates and liquidity",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 7,
@@ -106,6 +126,26 @@
      "desk": "Policy",
      "score": 6,
      "priority": 40,
+     "title": "RBI releases data on ECB / FCCB / RDB for October 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139",
+     "date": "2026-12-07",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "The Reserve Bank of India has today released the data on External Commercial Borrowings (ECB), Foreign Currency Convertible Bonds (FCCB) and Rupee Denominated Bonds (RDB) through General Permission and Special Permission for the month of October 2026.",
+     "image": null,
+     "why": [
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 6,
+     "priority": 40,
      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102",
      "date": "2026-12-02",
@@ -121,56 +161,61 @@
      "tags": [
       "Banking & Rates"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 6,
-     "priority": 40,
-     "title": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344629",
-     "date": "2026-12-02",
-     "source": "PIB",
-     "label": "Energy & Power",
-     "snippet": "The Office of the Chief Labour Commissioner (Central) [CLC(C)], Ministry of Labour & Employment (MoLE), Government of India, convened a meeting with senior officers of Hindustan Petroleum Corporation",
-     "lead": "Ministry of Labour & Employment Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation Posted On: 02 DEC 2026 12:09PM by PIB Delhi The Office of the Chief Labour Commissioner (Central) [CLC(C)] , Ministry of Labour & Employment (MoLE), Government of India, convened a meeting with senior officers of Hindustan Petroleum ...",
-     "image": null,
-     "why": [
-      "Labour and pension rule"
-     ],
-     "tags": [
-      "Energy & Power"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 6,
-     "priority": 40,
-     "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
-     "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
-     "date": "2026-12-01",
-     "source": "SEBI",
-     "label": "Markets & Regulation",
-     "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
-     "lead": "",
-     "image": null,
-     "why": [
-      "Subsidy or incentive",
-      "Regulator: SEBI"
-     ],
-     "tags": [
-      "Markets & Regulation"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 0,
+   "new_today": 12,
    "items": [
     {
      "desk": "Startups",
+     "score": 12,
+     "priority": 80,
+     "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
+     "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
+     "date": "2026-12-03",
+     "source": "YourStory",
+     "label": "India · Other",
+     "snippet": "Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares.",
+     "lead": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares. Team YS 17720 Stories Thursday December 03, 2026 , 2 min Read Fintech company Razorpay aims to raise Rs 2,700 crore through a fresh issue of shares in its upcoming initial public offering (IPO), following the filing of its updated ...",
+     "image": "https://images.yourstory.com/cs/286/d99b1110116911ed9e63f54395117598/RazorpayCEO1600x900-1787059930676.jpg",
+     "why": [
+      "IPO & Listing",
+      "Large deal (about $284M)",
+      "Valuation, listing or profitability signal",
+      "Also covered by 1 other outlet(s)"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
+    {
+     "desk": "Startups",
      "score": 11,
-     "priority": 79,
+     "priority": 73,
+     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+     "date": "2026-12-07",
+     "source": "TechCrunch",
+     "label": "Global · AI & Deeptech",
+     "snippet": "Anything is recommending that its app-building customers migrate to rival Replit.",
+     "lead": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation Jagmeet Singh 1:42 PM PST · December 6, 2026 Anything , a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation . The startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+     "why": [
+      "Shutdown & Layoffs",
+      "Large deal (about $100M)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Shutdown & Layoffs",
+      "AI & Deeptech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 73,
      "title": "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources",
      "url": "https://yourstory.com/2026/12/oyo-parent-prism-eyes-enterprise-value-of-rs-27000-cr-for-ipo-sources",
      "date": "2026-12-06",
@@ -191,7 +236,7 @@
     {
      "desk": "Startups",
      "score": 11,
-     "priority": 79,
+     "priority": 73,
      "title": "ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report",
      "url": "https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/",
      "date": "2026-12-04",
@@ -209,55 +254,34 @@
       "Acquisition",
       "Commerce & D2C"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 79,
-     "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
-     "url": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/",
-     "date": "2026-12-03",
-     "source": "Inc42",
-     "label": "India · Fintech",
-     "snippet": "Razorpay has filed its UDP-I for a ₹2,700 Cr fresh issue and an OFS of 30.64 Cr shares, with Tiger Global and Ribbit Capital among the sellers",
-     "lead": "Razorpay’s UDRHP proposes a ₹2,700 Cr fresh issue and an OFS of up to 30.6 Cr shares, including sales by both cofounders The fintech plans to fund cloud infrastructure, AI tools, international expansion, and brand building with IPO proceeds H1 FY27 operating revenue rose 9.8% YoY to ₹2,408 Cr, while consolidated net loss narrowed 24.4% to ₹169.9 Cr",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Razorpay-IPO-social.jpg",
-     "why": [
-      "IPO & Listing",
-      "Large deal (about $284M)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "IPO & Listing",
-      "Fintech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 71,
-     "title": "[Update] Travelstack IPO Subscribed 26% On Day 2, QIBs Lead Demand",
-     "url": "https://inc42.com/buzz/travelstack-ipo-subscribed-17-so-far-on-day-2-qibs-lead-demand/",
-     "date": "2026-12-07",
-     "source": "Inc42",
-     "label": "India · Other",
-     "snippet": "The FabHotels parent’s IPO comprises a ₹200 Cr fresh issue and a ₹462.7 Cr OFS. Its shares are scheduled to list on December 11",
-     "lead": "The details: The FabHotels parent’s IPO comprises a ₹200 Cr fresh issue and a ₹462.7 Cr OFS. Its shares are scheduled to list on December 11 The ₹662.7 Cr IPO received bids for 36.2 Lakh shares against 2.08 Cr shares on offer, according to BSE data. It had closed its first day of bidding with 15% subscription on Friday (December 4). The IPO comprises a fresh issue of ₹200 Cr and an OFS of up to 2.64 Cr shares worth ₹462.7 Cr. Existing ...",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Travel-Plus-social.jpg",
-     "why": [
-      "IPO & Listing",
-      "Sizeable deal (about $70M)"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 2,
+   "new_today": 9,
    "items": [
+    {
+     "desk": "Immigration",
+     "score": 7,
+     "priority": 70,
+     "title": "Explained: France’s new rules on residency card response times and work permits",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcExRZHNUckhKYXdSUEJ5OFRndXltbG5SbXdkTGFZcHU1alowVkRMWl8tWGdramxUTzZCTUtPczFlVXZTMEdfUkJ4WXVzdGgtcENlZzZZYTE5SzllT1B3aXVINUNOeUlrS2pGRERUblVsTjFqSGw1YmwwLTZLSFp5OHY1N2ZtUk5nTWhJbV9JVXVydE9pUGpkT01JX0xJMjFvei1uYXFTZk14RHhpa0NXenNDRTNFOFNnd2RiZnVjUk9yeDk4WUF0Y0RYMDh3d0lqRmVaSVk4b21RMFc3?oc=5",
+     "date": "2026-12-07",
+     "source": "connexionfrance",
+     "label": "France",
+     "snippet": "We discuss with immigration lawyers the latest changes, including faster residency application processing and greater flexibility for foreign workers",
+     "lead": "We discuss with immigration lawyers the latest changes, including faster residency application processing and greater flexibility for foreign workers Architects are among the professionals who may be able to benefit from the new work permit exemption Inside Creative House/Shutterstock Liv Rowland Liv Rowland Chief reporter - The Connexion Published Monday 07 December 2026 - 10:54 Modified Monday 07 December 2026 - 14:47 Make us ...",
+     "image": "https://image.connexionfrance.com/827823.jpg?imageId=827823&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=600",
+     "why": [
+      "Affects work visas",
+      "Announces a change"
+     ],
+     "tags": [
+      "Work visa",
+      "France"
+     ]
+    },
     {
      "desk": "Immigration",
      "score": 7,
@@ -277,27 +301,6 @@
      ],
      "tags": [
       "South Korea"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 60,
-     "title": "Denmark launching new work permit scheme for Indians from 2027",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkpydFlCYUZWYmZVWmdIa2dsbmJYVnpBYlRmSjlyU2t2elBmYjlGTm11UXdfcmNTdmgzOXJrZUtmc2ZEdzk5eURGdXI4a1FSUlNGUTNvUHdWcENNYkQ3cXNJVGJ2WkZVU3lSWXp5NW9FY0g1a1BJNnlwWDF5bGhyWTZURC12dEtxZnB6VDV3S0ZrZHFVdGVyT0ZkY1o3Vm91MjhsWnBTZVp1RFR0Nmc?oc=5",
-     "date": "2026-12-06",
-     "source": "NewsBytes",
-     "label": "Denmark",
-     "snippet": "",
-     "lead": "",
-     "image": null,
-     "why": [
-      "Affects work visas",
-      "Mentions India or Indians"
-     ],
-     "tags": [
-      "Work visa",
-      "Denmark"
      ]
     },
     {
@@ -325,12 +328,33 @@
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 0,
+   "new_today": 149,
    "items": [
     {
      "desk": "Advisory",
      "score": 11,
-     "priority": 92,
+     "priority": 85,
+     "title": "Sebi weighs shifting AIF oversight from funds to fund managers",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmswdXdOUEdaMkpINnZ5a0E3b1dnQl9RRGlrWTNLRHR3VUc3TWVLQWlQY2xZZ29EMHZWa3loZERvcHB4WmFoS1A5QXZFbTBvSlRaYjJ6R3RSTFRwRkZ6ZmV2andubkxra2daNm1IRUFvdHNQbnllNFllZzRpMl9JcUZVcFRJQWpRRm0zUlZLdDJOVW1Tc0xfLW90bmNfZEJicFA0aThzTmVvMFJoLW9HTWczcW_SAboBQVVfeXFMUF9VVEVmemwxWldzTF85bXZQTjROU2lhVUFaSmxzdEZ0UzA0YkR6NjdHLUdjSGd1MW56Ukt3STZEX0RTWjFIQWtFTS01dTJjSWVVeGdEWGlta1Y2bmNvNGFYNXFuVW9sRUFNOUdQMnU0bTVCUXJsczM4NUsyM2FtSm1wNmlqMTN2TlhkZWQ0OVExTVFkVTVsLXBwbDdfWFNNZjIybnJ0YjEyU1lpWWtCLTU1Z3BWdE1WZ3pR?oc=5",
+     "date": "2026-12-08",
+     "source": "Livemint",
+     "label": "AIF",
+     "snippet": "Sebi aims to reduce compliance burden while sharpening fund managers' regulatory accountability.",
+     "lead": "The Securities and Exchange Board of India (Sebi) is discussing changes to the alternative investment fund (AIF) regulatory framework that would shift the focus of oversight from individual funds to their fund managers, according to two people close to the discussions. The changes would seek to simplify compliance requirements while making fund managers, who oversee investment decisions and operations, more directly accountable for ...",
+     "image": null,
+     "why": [
+      "AIF news",
+      "Regulator: SEBI or RBI",
+      "Also covered by 1 other outlet(s)"
+     ],
+     "tags": [
+      "AIF"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 11,
+     "priority": 85,
      "title": "RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist",
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQdIB-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQQ?oc=5",
      "date": "2026-12-04",
@@ -352,7 +376,7 @@
     {
      "desk": "Advisory",
      "score": 11,
-     "priority": 92,
+     "priority": 85,
      "title": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUdIB5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUQ?oc=5",
      "date": "2026-12-03",
@@ -374,7 +398,7 @@
     {
      "desk": "Advisory",
      "score": 10,
-     "priority": 83,
+     "priority": 77,
      "title": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact",
      "url": "https://www.livemint.com/money/personal-finance/rbi-raises-repo-rate-by-50-bps-to-6-will-your-mutual-fund-portfolio-gain-or-lose-experts-decode-the-likely-impact-11796371919412.html",
      "date": "2026-12-04",
@@ -392,27 +416,6 @@
      "tags": [
       "Mutual Funds"
      ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 10,
-     "priority": 83,
-     "title": "Real Estate And AIF Quotes On RBI MPC Announcement Today.",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeUdnQU1CQVhOaWdtbllxT2hjZXJ1dmRuZTA3RFhRR0RlbG45RFBfbTJJQm5xOGZ1SnA5ajlaMjFUSkJKRUtZN3gtczZxQkd1ckhkVmY0cm0yWW1fMmpaZEhkbmNQSFQ5SUtXNThLVDJjTTFpU3YtUjVieGpncW1Od2RNbDdGSVYxYjlfckVfbmJIUU0?oc=5",
-     "date": "2026-12-04",
-     "source": "TRIPURA STAR NEWS",
-     "label": "AIF",
-     "snippet": "Mumbai, Maharashtra, 4th of December, 2026 : Mr. Lalit Parihar, Managing Director, Aaiji Group, a real estate firm : The RBI’s 50-basis-point repo rate hike to 6% reflects the need to balance inflation management with the broader growth momentum of the Indian economy. While this sharp increase could translate into a rise in home loan",
-     "lead": "Mr. Lalit Parihar, Managing Director, Aaiji Group, a real estate firm : The RBI’s 50-basis-point repo rate hike to 6% reflects the need to balance inflation management with the broader growth momentum of the Indian economy. While this sharp increase could translate into a rise in home loan interest rates, its immediate impact on overall homeownership costs is likely to be measured. However, for first-time buyers and households ...",
-     "image": "https://www.tripurastarnews.com/wp-content/uploads/2025/12/Real-estate.png",
-     "why": [
-      "AIF news",
-      "Regulator: SEBI or RBI",
-      "Interest-rate decision"
-     ],
-     "tags": [
-      "AIF"
-     ]
     }
    ]
   }
@@ -420,99 +423,49 @@
  "items": [
   {
    "desk": "Startups",
-   "score": 14,
+   "score": 15,
    "priority": 100,
-   "title": "Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation",
-   "url": "https://inc42.com/buzz/fibe-sets-%e2%82%b9170-%e2%82%b9179-ipo-price-band-eyes-%e2%82%b96800-cr-valuation/",
-   "date": "2026-12-07",
+   "title": "Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation",
+   "url": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/",
+   "date": "2026-12-08",
    "source": "Inc42",
-   "label": "India · Fintech",
-   "snippet": "Fibe’s ₹1,418 Cr IPO comprises a ₹750 Cr fresh issue and an OFS of 3.73 Cr shares, with proceeds set to strengthen its lending subsidiary.",
-   "lead": "Fibe has fixed a ₹170 to ₹179 price band for its ₹1,418.4 Cr IPO, which opens on Thursday. The offer will raise ₹750 Cr in fresh capital and allow existing shareholders to sell shares worth ₹668.4 Cr. Fibe plans to invest ₹562.6 Cr of the fresh proceeds in its NBFC subsidiary, EarlySalary Services, to strengthen its capital base and support onward lending",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/06/Fibe-IPO-social.jpg",
+   "label": "India · Other",
+   "snippet": "Jungle-backed Atomberg has set its ₹1,329 Cr IPO price band at ₹120-127 per share, valuing the consumer appliances maker at nearly ₹6,969 Cr.",
+   "lead": "Atomberg has set a ₹120–₹127 price band for its ₹1,329.4 Cr IPO, which opens on December 11. The fresh capital will fund debt repayment, marketing, and R&D, while seven existing investors will sell shares. Atomberg is targeting a ₹6,968.8 Cr valuation at the upper end. Its cofounders will not sell shares through the IPO.",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Atomberg-Financials-social-1.png",
    "why": [
     "IPO & Listing",
-    "Very large figure in headline (about $716M: round or valuation)",
+    "Very large figure in headline (about $752M: round or valuation)",
     "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "IPO & Listing",
-    "Fintech"
+    "IPO & Listing"
    ],
    "rank": 1,
    "must_read": true
   },
   {
    "desk": "Advisory",
-   "score": 12,
+   "score": 13,
    "priority": 100,
-   "title": "RBI Raises Repo Rate by 50bps to 6%, Retains Calibrated Tightening Stance",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYUtNa18zMWkxWTBqRXI0MFVxVWl2ZVNtbml6NUYweHhoTkYxR3JQWXptSGs4RFJwT1dZRWNvRkpCYWRkYlVmOTBYZmE1djFPaHZhUFJ0cUhSU0tCVjdUWi1YV210X1pTMFFMOFAtZXF4TkxMM2xJbks3S2xLcWlFT0tRS1diOGVadkJrM3pRM25RbjQ4czlGV2VDMzIxNlgzNXNVRXlVNGQwSzk2aW8wQ2Fvc2l6dUszSE9uZFc1UW9EWGpx?oc=5",
-   "date": "2026-12-04",
-   "source": "Moneylife",
-   "label": "Regulatory",
+   "title": "Gold Trading Alert: Gold Prices Surge Then Retreat! As the Countdown to Fed Rate Hikes Coincides with a Central Bank Gold-Buying Spree, Institutions Still Target $5,000",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3lxdnFnV2lCaDhRR2h0Y0IyZmRiM0xiTnp4MEp6QXhUR0laVW1xWlhCaTBYWVFLWWNYT29wbWtPT2o1dWpQZVRlV1BmR0M5blZfazROTGhlN0FIX1RNTHNCQmxKYTZiRWlJX08tbmNzN0daYWstdFp1dV8yMjBMUk90b01jcWFVMWFLUUFzTVZ3cGJLVUhzQnpoQ0FNMFB2RlE?oc=5",
+   "date": "2026-12-08",
+   "source": "Moomoo",
+   "label": "Gold & Silver",
    "snippet": "",
    "lead": "",
    "image": null,
    "why": [
-    "Regulator: SEBI or RBI",
     "Interest-rate decision",
-    "New product or fund",
-    "Also covered by 5 other outlet(s)"
+    "Precious metals",
+    "Global macro driver",
+    "Sharp market move"
    ],
    "tags": [
-    "Regulatory"
+    "Gold & Silver"
    ],
    "rank": 2,
-   "must_read": true
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 100,
-   "title": "Market wrap: Sensex climbs 430 points, Nifty closes near 25,700 as bank stocks rally after RBI MPC raises repo rate by 50 bps",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-mpc-rate-hike-impact-sensex-jumps-1000-pts-from-days-low-nifty-above-25700-bank-stocks-rally/articleshow/136440769.cms",
-   "date": "2026-12-04",
-   "source": "Economic Times",
-   "label": "Regulatory",
-   "snippet": "Indian equity benchmarks experienced gains following the Reserve Bank of India",
-   "lead": "Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price KYC and KYB: Narayana Hrudayalaya – Dr Devi Shetty set out to make heart surgery affordable. Is low cost still a strength? Part 1 of 3",
-   "image": "https://img.etimg.com/thumb/msid-136440928,width-1200,height-900,imgsize-259866,overlay-etmarkets/articleshow.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Sharp market move",
-    "New product or fund"
-   ],
-   "tags": [
-    "Regulatory",
-    "Banks & Financials"
-   ],
-   "rank": 3,
-   "must_read": true
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 100,
-   "title": "RBI may deliver 50 bps rate hike; 10-year yield seen at 7.10-7.50% through March: Kotak MF's Deepak Agrawal",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY2poT01jTWwtSGNkYUs3R2QwM3p5LTFodS0ya242anJfeURRNFJUN2x3bzRLUjdGRU5rOHFLMkFFMk9lUlc2dUVQUmxFOFJURFpSdG9mdnBxUXdaTU1lbUs5alZWbTlhcUw0WjR6Q0c0UVVPdjFfUWF2ZldtRElwbEpZTXk4OUlFUVBqTHlIeEczU09qQkxIU2JjSmNBeTg4TE5DcFMyOGd4ZnlzZjlMeGIwa0ZmSkRTTHNWZHRrUEUxaXVkTWZtX3lJXzcwd1BCbDc4blhPOWpsRGxrV3hSOVhsdXMxRVJLVDM1aTVzWElEZXRHcm9talNXazRISkxKYmUxRXIxQncyVFlOblN3YWJCTQ?oc=5",
-   "date": "2026-12-02",
-   "source": "Dailyhunt",
-   "label": "Debt & Bonds",
-   "snippet": "Mumbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary poli",
-   "lead": "M umbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary policy review as part of an expected 50-75 bps tightening cycle over the next six months, while the 10-year government bond yield is expected to remain range-bound between 7.10 per cent and 7.50 per cent through March, Deepak Agrawal, CIO-Debt at Kotak Mutual Fund, said in an ...",
-   "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/fe/79/a3/fe79a3bc1586785654045e633ef9f037b12c53fec33c5251c3605b34c6ecede6.webp",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Government bond yields",
-    "Also covered by 2 other outlet(s)"
-   ],
-   "tags": [
-    "Debt & Bonds"
-   ],
-   "rank": 4,
    "must_read": true
   },
   {
@@ -535,55 +488,125 @@
    "tags": [
     "Budget & Fiscal"
    ],
+   "rank": 3,
+   "must_read": true
+  },
+  {
+   "desk": "Startups",
+   "score": 14,
+   "priority": 93,
+   "title": "Exclusive: Firstclub Eyes $100 Mn Round At Over $500 Mn Valuation, Naver Set To Invest",
+   "url": "https://inc42.com/buzz/exclusive-firstclub-eyes-100-mn-round-doubles-valuation-to-500-mn-plus-naver-to-join/",
+   "date": "2026-12-08",
+   "source": "Inc42",
+   "label": "India · Commerce & D2C",
+   "snippet": "FirstClub is in talks to raise around $100 Mn at a valuation of over $515 Mn, with South Korea’s Naver expected to participate",
+   "lead": "Founded in 2024 by former Cleartrip CEO and Flipkart executive Ayyappan R, FirstClub operates a curated grocery platform focused on premium products. Its pitch centres on product selection and quality checks alongside delivery convenience, putting it in competition with Blinkit, Swiggy Instamart, and Zepto. At the time of its Series B announcement in June, FirstClub offered around 4,000 products, roughly a third of the assortment ...",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/09/firstclub-funding-social-.png",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $500M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding",
+    "Commerce & D2C"
+   ],
+   "rank": 4,
+   "must_read": true
+  },
+  {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 92,
+   "title": "Near $46.00: XAG/USD Advances Despite Fed Rate Hike Expectations | Silver Price Forecast",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSDhnZ1ZHUzBWYmxMNGRPaGFGMjNfQkItbkFzeWZjTVVRYVd1alZCcFM3VnY0Y2NOVU53TUFmSWt2aWo4eXdvWnlESFRQeEhyUk9DeDdkVVp4c3Y2dnBjTHFTOG9MTHM5MGV0T3Mtd3V5U3RiWG9YbHYtcUtEM1djbUktMnFQVHVWRThlUDBNd3hOY3dEdko1UVZ4LUNJa3JOYXJiUXpkeE16YlN2aVkxUkxneGdoSXFFYkVBS2tTOVV6dW9MaVIyRjJ0Yll6LUxQTEpVUDY5SHR4ZWNnVWx4OEM3X0U?oc=5",
+   "date": "2026-12-08",
+   "source": "www.tmgm.com",
+   "label": "Gold & Silver",
+   "snippet": "Start Trading Today with a Global CFD broker on a Award-Winning Online Trading Platform. Trade Forex, Gold, Crypto, and Commodities with lightning speed.",
+   "lead": "Benefit from transparent pricing, ultra-tight spreads,and low commissions, giving you a cost advantage before every trade. Trade seamlessly on TMGM’s award-winning platforms, including MetaTrader, designed for precision, speed, and an exceptional trading experience. Unlock advanced trading features like one-click execution, in-depth market analysis, real-time alerts, and cutting-edge charting tools for smarter trading.",
+   "image": null,
+   "why": [
+    "Interest-rate decision",
+    "Precious metals",
+    "Global macro driver",
+    "Also covered by 1 other outlet(s)"
+   ],
+   "tags": [
+    "Gold & Silver"
+   ],
    "rank": 5,
    "must_read": true
   },
   {
    "desk": "Advisory",
-   "score": 11,
+   "score": 12,
    "priority": 92,
-   "title": "Gold price crosses ₹1.30 lakh again despite RBI rate hike: Why bullion prices are rising and what investors should know",
-   "url": "https://www.livemint.com/money/personal-finance/gold-price-crosses-1-30-lakh-again-despite-rbi-rate-hike-why-bullion-prices-are-rising-and-what-investors-should-know-11796564366770.html",
-   "date": "2026-12-06",
-   "source": "Mint",
-   "label": "Gold & Silver",
-   "snippet": "Gold prices have recovered above  ₹1.30 lakh per 10 grams despite the RBI's 50 bps repo rate hike. Here's what is driving the rebound, how interest rates and the dollar affect bullion, and what jewellery buyers and investors should watch next.",
-   "lead": "Those planning purchases can consider buying in stages rather than committing their entire budget at one price. This can help average out the purchase cost if prices fluctuate. (AI-generated image used for representational purpose.) Gold prices in India have climbed back above ₹ 1.30 lakh per 10 grams, recovering from a sharp correction in November, even as the Reserve Bank of India (RBI) raised its benchmark repo rate by 50 basis ...",
-   "image": null,
+   "title": "USD to INR Today: Rupee Gains 31 Paise to Close at 92.72 After RBI Rate Hike Ahead of US Fed Meeting",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS3NEMldYYlBjNjZkOWttaEw0aU0zNEhkODdrRGlPZHFmZmI5OUVhclRweUotbG96d1Z3dkhXU1pDLW5CNjFoOHhEQTd0cG9EM1U2NjhlWFlWZkVwLU5SUjdVN0I1VURLYlM4Wk5UN29yQzNUM0F5RkhTLV9DcUFtU0ItdWU2d3lsTnlqc0Z0YTVYRTJLdkdOQkd3dmlQRF83bmVNbkMta2JCay10cHpBQks0ZVJWekhsaDR2bHBmakV1WkNCbXM1a0lVY2VzQ2tnVzZ4Q2RjV2lNSFcwSFE?oc=5",
+   "date": "2026-12-07",
+   "source": "Kotak Neo",
+   "label": "Regulatory",
+   "snippet": "The Indian rupee strengthened to 92.72 against the US dollar on December 7. Kotak Neo expects USD/INR to trade between 92.60 and 93.40 ahead of the Fed decision.",
+   "lead": "",
+   "image": "https://www.kotakneo.com/uploads/rupee_rbi_rate_hike_banner_d3ebb9bfba.webp",
    "why": [
     "Regulator: SEBI or RBI",
     "Interest-rate decision",
-    "Precious metals",
-    "Also covered by 1 other outlet(s)"
+    "Global macro driver"
    ],
    "tags": [
-    "Gold & Silver"
+    "Regulatory"
    ],
    "rank": 6,
    "must_read": false
   },
   {
    "desk": "Advisory",
-   "score": 11,
+   "score": 12,
    "priority": 92,
-   "title": "Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3BOZ3FmRW5nU2NLdnZHYmZMNGlxczRYMFljc2ZWVFZXbXNwZ0h4dEVBblpGZ19ORE85b2Zwdm5uZW1TbDVUVHd3dUoxMHIxWFlYT1VXOVpCdzJxMFpxY2lWbXN5ckszckstRmxBSnhJM2poX2d1WjNUbWJZQlVQQ3hFVEFDZGRHOF9EcHZfTHN1QnpocW9SZ0lJZTg4VEx5dlE?oc=5",
-   "date": "2026-12-04",
-   "source": "https://ascendants.in/",
-   "label": "Gold & Silver",
-   "snippet": "Gold falls over ₹3,500 and silver drops nearly ₹9,500 per kg as RBI's rate hike and a stronger dollar pressure bullion prices.",
-   "lead": "Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion Om Singh | December 4 | My Money , Spotlight Share Gold and silver prices witnessed a sharp decline in domestic and international markets, with gold falling more than ₹3,500 and silver losing nearly ₹9,500 per kg on the Multi Commodity Exchange (MCX). The sell-off followed the Reserve Bank of India’s (RBI) 50-basis-point repo rate hike and a ...",
-   "image": "https://ascendants.in/wp-content/uploads/2026/12/gold-and-silver.jpg",
+   "title": "Pre-Market 07 December 2026: GIFT Nifty Hints at a Positive Start After RBI Rate Hike As Investors Track Fed Policy",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPemFJY2xiSUgtMFlEWTBEcTViWU5SaWhjcTJ5X1NYVmJsYzFlTlJUanNlb1hSeTNYT1lSU3VreDllN0dwdFpqeTBfbmhVYjZIYW90MXh5SmJwRjVDTDJPbFlwRGtwMHNQZ0F4WFdUOHNpT1huZUVMVW9ubzk2c0JMTzBWMjJUbkdKTzJvVW1CbHRDZ0VqZVdKbGR5NTZuWmlraUpLdG80ckU4c0k?oc=5",
+   "date": "2026-12-07",
+   "source": "Kotak Neo",
+   "label": "Regulatory",
+   "snippet": "GIFT Nifty signals a positive opening for Indian markets as investors track the US Fed’s policy meeting, global AI stocks and the RBI rate hike.",
+   "lead": "",
+   "image": "https://www.kotakneo.com/uploads/pre_market_7_december_2026_76a9fdb286.webp",
    "why": [
     "Regulator: SEBI or RBI",
     "Interest-rate decision",
-    "Precious metals",
-    "Sharp market move"
+    "Global macro driver"
    ],
    "tags": [
-    "Gold & Silver"
+    "Regulatory"
    ],
    "rank": 7,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 92,
+   "title": "RBI may deliver 50 bps rate hike; 10-year yield seen at 7.10-7.50% through March: Kotak MF's Deepak Agrawal",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY2poT01jTWwtSGNkYUs3R2QwM3p5LTFodS0ya242anJfeURRNFJUN2x3bzRLUjdGRU5rOHFLMkFFMk9lUlc2dUVQUmxFOFJURFpSdG9mdnBxUXdaTU1lbUs5alZWbTlhcUw0WjR6Q0c0UVVPdjFfUWF2ZldtRElwbEpZTXk4OUlFUVBqTHlIeEczU09qQkxIU2JjSmNBeTg4TE5DcFMyOGd4ZnlzZjlMeGIwa0ZmSkRTTHNWZHRrUEUxaXVkTWZtX3lJXzcwd1BCbDc4blhPOWpsRGxrV3hSOVhsdXMxRVJLVDM1aTVzWElEZXRHcm9talNXazRISkxKYmUxRXIxQncyVFlOblN3YWJCTQ?oc=5",
+   "date": "2026-12-02",
+   "source": "Dailyhunt",
+   "label": "Debt & Bonds",
+   "snippet": "Mumbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary poli",
+   "lead": "M umbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary policy review as part of an expected 50-75 bps tightening cycle over the next six months, while the 10-year government bond yield is expected to remain range-bound between 7.10 per cent and 7.50 per cent through March, Deepak Agrawal, CIO-Debt at Kotak Mutual Fund, said in an ...",
+   "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/fe/79/a3/fe79a3bc1586785654045e633ef9f037b12c53fec33c5251c3605b34c6ecede6.webp",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Government bond yields",
+    "Also covered by 2 other outlet(s)"
+   ],
+   "tags": [
+    "Debt & Bonds"
+   ],
+   "rank": 8,
    "must_read": false
   },
   {
@@ -607,13 +630,81 @@
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 8,
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 13,
+   "priority": 87,
+   "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+   "date": "2026-12-08",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "RESERVE BANK OF INDIA (Financial Markets Regulation Department) (CENTRAL OFFICE) NOTIFICATION MUMBAI, the 04th December, 2026 Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 No. FEMA.396(5)/2026-RB. — In exercise of the powers conferred by clause (a) of sub-section (2) of section 6 and section 47 of the Foreign Exchange Management Act, 1999 (42 of 1999), the Reserve Bank of India hereby makes the ...",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 10,
    "must_read": false
   },
   {
    "desk": "Startups",
    "score": 12,
-   "priority": 86,
+   "priority": 80,
+   "title": "OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11; AU Small Finance Bank bags $100M for climate bets",
+   "url": "https://yourstory.com/2026/12/oyo-parent-prism-rs-3350-crore-ipo-dec-11au-small-finance-bank-100m-climate-bets",
+   "date": "2026-12-08",
+   "source": "YourStory",
+   "label": "India · Fintech",
+   "snippet": "PRISM has nearly halved the IPO size to Rs 3,350 crore from the earlier Rs 6,650 crore, primarily due to strong cash generation and improving balance-sheet position.",
+   "lead": "OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11; AU Small Finance Bank bags $100M for climate bets PRISM has nearly halved the IPO size to Rs 3,350 crore from the earlier Rs 6,650 crore, primarily due to strong cash generation and improving balance-sheet position. Team YS 17746 Stories Tuesday December 08, 2026 , 5 min Read From state-backed industrial parks to VC funding, India’s public policy and private capital are converging to ...",
+   "image": "https://images.yourstory.com/cs/2/47afd43024ec11ec9ecb9b7afb0df1da/OYOforDC1-1796663956225.jpg",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $100M)"
+   ],
+   "tags": [
+    "IPO & Listing",
+    "Fintech"
+   ],
+   "rank": 11,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 8,
+   "priority": 80,
+   "title": "Man who left NZ to renew passport denied residence after visa expired overseas",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNU9pNTdmZUpSZkd0cjJpOTNod255R3hSTS1LdXZieTcyLUpQNUZpWkhnR09RSkdzUS1Cd2E3cEg2NHZrX3BOeTQ1VlRRVmZkQnotUEpmX1dTME1GR3cyTFlvcFYzaWpUTUdYdWw1SWVUQXF4dGNSZUhWb1MteWkxaXVuc09nVWVhcTN6eUY3NXYxWmtTY3lROEdCOGhkc1dUcG5lcnh1dVpIRHBISHdhMUUxUkY1UQ?oc=5",
+   "date": "2026-12-08",
+   "source": "https://awaaz.co.nz/",
+   "label": "New Zealand",
+   "snippet": "The Ukrainian man applied a week before his temporary visa ran out, but that wasn't enough.",
+   "lead": "s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > FACEBOOK s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > TWITTER ...",
+   "image": "https://prod-awaaz-mediatech-dam-assets.s3.ap-southeast-2.amazonaws.com/260c6052-c277-4915-bfac-6a7d8c7755e9-social_preview_f82f5b2b-02ff-4695-baa2-45d7946c8f3b_1796686114933.jpg",
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "New Zealand"
+   ],
+   "rank": 12,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 80,
    "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation",
    "url": "https://economictimes.indiatimes.com/tech/technology/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/articleshow/136531643.cms",
    "date": "2026-12-07",
@@ -631,13 +722,13 @@
     "Funding",
     "AI & Deeptech"
    ],
-   "rank": 9,
+   "rank": 13,
    "must_read": false
   },
   {
    "desk": "Startups",
    "score": 12,
-   "priority": 86,
+   "priority": 80,
    "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
    "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
    "date": "2026-12-07",
@@ -655,54 +746,7 @@
     "Funding",
     "AI & Deeptech"
    ],
-   "rank": 10,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 86,
-   "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
-   "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
-   "date": "2026-12-04",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion.",
-   "lead": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion. Team YS 17727 Stories Friday December 04, 2026 , 3 min Read InCred Holdings, the parent company of lending unicorn InCred Finance, has fixed the price band for its initial public offering (IPO) at Rs 123-130 per share, seeking ...",
-   "image": "https://images.yourstory.com/cs/wordpress/2017/06/Bhupi_1.jpg",
-   "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $1,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 11,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 86,
-   "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
-   "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
-   "date": "2026-12-03",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares.",
-   "lead": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares. Team YS 17720 Stories Thursday December 03, 2026 , 2 min Read Fintech company Razorpay aims to raise Rs 2,700 crore through a fresh issue of shares in its upcoming initial public offering (IPO), following the filing of its updated ...",
-   "image": "https://images.yourstory.com/cs/286/d99b1110116911ed9e63f54395117598/RazorpayCEO1600x900-1787059930676.jpg",
-   "why": [
-    "IPO & Listing",
-    "Large deal (about $284M)",
-    "Valuation, listing or profitability signal",
-    "Also covered by 1 other outlet(s)"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 12,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -725,7 +769,30 @@
     "Work visa",
     "Luxembourg"
    ],
-   "rank": 13,
+   "rank": 15,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 80,
+   "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
+   "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
+   "date": "2026-12-04",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion.",
+   "lead": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion. Team YS 17727 Stories Friday December 04, 2026 , 3 min Read InCred Holdings, the parent company of lending unicorn InCred Finance, has fixed the price band for its initial public offering (IPO) at Rs 123-130 per share, seeking ...",
+   "image": "https://images.yourstory.com/cs/wordpress/2017/06/Bhupi_1.jpg",
+   "why": [
+    "IPO & Listing",
+    "Very large figure in headline (about $1,000M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 16,
    "must_read": false
   },
   {
@@ -749,89 +816,43 @@
     "Student / Graduate",
     "Australia"
    ],
-   "rank": 14,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 79,
-   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-   "date": "2026-12-07",
-   "source": "TechCrunch",
-   "label": "Global · AI & Deeptech",
-   "snippet": "Anything is recommending that its app-building customers migrate to rival Replit.",
-   "lead": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation Jagmeet Singh 1:42 PM PST · December 6, 2026 Anything , a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation . The startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
-   "why": [
-    "Shutdown & Layoffs",
-    "Large deal (about $100M)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Shutdown & Layoffs",
-    "AI & Deeptech"
-   ],
-   "rank": 15,
+   "rank": 17,
    "must_read": false
   },
   {
    "desk": "Immigration",
    "score": 7,
    "priority": 70,
-   "title": "Man who left NZ to renew passport denied residence after visa expired overseas",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNU9pNTdmZUpSZkd0cjJpOTNod255R3hSTS1LdXZieTcyLUpQNUZpWkhnR09RSkdzUS1Cd2E3cEg2NHZrX3BOeTQ1VlRRVmZkQnotUEpmX1dTME1GR3cyTFlvcFYzaWpUTUdYdWw1SWVUQXF4dGNSZUhWb1MteWkxaXVuc09nVWVhcTN6eUY3NXYxWmtTY3lROEdCOGhkc1dUcG5lcnh1dVpIRHBISHdhMUUxUkY1UQ?oc=5",
-   "date": "2026-12-08",
-   "source": "https://awaaz.co.nz/",
-   "label": "New Zealand",
-   "snippet": "The Ukrainian man applied a week before his temporary visa ran out, but that wasn't enough.",
-   "lead": "s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > FACEBOOK s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > TWITTER ...",
-   "image": "https://prod-awaaz-mediatech-dam-assets.s3.ap-southeast-2.amazonaws.com/260c6052-c277-4915-bfac-6a7d8c7755e9-social_preview_f82f5b2b-02ff-4695-baa2-45d7946c8f3b_1796686114933.jpg",
-   "why": [
-    "Affects citizenship"
-   ],
-   "tags": [
-    "Citizenship",
-    "New Zealand"
-   ],
-   "rank": 16,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 70,
-   "title": "Explained: France’s new rules on residency card response times and work permits",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcExRZHNUckhKYXdSUEJ5OFRndXltbG5SbXdkTGFZcHU1alowVkRMWl8tWGdramxUTzZCTUtPczFlVXZTMEdfUkJ4WXVzdGgtcENlZzZZYTE5SzllT1B3aXVINUNOeUlrS2pGRERUblVsTjFqSGw1YmwwLTZLSFp5OHY1N2ZtUk5nTWhJbV9JVXVydE9pUGpkT01JX0xJMjFvei1uYXFTZk14RHhpa0NXenNDRTNFOFNnd2RiZnVjUk9yeDk4WUF0Y0RYMDh3d0lqRmVaSVk4b21RMFc3?oc=5",
+   "title": "Denmark to open new work permit scheme for Indians from January",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVpteVl1U0E5SW1CdUtKSGJzRzc2R2F0cW9zUkNQOUtQZ1Q0alAxZk0tdmtlSl9OQzNXUlFVMWxDd0Nwa2NiQ3Z2VHNDc0NxTGxlNVBPQ1FxNXFubHdjcEJCNjd1TDZqeFJWTG9GY01OVXA3T2xRemR5S2hscTdKdjJlNVVidnBCMnJLdnZJeEJhN2NTQ3p5c1NpWE85WFZkTVpEME5MdVJYZw?oc=5",
    "date": "2026-12-07",
-   "source": "connexionfrance",
-   "label": "France",
-   "snippet": "We discuss with immigration lawyers the latest changes, including faster residency application processing and greater flexibility for foreign workers",
-   "lead": "We discuss with immigration lawyers the latest changes, including faster residency application processing and greater flexibility for foreign workers Architects are among the professionals who may be able to benefit from the new work permit exemption Inside Creative House/Shutterstock Liv Rowland Liv Rowland Chief reporter - The Connexion Published Monday 07 December 2026 - 10:54 Modified Monday 07 December 2026 - 14:47 Make us ...",
-   "image": "https://image.connexionfrance.com/827823.jpg?imageId=827823&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=600",
+   "source": "Inshorts",
+   "label": "Denmark",
+   "snippet": "Denmark is going to introduce a new work permit pathway from January 1, 2027, allowing eligible employers to recruit foreign nationals at a minimum annual salary of DKK 322,000 over ₹43 lakh. Under the new scheme, Danish companies will be able to hire workers from 16 countries, including India, Japan, China, Singapore, Malaysia, US, Canad",
+   "lead": "",
+   "image": "https://media.inshorts.com/inshorts/images/v1/variants/jpg/l/2026/12_dec/07_mon/img_1796643159217_638.jpg",
    "why": [
     "Affects work visas",
-    "Announces a change"
+    "Mentions India or Indians"
    ],
    "tags": [
     "Work visa",
-    "France"
+    "Denmark"
    ],
-   "rank": 17,
+   "rank": 18,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 9,
    "priority": 60,
-   "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64137",
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145",
    "date": "2026-12-07",
    "source": "RBI",
    "label": "Banking & Rates",
    "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Monday, December 07, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 08, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
    "image": null,
    "why": [
     "Rates and liquidity",
@@ -840,7 +861,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 18,
+   "rank": 19,
    "must_read": false
   },
   {
@@ -862,7 +883,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 19,
+   "rank": 20,
    "must_read": false
   },
   {
@@ -885,7 +906,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 20,
+   "rank": 21,
    "must_read": false
   },
   {
@@ -908,7 +929,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 21,
+   "rank": 22,
    "must_read": false
   },
   {
@@ -929,28 +950,6 @@
    ],
    "tags": [
     "Infrastructure & Transport"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 7,
-   "priority": 47,
-   "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
-   "date": "2026-12-04",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate Please refer to our circular DoR.RET.REC.239/12.01.001/2026-27 dated October 07, 2026 on the captioned subject. 2. As announced in the Monetary Policy Statement 2026-27 dated December 04, 2026 , the Bank Rate is revised upwards by 50 basis points from 5.75 per cent to 6.25 per cent with immediate effect. Accordingly, all penal interest rates on shortfall in ...",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
    ],
    "rank": 23,
    "must_read": false
