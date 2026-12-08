@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-08",
- "built": "2026-12-08 14:10 IST",
+ "built": "2026-12-08 16:18 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25977.0,
-   "change_pct": 0.21,
-   "asof": "08 Dec 14:10 IST"
+   "value": 25935.0,
+   "change_pct": 0.05,
+   "asof": "08 Dec 15:42 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84753.0,
-   "change_pct": 0.32,
-   "asof": "08 Dec 13:55 IST"
+   "value": 84407.0,
+   "change_pct": -0.08,
+   "asof": "08 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
    "value": 92.53,
-   "change_pct": -0.47,
-   "asof": "08 Dec 14:10 IST"
+   "change_pct": -0.48,
+   "asof": "08 Dec 15:31 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 90.44,
-   "change_pct": 0.61,
-   "asof": "08 Dec 14:00 IST"
+   "value": 90.22,
+   "change_pct": 0.37,
+   "asof": "08 Dec 16:08 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3806.0,
-   "change_pct": 0.55,
-   "asof": "08 Dec 14:00 IST"
+   "value": 3808.0,
+   "change_pct": 0.62,
+   "asof": "08 Dec 16:08 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,13 +79,34 @@
  },
  "desks": {
   "Policy": {
-   "total": 472,
-   "new_today": 2,
+   "total": 475,
+   "new_today": 5,
    "items": [
     {
      "desk": "Policy",
      "score": 8,
-     "priority": 53,
+     "priority": 50,
+     "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
+     "date": "2026-12-02",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "The Reserve Bank of India has today released the following draft Amendment Directions for seeking public comments: Draft Reserve Bank of India (Non-Banking Financial Companies – Acceptance of Public Deposits) Amendment Directions, 2026 Draft Reserve Bank of India (Housing Finance Companies) Fourth Amendment Directions, 2026 .",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 50,
      "title": "TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344201",
      "date": "2026-12-01",
@@ -105,7 +126,7 @@
     {
      "desk": "Policy",
      "score": 7,
-     "priority": 47,
+     "priority": 44,
      "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
      "date": "2026-12-04",
@@ -125,7 +146,7 @@
     {
      "desk": "Policy",
      "score": 7,
-     "priority": 47,
+     "priority": 44,
      "title": "TRAI releases “Indian Telecom Services Performance Indicator Report” for the Quarter July - September, 2026",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344420",
      "date": "2026-12-01",
@@ -141,33 +162,35 @@
      "tags": [
       "Banking & Rates"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 6,
-     "priority": 40,
-     "title": "RBI releases data on ECB / FCCB / RDB for October 2026",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139",
-     "date": "2026-12-07",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "The Reserve Bank of India has today released the data on External Commercial Borrowings (ECB), Foreign Currency Convertible Bonds (FCCB) and Rupee Denominated Bonds (RDB) through General Permission and Special Permission for the month of October 2026.",
-     "image": null,
-     "why": [
-      "Rule change",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 20,
+   "new_today": 25,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 80,
+     "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation",
+     "url": "https://economictimes.indiatimes.com/tech/technology/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/articleshow/136531643.cms",
+     "date": "2026-12-07",
+     "source": "ET Startups",
+     "label": "Global · AI & Deeptech",
+     "snippet": "Blue Origin is racing to mature a range of units spanning reusable rockets, moon landers and AI satellite constellations that compete with Elon Musk's SpaceX. The company's fresh capital will speed up its goal to fly its New Glenn rocket at a high rate, it said, eyeing multiple weekly flights by the end of the decade.",
+     "lead": "",
+     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-5540374,resizemode-75,msid-136531643/tech/technology/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation.jpg",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $140,000M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding",
+      "AI & Deeptech"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 12,
@@ -232,33 +255,12 @@
      "tags": [
       "IPO & Listing"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 73,
-     "title": "Sachin Bansal’s Navi Bags $100 Mn From Elevation Capital, Prosus",
-     "url": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/",
-     "date": "2026-12-08",
-     "source": "Inc42",
-     "label": "India · Fintech",
-     "snippet": "Sachin Bansal-led Navi has raised $100 Mn in a Series B round led by Elevation Capital and existing investor Prosus",
-     "lead": "Sachin Bansal-led Navi has raised $100 Mn in a Series B round led by Elevation Capital and existing investor Prosus. The round brings Elevation onto Navi’s cap table and takes its announced institutional funding to $200 Mn. Navi said its lending AUM crossed ₹23,000 Cr in June, while monthly UPI transactions exceeded 1.1 Bn in September.",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/navi-scamsocial-.png",
-     "why": [
-      "Funding",
-      "Large deal (about $100M)"
-     ],
-     "tags": [
-      "Funding",
-      "Fintech"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 13,
+   "new_today": 15,
    "items": [
     {
      "desk": "Immigration",
@@ -442,6 +444,53 @@
  },
  "items": [
   {
+   "desk": "Policy",
+   "score": 16,
+   "priority": 100,
+   "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
+   "date": "2026-12-08",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 1,
+   "must_read": true
+  },
+  {
+   "desk": "Startups",
+   "score": 15,
+   "priority": 100,
+   "title": "OYO sets IPO price brand at Rs 12-13, eyes Rs 23,000 cr valuation",
+   "url": "https://www.medianama.com/2026/12/223-oyo-ipo-price-band-rs-12-13-valuation/",
+   "date": "2026-12-08",
+   "source": "MediaNama",
+   "label": "India · Other",
+   "snippet": "OYO parent PRISM Life has set a price band of Rs 12-13 per share for its Rs 3,350 crore IPO, valuing the company at Rs 23,000 crore.",
+   "lead": "PRISM Life, the parent company of hospitality startup OYO, has set a price band of Rs 12 to Rs 13 per equity share for its upcoming Rs 3,350 crore initial public offering (IPO). At the upper end of the price band, the company is seeking a valuation of around Rs 23,000 crore (roughly $2.5 billion), its red herring prospectus (RHP) showed . The proposed IPO comprises a fresh issue of equity shares worth up to Rs 3,350 crore, with no ...",
+   "image": "https://www.medianama.com/wp-content/uploads/2020/10/oyo-rooms-cmn1.jpg.jpg",
+   "why": [
+    "IPO & Listing",
+    "Very large figure in headline (about $2,421M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 2,
+   "must_read": true
+  },
+  {
    "desk": "Startups",
    "score": 15,
    "priority": 100,
@@ -461,7 +510,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 1,
+   "rank": 3,
    "must_read": true
   },
   {
@@ -485,13 +534,13 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 2,
+   "rank": 4,
    "must_read": true
   },
   {
    "desk": "Policy",
    "score": 15,
-   "priority": 100,
+   "priority": 94,
    "title": "Cabinet-delegated alternative mechanism approves asset monetisation proposals of Central Public Sector Enterprises (CPSEs) worth over ₹1,162 crore",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344230",
    "date": "2026-12-01",
@@ -508,7 +557,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 3,
+   "rank": 5,
    "must_read": true
   },
   {
@@ -532,8 +581,8 @@
     "Funding",
     "Commerce & D2C"
    ],
-   "rank": 4,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Advisory",
@@ -556,8 +605,8 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 7,
+   "must_read": false
   },
   {
    "desk": "Advisory",
@@ -579,7 +628,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 6,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -602,7 +651,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 7,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -626,7 +675,7 @@
    "tags": [
     "Debt & Bonds"
    ],
-   "rank": 8,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -649,51 +698,6 @@
    "tags": [
     "PR / Settlement",
     "United Kingdom"
-   ],
-   "rank": 9,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 13,
-   "priority": 87,
-   "title": "Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346886",
-   "date": "2026-12-08",
-   "source": "PIB",
-   "label": "Energy & Power",
-   "snippet": "The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 u",
-   "lead": "Ministry of Coal Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries Posted On: 08 DEC 2026 11:56AM by PIB Delhi The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 under the ...",
-   "image": null,
-   "why": [
-    "Subsidy or incentive",
-    "Labour and pension rule"
-   ],
-   "tags": [
-    "Energy & Power"
-   ],
-   "rank": 10,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 13,
-   "priority": 87,
-   "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
-   "date": "2026-12-08",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "RESERVE BANK OF INDIA (Financial Markets Regulation Department) (CENTRAL OFFICE) NOTIFICATION MUMBAI, the 04th December, 2026 Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 No. FEMA.396(5)/2026-RB. — In exercise of the powers conferred by clause (a) of sub-section (2) of section 6 and section 47 of the Foreign Exchange Management Act, 1999 (42 of 1999), the Reserve Bank of India hereby makes the ...",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
-    "Rule change",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
    ],
    "rank": 11,
    "must_read": false
@@ -722,6 +726,51 @@
    "must_read": false
   },
   {
+   "desk": "Policy",
+   "score": 13,
+   "priority": 81,
+   "title": "Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346886",
+   "date": "2026-12-08",
+   "source": "PIB",
+   "label": "Energy & Power",
+   "snippet": "The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 u",
+   "lead": "Ministry of Coal Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries Posted On: 08 DEC 2026 11:56AM by PIB Delhi The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 under the ...",
+   "image": null,
+   "why": [
+    "Subsidy or incentive",
+    "Labour and pension rule"
+   ],
+   "tags": [
+    "Energy & Power"
+   ],
+   "rank": 13,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 13,
+   "priority": 81,
+   "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+   "date": "2026-12-08",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "RESERVE BANK OF INDIA (Financial Markets Regulation Department) (CENTRAL OFFICE) NOTIFICATION MUMBAI, the 04th December, 2026 Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 No. FEMA.396(5)/2026-RB. — In exercise of the powers conferred by clause (a) of sub-section (2) of section 6 and section 47 of the Foreign Exchange Management Act, 1999 (42 of 1999), the Reserve Bank of India hereby makes the ...",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 14,
+   "must_read": false
+  },
+  {
    "desk": "Startups",
    "score": 12,
    "priority": 80,
@@ -741,7 +790,7 @@
     "Funding",
     "Fintech"
    ],
-   "rank": 13,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -764,7 +813,7 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 14,
+   "rank": 16,
    "must_read": false
   },
   {
@@ -787,7 +836,7 @@
     "Work visa",
     "Austria"
    ],
-   "rank": 15,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -809,31 +858,7 @@
     "Citizenship",
     "New Zealand"
    ],
-   "rank": 16,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 80,
-   "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation",
-   "url": "https://economictimes.indiatimes.com/tech/technology/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/articleshow/136531643.cms",
-   "date": "2026-12-07",
-   "source": "ET Startups",
-   "label": "Global · AI & Deeptech",
-   "snippet": "Blue Origin is racing to mature a range of units spanning reusable rockets, moon landers and AI satellite constellations that compete with Elon Musk's SpaceX. The company's fresh capital will speed up its goal to fly its New Glenn rocket at a high rate, it said, eyeing multiple weekly flights by the end of the decade.",
-   "lead": "",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-5540374,resizemode-75,msid-136531643/tech/technology/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation.jpg",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $140,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding",
-    "AI & Deeptech"
-   ],
-   "rank": 17,
+   "rank": 18,
    "must_read": false
   },
   {
@@ -856,7 +881,7 @@
     "Work visa",
     "Luxembourg"
    ],
-   "rank": 18,
+   "rank": 19,
    "must_read": false
   },
   {
@@ -880,13 +905,13 @@
     "Student / Graduate",
     "Australia"
    ],
-   "rank": 19,
+   "rank": 20,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 9,
-   "priority": 60,
+   "priority": 56,
    "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145",
    "date": "2026-12-07",
@@ -902,13 +927,13 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 20,
+   "rank": 21,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 9,
-   "priority": 60,
+   "priority": 56,
    "title": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee December 2 to 4, 2026",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
    "date": "2026-12-04",
@@ -924,13 +949,13 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 21,
+   "rank": 22,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 9,
-   "priority": 60,
+   "priority": 56,
    "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
    "date": "2026-12-02",
@@ -941,29 +966,6 @@
    "image": null,
    "why": [
     "Rates and liquidity",
-    "Rule change",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 53,
-   "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
-   "date": "2026-12-02",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The Reserve Bank of India has today released the following draft Amendment Directions for seeking public comments: Draft Reserve Bank of India (Non-Banking Financial Companies – Acceptance of Public Deposits) Amendment Directions, 2026 Draft Reserve Bank of India (Housing Finance Companies) Fourth Amendment Directions, 2026 .",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
     "Rule change",
     "Regulator: RBI"
    ],
