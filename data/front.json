@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-08",
- "built": "2026-12-08 16:44 IST",
+ "edition": "2026-12-09",
+ "built": "2026-12-09 03:36 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,15 +12,15 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25935.0,
-   "change_pct": 0.05,
+   "value": 25921.0,
+   "change_pct": 0.87,
    "asof": "08 Dec 15:42 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84407.0,
-   "change_pct": -0.08,
+   "value": 84478.0,
+   "change_pct": 0.81,
    "asof": "08 Dec 15:42 IST"
   },
   {
@@ -28,105 +28,64 @@
    "dp": 2,
    "value": 92.53,
    "change_pct": -0.48,
-   "asof": "08 Dec 15:31 IST"
+   "asof": "09 Dec 03:12 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 90.75,
-   "change_pct": 0.96,
-   "asof": "08 Dec 16:34 IST"
+   "value": 90.69,
+   "change_pct": 0.89,
+   "asof": "09 Dec 03:26 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3807.0,
-   "change_pct": 0.58,
-   "asof": "08 Dec 16:34 IST"
+   "value": 3784.0,
+   "change_pct": -0.03,
+   "asof": "09 Dec 03:26 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
    "value": 5.0,
-   "change_pct": -0.36,
-   "asof": "08 Dec 01:29 IST"
+   "change_pct": 0.0,
+   "asof": "09 Dec 01:29 IST"
   }
  ],
  "features": {
   "startup_file": {
-   "company": "Kuku Technologies (Kuku FM)",
-   "tagline": "Audio and microdrama OTT, IPO cleared by SEBI",
-   "what": "Founded in 2018 by Lal Chand Bisu, Vikas Goyal and Vinod Meena. Offers audiobooks, podcasts and original audio shows under Kuku FM, plus microdrama platform Kuku TV and microlearning platform Guru. Content library of 20,000+ titles in seven languages; it claims 1 Cr+ listeners and creators and 400 Mn app downloads across its portfolio.",
+   "company": "DheyaTech",
+   "tagline": "Bengaluru aerospace propulsion startup",
+   "what": "Founded in 2018 by aerospace engineers Gurushankara KC, Abhinav Alva and Chetan Kumar. Develops small gas turbine engines (20 kgf to 400 kgf thrust) for aerial platforms and energy systems, with the design, assembly and testing pipeline and its engine control unit built in-house. Expanding into hydrogen-based technology and distributed power generation, including a 60 kW turbogenerator with a hydrogen flexi-fuel combustor developed with IISc.",
    "how": [
-    "The article does not explain the revenue model.",
-    "Not stated: whether income comes from subscriptions, pay-per-content or ads. Check the DRHP when it becomes public."
+    "Sells engines to OEMs: the company says it already has orders from Indian and global OEMs but did not disclose names or values.",
+    "Inferred: revenue is hardware sales; the article gives no pricing or revenue figures."
    ],
-   "watch": "Fresh-issue money is planned for tech, AI infrastructure, content production and geographic expansion. Competitors named: Pocket FM, Flick TV, ReelSaga, Miniplix and OTT majors (Amazon, JioHotstar, Zee5).",
-   "sector": "Media, Gaming & Creators",
+   "watch": "Pre-revenue-scale hardware: certification timelines and first commercial deliveries are the milestones to track. Article also notes rising investor interest in aerospace and spacetech (D-Propulse Rs 25 Cr in January; InspeCity Rs 100 Cr in August).",
+   "sector": "AI & Deeptech",
    "region": "India",
-   "url": "https://inc42.com/buzz/sebi-greenlights-kuku-technologies-%e2%82%b93500-cr-ipo/"
+   "url": "https://inc42.com/buzz/dheyatech-bags-%e2%82%b943-cr-to-scale-indigenous-gas-turbine-engines/"
   },
   "country": {
-   "id": "australia",
-   "name": "Australia",
-   "trend": "Tightening at the edges; employer-sponsored expanding",
-   "pr": "2026-27 permanent program: 185,000 places, 132,240 (over 70%) in the skill stream; about 129,590 places for people already in Australia. Employer-sponsored places rise from 44,000 to 58,040. Time to PR through 482 then 186 was not verified this session; check the Department of Home Affairs.",
-   "citizenship": "About 4 years of residence including 12 months as a permanent resident (general knowledge, not re-verified). Dual citizenship allowed.",
-   "pro": "English-speaking; strong wages (general knowledge).",
-   "con": "Priority goes to people already onshore, so applying from India is harder.",
-   "watch": "Skills in Demand occupation lists"
+   "id": "new-zealand",
+   "name": "New Zealand",
+   "trend": "Loosening (new pathways from 24 Aug 2026)",
+   "pr": "Skilled Work Experience Pathway: skill level 1-3 role, 5 years relevant experience including 2 years in New Zealand at 1.1x the median wage. Trades and Technician Pathway: relevant Level 4+ qualification, 4 years experience including 18 months in NZ at or above the median wage. Applicants generally meet only one wage threshold, the one in force when they started accruing experience.",
+   "citizenship": "About 5 years as a resident (general knowledge, not re-verified). Dual citizenship allowed.",
+   "pro": "Eligibility widened and wage rules simplified in the 2026 reform.",
+   "con": "Small economy and job market; fewer senior finance roles (general knowledge).",
+   "watch": "How INZ implements the August 2026 changes"
   }
  },
  "desks": {
   "Policy": {
-   "total": 475,
-   "new_today": 5,
+   "total": 476,
+   "new_today": 0,
    "items": [
     {
      "desk": "Policy",
-     "score": 8,
-     "priority": 50,
-     "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
-     "date": "2026-12-02",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "The Reserve Bank of India has today released the following draft Amendment Directions for seeking public comments: Draft Reserve Bank of India (Non-Banking Financial Companies – Acceptance of Public Deposits) Amendment Directions, 2026 Draft Reserve Bank of India (Housing Finance Companies) Fourth Amendment Directions, 2026 .",
-     "image": null,
-     "why": [
-      "Regulator rulebook change",
-      "Rule change",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 8,
-     "priority": 50,
-     "title": "TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344201",
-     "date": "2026-12-01",
-     "source": "PIB",
-     "label": "Infrastructure & Transport",
-     "snippet": "The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations,",
-     "lead": "Ministry of Communications TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026” Posted On: 01 DEC 2026 2:06PM by PIB Delhi The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”. ...",
-     "image": null,
-     "why": [
-      "Regulator rulebook change",
-      "Rule change"
-     ],
-     "tags": [
-      "Infrastructure & Transport"
-     ]
-    },
-    {
-     "desk": "Policy",
      "score": 7,
-     "priority": 44,
+     "priority": 47,
      "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
      "date": "2026-12-04",
@@ -145,78 +104,74 @@
     },
     {
      "desk": "Policy",
-     "score": 7,
-     "priority": 44,
-     "title": "TRAI releases “Indian Telecom Services Performance Indicator Report” for the Quarter July - September, 2026",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344420",
-     "date": "2026-12-01",
-     "source": "PIB",
+     "score": 6,
+     "priority": 40,
+     "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102",
+     "date": "2026-12-02",
+     "source": "RBI",
      "label": "Banking & Rates",
-     "snippet": "TRAI today has released the “Indian Telecom Services Performance Indicator Report” for the quarter ending 30th September 2026. This Report provides a broad perspective of the Telecom Services in India",
-     "lead": "Ministry of Communications TRAI releases “Indian Telecom Services Performance Indicator Report” for the Quarter July - September, 2026 Posted On: 01 DEC 2026 6:04PM by PIB Delhi TRAI today has released the “ Indian Telecom Services Performance Indicator Report” for the quarter ending 30 th September 2026. This Report provides a broad perspective of the Telecom Services in India and presents the key parameters and growth trends of the ...",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "",
      "image": null,
      "why": [
-      "Rates and liquidity",
-      "Rule change"
+      "New law or act",
+      "Regulator: RBI"
      ],
      "tags": [
       "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 5,
+     "priority": 33,
+     "title": "RBI releases data on ECB / FCCB / RDB for October 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139",
+     "date": "2026-12-07",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "The Reserve Bank of India has today released the data on External Commercial Borrowings (ECB), Foreign Currency Convertible Bonds (FCCB) and Rupee Denominated Bonds (RDB) through General Permission and Special Permission for the month of October 2026.",
+     "image": null,
+     "why": [
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 5,
+     "priority": 33,
+     "title": "Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345030",
+     "date": "2026-12-03",
+     "source": "PIB",
+     "label": "Tax, Duties & Trade",
+     "snippet": "A delegation from the Office of the United States Trade Representative (USTR), headed by its Chief Negotiator, Mr. Brendan Lynch, was in India from 30th November to 2nd December 2026 for advancing the",
+     "lead": "Ministry of Commerce & Industry Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi Posted On: 03 DEC 2026 11:38AM by PIB Delhi A delegation from the Office of the United States Trade Representative (USTR), headed by its Chief Negotiator, Mr. Brendan Lynch, was in India from 30th November to 2nd December 2026 for advancing the discussions on the India-U.S. Bilateral Trade Agreement (BTA). ...",
+     "image": null,
+     "why": [
+      "Trade agreement",
+      "Commerce"
+     ],
+     "tags": [
+      "Tax, Duties & Trade"
      ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 26,
+   "new_today": 0,
    "items": [
     {
      "desk": "Startups",
      "score": 12,
-     "priority": 80,
-     "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation",
-     "url": "https://economictimes.indiatimes.com/tech/technology/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/articleshow/136531643.cms",
-     "date": "2026-12-07",
-     "source": "ET Startups",
-     "label": "Global · AI & Deeptech",
-     "snippet": "Blue Origin is racing to mature a range of units spanning reusable rockets, moon landers and AI satellite constellations that compete with Elon Musk's SpaceX. The company's fresh capital will speed up its goal to fly its New Glenn rocket at a high rate, it said, eyeing multiple weekly flights by the end of the decade.",
-     "lead": "",
-     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-5540374,resizemode-75,msid-136531643/tech/technology/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation.jpg",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $140,000M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding",
-      "AI & Deeptech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 12,
-     "priority": 80,
-     "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
-     "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
-     "date": "2026-12-07",
-     "source": "Sifted",
-     "label": "Global · AI & Deeptech",
-     "snippet": "Warsaw-based startup was on the brink of running out of money just a year ago.",
-     "lead": "Warsaw-based AI startup Viktor has raised $100m in Series B funding led by DST Global, in a round which values the company at $2bn just 10 months after launching its flagship product.",
-     "image": "https://images.sifted.eu/cdn-cgi/image/width=2022,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/07165522/viktor-ai-founders.png",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $2,000M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding",
-      "AI & Deeptech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 12,
-     "priority": 80,
+     "priority": 86,
      "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
      "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
      "date": "2026-12-04",
@@ -237,7 +192,7 @@
     {
      "desk": "Startups",
      "score": 12,
-     "priority": 80,
+     "priority": 86,
      "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
      "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
      "date": "2026-12-03",
@@ -255,17 +210,100 @@
      "tags": [
       "IPO & Listing"
      ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 79,
+     "title": "Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing small shops, study warns",
+     "url": "https://yourstory.com/2026/12/proposed-04-upi-merchant-fee-could-raise-rs-24500-cr-annually-while-squeezing-small-shops-study-warns",
+     "date": "2026-12-08",
+     "source": "YourStory",
+     "label": "India · Fintech",
+     "snippet": "A joint report by Primus Partners and CUTS International warns that a proposed 0.4% UPI merchant fee on transactions above Rs 2,000 could collect Rs 11,000–24,500 crore a year.",
+     "lead": "Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing small shops, study warns A joint report by Primus Partners and CUTS International warns that a proposed 0.4% UPI merchant fee on transactions above Rs 2,000 could collect Rs 11,000–24,500 crore a year. Team YS 17750 Stories Tuesday December 08, 2026 , 3 min Read A joint report by Primus Partners and CUTS International cautions that the proposed 0.4% ...",
+     "image": "https://images.yourstory.com/cs/2/e35953e0c10a11eeaef14be6ff40ae87/Imagezfcd-1729533059973.jpg",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $2,579M: round or valuation)"
+     ],
+     "tags": [
+      "Funding",
+      "Fintech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 79,
+     "title": "OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11; AU Small Finance Bank bags $100M for climate bets",
+     "url": "https://yourstory.com/2026/12/oyo-parent-prism-rs-3350-crore-ipo-dec-11au-small-finance-bank-100m-climate-bets",
+     "date": "2026-12-08",
+     "source": "YourStory",
+     "label": "India · Fintech",
+     "snippet": "PRISM has nearly halved the IPO size to Rs 3,350 crore from the earlier Rs 6,650 crore, primarily due to strong cash generation and improving balance-sheet position.",
+     "lead": "OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11; AU Small Finance Bank bags $100M for climate bets PRISM has nearly halved the IPO size to Rs 3,350 crore from the earlier Rs 6,650 crore, primarily due to strong cash generation and improving balance-sheet position. Team YS 17746 Stories Tuesday December 08, 2026 , 5 min Read From state-backed industrial parks to VC funding, India’s public policy and private capital are converging to ...",
+     "image": "https://images.yourstory.com/cs/2/47afd43024ec11ec9ecb9b7afb0df1da/OYOforDC1-1796663956225.jpg",
+     "why": [
+      "IPO & Listing",
+      "Large deal (about $100M)"
+     ],
+     "tags": [
+      "IPO & Listing",
+      "Fintech"
+     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 19,
+   "new_today": 5,
    "items": [
     {
      "desk": "Immigration",
      "score": 7,
      "priority": 70,
+     "title": "Major changes to Luxembourg work permit rules for non-EU nationals",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjNpSEdyNVYwN2tiLWx1QlFJVkhTVmgycnB4VkxpX1dpWkdXVGVQbU5rZktNblR6N09sel9DNU1hUXNSTGxRRGlwaU4wSWlNT0UyZEtiU29pZjE5Vk0xdUVVQ2N1WHdlMGdGMVlSdHpKczZ1QXZwZ05UUDZrX0Y5bHFCWHIxUmRnTEV3MXlvQmpVZzB2RF9hUzljR0NfWFZJcnFUSzJhZ0lXcDFsdFdQZ2ViZDdUcEE?oc=5",
+     "date": "2026-12-07",
+     "source": "Luxembourg Times",
+     "label": "Luxembourg",
+     "snippet": "",
+     "lead": "",
+     "image": null,
+     "why": [
+      "Affects work visas",
+      "Announces a change"
+     ],
+     "tags": [
+      "Work visa",
+      "Luxembourg"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 60,
+     "title": "Helsinki to celebrate residents granted Finnish citizenship in 2025",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMFEwVVlMc0JpdUllQ2JRYnJLU3pLckFKTGNsZFA0QXZ2azdXbFlYajctbDBWaDZ1LW83aGt1Z2FqekFNV1JuOGN1UEx0M1EtTnlWdmdSdFp2SW13Nzc3SjdXaUpvNTZCdVJiWUtId01EMlB0ai1sZ3hfRlpMWTVKdTRNVXNJbklqbng0Um9DSm5hWnotVUVqZmFB?oc=5",
+     "date": "2026-12-08",
+     "source": "Helsingin kaupunki",
+     "label": "Finland",
+     "snippet": "A total of 3,384 Helsinki residents with a foreign background received Finnish citizenship last year. The City of Helsinki honours its new citizens each year at City Hall with a citizenship reception. This year, the mayor-hosted reception will take place on Tuesday 15 December.",
+     "lead": "Helsinki’s first citizenship reception took place in 2017, when Finland celebrated its centennial. This year, the new citizens will be welcomed to City Hall on 15 December. Photo: Sakari Röyskö Helsinki has been a culturally diverse city throughout its history. Statistics show that at the end of 2025, over 147,000 people with a foreign background were living in the capital. The corresponding number of Helsinki residents who received ...",
+     "image": "https://stplattaprod.blob.core.windows.net/etusivu64e62prod/styles/1_9_1200w_630h/azure/suomenliput.jpg.webp?h=a1e1a043&itok=nmgqXIbG",
+     "why": [
+      "Affects citizenship"
+     ],
+     "tags": [
+      "Citizenship",
+      "Finland"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 60,
      "title": "Denmark to open new work permit scheme for Indians from January",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVpteVl1U0E5SW1CdUtKSGJzRzc2R2F0cW9zUkNQOUtQZ1Q0alAxZk0tdmtlSl9OQzNXUlFVMWxDd0Nwa2NiQ3Z2VHNDc0NxTGxlNVBPQ1FxNXFubHdjcEJCNjd1TDZqeFJWTG9GY01OVXA3T2xRemR5S2hscTdKdjJlNVVidnBCMnJLdnZJeEJhN2NTQ3p5c1NpWE85WFZkTVpEME5MdVJYZw?oc=5",
      "date": "2026-12-07",
@@ -282,101 +320,17 @@
       "Work visa",
       "Denmark"
      ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 7,
-     "priority": 70,
-     "title": "Explained: France’s new rules on residency card response times and work permits",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcExRZHNUckhKYXdSUEJ5OFRndXltbG5SbXdkTGFZcHU1alowVkRMWl8tWGdramxUTzZCTUtPczFlVXZTMEdfUkJ4WXVzdGgtcENlZzZZYTE5SzllT1B3aXVINUNOeUlrS2pGRERUblVsTjFqSGw1YmwwLTZLSFp5OHY1N2ZtUk5nTWhJbV9JVXVydE9pUGpkT01JX0xJMjFvei1uYXFTZk14RHhpa0NXenNDRTNFOFNnd2RiZnVjUk9yeDk4WUF0Y0RYMDh3d0lqRmVaSVk4b21RMFc3?oc=5",
-     "date": "2026-12-07",
-     "source": "connexionfrance",
-     "label": "France",
-     "snippet": "We discuss with immigration lawyers the latest changes, including faster residency application processing and greater flexibility for foreign workers",
-     "lead": "We discuss with immigration lawyers the latest changes, including faster residency application processing and greater flexibility for foreign workers Architects are among the professionals who may be able to benefit from the new work permit exemption Inside Creative House/Shutterstock Liv Rowland Liv Rowland Chief reporter - The Connexion Published Monday 07 December 2026 - 10:54 Modified Monday 07 December 2026 - 14:47 Make us ...",
-     "image": "https://image.connexionfrance.com/827823.jpg?imageId=827823&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=600",
-     "why": [
-      "Affects work visas",
-      "Announces a change"
-     ],
-     "tags": [
-      "Work visa",
-      "France"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 7,
-     "priority": 70,
-     "title": "South Korea extends visa fee waiver for group travel from 6 countries, including India, till December 2026",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa1JhS2IyTGw2Yl91Rm4yNWVkLW9Na1gwbmNxRVpKel85cmczV3hxcFVBWlRET1lTcUU0WkpJWjFWX0MxcmpJb3NzZWk3WkNMdWxmZTBfQ0VOMG9WOXF4TWx0UlQ5cUxHaHV1LU5nczJiNkdiWGV2ZmNaRDNULWNYdGRvc19YSkNiWmM0bEdnTThXWlJhRmhxZ2s5cmU5bEdzSHdWSEtvdXF6SFpMN2wwbDJOWDc4Z3ludFVrbnhUU3ZKLXBEdDdKOGNtMA?oc=5",
-     "date": "2026-12-01",
-     "source": "Trav Talk",
-     "label": "South Korea",
-     "snippet": "",
-     "lead": "",
-     "image": null,
-     "why": [
-      "Announces a change",
-      "Major story (10 headlines that day)",
-      "Mentions India or Indians"
-     ],
-     "tags": [
-      "South Korea"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 60,
-     "title": "Spain plans new work visa rules that could affect thousands of African migrants",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3EwNXRmaTFkZEw0SG90aTdpN1VWMHNPZVRCcmN3TTR6Tzd3ajdPNDF1VDEzWGNOMWhoY1VmNFFZdmUtcHVsS1JNY0RMTWlzME94bzNJN0gySXRzZFJhZEItMm9MNVU3UWI5b0FBLWl2R1pjMWVyd2VwMEQzNEFSZFBmVDdZb2p0LUY1bnhJWFlEVGMyd0ttZlJjN25aZlhGVWJnNVlwbnNJQQ?oc=5",
-     "date": "2026-12-01",
-     "source": "chagua.co.ke",
-     "label": "Spain",
-     "snippet": "",
-     "lead": "",
-     "image": null,
-     "why": [
-      "Affects work visas",
-      "Major story (10 headlines that day)"
-     ],
-     "tags": [
-      "Work visa",
-      "Spain"
-     ]
     }
    ]
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 149,
+   "new_today": 0,
    "items": [
     {
      "desk": "Advisory",
      "score": 11,
-     "priority": 85,
-     "title": "Sebi weighs shifting AIF oversight from funds to fund managers",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmswdXdOUEdaMkpINnZ5a0E3b1dnQl9RRGlrWTNLRHR3VUc3TWVLQWlQY2xZZ29EMHZWa3loZERvcHB4WmFoS1A5QXZFbTBvSlRaYjJ6R3RSTFRwRkZ6ZmV2andubkxra2daNm1IRUFvdHNQbnllNFllZzRpMl9JcUZVcFRJQWpRRm0zUlZLdDJOVW1Tc0xfLW90bmNfZEJicFA0aThzTmVvMFJoLW9HTWczcW_SAboBQVVfeXFMUF9VVEVmemwxWldzTF85bXZQTjROU2lhVUFaSmxzdEZ0UzA0YkR6NjdHLUdjSGd1MW56Ukt3STZEX0RTWjFIQWtFTS01dTJjSWVVeGdEWGlta1Y2bmNvNGFYNXFuVW9sRUFNOUdQMnU0bTVCUXJsczM4NUsyM2FtSm1wNmlqMTN2TlhkZWQ0OVExTVFkVTVsLXBwbDdfWFNNZjIybnJ0YjEyU1lpWWtCLTU1Z3BWdE1WZ3pR?oc=5",
-     "date": "2026-12-08",
-     "source": "Livemint",
-     "label": "AIF",
-     "snippet": "Sebi aims to reduce compliance burden while sharpening fund managers' regulatory accountability.",
-     "lead": "The Securities and Exchange Board of India (Sebi) is discussing changes to the alternative investment fund (AIF) regulatory framework that would shift the focus of oversight from individual funds to their fund managers, according to two people close to the discussions. The changes would seek to simplify compliance requirements while making fund managers, who oversee investment decisions and operations, more directly accountable for ...",
-     "image": null,
-     "why": [
-      "AIF news",
-      "Regulator: SEBI or RBI",
-      "Also covered by 1 other outlet(s)"
-     ],
-     "tags": [
-      "AIF"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 11,
-     "priority": 85,
+     "priority": 92,
      "title": "RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist",
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQdIB-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQQ?oc=5",
      "date": "2026-12-04",
@@ -398,7 +352,7 @@
     {
      "desk": "Advisory",
      "score": 11,
-     "priority": 85,
+     "priority": 92,
      "title": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUdIB5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUQ?oc=5",
      "date": "2026-12-03",
@@ -420,7 +374,28 @@
     {
      "desk": "Advisory",
      "score": 10,
-     "priority": 77,
+     "priority": 83,
+     "title": "Sebi weighs shifting AIF oversight from funds to fund managers",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmswdXdOUEdaMkpINnZ5a0E3b1dnQl9RRGlrWTNLRHR3VUc3TWVLQWlQY2xZZ29EMHZWa3loZERvcHB4WmFoS1A5QXZFbTBvSlRaYjJ6R3RSTFRwRkZ6ZmV2andubkxra2daNm1IRUFvdHNQbnllNFllZzRpMl9JcUZVcFRJQWpRRm0zUlZLdDJOVW1Tc0xfLW90bmNfZEJicFA0aThzTmVvMFJoLW9HTWczcW_SAboBQVVfeXFMUF9VVEVmemwxWldzTF85bXZQTjROU2lhVUFaSmxzdEZ0UzA0YkR6NjdHLUdjSGd1MW56Ukt3STZEX0RTWjFIQWtFTS01dTJjSWVVeGdEWGlta1Y2bmNvNGFYNXFuVW9sRUFNOUdQMnU0bTVCUXJsczM4NUsyM2FtSm1wNmlqMTN2TlhkZWQ0OVExTVFkVTVsLXBwbDdfWFNNZjIybnJ0YjEyU1lpWWtCLTU1Z3BWdE1WZ3pR?oc=5",
+     "date": "2026-12-08",
+     "source": "Livemint",
+     "label": "AIF",
+     "snippet": "Sebi aims to reduce compliance burden while sharpening fund managers' regulatory accountability.",
+     "lead": "The Securities and Exchange Board of India (Sebi) is discussing changes to the alternative investment fund (AIF) regulatory framework that would shift the focus of oversight from individual funds to their fund managers, according to two people close to the discussions. The changes would seek to simplify compliance requirements while making fund managers, who oversee investment decisions and operations, more directly accountable for ...",
+     "image": null,
+     "why": [
+      "AIF news",
+      "Regulator: SEBI or RBI",
+      "Also covered by 1 other outlet(s)"
+     ],
+     "tags": [
+      "AIF"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 10,
+     "priority": 83,
      "title": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact",
      "url": "https://www.livemint.com/money/personal-finance/rbi-raises-repo-rate-by-50-bps-to-6-will-your-mutual-fund-portfolio-gain-or-lose-experts-decode-the-likely-impact-11796371919412.html",
      "date": "2026-12-04",
@@ -445,7 +420,7 @@
  "items": [
   {
    "desk": "Policy",
-   "score": 16,
+   "score": 15,
    "priority": 100,
    "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
@@ -469,7 +444,7 @@
   },
   {
    "desk": "Startups",
-   "score": 15,
+   "score": 14,
    "priority": 100,
    "title": "OYO sets IPO price brand at Rs 12-13, eyes Rs 23,000 cr valuation",
    "url": "https://www.medianama.com/2026/12/223-oyo-ipo-price-band-rs-12-13-valuation/",
@@ -492,7 +467,7 @@
   },
   {
    "desk": "Startups",
-   "score": 15,
+   "score": 14,
    "priority": 100,
    "title": "Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation",
    "url": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/",
@@ -515,7 +490,7 @@
   },
   {
    "desk": "Advisory",
-   "score": 13,
+   "score": 12,
    "priority": 100,
    "title": "Gold Trading Alert: Gold Prices Surge Then Retreat! As the Countdown to Fed Rate Hikes Coincides with a Central Bank Gold-Buying Spree, Institutions Still Target $5,000",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3lxdnFnV2lCaDhRR2h0Y0IyZmRiM0xiTnp4MEp6QXhUR0laVW1xWlhCaTBYWVFLWWNYT29wbWtPT2o1dWpQZVRlV1BmR0M5blZfazROTGhlN0FIX1RNTHNCQmxKYTZiRWlJX08tbmNzN0daYWstdFp1dV8yMjBMUk90b01jcWFVMWFLUUFzTVZ3cGJLVUhzQnpoQ0FNMFB2RlE?oc=5",
@@ -538,31 +513,105 @@
    "must_read": true
   },
   {
-   "desk": "Policy",
-   "score": 15,
-   "priority": 94,
-   "title": "Cabinet-delegated alternative mechanism approves asset monetisation proposals of Central Public Sector Enterprises (CPSEs) worth over ₹1,162 crore",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344230",
-   "date": "2026-12-01",
-   "source": "PIB",
-   "label": "Budget & Fiscal",
-   "snippet": "The Alternative Mechanism (AM), a Cabinet-delegated body empowered to approve the monetisation of assets of Central Public Sector Enterprises (CPSEs), has accorded approval for monetisation proposals",
-   "lead": "Ministry of Finance Cabinet-delegated alternative mechanism approves asset monetisation proposals of Central Public Sector Enterprises (CPSEs) worth over ₹1,162 crore Three MTNL properties located in New Delhi at Hauz Khas, Vasant Vihar and Chanakyapuri approved for monetisation Posted On: 01 DEC 2026 2:49PM by PIB Delhi The Alternative Mechanism (AM), a Cabinet-delegated body empowered to approve the monetisation of assets of Central ...",
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 100,
+   "title": "RBI Raises Repo Rate by 50bps to 6%, Retains Calibrated Tightening Stance",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYUtNa18zMWkxWTBqRXI0MFVxVWl2ZVNtbml6NUYweHhoTkYxR3JQWXptSGs4RFJwT1dZRWNvRkpCYWRkYlVmOTBYZmE1djFPaHZhUFJ0cUhSU0tCVjdUWi1YV210X1pTMFFMOFAtZXF4TkxMM2xJbks3S2xLcWlFT0tRS1diOGVadkJrM3pRM25RbjQ4czlGV2VDMzIxNlgzNXNVRXlVNGQwSzk2aW8wQ2Fvc2l6dUszSE9uZFc1UW9EWGpx?oc=5",
+   "date": "2026-12-04",
+   "source": "Moneylife",
+   "label": "Regulatory",
+   "snippet": "",
+   "lead": "",
    "image": null,
    "why": [
-    "Cabinet decision",
-    "Capital and ownership policy",
-    "Ministry of Finance"
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "New product or fund",
+    "Also covered by 5 other outlet(s)"
    ],
    "tags": [
-    "Budget & Fiscal"
+    "Regulatory"
    ],
    "rank": 5,
    "must_read": true
   },
   {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 100,
+   "title": "Market wrap: Sensex climbs 430 points, Nifty closes near 25,700 as bank stocks rally after RBI MPC raises repo rate by 50 bps",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-mpc-rate-hike-impact-sensex-jumps-1000-pts-from-days-low-nifty-above-25700-bank-stocks-rally/articleshow/136440769.cms",
+   "date": "2026-12-04",
+   "source": "Economic Times",
+   "label": "Regulatory",
+   "snippet": "Indian equity benchmarks experienced gains following the Reserve Bank of India",
+   "lead": "Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price KYC and KYB: Narayana Hrudayalaya – Dr Devi Shetty set out to make heart surgery affordable. Is low cost still a strength? Part 1 of 3",
+   "image": "https://img.etimg.com/thumb/msid-136440928,width-1200,height-900,imgsize-259866,overlay-etmarkets/articleshow.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Sharp market move",
+    "New product or fund"
+   ],
+   "tags": [
+    "Regulatory",
+    "Banks & Financials"
+   ],
+   "rank": 6,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 100,
+   "title": "RBI may deliver 50 bps rate hike; 10-year yield seen at 7.10-7.50% through March: Kotak MF's Deepak Agrawal",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY2poT01jTWwtSGNkYUs3R2QwM3p5LTFodS0ya242anJfeURRNFJUN2x3bzRLUjdGRU5rOHFLMkFFMk9lUlc2dUVQUmxFOFJURFpSdG9mdnBxUXdaTU1lbUs5alZWbTlhcUw0WjR6Q0c0UVVPdjFfUWF2ZldtRElwbEpZTXk4OUlFUVBqTHlIeEczU09qQkxIU2JjSmNBeTg4TE5DcFMyOGd4ZnlzZjlMeGIwa0ZmSkRTTHNWZHRrUEUxaXVkTWZtX3lJXzcwd1BCbDc4blhPOWpsRGxrV3hSOVhsdXMxRVJLVDM1aTVzWElEZXRHcm9talNXazRISkxKYmUxRXIxQncyVFlOblN3YWJCTQ?oc=5",
+   "date": "2026-12-02",
+   "source": "Dailyhunt",
+   "label": "Debt & Bonds",
+   "snippet": "Mumbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary poli",
+   "lead": "M umbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary policy review as part of an expected 50-75 bps tightening cycle over the next six months, while the 10-year government bond yield is expected to remain range-bound between 7.10 per cent and 7.50 per cent through March, Deepak Agrawal, CIO-Debt at Kotak Mutual Fund, said in an ...",
+   "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/fe/79/a3/fe79a3bc1586785654045e633ef9f037b12c53fec33c5251c3605b34c6ecede6.webp",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Government bond yields",
+    "Also covered by 2 other outlet(s)"
+   ],
+   "tags": [
+    "Debt & Bonds"
+   ],
+   "rank": 7,
+   "must_read": false
+  },
+  {
    "desk": "Startups",
-   "score": 14,
+   "score": 13,
+   "priority": 93,
+   "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
+   "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/",
+   "date": "2026-12-08",
+   "source": "Inc42",
+   "label": "India · Fintech",
+   "snippet": "The announcement follows Inc42’s September report on slice’s plans to raise around $100 Mn at a valuation of $450 Mn to $465 Mn",
+   "lead": "slice has raised $100 Mn in a funding round led by Goodwater Capital and Neo Group, valuing it at $570 Mn The bank expects the funding and continued profitability to nearly double its net worth and support its AI banking push The round was raised in two tranches, with the first closing in September 2026 at a $450 Mn valuation and the second announced today",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/08/slice-soc.jpg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $570M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding",
+    "Fintech"
+   ],
+   "rank": 8,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 13,
    "priority": 93,
    "title": "Exclusive: Firstclub Eyes $100 Mn Round At Over $500 Mn Valuation, Naver Set To Invest",
    "url": "https://inc42.com/buzz/exclusive-firstclub-eyes-100-mn-round-doubles-valuation-to-500-mn-plus-naver-to-join/",
@@ -581,12 +630,12 @@
     "Funding",
     "Commerce & D2C"
    ],
-   "rank": 6,
+   "rank": 9,
    "must_read": false
   },
   {
    "desk": "Advisory",
-   "score": 12,
+   "score": 11,
    "priority": 92,
    "title": "Near $46.00: XAG/USD Advances Despite Fed Rate Hike Expectations | Silver Price Forecast",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSDhnZ1ZHUzBWYmxMNGRPaGFGMjNfQkItbkFzeWZjTVVRYVd1alZCcFM3VnY0Y2NOVU53TUFmSWt2aWo4eXdvWnlESFRQeEhyUk9DeDdkVVp4c3Y2dnBjTHFTOG9MTHM5MGV0T3Mtd3V5U3RiWG9YbHYtcUtEM1djbUktMnFQVHVWRThlUDBNd3hOY3dEdko1UVZ4LUNJa3JOYXJiUXpkeE16YlN2aVkxUkxneGdoSXFFYkVBS2tTOVV6dW9MaVIyRjJ0Yll6LUxQTEpVUDY5SHR4ZWNnVWx4OEM3X0U?oc=5",
@@ -604,76 +653,6 @@
    ],
    "tags": [
     "Gold & Silver"
-   ],
-   "rank": 7,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 92,
-   "title": "USD to INR Today: Rupee Gains 31 Paise to Close at 92.72 After RBI Rate Hike Ahead of US Fed Meeting",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS3NEMldYYlBjNjZkOWttaEw0aU0zNEhkODdrRGlPZHFmZmI5OUVhclRweUotbG96d1Z3dkhXU1pDLW5CNjFoOHhEQTd0cG9EM1U2NjhlWFlWZkVwLU5SUjdVN0I1VURLYlM4Wk5UN29yQzNUM0F5RkhTLV9DcUFtU0ItdWU2d3lsTnlqc0Z0YTVYRTJLdkdOQkd3dmlQRF83bmVNbkMta2JCay10cHpBQks0ZVJWekhsaDR2bHBmakV1WkNCbXM1a0lVY2VzQ2tnVzZ4Q2RjV2lNSFcwSFE?oc=5",
-   "date": "2026-12-07",
-   "source": "Kotak Neo",
-   "label": "Regulatory",
-   "snippet": "The Indian rupee strengthened to 92.72 against the US dollar on December 7. Kotak Neo expects USD/INR to trade between 92.60 and 93.40 ahead of the Fed decision.",
-   "lead": "",
-   "image": "https://www.kotakneo.com/uploads/rupee_rbi_rate_hike_banner_d3ebb9bfba.webp",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Global macro driver"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
-   "rank": 8,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 92,
-   "title": "Pre-Market 07 December 2026: GIFT Nifty Hints at a Positive Start After RBI Rate Hike As Investors Track Fed Policy",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPemFJY2xiSUgtMFlEWTBEcTViWU5SaWhjcTJ5X1NYVmJsYzFlTlJUanNlb1hSeTNYT1lSU3VreDllN0dwdFpqeTBfbmhVYjZIYW90MXh5SmJwRjVDTDJPbFlwRGtwMHNQZ0F4WFdUOHNpT1huZUVMVW9ubzk2c0JMTzBWMjJUbkdKTzJvVW1CbHRDZ0VqZVdKbGR5NTZuWmlraUpLdG80ckU4c0k?oc=5",
-   "date": "2026-12-07",
-   "source": "Kotak Neo",
-   "label": "Regulatory",
-   "snippet": "GIFT Nifty signals a positive opening for Indian markets as investors track the US Fed’s policy meeting, global AI stocks and the RBI rate hike.",
-   "lead": "",
-   "image": "https://www.kotakneo.com/uploads/pre_market_7_december_2026_76a9fdb286.webp",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Global macro driver"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
-   "rank": 9,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 92,
-   "title": "RBI may deliver 50 bps rate hike; 10-year yield seen at 7.10-7.50% through March: Kotak MF's Deepak Agrawal",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY2poT01jTWwtSGNkYUs3R2QwM3p5LTFodS0ya242anJfeURRNFJUN2x3bzRLUjdGRU5rOHFLMkFFMk9lUlc2dUVQUmxFOFJURFpSdG9mdnBxUXdaTU1lbUs5alZWbTlhcUw0WjR6Q0c0UVVPdjFfUWF2ZldtRElwbEpZTXk4OUlFUVBqTHlIeEczU09qQkxIU2JjSmNBeTg4TE5DcFMyOGd4ZnlzZjlMeGIwa0ZmSkRTTHNWZHRrUEUxaXVkTWZtX3lJXzcwd1BCbDc4blhPOWpsRGxrV3hSOVhsdXMxRVJLVDM1aTVzWElEZXRHcm9talNXazRISkxKYmUxRXIxQncyVFlOblN3YWJCTQ?oc=5",
-   "date": "2026-12-02",
-   "source": "Dailyhunt",
-   "label": "Debt & Bonds",
-   "snippet": "Mumbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary poli",
-   "lead": "M umbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary policy review as part of an expected 50-75 bps tightening cycle over the next six months, while the 10-year government bond yield is expected to remain range-bound between 7.10 per cent and 7.50 per cent through March, Deepak Agrawal, CIO-Debt at Kotak Mutual Fund, said in an ...",
-   "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/fe/79/a3/fe79a3bc1586785654045e633ef9f037b12c53fec33c5251c3605b34c6ecede6.webp",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Government bond yields",
-    "Also covered by 2 other outlet(s)"
-   ],
-   "tags": [
-    "Debt & Bonds"
    ],
    "rank": 10,
    "must_read": false
@@ -704,8 +683,32 @@
   },
   {
    "desk": "Startups",
-   "score": 13,
-   "priority": 87,
+   "score": 12,
+   "priority": 86,
+   "title": "AI safety startup White Circle raises $60m at $500m valuation",
+   "url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
+   "date": "2026-12-08",
+   "source": "Sifted",
+   "label": "Global · AI & Deeptech",
+   "snippet": "Paris-based startup raises Series A barely six months after announcing seed round.",
+   "lead": "Paris-based AI safety startup White Circle has raised $60m in a Series A funding round led by DST Global Partners , valuing the company at $500m, as mounting concerns over the risks posed by increasingly autonomous AI systems fuel investor interest in the sector.",
+   "image": "https://content.sifted.eu/wp-content/uploads/2026/12/08153543/Screenshot-2026-12-08-at-15.35.27-1024x565.png",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $500M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding",
+    "AI & Deeptech"
+   ],
+   "rank": 12,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 86,
    "title": "60 Funds, $10.2 Bn: Deeptech, AI Emerge As Clear Favourites in 2026",
    "url": "https://inc42.com/buzz/60-funds-10-2-bn-deeptech-ai-emerge-as-clear-favourites-in-2026/",
    "date": "2026-12-08",
@@ -722,13 +725,36 @@
     "Acquisition",
     "AI & Deeptech"
    ],
-   "rank": 12,
+   "rank": 13,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 8,
+   "priority": 80,
+   "title": "Netherlands | New immigration fees and salary thresholds effective Jan. 1, 2027",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXJxUWRuM3k3YWNubjQ4aWNBMVdPc1czYXBkdVZSRnRZVEh3ZDNpdEsySUhLTTZyTHFWenVyb3ZreVRZeC1GRjB4dndweWhPZnBoeXNTMXpvZDZZamRjNUpDYXkwR2E3bWpCMjJBOHdhSzVGLWQ1Ri1uRGZacUx3Qk5pR20wRGpoQjQxMmhOWFhkakdIVXJrZ0RIWldsWTVzdTg3Z1dKQ19VWDJnbXloREFhRQ?oc=5",
+   "date": "2026-12-09",
+   "source": "BAL Immigration Law",
+   "label": "Netherlands",
+   "snippet": "The Netherlands will adjust immigration application fees and minimum salary thresholds for certain employment-based residence permits, effective Jan. 1,",
+   "lead": "The Netherlands will adjust immigration application fees and minimum salary thresholds for certain employment-based residence permits, effective Jan. 1, 2027. Application fees will change for several employment-based residence permit categories, including highly skilled migrants, EU Blue Card holders and intracompany transferees. Employers can review the updated application fee table in the Dutch Government Gazette. Minimum salary ...",
+   "image": "https://www.bal.com/wp-content/uploads/BAL-Library-News-Countries-2025-1120x336-Netherlands-scaled.jpg",
+   "why": [
+    "Salary threshold change",
+    "Announces a change"
+   ],
+   "tags": [
+    "Salary threshold",
+    "Netherlands"
+   ],
+   "rank": 14,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 13,
-   "priority": 81,
+   "score": 12,
+   "priority": 80,
    "title": "Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346886",
    "date": "2026-12-08",
@@ -744,13 +770,13 @@
    "tags": [
     "Energy & Power"
    ],
-   "rank": 13,
+   "rank": 15,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 13,
-   "priority": 81,
+   "score": 12,
+   "priority": 80,
    "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
    "date": "2026-12-08",
@@ -767,121 +793,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 14,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 80,
-   "title": "Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing small shops, study warns",
-   "url": "https://yourstory.com/2026/12/proposed-04-upi-merchant-fee-could-raise-rs-24500-cr-annually-while-squeezing-small-shops-study-warns",
-   "date": "2026-12-08",
-   "source": "YourStory",
-   "label": "India · Fintech",
-   "snippet": "A joint report by Primus Partners and CUTS International warns that a proposed 0.4% UPI merchant fee on transactions above Rs 2,000 could collect Rs 11,000–24,500 crore a year.",
-   "lead": "Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing small shops, study warns A joint report by Primus Partners and CUTS International warns that a proposed 0.4% UPI merchant fee on transactions above Rs 2,000 could collect Rs 11,000–24,500 crore a year. Team YS 17750 Stories Tuesday December 08, 2026 , 3 min Read A joint report by Primus Partners and CUTS International cautions that the proposed 0.4% ...",
-   "image": "https://images.yourstory.com/cs/2/e35953e0c10a11eeaef14be6ff40ae87/Imagezfcd-1729533059973.jpg",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $2,579M: round or valuation)"
-   ],
-   "tags": [
-    "Funding",
-    "Fintech"
-   ],
-   "rank": 15,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 80,
-   "title": "OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11; AU Small Finance Bank bags $100M for climate bets",
-   "url": "https://yourstory.com/2026/12/oyo-parent-prism-rs-3350-crore-ipo-dec-11au-small-finance-bank-100m-climate-bets",
-   "date": "2026-12-08",
-   "source": "YourStory",
-   "label": "India · Fintech",
-   "snippet": "PRISM has nearly halved the IPO size to Rs 3,350 crore from the earlier Rs 6,650 crore, primarily due to strong cash generation and improving balance-sheet position.",
-   "lead": "OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11; AU Small Finance Bank bags $100M for climate bets PRISM has nearly halved the IPO size to Rs 3,350 crore from the earlier Rs 6,650 crore, primarily due to strong cash generation and improving balance-sheet position. Team YS 17746 Stories Tuesday December 08, 2026 , 5 min Read From state-backed industrial parks to VC funding, India’s public policy and private capital are converging to ...",
-   "image": "https://images.yourstory.com/cs/2/47afd43024ec11ec9ecb9b7afb0df1da/OYOforDC1-1796663956225.jpg",
-   "why": [
-    "IPO & Listing",
-    "Large deal (about $100M)"
-   ],
-   "tags": [
-    "IPO & Listing",
-    "Fintech"
-   ],
    "rank": 16,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 8,
-   "priority": 80,
-   "title": "Austria job seeker visa for Nigerians: 70 points, €195",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTEZPMGRvT3dBVlR3WmlYbkhNS21CUV9zOFM0QTVsNEg0b09IdWhiRUp5WnUtUXVnSzVOY3l0aEduWkNsODMwWHZYb0FuUFNRdFAxVDJkVDdpWHk4ZHlZTkNlbFFfTnpUbWlCV2JSWWxsRWhUWDdxM3Z6eGxWTUo1WTZOMjhpMl9QajdPRWhsT3JqSFVDRFpnQ0dEVF9vNkdtZklsU0Z6dkJEa1pZdHIxWGQzS21IQThUNVQ0bmZibTNjY1RGdmc?oc=5",
-   "date": "2026-12-08",
-   "source": "TheRadar",
-   "label": "Austria",
-   "snippet": "Austria's job seeker visa gives highly qualified Nigerians six months to find work if they score 70 points. The fee is €195, but Abuja's embassy has paused services.",
-   "lead": "Menu Search Login Create Account Share on Share on Facebook Share on X Share on Pinterest Share on WhatsApp Copy Link Lifestyle Austria's six-month job seeker visa costs €195, but its Abuja embassy has paused public services Funso Olorunayo 3 hours ago 5 min read Share on Share on Facebook Share on X Share on Pinterest Share on WhatsApp Copy Link Likes Comment Save A young man talks on his phone on a city street. Photo: Gustavo ...",
-   "image": "https://theradar.ng/api/images/69-hero-1796621696531-135404682.jpg?w=1200",
-   "why": [
-    "Affects work visas",
-    "Announces a change"
-   ],
-   "tags": [
-    "Work visa",
-    "Austria"
-   ],
-   "rank": 17,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 8,
-   "priority": 80,
-   "title": "Man who left NZ to renew passport denied residence after visa expired overseas",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNU9pNTdmZUpSZkd0cjJpOTNod255R3hSTS1LdXZieTcyLUpQNUZpWkhnR09RSkdzUS1Cd2E3cEg2NHZrX3BOeTQ1VlRRVmZkQnotUEpmX1dTME1GR3cyTFlvcFYzaWpUTUdYdWw1SWVUQXF4dGNSZUhWb1MteWkxaXVuc09nVWVhcTN6eUY3NXYxWmtTY3lROEdCOGhkc1dUcG5lcnh1dVpIRHBISHdhMUUxUkY1UQ?oc=5",
-   "date": "2026-12-08",
-   "source": "https://awaaz.co.nz/",
-   "label": "New Zealand",
-   "snippet": "The Ukrainian man applied a week before his temporary visa ran out, but that wasn't enough.",
-   "lead": "s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > FACEBOOK s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > TWITTER ...",
-   "image": "https://prod-awaaz-mediatech-dam-assets.s3.ap-southeast-2.amazonaws.com/260c6052-c277-4915-bfac-6a7d8c7755e9-social_preview_f82f5b2b-02ff-4695-baa2-45d7946c8f3b_1796686114933.jpg",
-   "why": [
-    "Affects citizenship"
-   ],
-   "tags": [
-    "Citizenship",
-    "New Zealand"
-   ],
-   "rank": 18,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 8,
-   "priority": 80,
-   "title": "Major changes to Luxembourg work permit rules for non-EU nationals",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjNpSEdyNVYwN2tiLWx1QlFJVkhTVmgycnB4VkxpX1dpWkdXVGVQbU5rZktNblR6N09sel9DNU1hUXNSTGxRRGlwaU4wSWlNT0UyZEtiU29pZjE5Vk0xdUVVQ2N1WHdlMGdGMVlSdHpKczZ1QXZwZ05UUDZrX0Y5bHFCWHIxUmRnTEV3MXlvQmpVZzB2RF9hUzljR0NfWFZJcnFUSzJhZ0lXcDFsdFdQZ2ViZDdUcEE?oc=5",
-   "date": "2026-12-07",
-   "source": "Luxembourg Times",
-   "label": "Luxembourg",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Affects work visas",
-    "Announces a change"
-   ],
-   "tags": [
-    "Work visa",
-    "Luxembourg"
-   ],
-   "rank": 19,
    "must_read": false
   },
   {
@@ -905,35 +817,58 @@
     "Student / Graduate",
     "Australia"
    ],
-   "rank": 20,
+   "rank": 17,
    "must_read": false
   },
   {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 56,
-   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145",
-   "date": "2026-12-07",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 08, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
-   "image": null,
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 70,
+   "title": "Austria job seeker visa for Nigerians: 70 points, €195",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTEZPMGRvT3dBVlR3WmlYbkhNS21CUV9zOFM0QTVsNEg0b09IdWhiRUp5WnUtUXVnSzVOY3l0aEduWkNsODMwWHZYb0FuUFNRdFAxVDJkVDdpWHk4ZHlZTkNlbFFfTnpUbWlCV2JSWWxsRWhUWDdxM3Z6eGxWTUo1WTZOMjhpMl9QajdPRWhsT3JqSFVDRFpnQ0dEVF9vNkdtZklsU0Z6dkJEa1pZdHIxWGQzS21IQThUNVQ0bmZibTNjY1RGdmc?oc=5",
+   "date": "2026-12-08",
+   "source": "TheRadar",
+   "label": "Austria",
+   "snippet": "Austria's job seeker visa gives highly qualified Nigerians six months to find work if they score 70 points. The fee is €195, but Abuja's embassy has paused services.",
+   "lead": "Menu Search Login Create Account Share on Share on Facebook Share on X Share on Pinterest Share on WhatsApp Copy Link Lifestyle Austria's six-month job seeker visa costs €195, but its Abuja embassy has paused public services Funso Olorunayo 3 hours ago 5 min read Share on Share on Facebook Share on X Share on Pinterest Share on WhatsApp Copy Link Likes Comment Save A young man talks on his phone on a city street. Photo: Gustavo ...",
+   "image": "https://theradar.ng/api/images/69-hero-1796621696531-135404682.jpg?w=1200",
    "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
+    "Affects work visas",
+    "Announces a change"
    ],
    "tags": [
-    "Banking & Rates"
+    "Work visa",
+    "Austria"
    ],
-   "rank": 21,
+   "rank": 18,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 70,
+   "title": "Man who left NZ to renew passport denied residence after visa expired overseas",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNU9pNTdmZUpSZkd0cjJpOTNod255R3hSTS1LdXZieTcyLUpQNUZpWkhnR09RSkdzUS1Cd2E3cEg2NHZrX3BOeTQ1VlRRVmZkQnotUEpmX1dTME1GR3cyTFlvcFYzaWpUTUdYdWw1SWVUQXF4dGNSZUhWb1MteWkxaXVuc09nVWVhcTN6eUY3NXYxWmtTY3lROEdCOGhkc1dUcG5lcnh1dVpIRHBISHdhMUUxUkY1UQ?oc=5",
+   "date": "2026-12-08",
+   "source": "https://awaaz.co.nz/",
+   "label": "New Zealand",
+   "snippet": "The Ukrainian man applied a week before his temporary visa ran out, but that wasn't enough.",
+   "lead": "s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > FACEBOOK s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > TWITTER ...",
+   "image": "https://prod-awaaz-mediatech-dam-assets.s3.ap-southeast-2.amazonaws.com/260c6052-c277-4915-bfac-6a7d8c7755e9-social_preview_f82f5b2b-02ff-4695-baa2-45d7946c8f3b_1796686114933.jpg",
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "New Zealand"
+   ],
+   "rank": 19,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 9,
-   "priority": 56,
+   "priority": 60,
    "title": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee December 2 to 4, 2026",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
    "date": "2026-12-04",
@@ -949,13 +884,13 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 22,
+   "rank": 20,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 9,
-   "priority": 56,
+   "priority": 60,
    "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
    "date": "2026-12-02",
@@ -966,6 +901,51 @@
    "image": null,
    "why": [
     "Rates and liquidity",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 21,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 8,
+   "priority": 53,
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145",
+   "date": "2026-12-07",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 08, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 22,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 8,
+   "priority": 53,
+   "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
+   "date": "2026-12-02",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "The Reserve Bank of India has today released the following draft Amendment Directions for seeking public comments: Draft Reserve Bank of India (Non-Banking Financial Companies – Acceptance of Public Deposits) Amendment Directions, 2026 Draft Reserve Bank of India (Housing Finance Companies) Fourth Amendment Directions, 2026 .",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
     "Rule change",
     "Regulator: RBI"
    ],
