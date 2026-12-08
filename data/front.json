@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-08",
- "built": "2026-12-08 10:56 IST",
+ "built": "2026-12-08 14:10 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 26092.0,
-   "change_pct": 0.66,
-   "asof": "08 Dec 10:56 IST"
+   "value": 25977.0,
+   "change_pct": 0.21,
+   "asof": "08 Dec 14:10 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84989.0,
-   "change_pct": 0.61,
-   "asof": "08 Dec 10:41 IST"
+   "value": 84753.0,
+   "change_pct": 0.32,
+   "asof": "08 Dec 13:55 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.51,
-   "change_pct": -0.5,
-   "asof": "08 Dec 10:56 IST"
+   "value": 92.53,
+   "change_pct": -0.47,
+   "asof": "08 Dec 14:10 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 89.69,
-   "change_pct": -0.22,
-   "asof": "08 Dec 10:46 IST"
+   "value": 90.44,
+   "change_pct": 0.61,
+   "asof": "08 Dec 14:00 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3799.0,
-   "change_pct": 0.38,
-   "asof": "08 Dec 10:46 IST"
+   "value": 3806.0,
+   "change_pct": 0.55,
+   "asof": "08 Dec 14:00 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,9 +79,29 @@
  },
  "desks": {
   "Policy": {
-   "total": 471,
-   "new_today": 1,
+   "total": 472,
+   "new_today": 2,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 53,
+     "title": "TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344201",
+     "date": "2026-12-01",
+     "source": "PIB",
+     "label": "Infrastructure & Transport",
+     "snippet": "The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations,",
+     "lead": "Ministry of Communications TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026” Posted On: 01 DEC 2026 2:06PM by PIB Delhi The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”. ...",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Rule change"
+     ],
+     "tags": [
+      "Infrastructure & Transport"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 7,
@@ -141,33 +161,56 @@
      "tags": [
       "Banking & Rates"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 6,
-     "priority": 40,
-     "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102",
-     "date": "2026-12-02",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "",
-     "image": null,
-     "why": [
-      "New law or act",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 12,
+   "new_today": 20,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 80,
+     "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
+     "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
+     "date": "2026-12-07",
+     "source": "Sifted",
+     "label": "Global · AI & Deeptech",
+     "snippet": "Warsaw-based startup was on the brink of running out of money just a year ago.",
+     "lead": "Warsaw-based AI startup Viktor has raised $100m in Series B funding led by DST Global, in a round which values the company at $2bn just 10 months after launching its flagship product.",
+     "image": "https://images.sifted.eu/cdn-cgi/image/width=2022,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/07165522/viktor-ai-founders.png",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $2,000M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding",
+      "AI & Deeptech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 80,
+     "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
+     "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
+     "date": "2026-12-04",
+     "source": "YourStory",
+     "label": "India · Other",
+     "snippet": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion.",
+     "lead": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion. Team YS 17727 Stories Friday December 04, 2026 , 3 min Read InCred Holdings, the parent company of lending unicorn InCred Finance, has fixed the price band for its initial public offering (IPO) at Rs 123-130 per share, seeking ...",
+     "image": "https://images.yourstory.com/cs/wordpress/2017/06/Bhupi_1.jpg",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $1,000M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 12,
@@ -194,73 +237,50 @@
      "desk": "Startups",
      "score": 11,
      "priority": 73,
-     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-     "date": "2026-12-07",
-     "source": "TechCrunch",
-     "label": "Global · AI & Deeptech",
-     "snippet": "Anything is recommending that its app-building customers migrate to rival Replit.",
-     "lead": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation Jagmeet Singh 1:42 PM PST · December 6, 2026 Anything , a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation . The startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
-     "why": [
-      "Shutdown & Layoffs",
-      "Large deal (about $100M)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Shutdown & Layoffs",
-      "AI & Deeptech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 73,
-     "title": "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources",
-     "url": "https://yourstory.com/2026/12/oyo-parent-prism-eyes-enterprise-value-of-rs-27000-cr-for-ipo-sources",
-     "date": "2026-12-06",
-     "source": "YourStory",
-     "label": "India · SaaS & Enterprise",
-     "snippet": "The enterprise value is about 9 times the Rs 3,000 crore EBITDA the company expects to deliver in the current financial year, and about 10 times the Rs 2,594 crore EBITDA it reported for FY26, sources told PTI.",
-     "lead": "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources The enterprise value is about 9 times the Rs 3,000 crore EBITDA the company expects to deliver in the current financial year, and about 10 times the Rs 2,594 crore EBITDA it reported for FY26, sources told PTI. Press Trust of India 11329 Stories Sunday December 06, 2026 , 3 min Read OYO's parent, PRISM, is set to price its initial public offering at an enterprise ...",
-     "image": "https://images.yourstory.com/cs/2/51937da0260011eebbfe67c5178cf4be/IPOGenericImages-04-1734081216950.jpg",
-     "why": [
-      "IPO & Listing",
-      "Very large figure in headline (about $2,842M: round or valuation)"
-     ],
-     "tags": [
-      "IPO & Listing",
-      "SaaS & Enterprise"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 73,
-     "title": "ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report",
-     "url": "https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/",
-     "date": "2026-12-04",
+     "title": "Sachin Bansal’s Navi Bags $100 Mn From Elevation Capital, Prosus",
+     "url": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/",
+     "date": "2026-12-08",
      "source": "Inc42",
-     "label": "India · Commerce & D2C",
-     "snippet": "ITC is reportedly in advanced talks to acquire premium tea brand Vahdam India for ₹1,200 Cr, marking its entry into the craft tea segment",
-     "lead": "ITC is in advanced talks to acquire tea and wellness brand Vahdam India at a valuation of about ₹1,200 Cr. A deal would give ITC a global tea and wellness brand, with North America, the UK, and Europe contributing about 90% of Vahdam’s revenue. ITC has signed an exclusivity pact with Vahdam, with a definitive agreement expected within a month.",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2022/09/Vahdam-Expansion_Social-Image.jpg",
+     "label": "India · Fintech",
+     "snippet": "Sachin Bansal-led Navi has raised $100 Mn in a Series B round led by Elevation Capital and existing investor Prosus",
+     "lead": "Sachin Bansal-led Navi has raised $100 Mn in a Series B round led by Elevation Capital and existing investor Prosus. The round brings Elevation onto Navi’s cap table and takes its announced institutional funding to $200 Mn. Navi said its lending AUM crossed ₹23,000 Cr in June, while monthly UPI transactions exceeded 1.1 Bn in September.",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/navi-scamsocial-.png",
      "why": [
-      "Acquisition",
-      "Large deal (about $126M)",
-      "Valuation, listing or profitability signal"
+      "Funding",
+      "Large deal (about $100M)"
      ],
      "tags": [
-      "Acquisition",
-      "Commerce & D2C"
+      "Funding",
+      "Fintech"
      ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 9,
+   "new_today": 13,
    "items": [
+    {
+     "desk": "Immigration",
+     "score": 7,
+     "priority": 70,
+     "title": "Denmark to open new work permit scheme for Indians from January",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVpteVl1U0E5SW1CdUtKSGJzRzc2R2F0cW9zUkNQOUtQZ1Q0alAxZk0tdmtlSl9OQzNXUlFVMWxDd0Nwa2NiQ3Z2VHNDc0NxTGxlNVBPQ1FxNXFubHdjcEJCNjd1TDZqeFJWTG9GY01OVXA3T2xRemR5S2hscTdKdjJlNVVidnBCMnJLdnZJeEJhN2NTQ3p5c1NpWE85WFZkTVpEME5MdVJYZw?oc=5",
+     "date": "2026-12-07",
+     "source": "Inshorts",
+     "label": "Denmark",
+     "snippet": "Denmark is going to introduce a new work permit pathway from January 1, 2027, allowing eligible employers to recruit foreign nationals at a minimum annual salary of DKK 322,000 over ₹43 lakh. Under the new scheme, Danish companies will be able to hire workers from 16 countries, including India, Japan, China, Singapore, Malaysia, US, Canad",
+     "lead": "",
+     "image": "https://media.inshorts.com/inshorts/images/v1/variants/jpg/l/2026/12_dec/07_mon/img_1796643159217_638.jpg",
+     "why": [
+      "Affects work visas",
+      "Mentions India or Indians"
+     ],
+     "tags": [
+      "Work visa",
+      "Denmark"
+     ]
+    },
     {
      "desk": "Immigration",
      "score": 7,
@@ -637,6 +657,28 @@
    "desk": "Policy",
    "score": 13,
    "priority": 87,
+   "title": "Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346886",
+   "date": "2026-12-08",
+   "source": "PIB",
+   "label": "Energy & Power",
+   "snippet": "The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 u",
+   "lead": "Ministry of Coal Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries Posted On: 08 DEC 2026 11:56AM by PIB Delhi The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 under the ...",
+   "image": null,
+   "why": [
+    "Subsidy or incentive",
+    "Labour and pension rule"
+   ],
+   "tags": [
+    "Energy & Power"
+   ],
+   "rank": 10,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 13,
+   "priority": 87,
    "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
    "date": "2026-12-08",
@@ -653,7 +695,53 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 10,
+   "rank": 11,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 13,
+   "priority": 87,
+   "title": "60 Funds, $10.2 Bn: Deeptech, AI Emerge As Clear Favourites in 2026",
+   "url": "https://inc42.com/buzz/60-funds-10-2-bn-deeptech-ai-emerge-as-clear-favourites-in-2026/",
+   "date": "2026-12-08",
+   "source": "Inc42",
+   "label": "India · AI & Deeptech",
+   "snippet": "India saw the launch of a diverse mix of new fund launches in 2026, with an aggregate corpus of over $10.2 Bn (about ₹94,900 Cr), according to Inc42 data",
+   "lead": "India saw 60 funds and investment vehicles launched or reach fundraising milestones, with a combined corpus of $10.2 Bn, down 15.7% from 2025 Deeptech and AI featured in the mandates of 68% and 37% of the funds, respectively. Early-stage startups remained the primary focus for the new funds From Peak XV and Accel to Elevation Capital, some of the most active investors in the Indian startup ecosystem launched new funds in 2026",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Fund-launches_Fund-Launches_YIR-Soc.jpg",
+   "why": [
+    "Acquisition",
+    "Very large figure in headline (about $10,200M: round or valuation)"
+   ],
+   "tags": [
+    "Acquisition",
+    "AI & Deeptech"
+   ],
+   "rank": 12,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 80,
+   "title": "Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing small shops, study warns",
+   "url": "https://yourstory.com/2026/12/proposed-04-upi-merchant-fee-could-raise-rs-24500-cr-annually-while-squeezing-small-shops-study-warns",
+   "date": "2026-12-08",
+   "source": "YourStory",
+   "label": "India · Fintech",
+   "snippet": "A joint report by Primus Partners and CUTS International warns that a proposed 0.4% UPI merchant fee on transactions above Rs 2,000 could collect Rs 11,000–24,500 crore a year.",
+   "lead": "Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing small shops, study warns A joint report by Primus Partners and CUTS International warns that a proposed 0.4% UPI merchant fee on transactions above Rs 2,000 could collect Rs 11,000–24,500 crore a year. Team YS 17750 Stories Tuesday December 08, 2026 , 3 min Read A joint report by Primus Partners and CUTS International cautions that the proposed 0.4% ...",
+   "image": "https://images.yourstory.com/cs/2/e35953e0c10a11eeaef14be6ff40ae87/Imagezfcd-1729533059973.jpg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $2,579M: round or valuation)"
+   ],
+   "tags": [
+    "Funding",
+    "Fintech"
+   ],
+   "rank": 13,
    "must_read": false
   },
   {
@@ -676,7 +764,30 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 11,
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 8,
+   "priority": 80,
+   "title": "Austria job seeker visa for Nigerians: 70 points, €195",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTEZPMGRvT3dBVlR3WmlYbkhNS21CUV9zOFM0QTVsNEg0b09IdWhiRUp5WnUtUXVnSzVOY3l0aEduWkNsODMwWHZYb0FuUFNRdFAxVDJkVDdpWHk4ZHlZTkNlbFFfTnpUbWlCV2JSWWxsRWhUWDdxM3Z6eGxWTUo1WTZOMjhpMl9QajdPRWhsT3JqSFVDRFpnQ0dEVF9vNkdtZklsU0Z6dkJEa1pZdHIxWGQzS21IQThUNVQ0bmZibTNjY1RGdmc?oc=5",
+   "date": "2026-12-08",
+   "source": "TheRadar",
+   "label": "Austria",
+   "snippet": "Austria's job seeker visa gives highly qualified Nigerians six months to find work if they score 70 points. The fee is €195, but Abuja's embassy has paused services.",
+   "lead": "Menu Search Login Create Account Share on Share on Facebook Share on X Share on Pinterest Share on WhatsApp Copy Link Lifestyle Austria's six-month job seeker visa costs €195, but its Abuja embassy has paused public services Funso Olorunayo 3 hours ago 5 min read Share on Share on Facebook Share on X Share on Pinterest Share on WhatsApp Copy Link Likes Comment Save A young man talks on his phone on a city street. Photo: Gustavo ...",
+   "image": "https://theradar.ng/api/images/69-hero-1796621696531-135404682.jpg?w=1200",
+   "why": [
+    "Affects work visas",
+    "Announces a change"
+   ],
+   "tags": [
+    "Work visa",
+    "Austria"
+   ],
+   "rank": 15,
    "must_read": false
   },
   {
@@ -698,7 +809,7 @@
     "Citizenship",
     "New Zealand"
    ],
-   "rank": 12,
+   "rank": 16,
    "must_read": false
   },
   {
@@ -722,31 +833,7 @@
     "Funding",
     "AI & Deeptech"
    ],
-   "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 80,
-   "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
-   "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
-   "date": "2026-12-07",
-   "source": "Sifted",
-   "label": "Global · AI & Deeptech",
-   "snippet": "Warsaw-based startup was on the brink of running out of money just a year ago.",
-   "lead": "Warsaw-based AI startup Viktor has raised $100m in Series B funding led by DST Global, in a round which values the company at $2bn just 10 months after launching its flagship product.",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=2022,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/07165522/viktor-ai-founders.png",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $2,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding",
-    "AI & Deeptech"
-   ],
-   "rank": 14,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -769,30 +856,7 @@
     "Work visa",
     "Luxembourg"
    ],
-   "rank": 15,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 80,
-   "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
-   "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
-   "date": "2026-12-04",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion.",
-   "lead": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion. Team YS 17727 Stories Friday December 04, 2026 , 3 min Read InCred Holdings, the parent company of lending unicorn InCred Finance, has fixed the price band for its initial public offering (IPO) at Rs 123-130 per share, seeking ...",
-   "image": "https://images.yourstory.com/cs/wordpress/2017/06/Bhupi_1.jpg",
-   "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $1,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 16,
+   "rank": 18,
    "must_read": false
   },
   {
@@ -816,30 +880,7 @@
     "Student / Graduate",
     "Australia"
    ],
-   "rank": 17,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 70,
-   "title": "Denmark to open new work permit scheme for Indians from January",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVpteVl1U0E5SW1CdUtKSGJzRzc2R2F0cW9zUkNQOUtQZ1Q0alAxZk0tdmtlSl9OQzNXUlFVMWxDd0Nwa2NiQ3Z2VHNDc0NxTGxlNVBPQ1FxNXFubHdjcEJCNjd1TDZqeFJWTG9GY01OVXA3T2xRemR5S2hscTdKdjJlNVVidnBCMnJLdnZJeEJhN2NTQ3p5c1NpWE85WFZkTVpEME5MdVJYZw?oc=5",
-   "date": "2026-12-07",
-   "source": "Inshorts",
-   "label": "Denmark",
-   "snippet": "Denmark is going to introduce a new work permit pathway from January 1, 2027, allowing eligible employers to recruit foreign nationals at a minimum annual salary of DKK 322,000 over ₹43 lakh. Under the new scheme, Danish companies will be able to hire workers from 16 countries, including India, Japan, China, Singapore, Malaysia, US, Canad",
-   "lead": "",
-   "image": "https://media.inshorts.com/inshorts/images/v1/variants/jpg/l/2026/12_dec/07_mon/img_1796643159217_638.jpg",
-   "why": [
-    "Affects work visas",
-    "Mentions India or Indians"
-   ],
-   "tags": [
-    "Work visa",
-    "Denmark"
-   ],
-   "rank": 18,
+   "rank": 19,
    "must_read": false
   },
   {
@@ -861,7 +902,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 19,
+   "rank": 20,
    "must_read": false
   },
   {
@@ -883,7 +924,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 20,
+   "rank": 21,
    "must_read": false
   },
   {
@@ -906,7 +947,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 21,
+   "rank": 22,
    "must_read": false
   },
   {
@@ -928,28 +969,6 @@
    ],
    "tags": [
     "Banking & Rates"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 53,
-   "title": "TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344201",
-   "date": "2026-12-01",
-   "source": "PIB",
-   "label": "Infrastructure & Transport",
-   "snippet": "The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations,",
-   "lead": "Ministry of Communications TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026” Posted On: 01 DEC 2026 2:06PM by PIB Delhi The Telecom Regulatory Authority of India (TRAI) released “The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026”. ...",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
-    "Rule change"
-   ],
-   "tags": [
-    "Infrastructure & Transport"
    ],
    "rank": 23,
    "must_read": false
