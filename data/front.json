@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-09",
- "built": "2026-12-09 03:36 IST",
+ "built": "2026-12-09 07:38 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25921.0,
-   "change_pct": 0.87,
+   "value": 25935.0,
+   "change_pct": 0.05,
    "asof": "08 Dec 15:42 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84478.0,
-   "change_pct": 0.81,
+   "value": 84407.0,
+   "change_pct": -0.08,
    "asof": "08 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
    "value": 92.53,
-   "change_pct": -0.48,
-   "asof": "09 Dec 03:12 IST"
+   "change_pct": -0.22,
+   "asof": "09 Dec 07:31 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 90.69,
-   "change_pct": 0.89,
-   "asof": "09 Dec 03:26 IST"
+   "value": 90.79,
+   "change_pct": 0.04,
+   "asof": "09 Dec 07:22 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3784.0,
-   "change_pct": -0.03,
-   "asof": "09 Dec 03:26 IST"
+   "value": 3770.0,
+   "change_pct": -0.72,
+   "asof": "09 Dec 07:28 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -166,8 +166,29 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 0,
+   "new_today": 2,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 86,
+     "title": "60 Funds, $10.2 Bn: Deeptech, AI Emerge As Clear Favourites in 2026",
+     "url": "https://inc42.com/buzz/60-funds-10-2-bn-deeptech-ai-emerge-as-clear-favourites-in-2026/",
+     "date": "2026-12-08",
+     "source": "Inc42",
+     "label": "India · AI & Deeptech",
+     "snippet": "India saw the launch of a diverse mix of new fund launches in 2026, with an aggregate corpus of over $10.2 Bn (about ₹94,900 Cr), according to Inc42 data",
+     "lead": "India saw 60 funds and investment vehicles launched or reach fundraising milestones, with a combined corpus of $10.2 Bn, down 15.7% from 2025 Deeptech and AI featured in the mandates of 68% and 37% of the funds, respectively. Early-stage startups remained the primary focus for the new funds From Peak XV and Accel to Elevation Capital, some of the most active investors in the Indian startup ecosystem launched new funds in 2026",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Fund-launches_Fund-Launches_YIR-Soc.jpg",
+     "why": [
+      "Acquisition",
+      "Very large figure in headline (about $10,200M: round or valuation)"
+     ],
+     "tags": [
+      "Acquisition",
+      "AI & Deeptech"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 12,
@@ -231,33 +252,12 @@
       "Funding",
       "Fintech"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 79,
-     "title": "OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11; AU Small Finance Bank bags $100M for climate bets",
-     "url": "https://yourstory.com/2026/12/oyo-parent-prism-rs-3350-crore-ipo-dec-11au-small-finance-bank-100m-climate-bets",
-     "date": "2026-12-08",
-     "source": "YourStory",
-     "label": "India · Fintech",
-     "snippet": "PRISM has nearly halved the IPO size to Rs 3,350 crore from the earlier Rs 6,650 crore, primarily due to strong cash generation and improving balance-sheet position.",
-     "lead": "OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11; AU Small Finance Bank bags $100M for climate bets PRISM has nearly halved the IPO size to Rs 3,350 crore from the earlier Rs 6,650 crore, primarily due to strong cash generation and improving balance-sheet position. Team YS 17746 Stories Tuesday December 08, 2026 , 5 min Read From state-backed industrial parks to VC funding, India’s public policy and private capital are converging to ...",
-     "image": "https://images.yourstory.com/cs/2/47afd43024ec11ec9ecb9b7afb0df1da/OYOforDC1-1796663956225.jpg",
-     "why": [
-      "IPO & Listing",
-      "Large deal (about $100M)"
-     ],
-     "tags": [
-      "IPO & Listing",
-      "Fintech"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 5,
+   "new_today": 11,
    "items": [
     {
      "desk": "Immigration",
@@ -325,34 +325,12 @@
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 0,
+   "new_today": 82,
    "items": [
     {
      "desk": "Advisory",
      "score": 11,
-     "priority": 92,
-     "title": "RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQdIB-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQQ?oc=5",
-     "date": "2026-12-04",
-     "source": "The Tribune",
-     "label": "Debt & Bonds",
-     "snippet": "Home, auto and education loans are likely to become costlier following the Reserve Bank of Indias (RBI) 50 basis point repo rate hike, while the 10-year government security (G-Sec) yield could rise to 7.35-7.40 per cent amid persistent inflationary pressures, Madhavankutty G, Chief Economist, Canara Bank, said.",
-     "lead": "\"The transmission is getting faster and faster. You will see that home loans, vehicle loans, education loans and all these components of retail lending will become costlier. They will become much more expensive,\" he said. He noted that retail-linked loans account for close to 60 per cent of the banking sector's lending, although the share varies across banks. \"In short, G-Sec yields will continue to have a hardening bias and the ...",
-     "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWM1OTk5YjAwLWVmZWEtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
-     "why": [
-      "Regulator: SEBI or RBI",
-      "Interest-rate decision",
-      "Government bond yields",
-      "Also covered by 1 other outlet(s)"
-     ],
-     "tags": [
-      "Debt & Bonds"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 11,
-     "priority": 92,
+     "priority": 85,
      "title": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUdIB5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUQ?oc=5",
      "date": "2026-12-03",
@@ -374,7 +352,48 @@
     {
      "desk": "Advisory",
      "score": 10,
-     "priority": 83,
+     "priority": 77,
+     "title": "US Fed meeting: Bets are high for a 25-bps rate hike! What does it mean for the US stock market, bonds and US dollar?",
+     "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-bets-are-high-for-a-25-bps-rate-hike-what-does-it-mean-for-the-us-stock-market-bonds-and-us-dollar-11796729401909.html",
+     "date": "2026-12-08",
+     "source": "Mint",
+     "label": "Debt & Bonds",
+     "snippet": "The Federal Reserve is widely expected to raise interest rates by 0.25 percentage points at its final meeting of the year as inflation remains above target. The move could support the dollar and Treasury yields while adding pressure to consumers, businesses and stock markets.",
+     "lead": "A Ksheerasagar Published 8 Dec 2026, 05:11 PM IST Prefer Livemint on Google The US Federal Reserve is set to announce its final policy decision of the year on Wednesday, with the central bank widely expected to resume interest rate hikes to bring consumer prices under control. The Fed has been trying to bring inflation back to its 2% target over the past five years, with price pressures intensifying following the imposition of tariffs ...",
+     "image": null,
+     "why": [
+      "Interest-rate decision",
+      "Global macro driver",
+      "Also covered by 1 other outlet(s)"
+     ],
+     "tags": [
+      "Debt & Bonds"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 10,
+     "priority": 77,
+     "title": "Note on RBI Monetary Policy by Puneet Pal, Head-Fixed Income, PGIM India Mutual Fund",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOTBNTWQ2SHprWlZHMHVmTU5kYlFMakk3a0YwY0tDalEyU2dfelgxUk1INGFPdmc0d01vOUI4MjhSR05EMXVud1ZVcXdRQ1RLMno5WVRhRFREcW51YUJUZnFGdEdfRDN3aW5pMnRrem5tOERra0ZHTjk2VEZYZ2ZCeWJ4ZEZUYWRKVVZOSHR4RXJScWlVajMzVmVockpHamxVZWl2eUllTDg5V1dBVUxmeGE5c3J0RnBXOXloc2U1M0FBSnptQ0s4RkE1TQ?oc=5",
+     "date": "2026-12-08",
+     "source": "Investment Guru",
+     "label": "Mutual Funds",
+     "snippet": "Note on RBI Monetary Policy by Puneet Pal, Head-Fixed Income, PGIM India Mutual Fund",
+     "lead": "Note on RBI Monetary Policy by Puneet Pal, Head-Fixed Income, PGIM India Mutual Fund Comment on RBI Monetary Policy by Mr. Prashant Pimple, Chief Investment Officer - ... Quote on RBI Policy Rate hike on Housing and Banks lending by Pawan Kumar, CRO, I...",
+     "image": null,
+     "why": [
+      "Regulator: SEBI or RBI",
+      "Interest-rate decision"
+     ],
+     "tags": [
+      "Mutual Funds"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 10,
+     "priority": 77,
      "title": "Sebi weighs shifting AIF oversight from funds to fund managers",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmswdXdOUEdaMkpINnZ5a0E3b1dnQl9RRGlrWTNLRHR3VUc3TWVLQWlQY2xZZ29EMHZWa3loZERvcHB4WmFoS1A5QXZFbTBvSlRaYjJ6R3RSTFRwRkZ6ZmV2andubkxra2daNm1IRUFvdHNQbnllNFllZzRpMl9JcUZVcFRJQWpRRm0zUlZLdDJOVW1Tc0xfLW90bmNfZEJicFA0aThzTmVvMFJoLW9HTWczcW_SAboBQVVfeXFMUF9VVEVmemwxWldzTF85bXZQTjROU2lhVUFaSmxzdEZ0UzA0YkR6NjdHLUdjSGd1MW56Ukt3STZEX0RTWjFIQWtFTS01dTJjSWVVeGdEWGlta1Y2bmNvNGFYNXFuVW9sRUFNOUdQMnU0bTVCUXJsczM4NUsyM2FtSm1wNmlqMTN2TlhkZWQ0OVExTVFkVTVsLXBwbDdfWFNNZjIybnJ0YjEyU1lpWWtCLTU1Z3BWdE1WZ3pR?oc=5",
      "date": "2026-12-08",
@@ -391,33 +410,34 @@
      "tags": [
       "AIF"
      ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 10,
-     "priority": 83,
-     "title": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact",
-     "url": "https://www.livemint.com/money/personal-finance/rbi-raises-repo-rate-by-50-bps-to-6-will-your-mutual-fund-portfolio-gain-or-lose-experts-decode-the-likely-impact-11796371919412.html",
-     "date": "2026-12-04",
-     "source": "Mint",
-     "label": "Mutual Funds",
-     "snippet": "The RBI's 50-bps repo rate hike to 6% could affect your equity, debt and hybrid mutual fund investments differently. Experts explain which fund categories may benefit or face pressure and whether investors should review their portfolios.",
-     "lead": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact. (AI-generated image for representational purposes only) Today, the RBI 's Monetary Policy Committee (MPC) raised the repo rate by 50 basis points (bps), from 5.5% to 6%. However, the rate hike does not affect only your home loan EMIs or fixed deposit (FD) returns; it can also influence your mutual fund portfolio and ...",
-     "image": null,
-     "why": [
-      "Regulator: SEBI or RBI",
-      "Interest-rate decision",
-      "New product or fund",
-      "Also covered by 1 other outlet(s)"
-     ],
-     "tags": [
-      "Mutual Funds"
-     ]
     }
    ]
   }
  },
  "items": [
+  {
+   "desk": "Immigration",
+   "score": 10,
+   "priority": 100,
+   "title": "Form: Become a British citizen by naturalisation (form AN)",
+   "url": "https://www.gov.uk/government/publications/become-a-british-citizen-by-naturalisation-form-an",
+   "date": "2026-12-09",
+   "source": "GOV.UK (UK Visas and Immigration)",
+   "label": "United Kingdom",
+   "snippet": "Apply for citizenship by naturalisation if you live in the Channel Islands, Isle of Man, a British Overseas Territory or if you live elsewhere and want to apply by post.",
+   "lead": "Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and living abroad Visas and immigration Working, jobs and pensions ...",
+   "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+   "why": [
+    "Affects citizenship",
+    "Official government notice"
+   ],
+   "tags": [
+    "Citizenship",
+    "United Kingdom"
+   ],
+   "rank": 1,
+   "must_read": true
+  },
   {
    "desk": "Policy",
    "score": 15,
@@ -439,7 +459,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 1,
+   "rank": 2,
    "must_read": true
   },
   {
@@ -462,7 +482,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 2,
+   "rank": 3,
    "must_read": true
   },
   {
@@ -485,50 +505,26 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 3,
-   "must_read": true
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 100,
-   "title": "Gold Trading Alert: Gold Prices Surge Then Retreat! As the Countdown to Fed Rate Hikes Coincides with a Central Bank Gold-Buying Spree, Institutions Still Target $5,000",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3lxdnFnV2lCaDhRR2h0Y0IyZmRiM0xiTnp4MEp6QXhUR0laVW1xWlhCaTBYWVFLWWNYT29wbWtPT2o1dWpQZVRlV1BmR0M5blZfazROTGhlN0FIX1RNTHNCQmxKYTZiRWlJX08tbmNzN0daYWstdFp1dV8yMjBMUk90b01jcWFVMWFLUUFzTVZ3cGJLVUhzQnpoQ0FNMFB2RlE?oc=5",
-   "date": "2026-12-08",
-   "source": "Moomoo",
-   "label": "Gold & Silver",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Interest-rate decision",
-    "Precious metals",
-    "Global macro driver",
-    "Sharp market move"
-   ],
-   "tags": [
-    "Gold & Silver"
-   ],
    "rank": 4,
    "must_read": true
   },
   {
    "desk": "Advisory",
-   "score": 12,
+   "score": 13,
    "priority": 100,
-   "title": "RBI Raises Repo Rate by 50bps to 6%, Retains Calibrated Tightening Stance",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYUtNa18zMWkxWTBqRXI0MFVxVWl2ZVNtbml6NUYweHhoTkYxR3JQWXptSGs4RFJwT1dZRWNvRkpCYWRkYlVmOTBYZmE1djFPaHZhUFJ0cUhSU0tCVjdUWi1YV210X1pTMFFMOFAtZXF4TkxMM2xJbks3S2xLcWlFT0tRS1diOGVadkJrM3pRM25RbjQ4czlGV2VDMzIxNlgzNXNVRXlVNGQwSzk2aW8wQ2Fvc2l6dUszSE9uZFc1UW9EWGpx?oc=5",
-   "date": "2026-12-04",
-   "source": "Moneylife",
+   "title": "CAS chaos continues! Sensex briefly plunges 600 points, but Nifty spikes 135 points as Sebi’s new rules face first expiry test",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/cas-chaos-continues-sensex-briefly-plunges-600-points-nifty-spikes-135-points-as-sebis-new-rules-face-first-expiry-test/articleshow/136557063.cms",
+   "date": "2026-12-08",
+   "source": "Economic Times",
    "label": "Regulatory",
-   "snippet": "",
-   "lead": "",
-   "image": null,
+   "snippet": "Indian equity benchmarks ended mixed on Tuesday as Sebi’s revised closing auction session (CAS) underwent its first weekly expiry-day test. Sensex plunged over 600 points before recovering most losses, while Nifty briefly surged 135 points past 26,050 before giving up much of its gains.",
+   "lead": "Listen The Indian stock market saw a mixed closing on Tuesday after Sensex saw a sharp plunge while Nifty sharply spiked during the closing auction session as market regulator SEBI’s new rules ran their first expiry day test. As per the new rules introduced by Sebi, the closing auction session (CAS) began at 3.30 pm, during which both Nifty and Sensex were trading in the green with marginal gains. Immediately after the session began, ...",
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-188368,resizemode-75,msid-136557063/markets/stocks/news/cas-chaos-continues-sensex-briefly-plunges-600-points-nifty-spikes-135-points-as-sebis-new-rules-face-first-expiry-test.jpg",
    "why": [
     "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "New product or fund",
-    "Also covered by 5 other outlet(s)"
+    "Rule or framework change",
+    "Sharp market move",
+    "Also covered by 2 other outlet(s)"
    ],
    "tags": [
     "Regulatory"
@@ -537,52 +533,27 @@
    "must_read": true
   },
   {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 100,
-   "title": "Market wrap: Sensex climbs 430 points, Nifty closes near 25,700 as bank stocks rally after RBI MPC raises repo rate by 50 bps",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-mpc-rate-hike-impact-sensex-jumps-1000-pts-from-days-low-nifty-above-25700-bank-stocks-rally/articleshow/136440769.cms",
-   "date": "2026-12-04",
-   "source": "Economic Times",
-   "label": "Regulatory",
-   "snippet": "Indian equity benchmarks experienced gains following the Reserve Bank of India",
-   "lead": "Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price KYC and KYB: Narayana Hrudayalaya – Dr Devi Shetty set out to make heart surgery affordable. Is low cost still a strength? Part 1 of 3",
-   "image": "https://img.etimg.com/thumb/msid-136440928,width-1200,height-900,imgsize-259866,overlay-etmarkets/articleshow.jpg",
+   "desk": "Startups",
+   "score": 13,
+   "priority": 93,
+   "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+   "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+   "date": "2026-12-09",
+   "source": "TechCrunch",
+   "label": "Global · AI & Deeptech",
+   "snippet": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+   "lead": "AI robotics data startup Mecka has raised an $126 million Series C that values it at $1.4 billion led by Lightspeed Ventures , the company announced Tuesday. The newest funding has come just about two months after it closed a $60 million series B led by Sequoia. Mecka hopes to serve a critical function in the blossoming field of humanoid robotics and industrial machinery, which is to supply large tranches of data used to train the ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
    "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Sharp market move",
-    "New product or fund"
+    "Funding",
+    "Very large figure in headline (about $1,400M: round or valuation)",
+    "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "Regulatory",
-    "Banks & Financials"
+    "Funding",
+    "AI & Deeptech"
    ],
    "rank": 6,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 100,
-   "title": "RBI may deliver 50 bps rate hike; 10-year yield seen at 7.10-7.50% through March: Kotak MF's Deepak Agrawal",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY2poT01jTWwtSGNkYUs3R2QwM3p5LTFodS0ya242anJfeURRNFJUN2x3bzRLUjdGRU5rOHFLMkFFMk9lUlc2dUVQUmxFOFJURFpSdG9mdnBxUXdaTU1lbUs5alZWbTlhcUw0WjR6Q0c0UVVPdjFfUWF2ZldtRElwbEpZTXk4OUlFUVBqTHlIeEczU09qQkxIU2JjSmNBeTg4TE5DcFMyOGd4ZnlzZjlMeGIwa0ZmSkRTTHNWZHRrUEUxaXVkTWZtX3lJXzcwd1BCbDc4blhPOWpsRGxrV3hSOVhsdXMxRVJLVDM1aTVzWElEZXRHcm9talNXazRISkxKYmUxRXIxQncyVFlOblN3YWJCTQ?oc=5",
-   "date": "2026-12-02",
-   "source": "Dailyhunt",
-   "label": "Debt & Bonds",
-   "snippet": "Mumbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary poli",
-   "lead": "M umbai (Maharashtra) [India], December 2 (ANI): The Reserve Bank of India (RBI) may deliver a 50 basis points (bps) repo rate hike in its upcoming monetary policy review as part of an expected 50-75 bps tightening cycle over the next six months, while the 10-year government bond yield is expected to remain range-bound between 7.10 per cent and 7.50 per cent through March, Deepak Agrawal, CIO-Debt at Kotak Mutual Fund, said in an ...",
-   "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/fe/79/a3/fe79a3bc1586785654045e633ef9f037b12c53fec33c5251c3605b34c6ecede6.webp",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Government bond yields",
-    "Also covered by 2 other outlet(s)"
-   ],
-   "tags": [
-    "Debt & Bonds"
-   ],
-   "rank": 7,
    "must_read": false
   },
   {
@@ -606,7 +577,7 @@
     "Funding",
     "Fintech"
    ],
-   "rank": 8,
+   "rank": 7,
    "must_read": false
   },
   {
@@ -630,55 +601,54 @@
     "Funding",
     "Commerce & D2C"
    ],
-   "rank": 9,
+   "rank": 8,
    "must_read": false
   },
   {
    "desk": "Advisory",
-   "score": 11,
+   "score": 12,
    "priority": 92,
-   "title": "Near $46.00: XAG/USD Advances Despite Fed Rate Hike Expectations | Silver Price Forecast",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSDhnZ1ZHUzBWYmxMNGRPaGFGMjNfQkItbkFzeWZjTVVRYVd1alZCcFM3VnY0Y2NOVU53TUFmSWt2aWo4eXdvWnlESFRQeEhyUk9DeDdkVVp4c3Y2dnBjTHFTOG9MTHM5MGV0T3Mtd3V5U3RiWG9YbHYtcUtEM1djbUktMnFQVHVWRThlUDBNd3hOY3dEdko1UVZ4LUNJa3JOYXJiUXpkeE16YlN2aVkxUkxneGdoSXFFYkVBS2tTOVV6dW9MaVIyRjJ0Yll6LUxQTEpVUDY5SHR4ZWNnVWx4OEM3X0U?oc=5",
+   "title": "Gold Trading Alert: Gold Prices Surge Then Retreat! As the Countdown to Fed Rate Hikes Coincides with a Central Bank Gold-Buying Spree, Institutions Still Target $5,000",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3lxdnFnV2lCaDhRR2h0Y0IyZmRiM0xiTnp4MEp6QXhUR0laVW1xWlhCaTBYWVFLWWNYT29wbWtPT2o1dWpQZVRlV1BmR0M5blZfazROTGhlN0FIX1RNTHNCQmxKYTZiRWlJX08tbmNzN0daYWstdFp1dV8yMjBMUk90b01jcWFVMWFLUUFzTVZ3cGJLVUhzQnpoQ0FNMFB2RlE?oc=5",
    "date": "2026-12-08",
-   "source": "www.tmgm.com",
+   "source": "Moomoo",
    "label": "Gold & Silver",
-   "snippet": "Start Trading Today with a Global CFD broker on a Award-Winning Online Trading Platform. Trade Forex, Gold, Crypto, and Commodities with lightning speed.",
-   "lead": "Benefit from transparent pricing, ultra-tight spreads,and low commissions, giving you a cost advantage before every trade. Trade seamlessly on TMGM’s award-winning platforms, including MetaTrader, designed for precision, speed, and an exceptional trading experience. Unlock advanced trading features like one-click execution, in-depth market analysis, real-time alerts, and cutting-edge charting tools for smarter trading.",
+   "snippet": "",
+   "lead": "",
    "image": null,
    "why": [
     "Interest-rate decision",
     "Precious metals",
     "Global macro driver",
-    "Also covered by 1 other outlet(s)"
+    "Sharp market move"
    ],
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 10,
+   "rank": 9,
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 9,
-   "priority": 90,
-   "title": "Earned Settlement: A New ILR System, An Old Legal Question",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX3I1MHpiMmwxQUctMTI0QzVrdFp0eFBGRlp1aEVDMW1QaDRTM015QjZkMDJxdi1UUTV1RFpLdDVocjNqM2Z3NjFnRmxVcHZJV29IaU9oUzJCSml2MFRCOWFwQmJEc01ORUpCUFpOd1VvNUJBWnZxcUdBYUY1TzBiUXlYMWNiLWJpM3BYb01yV3BwRmhvd0VQM2Jfd0p4dzltR1VpLXdrMFRvT2thOEw1clc0RXNvbjBOTFBER05n?oc=5",
-   "date": "2026-12-04",
-   "source": "Legal 500",
-   "label": "United Kingdom",
-   "snippet": "The UK Government's proposed earned-settlement reforms would extend the standard qualifying period for indefinite leave to remain from five to ten years…",
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 92,
+   "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
+   "date": "2026-12-08",
+   "source": "SEBI",
+   "label": "Regulatory",
+   "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
    "lead": "",
-   "image": "https://www.legal500.com/assets/dynamic/2f0e4ac0177699d9a489b012fe99e879a172da7cd245d090233e023d4dda0861/2272.jpg",
+   "image": null,
    "why": [
-    "Affects permanent residence",
-    "Announces a change",
-    "Major story (8 headlines that day)"
+    "Regulator: SEBI or RBI",
+    "Rule or framework change",
+    "Official notice"
    ],
    "tags": [
-    "PR / Settlement",
-    "United Kingdom"
+    "Regulatory"
    ],
-   "rank": 11,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -702,28 +672,52 @@
     "Funding",
     "AI & Deeptech"
    ],
+   "rank": 11,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 85,
+   "title": "Gold Price Prediction: Could Another Fed Rate Hike Send Gold Below $3,600?",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVDNRZEtPWGFKbGR3SFY4d3FaMkJNcmtJTGxTTzBfMm5VNWlIcjZWY21rb3d1SmVjQlRXZFUzYnlHWThhYWJ0cHJzRWV5aTRzdkEtMTRXMWJaVTItWG9EN0YxckQwdjhDV2F0UGtSYUR1OU5GYkEzNlVDQ01tZERHeDEyYl8yYTFCRDd4ejBZckhJay12MmM1ZVBfMFFweTZQ?oc=5",
+   "date": "2026-12-09",
+   "source": "Coinpaper",
+   "label": "Gold & Silver",
+   "snippet": "Gold trades below $3,800 ahead of the Fed's rate decision. Could higher interest rates and rising Treasury yields push gold below $3,600?",
+   "lead": "Gold trades below $3,800 ahead of the Fed's rate decision. Could higher interest rates and rising Treasury yields push gold below $3,600? Prefer us on Google Key takeaways Gold futures face renewed pressure below $3,800 Federal Reserve guidance could determine gold's near-term direction Central bank purchases provide longer-term support for bullion Gold faces another significant test as investors await the Federal Reserve's final ...",
+   "image": "https://imagecodex.com/v1/coinpaper/media/c3060d2f-f7cb-41cd-accb-25aa53d26d5a.jpeg",
+   "why": [
+    "Interest-rate decision",
+    "Precious metals",
+    "Global macro driver"
+   ],
+   "tags": [
+    "Gold & Silver"
+   ],
    "rank": 12,
    "must_read": false
   },
   {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 86,
-   "title": "60 Funds, $10.2 Bn: Deeptech, AI Emerge As Clear Favourites in 2026",
-   "url": "https://inc42.com/buzz/60-funds-10-2-bn-deeptech-ai-emerge-as-clear-favourites-in-2026/",
-   "date": "2026-12-08",
-   "source": "Inc42",
-   "label": "India · AI & Deeptech",
-   "snippet": "India saw the launch of a diverse mix of new fund launches in 2026, with an aggregate corpus of over $10.2 Bn (about ₹94,900 Cr), according to Inc42 data",
-   "lead": "India saw 60 funds and investment vehicles launched or reach fundraising milestones, with a combined corpus of $10.2 Bn, down 15.7% from 2025 Deeptech and AI featured in the mandates of 68% and 37% of the funds, respectively. Early-stage startups remained the primary focus for the new funds From Peak XV and Accel to Elevation Capital, some of the most active investors in the Indian startup ecosystem launched new funds in 2026",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Fund-launches_Fund-Launches_YIR-Soc.jpg",
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 85,
+   "title": "RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQdIB-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQQ?oc=5",
+   "date": "2026-12-04",
+   "source": "The Tribune",
+   "label": "Debt & Bonds",
+   "snippet": "Home, auto and education loans are likely to become costlier following the Reserve Bank of Indias (RBI) 50 basis point repo rate hike, while the 10-year government security (G-Sec) yield could rise to 7.35-7.40 per cent amid persistent inflationary pressures, Madhavankutty G, Chief Economist, Canara Bank, said.",
+   "lead": "\"The transmission is getting faster and faster. You will see that home loans, vehicle loans, education loans and all these components of retail lending will become costlier. They will become much more expensive,\" he said. He noted that retail-linked loans account for close to 60 per cent of the banking sector's lending, although the share varies across banks. \"In short, G-Sec yields will continue to have a hardening bias and the ...",
+   "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWM1OTk5YjAwLWVmZWEtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
    "why": [
-    "Acquisition",
-    "Very large figure in headline (about $10,200M: round or valuation)"
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Government bond yields",
+    "Also covered by 1 other outlet(s)"
    ],
    "tags": [
-    "Acquisition",
-    "AI & Deeptech"
+    "Debt & Bonds"
    ],
    "rank": 13,
    "must_read": false
