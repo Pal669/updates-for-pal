@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-09",
- "built": "2026-12-09 16:34 IST",
+ "built": "2026-12-09 17:27 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -26,23 +26,23 @@
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.52,
-   "change_pct": -0.22,
-   "asof": "09 Dec 15:33 IST"
+   "value": 92.48,
+   "change_pct": -0.27,
+   "asof": "09 Dec 17:01 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 87.93,
-   "change_pct": -3.11,
-   "asof": "09 Dec 16:23 IST"
+   "value": 88.34,
+   "change_pct": -2.66,
+   "asof": "09 Dec 17:17 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3807.0,
-   "change_pct": 0.25,
-   "asof": "09 Dec 16:24 IST"
+   "value": 3799.0,
+   "change_pct": 0.05,
+   "asof": "09 Dec 17:17 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,8 +79,8 @@
  },
  "desks": {
   "Policy": {
-   "total": 485,
-   "new_today": 9,
+   "total": 490,
+   "new_today": 14,
    "items": [
     {
      "desk": "Policy",
@@ -259,7 +259,7 @@
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 18,
+   "new_today": 20,
    "items": [
     {
      "desk": "Immigration",
