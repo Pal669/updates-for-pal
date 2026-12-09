@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-09",
- "built": "2026-12-09 07:38 IST",
+ "built": "2026-12-09 13:31 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25935.0,
-   "change_pct": 0.05,
-   "asof": "08 Dec 15:42 IST"
+   "value": 25881.0,
+   "change_pct": -0.21,
+   "asof": "09 Dec 13:31 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84407.0,
-   "change_pct": -0.08,
-   "asof": "08 Dec 15:42 IST"
+   "value": 84416.0,
+   "change_pct": 0.01,
+   "asof": "09 Dec 13:16 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.53,
-   "change_pct": -0.22,
-   "asof": "09 Dec 07:31 IST"
+   "value": 92.48,
+   "change_pct": -0.27,
+   "asof": "09 Dec 13:31 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 90.79,
-   "change_pct": 0.04,
-   "asof": "09 Dec 07:22 IST"
+   "value": 88.65,
+   "change_pct": -2.31,
+   "asof": "09 Dec 13:21 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3770.0,
-   "change_pct": -0.72,
-   "asof": "09 Dec 07:28 IST"
+   "value": 3795.0,
+   "change_pct": -0.05,
+   "asof": "09 Dec 13:21 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,9 +79,50 @@
  },
  "desks": {
   "Policy": {
-   "total": 476,
-   "new_today": 0,
+   "total": 479,
+   "new_today": 3,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 53,
+     "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145",
+     "date": "2026-12-07",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 08, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+     "image": null,
+     "why": [
+      "Rates and liquidity",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 53,
+     "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
+     "date": "2026-12-02",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "The Reserve Bank of India has today released the following draft Amendment Directions for seeking public comments: Draft Reserve Bank of India (Non-Banking Financial Companies – Acceptance of Public Deposits) Amendment Directions, 2026 Draft Reserve Bank of India (Housing Finance Companies) Fourth Amendment Directions, 2026 .",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 7,
@@ -104,70 +145,51 @@
     },
     {
      "desk": "Policy",
-     "score": 6,
-     "priority": 40,
-     "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102",
-     "date": "2026-12-02",
+     "score": 5,
+     "priority": 33,
+     "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Gujarat Rajya Karmachari Co-op. Bank Ltd., Ahmedabad – Extension of Period",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64153",
+     "date": "2026-12-09",
      "source": "RBI",
      "label": "Banking & Rates",
      "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "",
+     "lead": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to The Gujarat Rajya Karmachari Co-op. Bank Ltd., Ahmedabad, vide Directive No. AMD.DOS.SSM.No.S1057/11-04-083/2025-2026 dated March 11, 2026 for a period of six months up to close of business on September 11, 2026, which was last extended up to close of business on December 11, 2026, vide Directive No. ...",
      "image": null,
      "why": [
-      "New law or act",
       "Regulator: RBI"
      ],
      "tags": [
       "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 5,
-     "priority": 33,
-     "title": "RBI releases data on ECB / FCCB / RDB for October 2026",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139",
-     "date": "2026-12-07",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "The Reserve Bank of India has today released the data on External Commercial Borrowings (ECB), Foreign Currency Convertible Bonds (FCCB) and Rupee Denominated Bonds (RDB) through General Permission and Special Permission for the month of October 2026.",
-     "image": null,
-     "why": [
-      "Rule change",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 5,
-     "priority": 33,
-     "title": "Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345030",
-     "date": "2026-12-03",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "A delegation from the Office of the United States Trade Representative (USTR), headed by its Chief Negotiator, Mr. Brendan Lynch, was in India from 30th November to 2nd December 2026 for advancing the",
-     "lead": "Ministry of Commerce & Industry Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi Posted On: 03 DEC 2026 11:38AM by PIB Delhi A delegation from the Office of the United States Trade Representative (USTR), headed by its Chief Negotiator, Mr. Brendan Lynch, was in India from 30th November to 2nd December 2026 for advancing the discussions on the India-U.S. Bilateral Trade Agreement (BTA). ...",
-     "image": null,
-     "why": [
-      "Trade agreement",
-      "Commerce"
-     ],
-     "tags": [
-      "Tax, Duties & Trade"
      ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 2,
+   "new_today": 18,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 86,
+     "title": "AI safety startup White Circle raises $60m at $500m valuation",
+     "url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
+     "date": "2026-12-08",
+     "source": "Sifted",
+     "label": "Global · AI & Deeptech",
+     "snippet": "Paris-based startup raises Series A barely six months after announcing seed round.",
+     "lead": "Paris-based AI safety startup White Circle has raised $60m in a Series A funding round led by DST Global Partners , valuing the company at $500m, as mounting concerns over the risks posed by increasingly autonomous AI systems fuel investor interest in the sector.",
+     "image": "https://content.sifted.eu/wp-content/uploads/2026/12/08153543/Screenshot-2026-12-08-at-15.35.27-1024x565.png",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $500M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding",
+      "AI & Deeptech"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 12,
@@ -231,34 +253,33 @@
      "tags": [
       "IPO & Listing"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 79,
-     "title": "Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing small shops, study warns",
-     "url": "https://yourstory.com/2026/12/proposed-04-upi-merchant-fee-could-raise-rs-24500-cr-annually-while-squeezing-small-shops-study-warns",
-     "date": "2026-12-08",
-     "source": "YourStory",
-     "label": "India · Fintech",
-     "snippet": "A joint report by Primus Partners and CUTS International warns that a proposed 0.4% UPI merchant fee on transactions above Rs 2,000 could collect Rs 11,000–24,500 crore a year.",
-     "lead": "Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing small shops, study warns A joint report by Primus Partners and CUTS International warns that a proposed 0.4% UPI merchant fee on transactions above Rs 2,000 could collect Rs 11,000–24,500 crore a year. Team YS 17750 Stories Tuesday December 08, 2026 , 3 min Read A joint report by Primus Partners and CUTS International cautions that the proposed 0.4% ...",
-     "image": "https://images.yourstory.com/cs/2/e35953e0c10a11eeaef14be6ff40ae87/Imagezfcd-1729533059973.jpg",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $2,579M: round or valuation)"
-     ],
-     "tags": [
-      "Funding",
-      "Fintech"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 11,
+   "new_today": 15,
    "items": [
+    {
+     "desk": "Immigration",
+     "score": 7,
+     "priority": 70,
+     "title": "Man who left NZ to renew passport denied residence after visa expired overseas",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNU9pNTdmZUpSZkd0cjJpOTNod255R3hSTS1LdXZieTcyLUpQNUZpWkhnR09RSkdzUS1Cd2E3cEg2NHZrX3BOeTQ1VlRRVmZkQnotUEpmX1dTME1GR3cyTFlvcFYzaWpUTUdYdWw1SWVUQXF4dGNSZUhWb1MteWkxaXVuc09nVWVhcTN6eUY3NXYxWmtTY3lROEdCOGhkc1dUcG5lcnh1dVpIRHBISHdhMUUxUkY1UQ?oc=5",
+     "date": "2026-12-08",
+     "source": "https://awaaz.co.nz/",
+     "label": "New Zealand",
+     "snippet": "The Ukrainian man applied a week before his temporary visa ran out, but that wasn't enough.",
+     "lead": "s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > FACEBOOK s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > TWITTER ...",
+     "image": "https://prod-awaaz-mediatech-dam-assets.s3.ap-southeast-2.amazonaws.com/260c6052-c277-4915-bfac-6a7d8c7755e9-social_preview_f82f5b2b-02ff-4695-baa2-45d7946c8f3b_1796686114933.jpg",
+     "why": [
+      "Affects citizenship"
+     ],
+     "tags": [
+      "Citizenship",
+      "New Zealand"
+     ]
+    },
     {
      "desk": "Immigration",
      "score": 7,
@@ -284,41 +305,19 @@
      "desk": "Immigration",
      "score": 6,
      "priority": 60,
-     "title": "Helsinki to celebrate residents granted Finnish citizenship in 2025",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMFEwVVlMc0JpdUllQ2JRYnJLU3pLckFKTGNsZFA0QXZ2azdXbFlYajctbDBWaDZ1LW83aGt1Z2FqekFNV1JuOGN1UEx0M1EtTnlWdmdSdFp2SW13Nzc3SjdXaUpvNTZCdVJiWUtId01EMlB0ai1sZ3hfRlpMWTVKdTRNVXNJbklqbng0Um9DSm5hWnotVUVqZmFB?oc=5",
-     "date": "2026-12-08",
-     "source": "Helsingin kaupunki",
-     "label": "Finland",
-     "snippet": "A total of 3,384 Helsinki residents with a foreign background received Finnish citizenship last year. The City of Helsinki honours its new citizens each year at City Hall with a citizenship reception. This year, the mayor-hosted reception will take place on Tuesday 15 December.",
-     "lead": "Helsinki’s first citizenship reception took place in 2017, when Finland celebrated its centennial. This year, the new citizens will be welcomed to City Hall on 15 December. Photo: Sakari Röyskö Helsinki has been a culturally diverse city throughout its history. Statistics show that at the end of 2025, over 147,000 people with a foreign background were living in the capital. The corresponding number of Helsinki residents who received ...",
-     "image": "https://stplattaprod.blob.core.windows.net/etusivu64e62prod/styles/1_9_1200w_630h/azure/suomenliput.jpg.webp?h=a1e1a043&itok=nmgqXIbG",
+     "title": "South Korea travel rules 2027: Visa changes, visa-free entry and faster airport checks",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb2puYmEyUkRWbnZhUGtDX0NTb0lpMHNfaWQyMnIxOE1ram1LSTM2YzhLblVlX0VpLVZNRnZ2NlVnU0dGU1RoSm5pSFpqNXNWTmxmblY4cFJZNlFWV0Z4NFZKSGhnOFJ0Q0Z6dHRlZy1sOFFNQ2I0WUlOakdWTmp2eHc4NjNXeEVTbjltZnhaS2xQd1FCYTVPUTRpek9xd2luYUhJRnI5dFEzdE5VTHpkUTQ0S0RQU2pjN1hWM0hnRnktVUZtNzlJ0gHaAUFVX3lxTFAyTEM0cG1fWlVaZ1NJVDNaZUpTdFdmcVZ6NnpWSWk1Y2FLSWRjUkE3cGEzQ2I5YzZLTDdPV05GZG1Dc09GWWRBMXpxaEh4MUhxRHItTWtiZDF5eWI2T3FSa2xuQ2d5dGF3ZERDR0ZBTVFJbGlWUGNRQXhTV0xZSjZDdkxOOXpkZk1SQ2ZXWHlEQ1BTTTNvTi1sNXh3ZDR0aWstTElJQUhoZUQ0c3UtUzZRMkIwUXFvWjU4am1xOEh6akJOR3pzVGdJVWNGanhNVTV1SEpEWWNwUWlB?oc=5",
+     "date": "2026-12-09",
+     "source": "Gulf News",
+     "label": "South Korea",
+     "snippet": "South Korea simplifies travel in 2027 with online visas, expanded exemptions, and faster airport entry for international visitors.",
+     "lead": "Planning a trip to South Korea in 2027? Getting there could become easier, with the government announcing plans for online visa applications, expanded visa exemptions and faster airport entry procedures. The measures were unveiled on Monday, at the 12th National Tourism Strategy Meeting at Incheon International Airport, chaired by President Lee Jae-myung. According to official documents released by the Ministry of Culture, Sports and ...",
+     "image": "https://media.assettype.com/gulfnews%2Fimport%2F2022%2F10%2F29%2Fshutterstock_1926152471-STOCK-Seoul-skyline-South-Korea_184246e33a8_large.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
      "why": [
-      "Affects citizenship"
+      "Announces a change"
      ],
      "tags": [
-      "Citizenship",
-      "Finland"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 60,
-     "title": "Denmark to open new work permit scheme for Indians from January",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVpteVl1U0E5SW1CdUtKSGJzRzc2R2F0cW9zUkNQOUtQZ1Q0alAxZk0tdmtlSl9OQzNXUlFVMWxDd0Nwa2NiQ3Z2VHNDc0NxTGxlNVBPQ1FxNXFubHdjcEJCNjd1TDZqeFJWTG9GY01OVXA3T2xRemR5S2hscTdKdjJlNVVidnBCMnJLdnZJeEJhN2NTQ3p5c1NpWE85WFZkTVpEME5MdVJYZw?oc=5",
-     "date": "2026-12-07",
-     "source": "Inshorts",
-     "label": "Denmark",
-     "snippet": "Denmark is going to introduce a new work permit pathway from January 1, 2027, allowing eligible employers to recruit foreign nationals at a minimum annual salary of DKK 322,000 over ₹43 lakh. Under the new scheme, Danish companies will be able to hire workers from 16 countries, including India, Japan, China, Singapore, Malaysia, US, Canad",
-     "lead": "",
-     "image": "https://media.inshorts.com/inshorts/images/v1/variants/jpg/l/2026/12_dec/07_mon/img_1796643159217_638.jpg",
-     "why": [
-      "Affects work visas",
-      "Mentions India or Indians"
-     ],
-     "tags": [
-      "Work visa",
-      "Denmark"
+      "South Korea"
      ]
     }
    ]
@@ -655,22 +654,20 @@
    "desk": "Startups",
    "score": 12,
    "priority": 86,
-   "title": "AI safety startup White Circle raises $60m at $500m valuation",
-   "url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
-   "date": "2026-12-08",
-   "source": "Sifted",
-   "label": "Global · AI & Deeptech",
-   "snippet": "Paris-based startup raises Series A barely six months after announcing seed round.",
-   "lead": "Paris-based AI safety startup White Circle has raised $60m in a Series A funding round led by DST Global Partners , valuing the company at $500m, as mounting concerns over the risks posed by increasingly autonomous AI systems fuel investor interest in the sector.",
-   "image": "https://content.sifted.eu/wp-content/uploads/2026/12/08153543/Screenshot-2026-12-08-at-15.35.27-1024x565.png",
+   "title": "Swara Baby Products stock make flat debut; slips over 1% after listing",
+   "url": "https://yourstory.com/2026/12/swara-baby-products-stock-make-flat-debut-slips-over-1-percent-listing",
+   "date": "2026-12-09",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "Following the listing, the company commanded a market valuation of Rs 3,127.48 crore on the BSE and Rs 3,122.36 crore on the NSE, respectively.",
+   "lead": "Swara Baby Products stock make flat debut; slips over 1% after listing Following the listing, the company commanded a market valuation of Rs 3,127.48 crore on the BSE and Rs 3,122.36 crore on the NSE, respectively. Press Trust of India 11333 Stories Wednesday December 09, 2026 , 2 min Read Shares of Swara Baby Products made a flat market debut on the stock exchanges on Wednesday, listing near their issue price of Rs 111 before slipping ...",
+   "image": "https://images.yourstory.com/cs/2/51937da0260011eebbfe67c5178cf4be/IPOGenericImages-04-1734081216950.jpg",
    "why": [
-    "Funding",
-    "Very large figure in headline (about $500M: round or valuation)",
-    "Valuation, listing or profitability signal"
+    "IPO & Listing",
+    "Large deal (about $329M)"
    ],
    "tags": [
-    "Funding",
-    "AI & Deeptech"
+    "IPO & Listing"
    ],
    "rank": 11,
    "must_read": false
@@ -726,6 +723,29 @@
    "desk": "Immigration",
    "score": 8,
    "priority": 80,
+   "title": "Denmark new work permit route 2027 for Indians: Collective Agreement Scheme from January 1, 2027 for 16 countries",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUTFhbDNROTE3MDZtYWJaaFZOekYzU1dEUVgwdlUxeHhXX21xenlldzluODJhSXM0Tm1ndWZMbEd3VkhNZ1dCNjJCS1ZVblIxQUxFTF81YTJVLU82T3VVQVRleElXM3Blc1pPRWpmekpsd09GMlp5czEtVFNKWnB4WlpTV2R0cHZhNmxTNFFhV29scU9aWXRKc216U3AtTUYxZ0U2RDB1MElha25YaWs4Y0tiM0hKbExZYV9YWTZZWmhGLURjemVDRnRXZDJjV1k1TnZFclVnMV9VRUVyU1RBaHpyeHhEdTJKRDhpS0R3TlM0OFRIWFdpV2R4eE9WOVkyUnU0?oc=5",
+   "date": "2026-12-09",
+   "source": "Education Times",
+   "label": "Denmark",
+   "snippet": "Denmark will open a new work permit route on January 1, 2027.",
+   "lead": "Denmark will open a new work permit route on January 1, 2027. It lets certified employers hire workers from India and 15 other countries under a scheme tied to collective labour agreements. The Collective Agreement-Based Business Scheme, also called the Certified Employer Scheme, gives Danish companies another way to recruit from overseas. For Indian professionals it adds an option, but it is not a general relaxation of Denmark's ...",
+   "image": "https://static.toiimg.com/thumb/msid-136578431,width-1280,height-720,imgsize-178680,resizemode-6,y_pad-600/photo.jpg",
+   "why": [
+    "Affects work visas",
+    "Mentions India or Indians"
+   ],
+   "tags": [
+    "Work visa",
+    "Denmark"
+   ],
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 8,
+   "priority": 80,
    "title": "Netherlands | New immigration fees and salary thresholds effective Jan. 1, 2027",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXJxUWRuM3k3YWNubjQ4aWNBMVdPc1czYXBkdVZSRnRZVEh3ZDNpdEsySUhLTTZyTHFWenVyb3ZreVRZeC1GRjB4dndweWhPZnBoeXNTMXpvZDZZamRjNUpDYXkwR2E3bWpCMjJBOHdhSzVGLWQ1Ri1uRGZacUx3Qk5pR20wRGpoQjQxMmhOWFhkakdIVXJrZ0RIWldsWTVzdTg3Z1dKQ19VWDJnbXloREFhRQ?oc=5",
    "date": "2026-12-09",
@@ -742,7 +762,7 @@
     "Salary threshold",
     "Netherlands"
    ],
-   "rank": 14,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -764,7 +784,7 @@
    "tags": [
     "Energy & Power"
    ],
-   "rank": 15,
+   "rank": 16,
    "must_read": false
   },
   {
@@ -787,7 +807,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 16,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -811,7 +831,7 @@
     "Student / Graduate",
     "Australia"
    ],
-   "rank": 17,
+   "rank": 18,
    "must_read": false
   },
   {
@@ -834,29 +854,51 @@
     "Work visa",
     "Austria"
    ],
-   "rank": 18,
+   "rank": 19,
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 70,
-   "title": "Man who left NZ to renew passport denied residence after visa expired overseas",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNU9pNTdmZUpSZkd0cjJpOTNod255R3hSTS1LdXZieTcyLUpQNUZpWkhnR09RSkdzUS1Cd2E3cEg2NHZrX3BOeTQ1VlRRVmZkQnotUEpmX1dTME1GR3cyTFlvcFYzaWpUTUdYdWw1SWVUQXF4dGNSZUhWb1MteWkxaXVuc09nVWVhcTN6eUY3NXYxWmtTY3lROEdCOGhkc1dUcG5lcnh1dVpIRHBISHdhMUUxUkY1UQ?oc=5",
-   "date": "2026-12-08",
-   "source": "https://awaaz.co.nz/",
-   "label": "New Zealand",
-   "snippet": "The Ukrainian man applied a week before his temporary visa ran out, but that wasn't enough.",
-   "lead": "s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > FACEBOOK s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > TWITTER ...",
-   "image": "https://prod-awaaz-mediatech-dam-assets.s3.ap-southeast-2.amazonaws.com/260c6052-c277-4915-bfac-6a7d8c7755e9-social_preview_f82f5b2b-02ff-4695-baa2-45d7946c8f3b_1796686114933.jpg",
+   "desk": "Policy",
+   "score": 10,
+   "priority": 67,
+   "title": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
+   "date": "2026-12-09",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "The Reserve Bank of India (RBI), through a press release dated May 25, 2026 , announced the constitution of the Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) Committee to assess the opportunities and risks arising from Quantum Technology for the financial sector and to recommend a roadmap for quantum readiness. 2. The Q-SAFE Committee, after extensive deliberations with diverse stakeholders, has submitted its report and the ...",
+   "image": null,
    "why": [
-    "Affects citizenship"
+    "Rates and liquidity",
+    "Regulator: RBI"
    ],
    "tags": [
-    "Citizenship",
-    "New Zealand"
+    "Banking & Rates"
    ],
-   "rank": 19,
+   "rank": 20,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 60,
+   "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64155",
+   "date": "2026-12-09",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "",
+   "image": null,
+   "why": [
+    "New law or act",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 21,
    "must_read": false
   },
   {
@@ -878,7 +920,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 20,
+   "rank": 22,
    "must_read": false
   },
   {
@@ -895,51 +937,6 @@
    "image": null,
    "why": [
     "Rates and liquidity",
-    "Rule change",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 53,
-   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145",
-   "date": "2026-12-07",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 08, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 53,
-   "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
-   "date": "2026-12-02",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The Reserve Bank of India has today released the following draft Amendment Directions for seeking public comments: Draft Reserve Bank of India (Non-Banking Financial Companies – Acceptance of Public Deposits) Amendment Directions, 2026 Draft Reserve Bank of India (Housing Finance Companies) Fourth Amendment Directions, 2026 .",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
     "Rule change",
     "Regulator: RBI"
    ],
