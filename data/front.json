@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-10",
- "built": "2026-12-10 17:07 IST",
+ "built": "2026-12-10 19:48 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -19,37 +19,37 @@
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 83840.0,
-   "change_pct": -0.8,
+   "value": 83968.0,
+   "change_pct": -0.64,
    "asof": "10 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.68,
-   "change_pct": 0.15,
-   "asof": "10 Dec 16:30 IST"
+   "value": 92.66,
+   "change_pct": 0.12,
+   "asof": "10 Dec 19:35 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 90.0,
-   "change_pct": 0.33,
-   "asof": "10 Dec 16:56 IST"
+   "value": 90.44,
+   "change_pct": 0.82,
+   "asof": "10 Dec 19:37 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3804.0,
-   "change_pct": 0.06,
-   "asof": "10 Dec 16:57 IST"
+   "value": 3798.0,
+   "change_pct": -0.09,
+   "asof": "10 Dec 19:37 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 4.94,
-   "change_pct": -1.34,
-   "asof": "10 Dec 01:29 IST"
+   "value": 4.96,
+   "change_pct": 0.53,
+   "asof": "10 Dec 19:32 IST"
   }
  ],
  "features": {
@@ -79,9 +79,69 @@
  },
  "desks": {
   "Policy": {
-   "total": 496,
-   "new_today": 4,
+   "total": 503,
+   "new_today": 11,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 11,
+     "priority": 69,
+     "title": "Cabinet approves India’s ratification of the Agreement on United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction (BBNJ Agreement), Biodiversity Beyond National Jurisdiction (BBNJ) Agreement",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347874",
+     "date": "2026-12-10",
+     "source": "PIB",
+     "label": "Other Policy",
+     "snippet": "The Union Cabinet ratified the Agreement on United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdict",
+     "lead": "Ministry of Earth Sciences Cabinet approves India’s ratification of the Agreement on United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction (BBNJ Agreement), Biodiversity Beyond National Jurisdiction (BBNJ) Agreement Posted On: 10 DEC 2026 5:34PM by PIB Delhi The Union Cabinet ratified the Agreement on United Nations Convention on the ...",
+     "image": null,
+     "why": [
+      "Cabinet decision"
+     ],
+     "tags": [
+      "Other Policy"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 11,
+     "priority": 69,
+     "title": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+     "date": "2026-12-10",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "NBFC Sector has grown rapidly in recent years and many NBFCs have assumed systemic significance. With the growth, there has been an increasing interest in acquiring stake in NBFCs by investors. Hence, with a view to enhance regulatory clarity and streamline the regulatory framework governing acquisition of shareholding / control in NBFCs and to ensure that shareholders of NBFCs are fit and proper, the Reserve Bank has released today ...",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 11,
+     "priority": 69,
+     "title": "Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346886",
+     "date": "2026-12-08",
+     "source": "PIB",
+     "label": "Energy & Power",
+     "snippet": "The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 u",
+     "lead": "Ministry of Coal Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries Posted On: 08 DEC 2026 11:56AM by PIB Delhi The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 under the ...",
+     "image": null,
+     "why": [
+      "Subsidy or incentive",
+      "Labour and pension rule"
+     ],
+     "tags": [
+      "Energy & Power"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 11,
@@ -102,73 +162,33 @@
      "tags": [
       "Banking & Rates"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 9,
-     "priority": 56,
-     "title": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
-     "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
-     "date": "2026-12-09",
-     "source": "SEBI",
-     "label": "Markets & Regulation",
-     "snippet": "Open the document for full details.",
-     "lead": "",
-     "image": null,
-     "why": [
-      "Rates and liquidity",
-      "Regulator: SEBI"
-     ],
-     "tags": [
-      "Markets & Regulation"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 9,
-     "priority": 56,
-     "title": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
-     "date": "2026-12-09",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "The Reserve Bank of India (RBI), through a press release dated May 25, 2026 , announced the constitution of the Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) Committee to assess the opportunities and risks arising from Quantum Technology for the financial sector and to recommend a roadmap for quantum readiness. 2. The Q-SAFE Committee, after extensive deliberations with diverse stakeholders, has submitted its report and the ...",
-     "image": null,
-     "why": [
-      "Rates and liquidity",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 9,
-     "priority": 56,
-     "title": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee December 2 to 4, 2026",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
-     "date": "2026-12-04",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "The Monetary Policy Committee (MPC) held its 64th meeting from December 2 to 4, 2026, under the chairmanship of Shri Sanjay Malhotra, Governor, Reserve Bank of India. The MPC members Dr. Nagesh Kumar, Shri Saugata Bhattacharya, Prof. Ram Singh, Dr. Poonam Gupta and Shri Indranil Bhattacharyya attended the meeting. 2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to ...",
-     "image": null,
-     "why": [
-      "Rates and liquidity",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 26,
+   "new_today": 32,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 92,
+     "title": "Elevation Capital Again Sells Paytm Shares Worth Nearly ₹2,000 Cr",
+     "url": "https://inc42.com/buzz/elevation-capital-again-sells-paytm-shares-worth-nearly-%e2%82%b92000-cr/",
+     "date": "2026-12-10",
+     "source": "Inc42",
+     "label": "India · Other",
+     "snippet": "Venture capital firm Elevation Capital yesterday sold Paytm shares worth ₹1,999.7 Cr via multiple open-market transactions.",
+     "lead": "As per NSE data, the investment firm, via its three affiliates sold nearly 1.2 Cr shares of the fintech giant at ₹1709.15 each to rake in the amount The block deals come as Elevation Capital looks to book profits amid a surge in Paytm’s stock, which has rallied more than 60% in the past six months The shares that flooded the market were picked up by BNP Paribas, Ghisallo Master Fund, Goldman Sachs, ICICI Prudential Mutual Fund, among ...",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Paytm-news-follow-up-social.jpg",
+     "why": [
+      "IPO & Listing",
+      "Large deal (about $211M)"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 12,
@@ -234,33 +254,12 @@
       "Funding",
       "Commerce & D2C"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 12,
-     "priority": 92,
-     "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
-     "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
-     "date": "2026-12-04",
-     "source": "YourStory",
-     "label": "India · Other",
-     "snippet": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion.",
-     "lead": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion. Team YS 17727 Stories Friday December 04, 2026 , 3 min Read InCred Holdings, the parent company of lending unicorn InCred Finance, has fixed the price band for its initial public offering (IPO) at Rs 123-130 per share, seeking ...",
-     "image": "https://images.yourstory.com/cs/wordpress/2017/06/Bhupi_1.jpg",
-     "why": [
-      "IPO & Listing",
-      "Very large figure in headline (about $1,000M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 18,
+   "new_today": 24,
    "items": [
     {
      "desk": "Immigration",
@@ -402,6 +401,30 @@
    "desk": "Startups",
    "score": 13,
    "priority": 100,
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "date": "2026-12-10",
+   "source": "TechCrunch",
+   "label": "Global · AI & Deeptech",
+   "snippet": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+   "lead": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss Jagmeet Singh 5:00 AM PST · December 10, 2026 Conduct , a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq. The round values the company at $1.35 billion after the investment. The round, which also saw participation from ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $1,350M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding",
+    "AI & Deeptech"
+   ],
+   "rank": 1,
+   "must_read": true
+  },
+  {
+   "desk": "Startups",
+   "score": 13,
+   "priority": 100,
    "title": "Table Space Gets SEBI Nod For ₹800 Cr+ IPO",
    "url": "https://inc42.com/buzz/table-space-gets-sebi-nod-for-%e2%82%b9800-cr-ipo/",
    "date": "2026-12-10",
@@ -419,7 +442,7 @@
     "IPO & Listing",
     "AI & Deeptech"
    ],
-   "rank": 1,
+   "rank": 2,
    "must_read": true
   },
   {
@@ -443,7 +466,7 @@
     "Funding",
     "AI & Deeptech"
    ],
-   "rank": 2,
+   "rank": 3,
    "must_read": true
   },
   {
@@ -467,7 +490,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 3,
+   "rank": 4,
    "must_read": true
   },
   {
@@ -491,7 +514,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 4,
+   "rank": 5,
    "must_read": true
   },
   {
@@ -514,8 +537,8 @@
    "tags": [
     "Agriculture & Food"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Immigration",
@@ -537,7 +560,7 @@
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 6,
+   "rank": 7,
    "must_read": false
   },
   {
@@ -560,7 +583,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 7,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -583,7 +606,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 8,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -606,7 +629,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 9,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -627,28 +650,6 @@
    ],
    "tags": [
     "Acquisition"
-   ],
-   "rank": 10,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 92,
-   "title": "Elevation Capital Again Sells Paytm Shares Worth Nearly ₹2,000 Cr",
-   "url": "https://inc42.com/buzz/elevation-capital-again-sells-paytm-shares-worth-nearly-%e2%82%b92000-cr/",
-   "date": "2026-12-10",
-   "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "Venture capital firm Elevation Capital yesterday sold Paytm shares worth ₹1,999.7 Cr via multiple open-market transactions.",
-   "lead": "As per NSE data, the investment firm, via its three affiliates sold nearly 1.2 Cr shares of the fintech giant at ₹1709.15 each to rake in the amount The block deals come as Elevation Capital looks to book profits amid a surge in Paytm’s stock, which has rallied more than 60% in the past six months The shares that flooded the market were picked up by BNP Paribas, Ghisallo Master Fund, Goldman Sachs, ICICI Prudential Mutual Fund, among ...",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Paytm-news-follow-up-social.jpg",
-   "why": [
-    "IPO & Listing",
-    "Large deal (about $211M)"
-   ],
-   "tags": [
-    "IPO & Listing"
    ],
    "rank": 11,
    "must_read": false
@@ -753,6 +754,30 @@
    "desk": "Policy",
    "score": 13,
    "priority": 81,
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
+    "Rule change",
+    "Touches financial markets",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 16,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 13,
+   "priority": 81,
    "title": "Cabinet approves Sagarmala 2.0 with a total outlay of Rs.8,872 crore for the period of 10 years (FY 2026-27 to FY 2035-36)",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347430",
    "date": "2026-12-09",
@@ -768,7 +793,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 16,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -790,7 +815,7 @@
    "tags": [
     "Infrastructure & Transport"
    ],
-   "rank": 17,
+   "rank": 18,
    "must_read": false
   },
   {
@@ -814,7 +839,7 @@
     "Student / Graduate",
     "Australia"
    ],
-   "rank": 18,
+   "rank": 19,
    "must_read": false
   },
   {
@@ -836,7 +861,7 @@
    "tags": [
     "Other Policy"
    ],
-   "rank": 19,
+   "rank": 20,
    "must_read": false
   },
   {
@@ -858,7 +883,7 @@
     "Citizenship",
     "Switzerland"
    ],
-   "rank": 20,
+   "rank": 21,
    "must_read": false
   },
   {
@@ -881,7 +906,7 @@
     "Work visa",
     "Denmark"
    ],
-   "rank": 21,
+   "rank": 22,
    "must_read": false
   },
   {
@@ -903,28 +928,6 @@
    "tags": [
     "Salary threshold",
     "Netherlands"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 11,
-   "priority": 69,
-   "title": "Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346886",
-   "date": "2026-12-08",
-   "source": "PIB",
-   "label": "Energy & Power",
-   "snippet": "The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 u",
-   "lead": "Ministry of Coal Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries Posted On: 08 DEC 2026 11:56AM by PIB Delhi The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 under the ...",
-   "image": null,
-   "why": [
-    "Subsidy or incentive",
-    "Labour and pension rule"
-   ],
-   "tags": [
-    "Energy & Power"
    ],
    "rank": 23,
    "must_read": false
