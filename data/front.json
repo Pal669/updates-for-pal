@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-10",
- "built": "2026-12-10 11:58 IST",
+ "built": "2026-12-10 17:07 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25866.0,
-   "change_pct": -0.37,
-   "asof": "10 Dec 11:58 IST"
+   "value": 25719.0,
+   "change_pct": -0.94,
+   "asof": "10 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84362.0,
-   "change_pct": -0.18,
-   "asof": "10 Dec 11:43 IST"
+   "value": 83840.0,
+   "change_pct": -0.8,
+   "asof": "10 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.7,
-   "change_pct": 0.17,
-   "asof": "10 Dec 11:58 IST"
+   "value": 92.68,
+   "change_pct": 0.15,
+   "asof": "10 Dec 16:30 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 87.93,
-   "change_pct": -1.97,
-   "asof": "10 Dec 11:46 IST"
+   "value": 90.0,
+   "change_pct": 0.33,
+   "asof": "10 Dec 16:56 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3798.0,
-   "change_pct": -0.11,
-   "asof": "10 Dec 11:48 IST"
+   "value": 3804.0,
+   "change_pct": 0.06,
+   "asof": "10 Dec 16:57 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,8 +79,8 @@
  },
  "desks": {
   "Policy": {
-   "total": 494,
-   "new_today": 2,
+   "total": 496,
+   "new_today": 4,
    "items": [
     {
      "desk": "Policy",
@@ -167,8 +167,52 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 12,
+   "new_today": 26,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 92,
+     "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+     "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+     "date": "2026-12-09",
+     "source": "TechCrunch",
+     "label": "Global · AI & Deeptech",
+     "snippet": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+     "lead": "AI robotics data startup Mecka has raised an $126 million Series C that values it at $1.4 billion led by Lightspeed Ventures , the company announced Tuesday. The newest funding has come just about two months after it closed a $60 million series B led by Sequoia. Mecka hopes to serve a critical function in the blossoming field of humanoid robotics and industrial machinery, which is to supply large tranches of data used to train the ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $1,400M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding",
+      "AI & Deeptech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 92,
+     "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
+     "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/",
+     "date": "2026-12-08",
+     "source": "Inc42",
+     "label": "India · Fintech",
+     "snippet": "The announcement follows Inc42’s September report on slice’s plans to raise around $100 Mn at a valuation of $450 Mn to $465 Mn",
+     "lead": "slice has raised $100 Mn in a funding round led by Goodwater Capital and Neo Group, valuing it at $570 Mn The bank expects the funding and continued profitability to nearly double its net worth and support its AI banking push The round was raised in two tranches, with the first closing in September 2026 at a $450 Mn valuation and the second announced today",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/08/slice-soc.jpg",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $570M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding",
+      "Fintech"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 12,
@@ -211,55 +255,12 @@
      "tags": [
       "IPO & Listing"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 12,
-     "priority": 92,
-     "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
-     "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
-     "date": "2026-12-03",
-     "source": "YourStory",
-     "label": "India · Other",
-     "snippet": "Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares.",
-     "lead": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue Razorpay's proposed IPO will see existing investors including Tiger Global and Lightspeed and the promoters tendering their shares. Team YS 17720 Stories Thursday December 03, 2026 , 2 min Read Fintech company Razorpay aims to raise Rs 2,700 crore through a fresh issue of shares in its upcoming initial public offering (IPO), following the filing of its updated ...",
-     "image": "https://images.yourstory.com/cs/286/d99b1110116911ed9e63f54395117598/RazorpayCEO1600x900-1787059930676.jpg",
-     "why": [
-      "IPO & Listing",
-      "Large deal (about $284M)",
-      "Valuation, listing or profitability signal",
-      "Also covered by 1 other outlet(s)"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "IPO-Bound Fibe Nets ₹424 Cr From Anchor Investors",
-     "url": "https://inc42.com/buzz/ipo-bound-fibe-nets-%e2%82%b9424-cr-from-anchor-investors/",
-     "date": "2026-12-10",
-     "source": "Inc42",
-     "label": "India · Fintech",
-     "snippet": "Ahead of the commencement of the bidding for its public issue, lending tech startup Fibe has raised ₹424.3 Cr from anchor investors.",
-     "lead": "The lending tech startup allotted nearly 2.4 Cr equity shares to 31 anchor investors at ₹179 apiece, the upper band of its IPO price band This comes as Fibe’s IPO is all set to open later today, which will comprise a fresh issue of shares worth up to ₹750 Cr and an OFS of up to 3.73 Cr shares Of the total anchor allocation, 93.4 Lakh shares, or 39.4%, were lapped up by nine domestic mutual funds via a total of 14 schemes",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-27.jpg",
-     "why": [
-      "IPO & Listing",
-      "Sizeable deal (about $45M)"
-     ],
-     "tags": [
-      "IPO & Listing",
-      "Fintech"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 9,
+   "new_today": 18,
    "items": [
     {
      "desk": "Immigration",
@@ -401,6 +402,30 @@
    "desk": "Startups",
    "score": 13,
    "priority": 100,
+   "title": "Table Space Gets SEBI Nod For ₹800 Cr+ IPO",
+   "url": "https://inc42.com/buzz/table-space-gets-sebi-nod-for-%e2%82%b9800-cr-ipo/",
+   "date": "2026-12-10",
+   "source": "Inc42",
+   "label": "India · AI & Deeptech",
+   "snippet": "Table Space has received SEBI’s nod for an IPO comprising an ₹800 Cr fresh issue and an OFS of up to 6.5 Cr shares",
+   "lead": "Table Space has received SEBI’s nod for an IPO comprising an ₹800 Cr fresh issue and an OFS of up to 6.5 Cr shares. Debt repayment could ease Table Space’s financing burden, with finance costs reaching ₹469.1 Cr in FY26 while it remained loss-making. Table Space’s FY26 operating revenue rose 66.3% to ₹2,262.3 Cr, while its consolidated net loss narrowed to ₹403.4 Cr.",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/tablespace-feature-Image.jpeg",
+   "why": [
+    "IPO & Listing",
+    "Sizeable deal (about $84M)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "IPO & Listing",
+    "AI & Deeptech"
+   ],
+   "rank": 1,
+   "must_read": true
+  },
+  {
+   "desk": "Startups",
+   "score": 13,
+   "priority": 100,
    "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
    "date": "2026-12-10",
@@ -418,7 +443,7 @@
     "Funding",
     "AI & Deeptech"
    ],
-   "rank": 1,
+   "rank": 2,
    "must_read": true
   },
   {
@@ -442,7 +467,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 2,
+   "rank": 3,
    "must_read": true
   },
   {
@@ -466,7 +491,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 3,
+   "rank": 4,
    "must_read": true
   },
   {
@@ -489,7 +514,7 @@
    "tags": [
     "Agriculture & Food"
    ],
-   "rank": 4,
+   "rank": 5,
    "must_read": true
   },
   {
@@ -512,8 +537,8 @@
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Startups",
@@ -535,7 +560,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 6,
+   "rank": 7,
    "must_read": false
   },
   {
@@ -558,7 +583,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 7,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -581,7 +606,29 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 8,
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 92,
+   "title": "Nscale pauses Anthropic data centre build, drops $1.65bn acquisition",
+   "url": "https://sifted.eu/articles/nscale-pauses-anthropic-data-centre-build-drops-1-65bn-acquisition/",
+   "date": "2026-12-10",
+   "source": "Sifted",
+   "label": "Global · Other",
+   "snippet": "Nscale is pausing construction of its flagship data centre in West Virginia.",
+   "lead": "Nscale , the Nvidia -backed neocloud, is pausing construction of its flagship data centre in West Virginia while it tries to close financing for the project.",
+   "image": "https://content.sifted.eu/wp-content/uploads/2025/11/04154251/nscale-pic-3-1024x336.png",
+   "why": [
+    "Acquisition",
+    "Very large figure in headline (about $1,650M: round or valuation)"
+   ],
+   "tags": [
+    "Acquisition"
+   ],
+   "rank": 10,
    "must_read": false
   },
   {
@@ -603,31 +650,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 9,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 92,
-   "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-   "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-   "date": "2026-12-09",
-   "source": "TechCrunch",
-   "label": "Global · AI & Deeptech",
-   "snippet": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-   "lead": "AI robotics data startup Mecka has raised an $126 million Series C that values it at $1.4 billion led by Lightspeed Ventures , the company announced Tuesday. The newest funding has come just about two months after it closed a $60 million series B led by Sequoia. Mecka hopes to serve a critical function in the blossoming field of humanoid robotics and industrial machinery, which is to supply large tranches of data used to train the ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $1,400M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding",
-    "AI & Deeptech"
-   ],
-   "rank": 10,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -651,30 +674,6 @@
    "tags": [
     "Regulatory",
     "Banks & Financials"
-   ],
-   "rank": 11,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 92,
-   "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
-   "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/",
-   "date": "2026-12-08",
-   "source": "Inc42",
-   "label": "India · Fintech",
-   "snippet": "The announcement follows Inc42’s September report on slice’s plans to raise around $100 Mn at a valuation of $450 Mn to $465 Mn",
-   "lead": "slice has raised $100 Mn in a funding round led by Goodwater Capital and Neo Group, valuing it at $570 Mn The bank expects the funding and continued profitability to nearly double its net worth and support its AI banking push The round was raised in two tranches, with the first closing in September 2026 at a $450 Mn valuation and the second announced today",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/08/slice-soc.jpg",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $570M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding",
-    "Fintech"
    ],
    "rank": 12,
    "must_read": false
