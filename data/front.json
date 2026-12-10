@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-10",
- "built": "2026-12-10 06:38 IST",
+ "built": "2026-12-10 11:58 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25935.0,
-   "change_pct": 0.05,
-   "asof": "09 Dec 15:41 IST"
+   "value": 25866.0,
+   "change_pct": -0.37,
+   "asof": "10 Dec 11:58 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84407.0,
-   "change_pct": -0.08,
-   "asof": "09 Dec 15:42 IST"
+   "value": 84362.0,
+   "change_pct": -0.18,
+   "asof": "10 Dec 11:43 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.43,
-   "change_pct": -0.12,
-   "asof": "10 Dec 05:59 IST"
+   "value": 92.7,
+   "change_pct": 0.17,
+   "asof": "10 Dec 11:58 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 88.05,
-   "change_pct": -2.98,
-   "asof": "10 Dec 06:23 IST"
+   "value": 87.93,
+   "change_pct": -1.97,
+   "asof": "10 Dec 11:46 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3841.0,
-   "change_pct": 1.15,
-   "asof": "10 Dec 06:27 IST"
+   "value": 3798.0,
+   "change_pct": -0.11,
+   "asof": "10 Dec 11:48 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,8 +79,8 @@
  },
  "desks": {
   "Policy": {
-   "total": 492,
-   "new_today": 0,
+   "total": 494,
+   "new_today": 2,
    "items": [
     {
      "desk": "Policy",
@@ -167,7 +167,7 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 7,
+   "new_today": 12,
    "items": [
     {
      "desk": "Startups",
@@ -259,7 +259,7 @@
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 3,
+   "new_today": 9,
    "items": [
     {
      "desk": "Immigration",
@@ -305,34 +305,55 @@
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 0,
+   "new_today": 234,
    "items": [
     {
      "desk": "Advisory",
      "score": 11,
-     "priority": 92,
-     "title": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUdIB5gFBVV95cUxPV3JFNHZONzI3YURCU2hmQ0dxdUQ2Wi1qZ2d3Qkp2ZGtwWHFtYTJLVUhCa1FoYzFzUVBTRGtTWFhYRTdWQ05nLWVSQUtMRzliRWJwejRnMDVkRkhId0ZmcW1XWXlnYjVqcGNRRU93T08wRk1wdUpJcU45azExSzFVVVhnbkp4VVpQV05jRUFGS0dpY0N6alFkVkdnRFNTbFZ1T2xIN0w2ZXdmS3RUTGVXVFFidk9QcExNTUQyT2RQRllJdUxkNHhqdnU0MTBtQjRKalowT0V3WW5aNGtTRlBaT0JGUVlpUQ?oc=5",
-     "date": "2026-12-03",
-     "source": "bfsi.economictimes.indiatimes.com",
-     "label": "REITs & InvITs",
-     "snippet": "SEBI has revised the approval norms for privately listed InvITs, facilitating an easier conversion to public InvITs. The 75% approval requirement now pertains to total votes cast, enhancing unitholder participation.",
-     "lead": "We encourage you to review our Terms of Service , and Privacy Policy . By continuing, you agree to the Terms listed here. In case you want to opt out, please click \"Do Not Sell or Share My Personal Information\" link in the footer of this page. We won't sell or share your personal information to inform the ads you see. You may still see interest-based ads if your information is sold or shared by other companies or was sold or shared ...",
-     "image": "https://etimg.etb2bimg.com/thumb/msid-136420468,imgsize-49164,width-1200,height=627,overlay-etbfsi,resizemode-75/articles/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits.jpg",
+     "priority": 85,
+     "title": "Asian markets surge after US Fed rate hike; KOSPI leads with 2.50% jump",
+     "url": "https://www.cnbctv18.com/market/asian-markets-update-surges-after-us-fed-rate-hike-kospi-leads-with-2-50-jump-nikkei-hangseng-20051819.htm",
+     "date": "2026-12-10",
+     "source": "CNBC-TV18",
+     "label": "Global",
+     "snippet": "Confidence in technology stocks grew as Nvidia Corp. advanced more than 2.5% in extended trading after submitting its delayed financial statement. Broadcom Inc. rose 3.3% after forecasting revenue above analysts’ expectations.",
+     "lead": "Market Asian markets surge after US Fed rate hike; KOSPI leads with 2.50% jump By : CNBCTV18.com December 10, 2026 | 06:44 IST Edited by Juviraj Anchil Published On Dec 10, 2026 | 06:44 IST Last Updated On Dec 10, 2026 | 06:44 IST Twitter Whatsapp Facebook LinkedIn Copy Link Summary Asian stocks and bonds rose following comments from Federal Reserve Chair Kevin Warsh after a rate hike, boosting hopes that inflation can be contained ...",
+     "image": "https://images.cnbctv18.com/uploads/2026/05/bilder-87-2026-05-cb73e6533e16c3ded3de492815af42ad.jpg?im=FitAndFill,width=1200,height=675",
      "why": [
-      "REIT / InvIT news",
-      "Regulator: SEBI or RBI",
-      "Rule or framework change",
-      "Also covered by 3 other outlet(s)"
+      "Interest-rate decision",
+      "Global macro driver",
+      "Sharp market move"
      ],
      "tags": [
-      "REITs & InvITs"
+      "Global"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 11,
+     "priority": 85,
+     "title": "RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQdIB-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQQ?oc=5",
+     "date": "2026-12-04",
+     "source": "The Tribune",
+     "label": "Debt & Bonds",
+     "snippet": "Home, auto and education loans are likely to become costlier following the Reserve Bank of Indias (RBI) 50 basis point repo rate hike, while the 10-year government security (G-Sec) yield could rise to 7.35-7.40 per cent amid persistent inflationary pressures, Madhavankutty G, Chief Economist, Canara Bank, said.",
+     "lead": "\"The transmission is getting faster and faster. You will see that home loans, vehicle loans, education loans and all these components of retail lending will become costlier. They will become much more expensive,\" he said. He noted that retail-linked loans account for close to 60 per cent of the banking sector's lending, although the share varies across banks. \"In short, G-Sec yields will continue to have a hardening bias and the ...",
+     "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWM1OTk5YjAwLWVmZWEtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+     "why": [
+      "Regulator: SEBI or RBI",
+      "Interest-rate decision",
+      "Government bond yields",
+      "Also covered by 1 other outlet(s)"
+     ],
+     "tags": [
+      "Debt & Bonds"
      ]
     },
     {
      "desk": "Advisory",
      "score": 10,
-     "priority": 83,
+     "priority": 77,
      "title": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact",
      "url": "https://www.livemint.com/money/personal-finance/rbi-raises-repo-rate-by-50-bps-to-6-will-your-mutual-fund-portfolio-gain-or-lose-experts-decode-the-likely-impact-11796371919412.html",
      "date": "2026-12-04",
@@ -354,7 +375,7 @@
     {
      "desk": "Advisory",
      "score": 10,
-     "priority": 83,
+     "priority": 77,
      "title": "Real Estate And AIF Quotes On RBI MPC Announcement Today.",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeUdnQU1CQVhOaWdtbllxT2hjZXJ1dmRuZTA3RFhRR0RlbG45RFBfbTJJQm5xOGZ1SnA5ajlaMjFUSkJKRUtZN3gtczZxQkd1ckhkVmY0cm0yWW1fMmpaZEhkbmNQSFQ5SUtXNThLVDJjTTFpU3YtUjVieGpncW1Od2RNbDdGSVYxYjlfckVfbmJIUU0?oc=5",
      "date": "2026-12-04",
@@ -370,27 +391,6 @@
      ],
      "tags": [
       "AIF"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 10,
-     "priority": 83,
-     "title": "RBI's 50-bps rate hike puts bond yields in focus; further tightening, duration risks keep debt markets on",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOOU9GMnRyRWd6MU4yS2RmRktuS1NLLUZxM1ZOTV9tdUp6ZnlHTWJmcDR6dGtkS1g0Mm1IQXpGMkRFelFmZGZKd3Zzd3J0VHUwZjJ6eTUwemwtQWVZeXJ2eEpyS1A2YmgwTzZCdmRhaTY1RGJmNW52b0dOUTBGSWR3TTVOOUdOYmhia3NYS0tCV1J5Tmk0Zm1PR085cVRtelVoSW41cDFldjFDWXFGdkViNllwYVBtMW8tUU5QVThNOTlua1hQX0Z6dS1qTkFyNmRLSzR4TnNob1V4bGtuRE50dllraWhvM1YwbGJFRkhxNHlIWHpod2I5c2JWbUc5MHRaNG50MnFB0gGLAkFVX3lxTE1XLVdHVFVXeXg0cGxnTzdFRk84b3hmYXNMZ0NuTGI1RWVYb3owa2NKeXA3ZEs1SDBGTEdKUGFaNGhIT1NiQ3RMbXkweEJUQm1iYnZFYmpJOVl4UThCc3FieWVYckRGZmNOTEJRSTM5MGZ4T2RwS0tKOWRsREo3T0cweEI5N1V1d3JhbjBnWVlRQS1kTnlUV2daX1h5Y09kdmNMenFZMmlhX09SRk1GYmpBT0xqUk5KOU5ac3JnVW1tSkZvMGkxdjZLaTVlNnpjS0lSQXRsUVMzcmJzcFR4V21qMVotdzhJTVd0dnIzNDFDRmUxMTd3YjBWa0VwVGlLWnMzODVhaWRXLU51bw?oc=5",
-     "date": "2026-12-04",
-     "source": "The Economic Times",
-     "label": "Debt & Bonds",
-     "snippet": "The RBI",
-     "lead": "The Reserve Bank of India has proposed allowing banks to issue general-purpose bonds domestically to raise funds for lending and manage liquidity. The move will provide an alternative to deposits and existing infrastructure bonds. However, borrowing costs, investor demand and the proposed treatment under CRR and SLR requirements remain key considerations. Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share ...",
-     "image": "https://img.etimg.com/thumb/msid-136446225,width-1200,height-900,imgsize-199770,overlay-etmarkets/articleshow.jpg",
-     "why": [
-      "Regulator: SEBI or RBI",
-      "Interest-rate decision",
-      "Government bond yields"
-     ],
-     "tags": [
-      "Debt & Bonds"
      ]
     }
    ]
@@ -422,6 +422,54 @@
    "must_read": true
   },
   {
+   "desk": "Advisory",
+   "score": 13,
+   "priority": 100,
+   "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZnQzRGlwM1dndjBpb2lzWXJzMVRaWVNkVl80dlBtQmtIelNxYWh2N1lRRS1jVHVqUDVfSVV6RnpkNTBnMjUxMWNXaHowMVBHbnMyT3RoWHJ4ZEJXTUttOUhuZk9ISjRCYTZoMjJwRFgzcE5mUGNnOTZnUEdxRXFDV0w2ZldjQUhwVEFUQWh1ZHJUdkVVY0lWX3JIRkdMekhtdUpKbDU4MmZ3alFnOTB2WDdMM0Vfdw?oc=5",
+   "date": "2026-12-10",
+   "source": "Kitco",
+   "label": "Gold & Silver",
+   "snippet": "(Kitco NewsWire) - Spot gold and&nbsp;silver prices were sharply higher in late U.S. trading Wednesday, extending their recovery despite the Federal Reserve's decision to raise interest rates and…",
+   "lead": "(Kitco NewsWire) - Spot gold and silver prices were sharply higher in late U.S. trading Wednesday, extending their recovery despite the Federal Reserve's decision to raise interest rates and signal additional tightening in 2027. Gold climbed above $3,800.00 an ounce, while silver recorded substantially stronger percentage gains as renewed buying interest lifted precious metals. The advance came as Treasury yields declined following the ...",
+   "image": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
+   "why": [
+    "Interest-rate decision",
+    "Precious metals",
+    "Global macro driver",
+    "Sharp market move"
+   ],
+   "tags": [
+    "Gold & Silver"
+   ],
+   "rank": 2,
+   "must_read": true
+  },
+  {
+   "desk": "Advisory",
+   "score": 13,
+   "priority": 100,
+   "title": "Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGNSU0p5b0ZybmE2bkYzdkV0VnRJeEx3bnFJQTdpcEs2R0RZSGlvVVNncEljNDh0Y2NrNHRLalR0OVhEQTFYTjE2SVpBMVFCWWNFYVQxQmVOeUdSNDdRX3Zpb21XRTRhYW1IR2Z1cm5Cc2tPSE91SElfY2tYSWJzTVFTMTluMktfZGx4RnFoTkdpR21WOVBTTGozWUxReXdQaTN2dm9QZTNfRVhXWWhZRUZOY0JWQ3MtSWM4emRYb05iZw?oc=5",
+   "date": "2026-12-10",
+   "source": "Forbes",
+   "label": "Gold & Silver",
+   "snippet": "",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Interest-rate decision",
+    "Precious metals",
+    "Global macro driver",
+    "Sharp market move"
+   ],
+   "tags": [
+    "Gold & Silver"
+   ],
+   "rank": 3,
+   "must_read": true
+  },
+  {
    "desk": "Policy",
    "score": 16,
    "priority": 100,
@@ -441,7 +489,7 @@
    "tags": [
     "Agriculture & Food"
    ],
-   "rank": 2,
+   "rank": 4,
    "must_read": true
   },
   {
@@ -464,7 +512,7 @@
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 3,
+   "rank": 5,
    "must_read": true
   },
   {
@@ -487,8 +535,8 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 4,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Startups",
@@ -509,54 +557,6 @@
    ],
    "tags": [
     "IPO & Listing"
-   ],
-   "rank": 5,
-   "must_read": true
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 100,
-   "title": "CAS chaos continues! Sensex briefly plunges 600 points, but Nifty spikes 135 points as Sebi’s new rules face first expiry test",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/cas-chaos-continues-sensex-briefly-plunges-600-points-nifty-spikes-135-points-as-sebis-new-rules-face-first-expiry-test/articleshow/136557063.cms",
-   "date": "2026-12-08",
-   "source": "Economic Times",
-   "label": "Regulatory",
-   "snippet": "Indian equity benchmarks ended mixed on Tuesday as Sebi’s revised closing auction session (CAS) underwent its first weekly expiry-day test. Sensex plunged over 600 points before recovering most losses, while Nifty briefly surged 135 points past 26,050 before giving up much of its gains.",
-   "lead": "Listen The Indian stock market saw a mixed closing on Tuesday after Sensex saw a sharp plunge while Nifty sharply spiked during the closing auction session as market regulator SEBI’s new rules ran their first expiry day test. As per the new rules introduced by Sebi, the closing auction session (CAS) began at 3.30 pm, during which both Nifty and Sensex were trading in the green with marginal gains. Immediately after the session began, ...",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-188368,resizemode-75,msid-136557063/markets/stocks/news/cas-chaos-continues-sensex-briefly-plunges-600-points-nifty-spikes-135-points-as-sebis-new-rules-face-first-expiry-test.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Rule or framework change",
-    "Sharp market move",
-    "Also covered by 2 other outlet(s)"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
-   "rank": 6,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 100,
-   "title": "RBI Raises Repo Rate by 50bps to 6%, Retains Calibrated Tightening Stance",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYUtNa18zMWkxWTBqRXI0MFVxVWl2ZVNtbml6NUYweHhoTkYxR3JQWXptSGs4RFJwT1dZRWNvRkpCYWRkYlVmOTBYZmE1djFPaHZhUFJ0cUhSU0tCVjdUWi1YV210X1pTMFFMOFAtZXF4TkxMM2xJbks3S2xLcWlFT0tRS1diOGVadkJrM3pRM25RbjQ4czlGV2VDMzIxNlgzNXNVRXlVNGQwSzk2aW8wQ2Fvc2l6dUszSE9uZFc1UW9EWGpx?oc=5",
-   "date": "2026-12-04",
-   "source": "Moneylife",
-   "label": "Regulatory",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "New product or fund",
-    "Also covered by 5 other outlet(s)"
-   ],
-   "tags": [
-    "Regulatory"
    ],
    "rank": 7,
    "must_read": false
@@ -631,6 +631,31 @@
    "must_read": false
   },
   {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 92,
+   "title": "FD interest rate comparison: 6 banks hike fixed deposit rates after RBI raises repo rate; check full list",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOczVGb2l2emFwWVdQclhIbTBSbEdwdWNDSXlsSGh5MDFLemZkYUxFaXBkdmlzRTRnQXdaWWRPODJFaHd6MVJlVmcxdE55dFdKSmhxZk51R3JKeDZyRUlMWkJxcGhycU9vZWhCQnRqX3g3SW9tZFVQVklZZUFhRDR0R3RDcW5MZzNyTVpWRXhRVURWdjJhZ0Zwa3dSZmdPczBTVWs3Q19PaXV6ek43djljNjlTclNCVGdNVWZaT3gxX2tkam9CUDI4STVXSXZnRzU3aDB0YzNnQ2NaUTVTTzE2ZnlFUEo3RDh5c3RXWmFlZ1hwRDRDRjlF0gH8AUFVX3lxTE43c19sdndBLUl4V3pMNHE4ZTZ5QTlKcTFETmVHNHJoU0tiNml6TmpxNUFtWnNJM05oWHMtX3UwRGZyZTVUZW1EVHNQQ2VfY1JFc2dKVUpvUUwtR3pXMUlLeEtMUXUwQWo4dEwtRjA3WHZoZ2s5dTI3S1ZkN0YxTkd4cGhibU5CYzVlamJhRXRNb0toYi1NaUtKbHd0Y3MtMk5lUWQtZlBmdU50OEZSUjdwanEzWDVsal95a2dkdTZwOFhTeUV2MXRJaHljbU50SWpXSWlVZHBWbGYtWUo3cEpXU1NpN1RuXzNVTHFyYk1vbHRxcnotdGJCTnFEQQ?oc=5",
+   "date": "2026-12-09",
+   "source": "ET Now",
+   "label": "Regulatory",
+   "snippet": "FD interest rate comparison: After the RBI increased the repo rate by 50 basis points to 6%, various banks such as Bank of Maharashtra, UCO Bank, ICICI Bank and three other lenders have revised FD interest rates after the December 4 RBI MPC decision. Check which banks among these are offering the highest FD rates.",
+   "lead": "FD interest rate comparison: 6 banks hike fixed deposit rates after RBI raises repo rate; check full list Get the latest financial news and personalised updates to stay ahead of the rest! Stock Market Outlook: बाजार में जारी रह सकती है सुस्ती, Nifty के लिए 26,050 और Sensex के लिए 85,000 अहम लेवल",
+   "image": "https://images.etnownews.com/thumb/msid-156640343,thumbsize-1929802,width-1280,height-720,resizemode-75/156640343.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "New product or fund",
+    "Also covered by 1 other outlet(s)"
+   ],
+   "tags": [
+    "Regulatory",
+    "Banks & Financials"
+   ],
+   "rank": 11,
+   "must_read": false
+  },
+  {
    "desk": "Startups",
    "score": 12,
    "priority": 92,
@@ -651,79 +676,31 @@
     "Funding",
     "Fintech"
    ],
-   "rank": 11,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 92,
-   "title": "Gold Trading Alert: Gold Prices Surge Then Retreat! As the Countdown to Fed Rate Hikes Coincides with a Central Bank Gold-Buying Spree, Institutions Still Target $5,000",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3lxdnFnV2lCaDhRR2h0Y0IyZmRiM0xiTnp4MEp6QXhUR0laVW1xWlhCaTBYWVFLWWNYT29wbWtPT2o1dWpQZVRlV1BmR0M5blZfazROTGhlN0FIX1RNTHNCQmxKYTZiRWlJX08tbmNzN0daYWstdFp1dV8yMjBMUk90b01jcWFVMWFLUUFzTVZ3cGJLVUhzQnpoQ0FNMFB2RlE?oc=5",
-   "date": "2026-12-08",
-   "source": "Moomoo",
-   "label": "Gold & Silver",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Interest-rate decision",
-    "Precious metals",
-    "Global macro driver",
-    "Sharp market move"
-   ],
-   "tags": [
-    "Gold & Silver"
-   ],
    "rank": 12,
    "must_read": false
   },
   {
    "desk": "Advisory",
-   "score": 11,
+   "score": 12,
    "priority": 92,
-   "title": "Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3BOZ3FmRW5nU2NLdnZHYmZMNGlxczRYMFljc2ZWVFZXbXNwZ0h4dEVBblpGZ19ORE85b2Zwdm5uZW1TbDVUVHd3dUoxMHIxWFlYT1VXOVpCdzJxMFpxY2lWbXN5ckszckstRmxBSnhJM2poX2d1WjNUbWJZQlVQQ3hFVEFDZGRHOF9EcHZfTHN1QnpocW9SZ0lJZTg4VEx5dlE?oc=5",
-   "date": "2026-12-04",
-   "source": "https://ascendants.in/",
-   "label": "Gold & Silver",
-   "snippet": "Gold falls over ₹3,500 and silver drops nearly ₹9,500 per kg as RBI's rate hike and a stronger dollar pressure bullion prices.",
-   "lead": "Gold Falls ₹3,500, Silver Crashes Nearly ₹9,500 as RBI Rate Hike and Strong Dollar Hit Bullion Om Singh | December 4 | My Money , Spotlight Share Gold and silver prices witnessed a sharp decline in domestic and international markets, with gold falling more than ₹3,500 and silver losing nearly ₹9,500 per kg on the Multi Commodity Exchange (MCX). The sell-off followed the Reserve Bank of India’s (RBI) 50-basis-point repo rate hike and a ...",
-   "image": "https://ascendants.in/wp-content/uploads/2026/12/gold-and-silver.jpg",
+   "title": "CAS chaos continues! Sensex briefly plunges 600 points, but Nifty spikes 135 points as Sebi’s new rules face first expiry test",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/cas-chaos-continues-sensex-briefly-plunges-600-points-nifty-spikes-135-points-as-sebis-new-rules-face-first-expiry-test/articleshow/136557063.cms",
+   "date": "2026-12-08",
+   "source": "Economic Times",
+   "label": "Regulatory",
+   "snippet": "Indian equity benchmarks ended mixed on Tuesday as Sebi’s revised closing auction session (CAS) underwent its first weekly expiry-day test. Sensex plunged over 600 points before recovering most losses, while Nifty briefly surged 135 points past 26,050 before giving up much of its gains.",
+   "lead": "Listen The Indian stock market saw a mixed closing on Tuesday after Sensex saw a sharp plunge while Nifty sharply spiked during the closing auction session as market regulator SEBI’s new rules ran their first expiry day test. As per the new rules introduced by Sebi, the closing auction session (CAS) began at 3.30 pm, during which both Nifty and Sensex were trading in the green with marginal gains. Immediately after the session began, ...",
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-188368,resizemode-75,msid-136557063/markets/stocks/news/cas-chaos-continues-sensex-briefly-plunges-600-points-nifty-spikes-135-points-as-sebis-new-rules-face-first-expiry-test.jpg",
    "why": [
     "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Precious metals",
-    "Sharp market move"
+    "Rule or framework change",
+    "Sharp market move",
+    "Also covered by 2 other outlet(s)"
    ],
    "tags": [
-    "Gold & Silver"
+    "Regulatory"
    ],
    "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 92,
-   "title": "RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQdIB-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQQ?oc=5",
-   "date": "2026-12-04",
-   "source": "The Tribune",
-   "label": "Debt & Bonds",
-   "snippet": "Home, auto and education loans are likely to become costlier following the Reserve Bank of Indias (RBI) 50 basis point repo rate hike, while the 10-year government security (G-Sec) yield could rise to 7.35-7.40 per cent amid persistent inflationary pressures, Madhavankutty G, Chief Economist, Canara Bank, said.",
-   "lead": "\"The transmission is getting faster and faster. You will see that home loans, vehicle loans, education loans and all these components of retail lending will become costlier. They will become much more expensive,\" he said. He noted that retail-linked loans account for close to 60 per cent of the banking sector's lending, although the share varies across banks. \"In short, G-Sec yields will continue to have a hardening bias and the ...",
-   "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWM1OTk5YjAwLWVmZWEtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Government bond yields",
-    "Also covered by 1 other outlet(s)"
-   ],
-   "tags": [
-    "Debt & Bonds"
-   ],
-   "rank": 14,
    "must_read": false
   },
   {
@@ -746,6 +723,29 @@
    ],
    "tags": [
     "Banking & Rates"
+   ],
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 85,
+   "title": "Asia markets stage relief rally after US Fed rate hike; Sensex, Nifty in focus",
+   "url": "https://www.livemint.com/market/stock-market-news/asia-markets-stage-relief-rally-after-us-fed-rate-hike-sensex-nifty-in-focus-11796865946452.html",
+   "date": "2026-12-10",
+   "source": "Mint",
+   "label": "Global",
+   "snippet": "Overnight, the US Federal Reserve lifted its policy rate by 25 bps to a 4.00% to 4.25% range in a unanimous decision and signalled more increases next year.",
+   "lead": "A television station broadcasts US Federal Reserve Kevin Warsh speaking after a Federal Open Market Committee meeting as a trader works on the floor of the New York Stock Exchange (NYSE) in New York on Wednesday, 9 December 2026. ( Bloomberg ) Stocks gained at the start of Asian trading Thursday after the US Federal Reserve hiked interest rates as expected and Nvidia released a delayed quarterly report, with bullish forecasts from AI ...",
+   "image": null,
+   "why": [
+    "Interest-rate decision",
+    "Global macro driver",
+    "Sharp market move"
+   ],
+   "tags": [
+    "Global"
    ],
    "rank": 15,
    "must_read": false
