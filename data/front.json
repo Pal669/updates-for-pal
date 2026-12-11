@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-10",
- "built": "2026-12-10 20:20 IST",
+ "edition": "2026-12-11",
+ "built": "2026-12-11 09:21 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,80 +12,80 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25719.0,
-   "change_pct": -0.94,
-   "asof": "10 Dec 15:41 IST"
+   "value": 25661.0,
+   "change_pct": -0.23,
+   "asof": "11 Dec 09:21 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 83968.0,
-   "change_pct": -0.64,
+   "value": 83840.0,
+   "change_pct": -0.8,
    "asof": "10 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.66,
-   "change_pct": 0.12,
-   "asof": "10 Dec 20:20 IST"
+   "value": 92.7,
+   "change_pct": 0.22,
+   "asof": "11 Dec 09:21 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 90.67,
-   "change_pct": 1.08,
-   "asof": "10 Dec 20:10 IST"
+   "value": 88.36,
+   "change_pct": -2.02,
+   "asof": "11 Dec 09:10 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3797.0,
-   "change_pct": -0.12,
-   "asof": "10 Dec 20:10 IST"
+   "value": 3672.0,
+   "change_pct": -1.98,
+   "asof": "11 Dec 09:11 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 4.98,
-   "change_pct": 0.85,
-   "asof": "10 Dec 20:05 IST"
+   "value": 4.93,
+   "change_pct": -0.16,
+   "asof": "11 Dec 01:29 IST"
   }
  ],
  "features": {
   "startup_file": {
-   "company": "Aakash Educational Services",
-   "tagline": "Test-prep coaching chain owned by BYJU'S parent",
-   "what": "Gurugram-based test-prep brand for engineering and medical entrance exams, owned by BYJU'S parent Think & Learn since its 2021 acquisition.",
+   "company": "Curefoods and Rebel Foods",
+   "tagline": "Cloud-kitchen and restaurant-brand operators",
+   "what": "Curefoods runs brands such as EatFit, Nomad Pizza, Sharief Bhai Biryani, CakeZone, Frozen Bottle and Krispy Kreme (India rights acquired last year), with 500+ kitchens in 70 cities. Rebel Foods runs Faasos, Behrouz Biryani, Oven Story, Sweet Truth and 20+ other brands across 10 countries.",
    "how": [
-    "Coaching fees: Rs 1,956.2 Cr of Rs 2,040.5 Cr operating revenue in FY26 (about 96%, computed).",
-    "Franchisee revenue: Rs 84.4 Cr, up 4% (about 4%, computed)."
+    "Both report 'operating revenue' from operating cloud kitchens and restaurant chains, i.e. selling food under their own brands.",
+    "The article gives no split between delivery, dine-in or other channels."
    ],
-   "watch": "The smaller loss came from one-off accounting gains, not from the business growing: revenue is flat. Ownership is entangled in the BYJU'S group's disputes: Byju Raveendran proposed relinquishing his claimed interest in 17.89 Mn Aakash shares to settle Qatar Holding's arbitration claim of over $235 Mn; lenders (Global TLB lenders via GLAS Trust) are reportedly in advanced talks for a 30% stake valuing Aakash at about $2 Bn.",
-   "sector": "Edtech & Skills",
+   "watch": "Growth is above 20% but both still lose money. Rebel is narrowing losses; Curefoods' loss grew in absolute terms.",
+   "sector": "Commerce & D2C",
    "region": "India",
-   "url": "https://inc42.com/buzz/aakash-trims-fy26-loss-by-16-to-%e2%82%b9186-5-cr-top-line-flat-at-%e2%82%b92040-cr/"
+   "url": "https://economictimes.indiatimes.com/tech/technology/curefoods-revenue-grows-23-yoy-rebel-foods-revenue-up-20/articleshow/134338278.cms"
   },
   "country": {
-   "id": "netherlands",
-   "name": "Netherlands",
-   "trend": "Tightening proposed (citizenship 5 to 10 years)",
-   "pr": "Permanent residence or EU long-term residence after 5 years of continuous lawful residence.",
-   "citizenship": "Today: 5 years and A2 Dutch. The cabinet sent a bill to extend this to 10 years for consultation on 26 September 2025; it was aimed at parliament in Q3 2026. As of 14 September 2026 it is not law. The Netherlands generally requires giving up other citizenship (general knowledge), which India requires anyway.",
-   "pro": "5-year PR clock.",
-   "con": "Real risk citizenship doubles to 10 years; timing and transition rules unknown.",
-   "watch": "Whether the 10-year naturalisation bill reaches parliament"
+   "id": "switzerland",
+   "name": "Switzerland",
+   "trend": "Stable (population-cap vote rejected 14 June 2026)",
+   "pr": "C permit after 10 years for most non-EU nationals. The 5-year fast track applies only to certain nationalities (reported: US, Canada, UK), not India.",
+   "citizenship": "Needs the C permit or eligibility for it, typically 10 years of residence, plus canton and municipality conditions (general knowledge). Switzerland allows dual citizenship (general knowledge).",
+   "pro": "Highest pay levels and a global wealth-management centre (general knowledge).",
+   "con": "Quota system: only about 8,500 third-country places a year across the whole country.",
+   "watch": "Annual quota announcements for 2027"
   }
  },
  "desks": {
   "Policy": {
    "total": 504,
-   "new_today": 12,
+   "new_today": 0,
    "items": [
     {
      "desk": "Policy",
-     "score": 11,
-     "priority": 69,
+     "score": 10,
+     "priority": 67,
      "title": "Cabinet approves India’s ratification of the Agreement on United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction (BBNJ Agreement), Biodiversity Beyond National Jurisdiction (BBNJ) Agreement",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347874",
      "date": "2026-12-10",
@@ -103,8 +103,8 @@
     },
     {
      "desk": "Policy",
-     "score": 11,
-     "priority": 69,
+     "score": 10,
+     "priority": 67,
      "title": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
      "date": "2026-12-10",
@@ -124,8 +124,8 @@
     },
     {
      "desk": "Policy",
-     "score": 11,
-     "priority": 69,
+     "score": 10,
+     "priority": 67,
      "title": "Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346886",
      "date": "2026-12-08",
@@ -144,8 +144,8 @@
     },
     {
      "desk": "Policy",
-     "score": 11,
-     "priority": 69,
+     "score": 10,
+     "priority": 67,
      "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
      "date": "2026-12-08",
@@ -167,23 +167,24 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 33,
+   "new_today": 4,
    "items": [
     {
      "desk": "Startups",
      "score": 12,
      "priority": 92,
-     "title": "Elevation Capital Again Sells Paytm Shares Worth Nearly ₹2,000 Cr",
-     "url": "https://inc42.com/buzz/elevation-capital-again-sells-paytm-shares-worth-nearly-%e2%82%b92000-cr/",
-     "date": "2026-12-10",
-     "source": "Inc42",
+     "title": "OYO sets IPO price brand at Rs 12-13, eyes Rs 23,000 cr valuation",
+     "url": "https://www.medianama.com/2026/12/223-oyo-ipo-price-band-rs-12-13-valuation/",
+     "date": "2026-12-08",
+     "source": "MediaNama",
      "label": "India · Other",
-     "snippet": "Venture capital firm Elevation Capital yesterday sold Paytm shares worth ₹1,999.7 Cr via multiple open-market transactions.",
-     "lead": "As per NSE data, the investment firm, via its three affiliates sold nearly 1.2 Cr shares of the fintech giant at ₹1709.15 each to rake in the amount The block deals come as Elevation Capital looks to book profits amid a surge in Paytm’s stock, which has rallied more than 60% in the past six months The shares that flooded the market were picked up by BNP Paribas, Ghisallo Master Fund, Goldman Sachs, ICICI Prudential Mutual Fund, among ...",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Paytm-news-follow-up-social.jpg",
+     "snippet": "OYO parent PRISM Life has set a price band of Rs 12-13 per share for its Rs 3,350 crore IPO, valuing the company at Rs 23,000 crore.",
+     "lead": "PRISM Life, the parent company of hospitality startup OYO, has set a price band of Rs 12 to Rs 13 per equity share for its upcoming Rs 3,350 crore initial public offering (IPO). At the upper end of the price band, the company is seeking a valuation of around Rs 23,000 crore (roughly $2.5 billion), its red herring prospectus (RHP) showed . The proposed IPO comprises a fresh issue of equity shares worth up to Rs 3,350 crore, with no ...",
+     "image": "https://www.medianama.com/wp-content/uploads/2020/10/oyo-rooms-cmn1.jpg.jpg",
      "why": [
       "IPO & Listing",
-      "Large deal (about $211M)"
+      "Very large figure in headline (about $2,421M: round or valuation)",
+      "Valuation, listing or profitability signal"
      ],
      "tags": [
       "IPO & Listing"
@@ -193,65 +194,62 @@
      "desk": "Startups",
      "score": 12,
      "priority": 92,
-     "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-     "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-     "date": "2026-12-09",
-     "source": "TechCrunch",
-     "label": "Global · AI & Deeptech",
-     "snippet": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-     "lead": "AI robotics data startup Mecka has raised an $126 million Series C that values it at $1.4 billion led by Lightspeed Ventures , the company announced Tuesday. The newest funding has come just about two months after it closed a $60 million series B led by Sequoia. Mecka hopes to serve a critical function in the blossoming field of humanoid robotics and industrial machinery, which is to supply large tranches of data used to train the ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $1,400M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding",
-      "AI & Deeptech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 12,
-     "priority": 92,
-     "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
-     "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/",
+     "title": "Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation",
+     "url": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/",
      "date": "2026-12-08",
      "source": "Inc42",
-     "label": "India · Fintech",
-     "snippet": "The announcement follows Inc42’s September report on slice’s plans to raise around $100 Mn at a valuation of $450 Mn to $465 Mn",
-     "lead": "slice has raised $100 Mn in a funding round led by Goodwater Capital and Neo Group, valuing it at $570 Mn The bank expects the funding and continued profitability to nearly double its net worth and support its AI banking push The round was raised in two tranches, with the first closing in September 2026 at a $450 Mn valuation and the second announced today",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/08/slice-soc.jpg",
+     "label": "India · Other",
+     "snippet": "Jungle-backed Atomberg has set its ₹1,329 Cr IPO price band at ₹120-127 per share, valuing the consumer appliances maker at nearly ₹6,969 Cr.",
+     "lead": "Atomberg has set a ₹120–₹127 price band for its ₹1,329.4 Cr IPO, which opens on December 11. The fresh capital will fund debt repayment, marketing, and R&D, while seven existing investors will sell shares. Atomberg is targeting a ₹6,968.8 Cr valuation at the upper end. Its cofounders will not sell shares through the IPO.",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Atomberg-Financials-social-1.png",
      "why": [
-      "Funding",
-      "Very large figure in headline (about $570M: round or valuation)",
+      "IPO & Listing",
+      "Very large figure in headline (about $752M: round or valuation)",
       "Valuation, listing or profitability signal"
      ],
      "tags": [
-      "Funding",
-      "Fintech"
+      "IPO & Listing"
      ]
     },
     {
      "desk": "Startups",
      "score": 12,
      "priority": 92,
-     "title": "Exclusive: Firstclub Eyes $100 Mn Round At Over $500 Mn Valuation, Naver Set To Invest",
-     "url": "https://inc42.com/buzz/exclusive-firstclub-eyes-100-mn-round-doubles-valuation-to-500-mn-plus-naver-to-join/",
-     "date": "2026-12-08",
+     "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
+     "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
+     "date": "2026-12-04",
+     "source": "YourStory",
+     "label": "India · Other",
+     "snippet": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion.",
+     "lead": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion. Team YS 17727 Stories Friday December 04, 2026 , 3 min Read InCred Holdings, the parent company of lending unicorn InCred Finance, has fixed the price band for its initial public offering (IPO) at Rs 123-130 per share, seeking ...",
+     "image": "https://images.yourstory.com/cs/wordpress/2017/06/Bhupi_1.jpg",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $1,000M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "Meesho Bulk Deals: Elevation Capital, Peak XV Partners Sell Shares Worth ₹1,866 Cr",
+     "url": "https://inc42.com/buzz/meesho-bulk-deals-elevation-capital-peak-xv-partners-sell-shares-worth-%e2%82%b91866-cr/",
+     "date": "2026-12-10",
      "source": "Inc42",
      "label": "India · Commerce & D2C",
-     "snippet": "FirstClub is in talks to raise around $100 Mn at a valuation of over $515 Mn, with South Korea’s Naver expected to participate",
-     "lead": "Founded in 2024 by former Cleartrip CEO and Flipkart executive Ayyappan R, FirstClub operates a curated grocery platform focused on premium products. Its pitch centres on product selection and quality checks alongside delivery convenience, putting it in competition with Blinkit, Swiggy Instamart, and Zepto. At the time of its Series B announcement in June, FirstClub offered around 4,000 products, roughly a third of the assortment ...",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/09/firstclub-funding-social-.png",
+     "snippet": "Meesho’s backers Elevation Capital and Peak XV cumulatively sold 7 Cr shares of the ecommerce major via block deals today worth ₹1,865.6 Cr",
+     "lead": "Meesho’s early backers Elevation Capital and Peak XV cumulatively sold 7 Cr shares of listed ecommerce major via block deals today worth ₹1,865.6 Cr The transactions were executed marginally higher to the stock’s last closing price of ₹265.40 on the NSE on Thursday The shares were lapped up by Bajaj Life Insurance, Citigroup, Fidelity, Motilal Oswal Mutual Fund, Morgan Stanley and Goldman Sachs",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/meesho-bulk-deal-social-.png",
      "why": [
-      "Funding",
-      "Very large figure in headline (about $500M: round or valuation)",
-      "Valuation, listing or profitability signal"
+      "IPO & Listing",
+      "Large deal (about $196M)"
      ],
      "tags": [
-      "Funding",
+      "IPO & Listing",
       "Commerce & D2C"
      ]
     }
@@ -259,58 +257,81 @@
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 28,
+   "new_today": 11,
    "items": [
     {
      "desk": "Immigration",
      "score": 6,
-     "priority": 60,
-     "title": "France | New immigration rules; minimum wage increase effective Dec. 1",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc013WWh6bFZSZmZlb0o1c3duanRNZk10RmkwaDZuanZiZ1lXbktqcEdZQ04wUzVLLUdtWVA4T0dGUVJlRWprdm9VRHVVT0ZaZnFWVDcwLUJFaXhLQzNWeXplbUNnbnhJSkkzNmROZHZiQXhsYk1GX2hIcmdKa1N4QmoyRk4tU2RueFdaM1NfbE5ucDFpd1RtLS10eEp3NUU1SllIbGpiSQ?oc=5",
-     "date": "2026-12-10",
-     "source": "BAL Immigration Law",
-     "label": "France",
-     "snippet": "France has implemented changes to its employment-based immigration rules and minimum wage. The new immigration rules took effect Oct. 30, 2026, and the",
-     "lead": "France has implemented changes to its employment-based immigration rules and minimum wage. The new immigration rules took effect Oct. 30, 2026, and the increase in the minimum wage took effect Dec. 1, 2026. Residence permits and employer changes: The standard residence permit decision period has been reduced from four months to 90 days, while the general restriction on changing employers after initial work authorization has been ...",
-     "image": "https://www.bal.com/wp-content/uploads/BAL-Library-News-Countries-2025-1120x336-France-web-scaled.webp",
+     "priority": 55,
+     "title": "Denmark new work permit route 2027 for Indians: Collective Agreement Scheme from January 1, 2027 for 16 countries",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUTFhbDNROTE3MDZtYWJaaFZOekYzU1dEUVgwdlUxeHhXX21xenlldzluODJhSXM0Tm1ndWZMbEd3VkhNZ1dCNjJCS1ZVblIxQUxFTF81YTJVLU82T3VVQVRleElXM3Blc1pPRWpmekpsd09GMlp5czEtVFNKWnB4WlpTV2R0cHZhNmxTNFFhV29scU9aWXRKc216U3AtTUYxZ0U2RDB1MElha25YaWs4Y0tiM0hKbExZYV9YWTZZWmhGLURjemVDRnRXZDJjV1k1TnZFclVnMV9VRUVyU1RBaHpyeHhEdTJKRDhpS0R3TlM0OFRIWFdpV2R4eE9WOVkyUnU0?oc=5",
+     "date": "2026-12-09",
+     "source": "Education Times",
+     "label": "Denmark",
+     "snippet": "Denmark will open a new work permit route on January 1, 2027.",
+     "lead": "Denmark will open a new work permit route on January 1, 2027. It lets certified employers hire workers from India and 15 other countries under a scheme tied to collective labour agreements. The Collective Agreement-Based Business Scheme, also called the Certified Employer Scheme, gives Danish companies another way to recruit from overseas. For Indian professionals it adds an option, but it is not a general relaxation of Denmark's ...",
+     "image": "https://static.toiimg.com/thumb/msid-136578431,width-1280,height-720,imgsize-178680,resizemode-6,y_pad-600/photo.jpg",
      "why": [
-      "Salary threshold change"
+      "Affects work visas",
+      "Mentions India or Indians"
      ],
      "tags": [
-      "Salary threshold",
-      "France"
+      "Work visa",
+      "Denmark"
      ]
     },
     {
      "desk": "Immigration",
      "score": 6,
-     "priority": 60,
-     "title": "SEOULFUL JOURNEYS | South Korea announces visa-free entry for Filipino tour groups in 2027",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZTBIVmtZS0ozQlJPOTQ1ZTZJcGJMTlNQUkpiVjNjSVJ4RmtQRWxpR2dMVWVycDE4UU9mZ0JlbWxGT0syNzRsUkw4S1gzdnZxQzlGVnVjbWQ0UlJ2TjVSQlhnbVN4dU1Ud0N0M0psVU9LbmpqR0RadVV3d0FubktxREVBZmNjRHd3YmlMQVdqNGE3ODBOMU1yRUs2UTFIRm1vdXpkNFh3Vm1kdUJXc1N6a190YThjZjFVVXlwa1NfRUxYNWd2dFFBT0t3?oc=5",
-     "date": "2026-12-08",
-     "source": "BusinessMirror",
-     "label": "South Korea",
-     "snippet": "",
-     "lead": "",
-     "image": null,
+     "priority": 55,
+     "title": "Netherlands | New immigration fees and salary thresholds effective Jan. 1, 2027",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXJxUWRuM3k3YWNubjQ4aWNBMVdPc1czYXBkdVZSRnRZVEh3ZDNpdEsySUhLTTZyTHFWenVyb3ZreVRZeC1GRjB4dndweWhPZnBoeXNTMXpvZDZZamRjNUpDYXkwR2E3bWpCMjJBOHdhSzVGLWQ1Ri1uRGZacUx3Qk5pR20wRGpoQjQxMmhOWFhkakdIVXJrZ0RIWldsWTVzdTg3Z1dKQ19VWDJnbXloREFhRQ?oc=5",
+     "date": "2026-12-09",
+     "source": "BAL Immigration Law",
+     "label": "Netherlands",
+     "snippet": "The Netherlands will adjust immigration application fees and minimum salary thresholds for certain employment-based residence permits, effective Jan. 1,",
+     "lead": "The Netherlands will adjust immigration application fees and minimum salary thresholds for certain employment-based residence permits, effective Jan. 1, 2027. Application fees will change for several employment-based residence permit categories, including highly skilled migrants, EU Blue Card holders and intracompany transferees. Employers can review the updated application fee table in the Dutch Government Gazette. Minimum salary ...",
+     "image": "https://www.bal.com/wp-content/uploads/BAL-Library-News-Countries-2025-1120x336-Netherlands-scaled.jpg",
      "why": [
-      "Announces a change",
-      "Major story (8 headlines that day)"
+      "Salary threshold change",
+      "Announces a change"
      ],
      "tags": [
-      "South Korea"
+      "Salary threshold",
+      "Netherlands"
      ]
     }
    ]
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 234,
+   "new_today": 0,
    "items": [
     {
      "desk": "Advisory",
-     "score": 11,
-     "priority": 85,
+     "score": 10,
+     "priority": 83,
+     "title": "Asia markets stage relief rally after US Fed rate hike; Sensex, Nifty in focus",
+     "url": "https://www.livemint.com/market/stock-market-news/asia-markets-stage-relief-rally-after-us-fed-rate-hike-sensex-nifty-in-focus-11796865946452.html",
+     "date": "2026-12-10",
+     "source": "Mint",
+     "label": "Global",
+     "snippet": "Overnight, the US Federal Reserve lifted its policy rate by 25 bps to a 4.00% to 4.25% range in a unanimous decision and signalled more increases next year.",
+     "lead": "A television station broadcasts US Federal Reserve Kevin Warsh speaking after a Federal Open Market Committee meeting as a trader works on the floor of the New York Stock Exchange (NYSE) in New York on Wednesday, 9 December 2026. ( Bloomberg ) Stocks gained at the start of Asian trading Thursday after the US Federal Reserve hiked interest rates as expected and Nvidia released a delayed quarterly report, with bullish forecasts from AI ...",
+     "image": null,
+     "why": [
+      "Interest-rate decision",
+      "Global macro driver",
+      "Sharp market move"
+     ],
+     "tags": [
+      "Global"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 10,
+     "priority": 83,
      "title": "Asian markets surge after US Fed rate hike; KOSPI leads with 2.50% jump",
      "url": "https://www.cnbctv18.com/market/asian-markets-update-surges-after-us-fed-rate-hike-kospi-leads-with-2-50-jump-nikkei-hangseng-20051819.htm",
      "date": "2026-12-10",
@@ -330,30 +351,8 @@
     },
     {
      "desk": "Advisory",
-     "score": 11,
-     "priority": 85,
-     "title": "RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQdIB-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQQ?oc=5",
-     "date": "2026-12-04",
-     "source": "The Tribune",
-     "label": "Debt & Bonds",
-     "snippet": "Home, auto and education loans are likely to become costlier following the Reserve Bank of Indias (RBI) 50 basis point repo rate hike, while the 10-year government security (G-Sec) yield could rise to 7.35-7.40 per cent amid persistent inflationary pressures, Madhavankutty G, Chief Economist, Canara Bank, said.",
-     "lead": "\"The transmission is getting faster and faster. You will see that home loans, vehicle loans, education loans and all these components of retail lending will become costlier. They will become much more expensive,\" he said. He noted that retail-linked loans account for close to 60 per cent of the banking sector's lending, although the share varies across banks. \"In short, G-Sec yields will continue to have a hardening bias and the ...",
-     "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWM1OTk5YjAwLWVmZWEtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
-     "why": [
-      "Regulator: SEBI or RBI",
-      "Interest-rate decision",
-      "Government bond yields",
-      "Also covered by 1 other outlet(s)"
-     ],
-     "tags": [
-      "Debt & Bonds"
-     ]
-    },
-    {
-     "desk": "Advisory",
      "score": 10,
-     "priority": 77,
+     "priority": 83,
      "title": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact",
      "url": "https://www.livemint.com/money/personal-finance/rbi-raises-repo-rate-by-50-bps-to-6-will-your-mutual-fund-portfolio-gain-or-lose-experts-decode-the-likely-impact-11796371919412.html",
      "date": "2026-12-04",
@@ -375,7 +374,7 @@
     {
      "desk": "Advisory",
      "score": 10,
-     "priority": 77,
+     "priority": 83,
      "title": "Real Estate And AIF Quotes On RBI MPC Announcement Today.",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeUdnQU1CQVhOaWdtbllxT2hjZXJ1dmRuZTA3RFhRR0RlbG45RFBfbTJJQm5xOGZ1SnA5ajlaMjFUSkJKRUtZN3gtczZxQkd1ckhkVmY0cm0yWW1fMmpaZEhkbmNQSFQ5SUtXNThLVDJjTTFpU3YtUjVieGpncW1Od2RNbDdGSVYxYjlfckVfbmJIUU0?oc=5",
      "date": "2026-12-04",
@@ -401,22 +400,22 @@
    "desk": "Startups",
    "score": 13,
    "priority": 100,
-   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-   "date": "2026-12-10",
+   "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+   "date": "2026-12-11",
    "source": "TechCrunch",
-   "label": "Global · AI & Deeptech",
-   "snippet": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-   "lead": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss Jagmeet Singh 5:00 AM PST · December 10, 2026 Conduct , a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq. The round values the company at $1.35 billion after the investment. The round, which also saw participation from ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
+   "label": "Global · Fintech",
+   "snippet": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+   "lead": "Rogo , which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, it says , co-led by Bessemer Venture Partners and General Catalyst. This round follows the startup’s $160 million Series C announced in April that reportedly valued it at $2 billion . True, that’s not the fastest back-to-back raise , nor the biggest jump in valuation ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/Raising-money.jpg?resize=1200,829",
    "why": [
     "Funding",
-    "Very large figure in headline (about $1,350M: round or valuation)",
+    "Very large figure in headline (about $3,750M: round or valuation)",
     "Valuation, listing or profitability signal"
    ],
    "tags": [
     "Funding",
-    "AI & Deeptech"
+    "Fintech"
    ],
    "rank": 1,
    "must_read": true
@@ -425,53 +424,53 @@
    "desk": "Startups",
    "score": 13,
    "priority": 100,
-   "title": "Table Space Gets SEBI Nod For ₹800 Cr+ IPO",
-   "url": "https://inc42.com/buzz/table-space-gets-sebi-nod-for-%e2%82%b9800-cr-ipo/",
+   "title": "Ninjacart Raises $6 Mn From Flipkart At $700 Mn Valuation",
+   "url": "https://inc42.com/buzz/ninjacart-raises-6-mn-from-flipkart-at-700-mn-valuation/",
    "date": "2026-12-10",
    "source": "Inc42",
-   "label": "India · AI & Deeptech",
-   "snippet": "Table Space has received SEBI’s nod for an IPO comprising an ₹800 Cr fresh issue and an OFS of up to 6.5 Cr shares",
-   "lead": "Table Space has received SEBI’s nod for an IPO comprising an ₹800 Cr fresh issue and an OFS of up to 6.5 Cr shares. Debt repayment could ease Table Space’s financing burden, with finance costs reaching ₹469.1 Cr in FY26 while it remained loss-making. Table Space’s FY26 operating revenue rose 66.3% to ₹2,262.3 Cr, while its consolidated net loss narrowed to ₹403.4 Cr.",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/tablespace-feature-Image.jpeg",
+   "label": "India · Commerce & D2C",
+   "snippet": "While Ninjacart claims it is EBITDA profitable, it reported an operating EBITDA loss of ₹157.7 Cr in FY26 as per the valuation report.",
+   "lead": "Ninjacart is set to raise $6.2 Mn from Flipkart at a $700 Mn post-money valuation in its ongoing Series D round, lower than its peak valuation of $815 Mn The capital raise follows Ninjacart’s $6 Mn funding round earlier this year by existing backers Accel, Tiger Global, and Nandan Nilekani While Ninjacart claims it is EBITDA profitable, it reported an operating EBITDA loss of ₹157.7 Cr in FY26 as per the valuation report attached to ...",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/03/Ninjacartsocial.png",
    "why": [
-    "IPO & Listing",
-    "Sizeable deal (about $84M)",
+    "Funding",
+    "Very large figure in headline (about $700M: round or valuation)",
     "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "IPO & Listing",
-    "AI & Deeptech"
+    "Funding",
+    "Commerce & D2C"
    ],
    "rank": 2,
    "must_read": true
   },
   {
-   "desk": "Startups",
-   "score": 13,
+   "desk": "Immigration",
+   "score": 11,
    "priority": 100,
-   "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+   "title": "Earned Settlement: A First Look At The Announced ILR Reforms",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOWl2SDNHSUZ0WURKTE5BQkMydkljMzZqSnhHSHM2c2VTUDV4bU8yZDN3cnFHYWRGXzRyOTI1NnZNQ0tUU3ZmU0ttd3lMOU5LQk1JdzJzNW1kbm1TdURBUkhldVQwbHdsNzA4VDVyQUtGeXl4a3dTZmJFb19UaFVzMUVZX2t0VkcwZDM3UU1VbVozVFBhY0QwYi00bEF0Yk1FbmRZVDQ4WW9RRkQ1VHp4bGFET3VrcnJobDE5MTNPUHA3QQ?oc=5",
    "date": "2026-12-10",
-   "source": "TechCrunch",
-   "label": "Global · AI & Deeptech",
-   "snippet": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-   "lead": "Exa Labs , an early player in the growing cadre of startups building search capabilities for AI agents , has raised a whopping $500 million Series D at a $7 billion valuation, the startup announced on Wednesday. The round was led by Menlo Ventures. This round comes just seven months after the startup raised a $250 million Series C at a $2.2 billion valuation led by Andreessen Horowitz. “Exa has grown over 10x each of the last three ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?resize=1200,725",
+   "source": "Legal 500",
+   "label": "United Kingdom",
+   "snippet": "The UK Home Secretary has announced major reforms to the indefinite leave to remain (ILR) system, extending the baseline qualifying period from five to ten…",
+   "lead": "",
+   "image": "https://www.legal500.com/intelligence-og-16x9.png",
    "why": [
-    "Funding",
-    "Very large figure in headline (about $7,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
+    "Affects permanent residence",
+    "Announces a change",
+    "Major story (13 headlines that day)"
    ],
    "tags": [
-    "Funding",
-    "AI & Deeptech"
+    "PR / Settlement",
+    "United Kingdom"
    ],
    "rank": 3,
    "must_read": true
   },
   {
    "desk": "Advisory",
-   "score": 13,
+   "score": 12,
    "priority": 100,
    "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZnQzRGlwM1dndjBpb2lzWXJzMVRaWVNkVl80dlBtQmtIelNxYWh2N1lRRS1jVHVqUDVfSVV6RnpkNTBnMjUxMWNXaHowMVBHbnMyT3RoWHJ4ZEJXTUttOUhuZk9ISjRCYTZoMjJwRFgzcE5mUGNnOTZnUEdxRXFDV0w2ZldjQUhwVEFUQWh1ZHJUdkVVY0lWX3JIRkdMekhtdUpKbDU4MmZ3alFnOTB2WDdMM0Vfdw?oc=5",
@@ -495,7 +494,7 @@
   },
   {
    "desk": "Advisory",
-   "score": 13,
+   "score": 12,
    "priority": 100,
    "title": "Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGNSU0p5b0ZybmE2bkYzdkV0VnRJeEx3bnFJQTdpcEs2R0RZSGlvVVNncEljNDh0Y2NrNHRLalR0OVhEQTFYTjE2SVpBMVFCWWNFYVQxQmVOeUdSNDdRX3Zpb21XRTRhYW1IR2Z1cm5Cc2tPSE91SElfY2tYSWJzTVFTMTluMktfZGx4RnFoTkdpR21WOVBTTGozWUxReXdQaTN2dm9QZTNfRVhXWWhZRUZOY0JWQ3MtSWM4emRYb05iZw?oc=5",
@@ -519,7 +518,7 @@
   },
   {
    "desk": "Policy",
-   "score": 16,
+   "score": 15,
    "priority": 100,
    "title": "Cabinet approves Minimum Support Price (MSP) for Copra for 2027 Season",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347448",
@@ -541,78 +540,58 @@
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 10,
+   "desk": "Advisory",
+   "score": 12,
    "priority": 100,
-   "title": "Indefinite leave to remain in the UK: your rights and status",
-   "url": "https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status",
-   "date": "2026-12-09",
-   "source": "GOV.UK (UK Visas and Immigration)",
-   "label": "United Kingdom",
-   "snippet": "Information about what it means to have indefinite leave to remain (ILR) in the UK, also known as settlement.",
-   "lead": "Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and living abroad Visas and immigration Working, jobs and pensions ...",
-   "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+   "title": "RBI Raises Repo Rate by 50bps to 6%, Retains Calibrated Tightening Stance",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYUtNa18zMWkxWTBqRXI0MFVxVWl2ZVNtbml6NUYweHhoTkYxR3JQWXptSGs4RFJwT1dZRWNvRkpCYWRkYlVmOTBYZmE1djFPaHZhUFJ0cUhSU0tCVjdUWi1YV210X1pTMFFMOFAtZXF4TkxMM2xJbks3S2xLcWlFT0tRS1diOGVadkJrM3pRM25RbjQ4czlGV2VDMzIxNlgzNXNVRXlVNGQwSzk2aW8wQ2Fvc2l6dUszSE9uZFc1UW9EWGpx?oc=5",
+   "date": "2026-12-04",
+   "source": "Moneylife",
+   "label": "Regulatory",
+   "snippet": "",
+   "lead": "",
+   "image": null,
    "why": [
-    "Affects permanent residence",
-    "Official government notice"
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "New product or fund",
+    "Also covered by 5 other outlet(s)"
    ],
    "tags": [
-    "PR / Settlement",
-    "United Kingdom"
+    "Regulatory"
    ],
    "rank": 7,
    "must_read": false
   },
   {
-   "desk": "Startups",
-   "score": 13,
+   "desk": "Advisory",
+   "score": 12,
    "priority": 100,
-   "title": "OYO sets IPO price brand at Rs 12-13, eyes Rs 23,000 cr valuation",
-   "url": "https://www.medianama.com/2026/12/223-oyo-ipo-price-band-rs-12-13-valuation/",
-   "date": "2026-12-08",
-   "source": "MediaNama",
-   "label": "India · Other",
-   "snippet": "OYO parent PRISM Life has set a price band of Rs 12-13 per share for its Rs 3,350 crore IPO, valuing the company at Rs 23,000 crore.",
-   "lead": "PRISM Life, the parent company of hospitality startup OYO, has set a price band of Rs 12 to Rs 13 per equity share for its upcoming Rs 3,350 crore initial public offering (IPO). At the upper end of the price band, the company is seeking a valuation of around Rs 23,000 crore (roughly $2.5 billion), its red herring prospectus (RHP) showed . The proposed IPO comprises a fresh issue of equity shares worth up to Rs 3,350 crore, with no ...",
-   "image": "https://www.medianama.com/wp-content/uploads/2020/10/oyo-rooms-cmn1.jpg.jpg",
+   "title": "Market wrap: Sensex climbs 430 points, Nifty closes near 25,700 as bank stocks rally after RBI MPC raises repo rate by 50 bps",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-mpc-rate-hike-impact-sensex-jumps-1000-pts-from-days-low-nifty-above-25700-bank-stocks-rally/articleshow/136440769.cms",
+   "date": "2026-12-04",
+   "source": "Economic Times",
+   "label": "Regulatory",
+   "snippet": "Indian equity benchmarks experienced gains following the Reserve Bank of India",
+   "lead": "Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price KYC and KYB: Narayana Hrudayalaya – Dr Devi Shetty set out to make heart surgery affordable. Is low cost still a strength? Part 1 of 3",
+   "image": "https://img.etimg.com/thumb/msid-136440928,width-1200,height-900,imgsize-259866,overlay-etmarkets/articleshow.jpg",
    "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $2,421M: round or valuation)",
-    "Valuation, listing or profitability signal"
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Sharp market move",
+    "New product or fund"
    ],
    "tags": [
-    "IPO & Listing"
+    "Regulatory",
+    "Banks & Financials"
    ],
    "rank": 8,
    "must_read": false
   },
   {
-   "desk": "Startups",
-   "score": 13,
-   "priority": 100,
-   "title": "Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation",
-   "url": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/",
-   "date": "2026-12-08",
-   "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "Jungle-backed Atomberg has set its ₹1,329 Cr IPO price band at ₹120-127 per share, valuing the consumer appliances maker at nearly ₹6,969 Cr.",
-   "lead": "Atomberg has set a ₹120–₹127 price band for its ₹1,329.4 Cr IPO, which opens on December 11. The fresh capital will fund debt repayment, marketing, and R&D, while seven existing investors will sell shares. Atomberg is targeting a ₹6,968.8 Cr valuation at the upper end. Its cofounders will not sell shares through the IPO.",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Atomberg-Financials-social-1.png",
-   "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $752M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 9,
-   "must_read": false
-  },
-  {
    "desk": "Policy",
-   "score": 15,
-   "priority": 94,
+   "score": 14,
+   "priority": 93,
    "title": "Cabinet approves continuation of the Central Sector Schemes of the Ministry of Development of North Eastern Region (MDoNER) during the 16th Finance Commission Cycle (FY 2026-27 to FY 2030-31)",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347422",
    "date": "2026-12-09",
@@ -629,6 +608,29 @@
    "tags": [
     "Budget & Fiscal"
    ],
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 92,
+   "title": "[Update] LIC & Singapore Govt Lead IPO-Bound PRISM’s ₹1,507 Cr Anchor Round",
+   "url": "https://inc42.com/buzz/ipo-bound-prism-nets-%e2%82%b91507-cr-from-anchor-investors/",
+   "date": "2026-12-11",
+   "source": "Inc42",
+   "label": "India · Health & Wellness",
+   "snippet": "Hospitality giant PRISM, the parent company of OYO, has raised nearly ₹1,507 Cr by allotting shares to anchor investors at ₹13 apiece.",
+   "lead": "OYO parent PRISM has raised ₹1,507 Cr from anchor investors ahead of its ₹3,350 Cr IPO, which comprises entirely a fresh issue of shares The hospitality major is seeking a post-issue valuation of nearly ₹23,000 Cr ($2.5 Bn) at the upper end of its ₹12-13 price band PRISM will use ₹2,512.5 Cr from the fresh issue proceeds to repay borrowings",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-28.jpg",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $159M)"
+   ],
+   "tags": [
+    "IPO & Listing",
+    "Health & Wellness"
+   ],
    "rank": 10,
    "must_read": false
   },
@@ -636,77 +638,102 @@
    "desk": "Startups",
    "score": 12,
    "priority": 92,
-   "title": "Nscale pauses Anthropic data centre build, drops $1.65bn acquisition",
-   "url": "https://sifted.eu/articles/nscale-pauses-anthropic-data-centre-build-drops-1-65bn-acquisition/",
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
    "date": "2026-12-10",
-   "source": "Sifted",
-   "label": "Global · Other",
-   "snippet": "Nscale is pausing construction of its flagship data centre in West Virginia.",
-   "lead": "Nscale , the Nvidia -backed neocloud, is pausing construction of its flagship data centre in West Virginia while it tries to close financing for the project.",
-   "image": "https://content.sifted.eu/wp-content/uploads/2025/11/04154251/nscale-pic-3-1024x336.png",
+   "source": "TechCrunch",
+   "label": "Global · AI & Deeptech",
+   "snippet": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+   "lead": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss Jagmeet Singh 5:00 AM PST · December 10, 2026 Conduct , a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq. The round values the company at $1.35 billion after the investment. The round, which also saw participation from ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
    "why": [
-    "Acquisition",
-    "Very large figure in headline (about $1,650M: round or valuation)"
+    "Funding",
+    "Very large figure in headline (about $1,350M: round or valuation)",
+    "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "Acquisition"
+    "Funding",
+    "AI & Deeptech"
    ],
    "rank": 11,
    "must_read": false
   },
   {
-   "desk": "Advisory",
+   "desk": "Startups",
    "score": 12,
    "priority": 92,
-   "title": "FD interest rate comparison: 6 banks hike fixed deposit rates after RBI raises repo rate; check full list",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOczVGb2l2emFwWVdQclhIbTBSbEdwdWNDSXlsSGh5MDFLemZkYUxFaXBkdmlzRTRnQXdaWWRPODJFaHd6MVJlVmcxdE55dFdKSmhxZk51R3JKeDZyRUlMWkJxcGhycU9vZWhCQnRqX3g3SW9tZFVQVklZZUFhRDR0R3RDcW5MZzNyTVpWRXhRVURWdjJhZ0Zwa3dSZmdPczBTVWs3Q19PaXV6ek43djljNjlTclNCVGdNVWZaT3gxX2tkam9CUDI4STVXSXZnRzU3aDB0YzNnQ2NaUTVTTzE2ZnlFUEo3RDh5c3RXWmFlZ1hwRDRDRjlF0gH8AUFVX3lxTE43c19sdndBLUl4V3pMNHE4ZTZ5QTlKcTFETmVHNHJoU0tiNml6TmpxNUFtWnNJM05oWHMtX3UwRGZyZTVUZW1EVHNQQ2VfY1JFc2dKVUpvUUwtR3pXMUlLeEtMUXUwQWo4dEwtRjA3WHZoZ2s5dTI3S1ZkN0YxTkd4cGhibU5CYzVlamJhRXRNb0toYi1NaUtKbHd0Y3MtMk5lUWQtZlBmdU50OEZSUjdwanEzWDVsal95a2dkdTZwOFhTeUV2MXRJaHljbU50SWpXSWlVZHBWbGYtWUo3cEpXU1NpN1RuXzNVTHFyYk1vbHRxcnotdGJCTnFEQQ?oc=5",
-   "date": "2026-12-09",
-   "source": "ET Now",
-   "label": "Regulatory",
-   "snippet": "FD interest rate comparison: After the RBI increased the repo rate by 50 basis points to 6%, various banks such as Bank of Maharashtra, UCO Bank, ICICI Bank and three other lenders have revised FD interest rates after the December 4 RBI MPC decision. Check which banks among these are offering the highest FD rates.",
-   "lead": "FD interest rate comparison: 6 banks hike fixed deposit rates after RBI raises repo rate; check full list Get the latest financial news and personalised updates to stay ahead of the rest! Stock Market Outlook: बाजार में जारी रह सकती है सुस्ती, Nifty के लिए 26,050 और Sensex के लिए 85,000 अहम लेवल",
-   "image": "https://images.etnownews.com/thumb/msid-156640343,thumbsize-1929802,width-1280,height-720,resizemode-75/156640343.jpg",
+   "title": "Table Space Gets SEBI Nod For ₹800 Cr+ IPO",
+   "url": "https://inc42.com/buzz/table-space-gets-sebi-nod-for-%e2%82%b9800-cr-ipo/",
+   "date": "2026-12-10",
+   "source": "Inc42",
+   "label": "India · AI & Deeptech",
+   "snippet": "Table Space has received SEBI’s nod for an IPO comprising an ₹800 Cr fresh issue and an OFS of up to 6.5 Cr shares",
+   "lead": "Table Space has received SEBI’s nod for an IPO comprising an ₹800 Cr fresh issue and an OFS of up to 6.5 Cr shares. Debt repayment could ease Table Space’s financing burden, with finance costs reaching ₹469.1 Cr in FY26 while it remained loss-making. Table Space’s FY26 operating revenue rose 66.3% to ₹2,262.3 Cr, while its consolidated net loss narrowed to ₹403.4 Cr.",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/tablespace-feature-Image.jpeg",
    "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "New product or fund",
-    "Also covered by 1 other outlet(s)"
+    "IPO & Listing",
+    "Sizeable deal (about $84M)",
+    "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "Regulatory",
-    "Banks & Financials"
+    "IPO & Listing",
+    "AI & Deeptech"
    ],
    "rank": 12,
    "must_read": false
   },
   {
-   "desk": "Advisory",
+   "desk": "Startups",
    "score": 12,
    "priority": 92,
-   "title": "CAS chaos continues! Sensex briefly plunges 600 points, but Nifty spikes 135 points as Sebi’s new rules face first expiry test",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/cas-chaos-continues-sensex-briefly-plunges-600-points-nifty-spikes-135-points-as-sebis-new-rules-face-first-expiry-test/articleshow/136557063.cms",
-   "date": "2026-12-08",
-   "source": "Economic Times",
-   "label": "Regulatory",
-   "snippet": "Indian equity benchmarks ended mixed on Tuesday as Sebi’s revised closing auction session (CAS) underwent its first weekly expiry-day test. Sensex plunged over 600 points before recovering most losses, while Nifty briefly surged 135 points past 26,050 before giving up much of its gains.",
-   "lead": "Listen The Indian stock market saw a mixed closing on Tuesday after Sensex saw a sharp plunge while Nifty sharply spiked during the closing auction session as market regulator SEBI’s new rules ran their first expiry day test. As per the new rules introduced by Sebi, the closing auction session (CAS) began at 3.30 pm, during which both Nifty and Sensex were trading in the green with marginal gains. Immediately after the session began, ...",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-188368,resizemode-75,msid-136557063/markets/stocks/news/cas-chaos-continues-sensex-briefly-plunges-600-points-nifty-spikes-135-points-as-sebis-new-rules-face-first-expiry-test.jpg",
+   "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+   "date": "2026-12-10",
+   "source": "TechCrunch",
+   "label": "Global · AI & Deeptech",
+   "snippet": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+   "lead": "Exa Labs , an early player in the growing cadre of startups building search capabilities for AI agents , has raised a whopping $500 million Series D at a $7 billion valuation, the startup announced on Wednesday. The round was led by Menlo Ventures. This round comes just seven months after the startup raised a $250 million Series C at a $2.2 billion valuation led by Andreessen Horowitz. “Exa has grown over 10x each of the last three ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?resize=1200,725",
    "why": [
-    "Regulator: SEBI or RBI",
-    "Rule or framework change",
-    "Sharp market move",
-    "Also covered by 2 other outlet(s)"
+    "Funding",
+    "Very large figure in headline (about $7,000M: round or valuation)",
+    "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "Regulatory"
+    "Funding",
+    "AI & Deeptech"
    ],
    "rank": 13,
    "must_read": false
   },
   {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 92,
+   "title": "RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQdIB-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQQ?oc=5",
+   "date": "2026-12-04",
+   "source": "The Tribune",
+   "label": "Debt & Bonds",
+   "snippet": "Home, auto and education loans are likely to become costlier following the Reserve Bank of Indias (RBI) 50 basis point repo rate hike, while the 10-year government security (G-Sec) yield could rise to 7.35-7.40 per cent amid persistent inflationary pressures, Madhavankutty G, Chief Economist, Canara Bank, said.",
+   "lead": "\"The transmission is getting faster and faster. You will see that home loans, vehicle loans, education loans and all these components of retail lending will become costlier. They will become much more expensive,\" he said. He noted that retail-linked loans account for close to 60 per cent of the banking sector's lending, although the share varies across banks. \"In short, G-Sec yields will continue to have a hardening bias and the ...",
+   "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWM1OTk5YjAwLWVmZWEtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Government bond yields",
+    "Also covered by 1 other outlet(s)"
+   ],
+   "tags": [
+    "Debt & Bonds"
+   ],
+   "rank": 14,
+   "must_read": false
+  },
+  {
    "desk": "Policy",
-   "score": 14,
-   "priority": 88,
+   "score": 13,
+   "priority": 87,
    "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
    "date": "2026-12-08",
@@ -724,36 +751,13 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 14,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 85,
-   "title": "Asia markets stage relief rally after US Fed rate hike; Sensex, Nifty in focus",
-   "url": "https://www.livemint.com/market/stock-market-news/asia-markets-stage-relief-rally-after-us-fed-rate-hike-sensex-nifty-in-focus-11796865946452.html",
-   "date": "2026-12-10",
-   "source": "Mint",
-   "label": "Global",
-   "snippet": "Overnight, the US Federal Reserve lifted its policy rate by 25 bps to a 4.00% to 4.25% range in a unanimous decision and signalled more increases next year.",
-   "lead": "A television station broadcasts US Federal Reserve Kevin Warsh speaking after a Federal Open Market Committee meeting as a trader works on the floor of the New York Stock Exchange (NYSE) in New York on Wednesday, 9 December 2026. ( Bloomberg ) Stocks gained at the start of Asian trading Thursday after the US Federal Reserve hiked interest rates as expected and Nvidia released a delayed quarterly report, with bullish forecasts from AI ...",
-   "image": null,
-   "why": [
-    "Interest-rate decision",
-    "Global macro driver",
-    "Sharp market move"
-   ],
-   "tags": [
-    "Global"
-   ],
    "rank": 15,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 13,
-   "priority": 81,
+   "score": 12,
+   "priority": 80,
    "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
    "date": "2026-12-10",
@@ -776,8 +780,8 @@
   },
   {
    "desk": "Policy",
-   "score": 13,
-   "priority": 81,
+   "score": 12,
+   "priority": 80,
    "title": "Cabinet approves Sagarmala 2.0 with a total outlay of Rs.8,872 crore for the period of 10 years (FY 2026-27 to FY 2035-36)",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347430",
    "date": "2026-12-09",
@@ -798,8 +802,8 @@
   },
   {
    "desk": "Policy",
-   "score": 13,
-   "priority": 81,
+   "score": 12,
+   "priority": 80,
    "title": "Cabinet approves one multitracking project covering 03 Districts across the States of West Bengal and Jharkhand, increasing the existing network of Indian Railways by about 59 Kms",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347441",
    "date": "2026-12-09",
@@ -821,31 +825,30 @@
   {
    "desk": "Immigration",
    "score": 8,
-   "priority": 80,
-   "title": "Australia introduces Rs 92,000 additional visa fee: Will Indian students and applicants be affected?",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdVgzRUpEWTY2eEx6WHJINk1PaTVFMjB2dkRVU19ISkZna2NRaUxZZTlKMlJYcVdzSVk4YWhYTDZxaGVaQlc2emF5Ukt2c1F2T0h0TlAtcmV0bldXTnhwUThHWDhSbDJYU0N5dUJDYXl3elI4WlY5OEF4LVUyMGttWGo4UThDZUtvcUZhcFVmQTZIT1AzNmRSY2o4ajBPWDVlNGVTUkdaX3ZkTDlTcjQ1Z2JmSnZrU3FlUVVRbnBzZjVza1BBNlF2Y0Zwd0tIWmtBbDZPWlpnekswSjFYOEotTDYxWEYyOThGWnRZ0gHwAUFVX3lxTE90d1JpejM1bHJsU3p3dUJOMXllaWVtbnhocTlONXhmSmpSNGRsTG1lME9BdVBhS3lxT0xkaHhEVEdZVElLY2cxZ3VaaFhPaVEwZnhKS3BlakpZcFZmek5DZlpfQ1I2WnowVW1EVVRFaEd5WEtQM1ZlWUpvSFVFdnl0dkpyeUR0RXBLeVE2RzYtTTNWUkJhSzFyaDByMXN5RTBBaU9hSmNoX0c2bXhVMmV1bXhLZmxvajFsNVdBTi1TNXIxdlVPbzZfWmF1dzdMc1lfTUNIdVpwaWNKa3dKc09ZUGk0R3BuekJRMXVFeWN6WQ?oc=5",
-   "date": "2026-12-03",
-   "source": "Moneycontrol.com",
-   "label": "Australia",
-   "snippet": "Indian students and graduates applying for certain Australian visas from within the country could now face an additional A$1,500 bill. Here is who will have to pay, which applicants are exempt and why universities have criticised the move.",
-   "lead": "You are using an outdated browser. Please upgrade your browser to improve your experience and security. Start --> Quotes Mutual Funds ETFs Commodities Futures & Options Unlisted Shares Currency News Topic Cryptocurrency Forum Notices Videos Glossary All My Alerts Go Ad-Free Hello, Login Hello, Login Log-in or Sign-Up My Account Discover the secret world of unlisted shares — analyse India's top pre-IPO companies and invest before they ...",
-   "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261203114359_australia-visa-2.jpg",
+   "priority": 73,
+   "title": "Over 8,200 approved: Luxembourg names top 3 countries gaining citizenship",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWl5Skd3WnZZX0d1VVpHOTcxaXlMbjRLRlVXcjJCRWs3Q2FyOU1uYURZTENmWkhkZUV2T1pHT1Y0YjQ2TlBkVWJ3V0pGdUFDY0o4RFcyQ1BHTVUwZ3VobkZ4TXRhU21paWoxTWY4UHJwUnhEVFZPMVBjV1JGdWhDbTJjZ0RHbjFYeEhFWDVhWkxPSTJQeTB2LU9aOEJnX3paLVk5R2hSWUVubHJs?oc=5",
+   "date": "2026-12-10",
+   "source": "Tuko News",
+   "label": "Luxembourg",
+   "snippet": "Luxembourg granted citizenship to 8,223 people in 2025, a 10.9% rise, with Brazilians leading non-resident approvals at 906, ahead of the US and France.",
+   "lead": "World Luxembourg Grants Citizenship to 8,223 Foreigners, as 3 Countries Dominate List Published 10 Dec 2026 at 6:34 PM by Shillah Mwadosho 2 min read Luxembourg granted nationality to 8,223 people in 2025, a 10.9% increase from the previous year Most approvals were granted through the option procedure, followed by naturalization and restoration Brazil, the United States and France accounted for the largest groups of successful ...",
+   "image": "https://cdn.tuko.co.ke/images/1200x675/c91d837a75581716.jpeg?v=1",
    "why": [
-    "Announces a change",
-    "Major story (8 headlines that day)",
-    "Mentions India or Indians"
+    "Affects citizenship",
+    "Announces a change"
    ],
    "tags": [
-    "Student / Graduate",
-    "Australia"
+    "Citizenship",
+    "Luxembourg"
    ],
    "rank": 19,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 12,
-   "priority": 75,
+   "score": 11,
+   "priority": 73,
    "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform Indias heritage landscape",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434",
    "date": "2026-12-09",
@@ -867,7 +870,29 @@
   {
    "desk": "Immigration",
    "score": 7,
-   "priority": 70,
+   "priority": 64,
+   "title": "German citizenship test in Germany (2026 guide)",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRUm9ZWWN0ZHBtTUJMVnpDNURaM0JlOGM3WHFwU210TDMzT1JFdW9Dek5mNjFCR3J5aFZRSFpHRDBoWUJNaHVSR1pyaGgzM0cwdDFQNGNUV21SQkFfR19BN1dRbmRPbnduTmpvSERKVEU1Z2ptMFZRNmxhWVp6dw?oc=5",
+   "date": "2026-12-11",
+   "source": "Expatica",
+   "label": "Germany",
+   "snippet": "Learn how the German citizenship test works, who is exempt, and where to study. Our guide explains booking, scoring, and what passing means in Germany now.",
+   "lead": "Key takeaways What the German citizenship test is and what it is for Who needs to take the test and who is exempt? What is on the test and what score do you need to pass? How to book the test in Germany How to prepare using official sources Does passing the test mean you qualify for naturalisation? What happens after you pass? Disclaimers Visas & Immigration If you are living in Germany and preparing for naturalisation, the citizenship ...",
+   "image": "https://admin.expatica.com/de/wp-content/uploads/sites/6/2026/11/citizenship_test-scaled.jpg",
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "Germany"
+   ],
+   "rank": 21,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 6,
+   "priority": 55,
    "title": "Italians in Switzerland advocate citizenship after five years of residence",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DRldVdGszSzVYZ09pU29JQVdNSjMtME5QZTZ4cDZZQUZxVFI3OEdyallWQTF6LWtqRW5MdUZMT09HZVNtcUhkaDVPZE1XQXFXclJuQ1RQMmt6dWFfTVZlQjFyRTJDdjI3N2sydElYaEVVQQ?oc=5",
    "date": "2026-12-10",
@@ -883,51 +908,27 @@
     "Citizenship",
     "Switzerland"
    ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 70,
-   "title": "Denmark new work permit route 2027 for Indians: Collective Agreement Scheme from January 1, 2027 for 16 countries",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUTFhbDNROTE3MDZtYWJaaFZOekYzU1dEUVgwdlUxeHhXX21xenlldzluODJhSXM0Tm1ndWZMbEd3VkhNZ1dCNjJCS1ZVblIxQUxFTF81YTJVLU82T3VVQVRleElXM3Blc1pPRWpmekpsd09GMlp5czEtVFNKWnB4WlpTV2R0cHZhNmxTNFFhV29scU9aWXRKc216U3AtTUYxZ0U2RDB1MElha25YaWs4Y0tiM0hKbExZYV9YWTZZWmhGLURjemVDRnRXZDJjV1k1TnZFclVnMV9VRUVyU1RBaHpyeHhEdTJKRDhpS0R3TlM0OFRIWFdpV2R4eE9WOVkyUnU0?oc=5",
-   "date": "2026-12-09",
-   "source": "Education Times",
-   "label": "Denmark",
-   "snippet": "Denmark will open a new work permit route on January 1, 2027.",
-   "lead": "Denmark will open a new work permit route on January 1, 2027. It lets certified employers hire workers from India and 15 other countries under a scheme tied to collective labour agreements. The Collective Agreement-Based Business Scheme, also called the Certified Employer Scheme, gives Danish companies another way to recruit from overseas. For Indian professionals it adds an option, but it is not a general relaxation of Denmark's ...",
-   "image": "https://static.toiimg.com/thumb/msid-136578431,width-1280,height-720,imgsize-178680,resizemode-6,y_pad-600/photo.jpg",
-   "why": [
-    "Affects work visas",
-    "Mentions India or Indians"
-   ],
-   "tags": [
-    "Work visa",
-    "Denmark"
-   ],
    "rank": 22,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 7,
-   "priority": 70,
-   "title": "Netherlands | New immigration fees and salary thresholds effective Jan. 1, 2027",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXJxUWRuM3k3YWNubjQ4aWNBMVdPc1czYXBkdVZSRnRZVEh3ZDNpdEsySUhLTTZyTHFWenVyb3ZreVRZeC1GRjB4dndweWhPZnBoeXNTMXpvZDZZamRjNUpDYXkwR2E3bWpCMjJBOHdhSzVGLWQ1Ri1uRGZacUx3Qk5pR20wRGpoQjQxMmhOWFhkakdIVXJrZ0RIWldsWTVzdTg3Z1dKQ19VWDJnbXloREFhRQ?oc=5",
+   "score": 6,
+   "priority": 55,
+   "title": "IRCC invites 6,000 Canadian Experience Class candidates to apply for permanent residence",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUg2d2tsM2ZxZmE3TVNPRjZFaGZkYjFNaWhoTjZqcS15OFh0Y1ZXYS1xbE5ubWRBWEcyWGFkM0xuUTRsYW83X2NCa3hDd0E4VE5mMDBBRTVoWG5LT1l1N2J4bnVrYnczTU5PSTBZSUxseE01a2UyZGVjRHJHcDRjdEV3QkJzaWw3V1BCMUphVjJVaXAyV3Ffb2NkN0xGMnlsRjFLbzU2TlZvb3ZwS19kdThIT2VyMVNvR2xsbk81X0lIS3pIMFA4N3p1bXA?oc=5",
    "date": "2026-12-09",
-   "source": "BAL Immigration Law",
-   "label": "Netherlands",
-   "snippet": "The Netherlands will adjust immigration application fees and minimum salary thresholds for certain employment-based residence permits, effective Jan. 1,",
-   "lead": "The Netherlands will adjust immigration application fees and minimum salary thresholds for certain employment-based residence permits, effective Jan. 1, 2027. Application fees will change for several employment-based residence permit categories, including highly skilled migrants, EU Blue Card holders and intracompany transferees. Employers can review the updated application fee table in the Dutch Government Gazette. Minimum salary ...",
-   "image": "https://www.bal.com/wp-content/uploads/BAL-Library-News-Countries-2025-1120x336-Netherlands-scaled.jpg",
+   "source": "CIC News",
+   "label": "Canada",
+   "snippet": "Immigration, Refugees and Citizenship Canada (IRCC) has issued more invitations to apply (ITA) for permanent residence (PR) through the Express Entry system. On Dec. 9, the immigration department issued 6,000 ITAs in a draw for Canadian Experience Class candidates. To be considered in this draw, candidates needed to have: A minimum Compre",
+   "lead": "Immigration, Refugees and Citizenship Canada (IRCC) has issued more invitations to apply (ITA) for permanent residence (PR) through the Express Entry system. On Dec. 9, the immigration department issued 6,000 ITAs in a draw for Canadian Experience Class candidates. To be considered in this draw, candidates needed to have: Express Entry candidates living in Canada may qualify for a Bridging Open Work Permit (BOWP) after submitting their ...",
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/EE-draw-30may-Dec.jpg",
    "why": [
-    "Salary threshold change",
-    "Announces a change"
+    "Affects permanent residence"
    ],
    "tags": [
-    "Salary threshold",
-    "Netherlands"
+    "PR / Settlement",
+    "Canada"
    ],
    "rank": 23,
    "must_read": false
