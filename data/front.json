@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-11",
- "built": "2026-12-11 17:53 IST",
+ "built": "2026-12-11 20:24 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -19,37 +19,37 @@
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84605.0,
-   "change_pct": 0.91,
+   "value": 84624.0,
+   "change_pct": 0.93,
    "asof": "11 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.42,
-   "change_pct": -0.08,
-   "asof": "11 Dec 16:01 IST"
+   "value": 92.41,
+   "change_pct": -0.09,
+   "asof": "11 Dec 20:10 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 83.26,
-   "change_pct": -7.67,
-   "asof": "11 Dec 17:43 IST"
+   "value": 82.56,
+   "change_pct": -8.45,
+   "asof": "11 Dec 20:13 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3754.0,
-   "change_pct": 0.23,
-   "asof": "11 Dec 17:43 IST"
+   "value": 3735.0,
+   "change_pct": -0.28,
+   "asof": "11 Dec 20:14 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 4.93,
-   "change_pct": -0.16,
-   "asof": "11 Dec 01:29 IST"
+   "value": 4.88,
+   "change_pct": -1.01,
+   "asof": "11 Dec 20:08 IST"
   }
  ],
  "features": {
@@ -79,9 +79,49 @@
  },
  "desks": {
   "Policy": {
-   "total": 506,
-   "new_today": 2,
+   "total": 509,
+   "new_today": 5,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 11,
+     "priority": 73,
+     "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform Indias heritage landscape",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434",
+     "date": "2026-12-09",
+     "source": "PIB",
+     "label": "Other Policy",
+     "snippet": "The Cabinet, chaired by the Hon’ble Prime Minister Shri Narendra Modi, has approved the National Policy for Heritage Public-Private Partnerships (Heritage PPP), aimed at unlocking the potential of Ind",
+     "lead": "Cabinet Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India's heritage landscape Posted On: 09 DEC 2026 3:41PM by PIB Delhi The Cabinet, chaired by the Hon’ble Prime Minister Shri Narendra Modi, has approved the National Policy for Heritage Public-Private Partnerships (Heritage PPP), aimed at unlocking the potential of India's rich cultural heritage through structured private-sector ...",
+     "image": null,
+     "why": [
+      "Cabinet decision",
+      "Cabinet"
+     ],
+     "tags": [
+      "Other Policy"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 10,
+     "priority": 67,
+     "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
+     "date": "2026-12-11",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 14, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+     "image": null,
+     "why": [
+      "Rates and liquidity",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 10,
@@ -120,54 +160,34 @@
      "tags": [
       "Other Policy"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 10,
-     "priority": 67,
-     "title": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
-     "date": "2026-12-10",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "NBFC Sector has grown rapidly in recent years and many NBFCs have assumed systemic significance. With the growth, there has been an increasing interest in acquiring stake in NBFCs by investors. Hence, with a view to enhance regulatory clarity and streamline the regulatory framework governing acquisition of shareholding / control in NBFCs and to ensure that shareholders of NBFCs are fit and proper, the Reserve Bank has released today ...",
-     "image": null,
-     "why": [
-      "Regulator rulebook change",
-      "Rule change",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 10,
-     "priority": 67,
-     "title": "Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346886",
-     "date": "2026-12-08",
-     "source": "PIB",
-     "label": "Energy & Power",
-     "snippet": "The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 u",
-     "lead": "Ministry of Coal Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries Posted On: 08 DEC 2026 11:56AM by PIB Delhi The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 under the ...",
-     "image": null,
-     "why": [
-      "Subsidy or incentive",
-      "Labour and pension rule"
-     ],
-     "tags": [
-      "Energy & Power"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 30,
+   "new_today": 35,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 75,
+     "title": "[Update] LIC & Singapore Govt Lead IPO-Bound PRISM’s ₹1,507 Cr Anchor Round",
+     "url": "https://inc42.com/buzz/ipo-bound-prism-nets-%e2%82%b91507-cr-from-anchor-investors/",
+     "date": "2026-12-11",
+     "source": "Inc42",
+     "label": "India · Health & Wellness",
+     "snippet": "Hospitality giant PRISM, the parent company of OYO, has raised nearly ₹1,507 Cr by allotting shares to anchor investors at ₹13 apiece.",
+     "lead": "OYO parent PRISM has raised ₹1,507 Cr from anchor investors ahead of its ₹3,350 Cr IPO, which comprises entirely a fresh issue of shares The hospitality major is seeking a post-issue valuation of nearly ₹23,000 Cr ($2.5 Bn) at the upper end of its ₹12-13 price band PRISM will use ₹2,512.5 Cr from the fresh issue proceeds to repay borrowings",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-28.jpg",
+     "why": [
+      "IPO & Listing",
+      "Large deal (about $159M)"
+     ],
+     "tags": [
+      "IPO & Listing",
+      "Health & Wellness"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 12,
@@ -233,34 +253,52 @@
       "Funding",
       "AI & Deeptech"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 12,
-     "priority": 75,
-     "title": "OYO sets IPO price brand at Rs 12-13, eyes Rs 23,000 cr valuation",
-     "url": "https://www.medianama.com/2026/12/223-oyo-ipo-price-band-rs-12-13-valuation/",
-     "date": "2026-12-08",
-     "source": "MediaNama",
-     "label": "India · Other",
-     "snippet": "OYO parent PRISM Life has set a price band of Rs 12-13 per share for its Rs 3,350 crore IPO, valuing the company at Rs 23,000 crore.",
-     "lead": "PRISM Life, the parent company of hospitality startup OYO, has set a price band of Rs 12 to Rs 13 per equity share for its upcoming Rs 3,350 crore initial public offering (IPO). At the upper end of the price band, the company is seeking a valuation of around Rs 23,000 crore (roughly $2.5 billion), its red herring prospectus (RHP) showed . The proposed IPO comprises a fresh issue of equity shares worth up to Rs 3,350 crore, with no ...",
-     "image": "https://www.medianama.com/wp-content/uploads/2020/10/oyo-rooms-cmn1.jpg.jpg",
-     "why": [
-      "IPO & Listing",
-      "Very large figure in headline (about $2,421M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 25,
+   "new_today": 32,
    "items": [
+    {
+     "desk": "Immigration",
+     "score": 7,
+     "priority": 54,
+     "title": "German citizenship test in Germany (2026 guide)",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRUm9ZWWN0ZHBtTUJMVnpDNURaM0JlOGM3WHFwU210TDMzT1JFdW9Dek5mNjFCR3J5aFZRSFpHRDBoWUJNaHVSR1pyaGgzM0cwdDFQNGNUV21SQkFfR19BN1dRbmRPbnduTmpvSERKVEU1Z2ptMFZRNmxhWVp6dw?oc=5",
+     "date": "2026-12-11",
+     "source": "Expatica",
+     "label": "Germany",
+     "snippet": "Learn how the German citizenship test works, who is exempt, and where to study. Our guide explains booking, scoring, and what passing means in Germany now.",
+     "lead": "Key takeaways What the German citizenship test is and what it is for Who needs to take the test and who is exempt? What is on the test and what score do you need to pass? How to book the test in Germany How to prepare using official sources Does passing the test mean you qualify for naturalisation? What happens after you pass? Disclaimers Visas & Immigration If you are living in Germany and preparing for naturalisation, the citizenship ...",
+     "image": "https://admin.expatica.com/de/wp-content/uploads/sites/6/2026/11/citizenship_test-scaled.jpg",
+     "why": [
+      "Affects citizenship"
+     ],
+     "tags": [
+      "Citizenship",
+      "Germany"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 46,
+     "title": "France opposes tightening EU-wide visa restrictions on Russians",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWFRoTlc5R0VvV1BfOXJlYVNoQ3RVeHAtbWt5ZXY0ZG9MSHdZZFRtdENWSXp6cl9tVERqRE01TDVvYWZpUzlJbjQxeHl0ZUNIS3hUTGhLRnFCVFdnWWZhM3FPNFVTUnoyT0d6ZEZoREY1cF9sdnFWQW1mVDdSa3ZBYlVGWFhVelZXY3Z0MC1JdkJweXprRmI3bVNR?oc=5",
+     "date": "2026-12-11",
+     "source": "TodayPress.tv",
+     "label": "France",
+     "snippet": "TodayPress TV",
+     "lead": "France does not support EU-wide restrictions on the issuance of visas to Russian citizens. Paris believes that such decisions should be made by individual European countries rather than Brussels. TodayPress TV reports that “EUobserver” disclosed the information, citing its sources. According to the sources, France plans to significantly reduce the number of arrivals from Russia in the future. However, Paris wants this to be implemented ...",
+     "image": "https://todaypress.tv/uploads/news/6b1b051a662f8.webp",
+     "why": [
+      "Announces a change"
+     ],
+     "tags": [
+      "France"
+     ]
+    },
     {
      "desk": "Immigration",
      "score": 6,
@@ -285,26 +323,6 @@
      "desk": "Immigration",
      "score": 6,
      "priority": 46,
-     "title": "IRCC invites 6,000 Canadian Experience Class candidates to apply for permanent residence",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUg2d2tsM2ZxZmE3TVNPRjZFaGZkYjFNaWhoTjZqcS15OFh0Y1ZXYS1xbE5ubWRBWEcyWGFkM0xuUTRsYW83X2NCa3hDd0E4VE5mMDBBRTVoWG5LT1l1N2J4bnVrYnczTU5PSTBZSUxseE01a2UyZGVjRHJHcDRjdEV3QkJzaWw3V1BCMUphVjJVaXAyV3Ffb2NkN0xGMnlsRjFLbzU2TlZvb3ZwS19kdThIT2VyMVNvR2xsbk81X0lIS3pIMFA4N3p1bXA?oc=5",
-     "date": "2026-12-09",
-     "source": "CIC News",
-     "label": "Canada",
-     "snippet": "Immigration, Refugees and Citizenship Canada (IRCC) has issued more invitations to apply (ITA) for permanent residence (PR) through the Express Entry system. On Dec. 9, the immigration department issued 6,000 ITAs in a draw for Canadian Experience Class candidates. To be considered in this draw, candidates needed to have: A minimum Compre",
-     "lead": "Immigration, Refugees and Citizenship Canada (IRCC) has issued more invitations to apply (ITA) for permanent residence (PR) through the Express Entry system. On Dec. 9, the immigration department issued 6,000 ITAs in a draw for Canadian Experience Class candidates. To be considered in this draw, candidates needed to have: Express Entry candidates living in Canada may qualify for a Bridging Open Work Permit (BOWP) after submitting their ...",
-     "image": "https://www.cicnews.com/wp-content/uploads/2026/12/EE-draw-30may-Dec.jpg",
-     "why": [
-      "Affects permanent residence"
-     ],
-     "tags": [
-      "PR / Settlement",
-      "Canada"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 46,
      "title": "Denmark new work permit route 2027 for Indians: Collective Agreement Scheme from January 1, 2027 for 16 countries",
      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUTFhbDNROTE3MDZtYWJaaFZOekYzU1dEUVgwdlUxeHhXX21xenlldzluODJhSXM0Tm1ndWZMbEd3VkhNZ1dCNjJCS1ZVblIxQUxFTF81YTJVLU82T3VVQVRleElXM3Blc1pPRWpmekpsd09GMlp5czEtVFNKWnB4WlpTV2R0cHZhNmxTNFFhV29scU9aWXRKc216U3AtTUYxZ0U2RDB1MElha25YaWs4Y0tiM0hKbExZYV9YWTZZWmhGLURjemVDRnRXZDJjV1k1TnZFclVnMV9VRUVyU1RBaHpyeHhEdTJKRDhpS0R3TlM0OFRIWFdpV2R4eE9WOVkyUnU0?oc=5",
      "date": "2026-12-09",
@@ -320,27 +338,6 @@
      "tags": [
       "Work visa",
       "Denmark"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 46,
-     "title": "Netherlands | New immigration fees and salary thresholds effective Jan. 1, 2027",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXJxUWRuM3k3YWNubjQ4aWNBMVdPc1czYXBkdVZSRnRZVEh3ZDNpdEsySUhLTTZyTHFWenVyb3ZreVRZeC1GRjB4dndweWhPZnBoeXNTMXpvZDZZamRjNUpDYXkwR2E3bWpCMjJBOHdhSzVGLWQ1Ri1uRGZacUx3Qk5pR20wRGpoQjQxMmhOWFhkakdIVXJrZ0RIWldsWTVzdTg3Z1dKQ19VWDJnbXloREFhRQ?oc=5",
-     "date": "2026-12-09",
-     "source": "BAL Immigration Law",
-     "label": "Netherlands",
-     "snippet": "The Netherlands will adjust immigration application fees and minimum salary thresholds for certain employment-based residence permits, effective Jan. 1,",
-     "lead": "The Netherlands will adjust immigration application fees and minimum salary thresholds for certain employment-based residence permits, effective Jan. 1, 2027. Application fees will change for several employment-based residence permit categories, including highly skilled migrants, EU Blue Card holders and intracompany transferees. Employers can review the updated application fee table in the Dutch Government Gazette. Minimum salary ...",
-     "image": "https://www.bal.com/wp-content/uploads/BAL-Library-News-Countries-2025-1120x336-Netherlands-scaled.jpg",
-     "why": [
-      "Salary threshold change",
-      "Announces a change"
-     ],
-     "tags": [
-      "Salary threshold",
-      "Netherlands"
      ]
     }
    ]
@@ -479,7 +476,7 @@
    "why": [
     "Affects permanent residence",
     "Announces a change",
-    "Major story (11 headlines that day)"
+    "Major story (16 headlines that day)"
    ],
    "tags": [
     "PR / Settlement",
@@ -586,6 +583,29 @@
    "desk": "Startups",
    "score": 14,
    "priority": 88,
+   "title": "BookMyShow raises Rs 350 cr from KKR’s Broadway Asia at $662 mn valuation",
+   "url": "https://www.medianama.com/2026/12/223-bookmyshow-350-cr-kkr-broadway-asia/",
+   "date": "2026-12-11",
+   "source": "MediaNama",
+   "label": "India · Other",
+   "snippet": "BookMyShow has received shareholders' approval to raise Rs 350 cr in a Series E round from KKR-backed Broadway Asia at $662 million valuation",
+   "lead": "Online entertainment ticketing platform BookMyShow has received shareholder approval to raise Rs 350 crore (around $38 million) in a Series E round from KKR-backed Broadway Asia Holdings II Pte. Ltd. The approval comes days after the Competition Commission of India (CCI) cleared the deal earlier this month, following definitive agreements signed in August 2026. BookMyShow’s parent firm, Big Tree Entertainment Pvt. Ltd., has approved ...",
+   "image": "https://www.medianama.com/wp-content/uploads/2025/08/Online-Ticket-Booking-BookMyShow-scaled.png",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $662M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding"
+   ],
+   "rank": 7,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 14,
+   "priority": 88,
    "title": "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation",
    "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
    "date": "2026-12-11",
@@ -602,7 +622,7 @@
    "tags": [
     "Funding"
    ],
-   "rank": 7,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -626,7 +646,7 @@
     "Funding",
     "Policy & Regulation"
    ],
-   "rank": 8,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -650,7 +670,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 9,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -672,7 +692,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 10,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -694,7 +714,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 11,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -718,7 +738,7 @@
     "Funding",
     "Fintech"
    ],
-   "rank": 12,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -742,7 +762,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 13,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -764,7 +784,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 14,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -786,7 +806,7 @@
    "tags": [
     "Infrastructure & Transport"
    ],
-   "rank": 15,
+   "rank": 16,
    "must_read": false
   },
   {
@@ -809,7 +829,7 @@
    "tags": [
     "Debt & Bonds"
    ],
-   "rank": 16,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -831,29 +851,6 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 17,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 75,
-   "title": "[Update] LIC & Singapore Govt Lead IPO-Bound PRISM’s ₹1,507 Cr Anchor Round",
-   "url": "https://inc42.com/buzz/ipo-bound-prism-nets-%e2%82%b91507-cr-from-anchor-investors/",
-   "date": "2026-12-11",
-   "source": "Inc42",
-   "label": "India · Health & Wellness",
-   "snippet": "Hospitality giant PRISM, the parent company of OYO, has raised nearly ₹1,507 Cr by allotting shares to anchor investors at ₹13 apiece.",
-   "lead": "OYO parent PRISM has raised ₹1,507 Cr from anchor investors ahead of its ₹3,350 Cr IPO, which comprises entirely a fresh issue of shares The hospitality major is seeking a post-issue valuation of nearly ₹23,000 Cr ($2.5 Bn) at the upper end of its ₹12-13 price band PRISM will use ₹2,512.5 Cr from the fresh issue proceeds to repay borrowings",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-28.jpg",
-   "why": [
-    "IPO & Listing",
-    "Large deal (about $159M)"
-   ],
-   "tags": [
-    "IPO & Listing",
-    "Health & Wellness"
-   ],
    "rank": 18,
    "must_read": false
   },
@@ -861,22 +858,46 @@
    "desk": "Policy",
    "score": 11,
    "priority": 73,
-   "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform Indias heritage landscape",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434",
-   "date": "2026-12-09",
-   "source": "PIB",
-   "label": "Other Policy",
-   "snippet": "The Cabinet, chaired by the Hon’ble Prime Minister Shri Narendra Modi, has approved the National Policy for Heritage Public-Private Partnerships (Heritage PPP), aimed at unlocking the potential of Ind",
-   "lead": "Cabinet Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India's heritage landscape Posted On: 09 DEC 2026 3:41PM by PIB Delhi The Cabinet, chaired by the Hon’ble Prime Minister Shri Narendra Modi, has approved the National Policy for Heritage Public-Private Partnerships (Heritage PPP), aimed at unlocking the potential of India's rich cultural heritage through structured private-sector ...",
+   "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+   "date": "2026-12-11",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system. With a view to further enhance the effectiveness of internal grievance redress mechanism at the RE level and bringing greater consistency in complaint ...",
    "image": null,
    "why": [
-    "Cabinet decision",
-    "Cabinet"
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
    ],
    "tags": [
-    "Other Policy"
+    "Banking & Rates"
    ],
    "rank": 19,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 9,
+   "priority": 69,
+   "title": "Sweden Democrats urge Social Democrats to ‘join forces’ on work permit reform",
+   "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQZXRMUHFhTlE4ZnByTHZ6SDFacE5HdHZUTmk0NS1GWjBtNzdqZzVCeld1S0g4N3NrazRYN2hUTmRjWjZBZXMwZDB4U2s3b0F6UUJNYnRCWlhEb2Q1bzVELXZoNVpHZTVIeUJpR2gzLXRsTElfRHVpZGF0TDFKM2YyUm13aXdrbVdMb0R0MGtDaVlMbmVrbV9WN0JHZV9WZzVRc01XNlRoaUpsQU11TkphY2dpcG14VzRjTjJCb1RiMWJLZXhQT2s3OGN0cHhfVU9LQnY5UFVxbndQbjBUSlNCd2hNcmJneG9tUkhXdnY1ekR5U2UxclNQSGtUcXJlNVgzZ0hINVR1NkVtN3hPRGRqWVhtdmRtaGxrdzU4Y2lqalhKdVFUVU5FaTBLZE1oUk15bHo3RmhOeW1LSnVOdzhsUlRHazFlcWxwSXFhNEdVZ3Y0dl9WRkMtcUZ1TlpZYXZhdEpsd3BSa2MwYXlMZkdRNC16cEpKb0FmRDlZM19FalBINVhidHRsSWRQMl9TRTAtcS1zUG5GT3ZCVkJQYVZTM3J3RkU2YUJGZlVpX1Bqd3pXQQ?oc=5",
+   "date": "2026-12-11",
+   "source": "The Local Sweden",
+   "label": "Sweden",
+   "snippet": "",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Affects work visas",
+    "Announces a change"
+   ],
+   "tags": [
+    "Work visa",
+    "Sweden"
+   ],
+   "rank": 20,
    "must_read": false
   },
   {
@@ -899,7 +920,30 @@
     "Citizenship",
     "Luxembourg"
    ],
-   "rank": 20,
+   "rank": 21,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 8,
+   "priority": 62,
+   "title": "IRCC invites 6,000 Canadian Experience Class candidates to apply for permanent residence",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUg2d2tsM2ZxZmE3TVNPRjZFaGZkYjFNaWhoTjZqcS15OFh0Y1ZXYS1xbE5ubWRBWEcyWGFkM0xuUTRsYW83X2NCa3hDd0E4VE5mMDBBRTVoWG5LT1l1N2J4bnVrYnczTU5PSTBZSUxseE01a2UyZGVjRHJHcDRjdEV3QkJzaWw3V1BCMUphVjJVaXAyV3Ffb2NkN0xGMnlsRjFLbzU2TlZvb3ZwS19kdThIT2VyMVNvR2xsbk81X0lIS3pIMFA4N3p1bXA?oc=5",
+   "date": "2026-12-09",
+   "source": "CIC News",
+   "label": "Canada",
+   "snippet": "Immigration, Refugees and Citizenship Canada (IRCC) has issued more invitations to apply (ITA) for permanent residence (PR) through the Express Entry system. On Dec. 9, the immigration department issued 6,000 ITAs in a draw for Canadian Experience Class candidates. To be considered in this draw, candidates needed to have: A minimum Compre",
+   "lead": "Immigration, Refugees and Citizenship Canada (IRCC) has issued more invitations to apply (ITA) for permanent residence (PR) through the Express Entry system. On Dec. 9, the immigration department issued 6,000 ITAs in a draw for Canadian Experience Class candidates. To be considered in this draw, candidates needed to have: Express Entry candidates living in Canada may qualify for a Bridging Open Work Permit (BOWP) after submitting their ...",
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/EE-draw-30may-Dec.jpg",
+   "why": [
+    "Affects permanent residence",
+    "Major story (8 headlines that day)"
+   ],
+   "tags": [
+    "PR / Settlement",
+    "Canada"
+   ],
+   "rank": 22,
    "must_read": false
   },
   {
@@ -920,49 +964,6 @@
    "tags": [
     "Citizenship",
     "Finland"
-   ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 54,
-   "title": "German citizenship test in Germany (2026 guide)",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRUm9ZWWN0ZHBtTUJMVnpDNURaM0JlOGM3WHFwU210TDMzT1JFdW9Dek5mNjFCR3J5aFZRSFpHRDBoWUJNaHVSR1pyaGgzM0cwdDFQNGNUV21SQkFfR19BN1dRbmRPbnduTmpvSERKVEU1Z2ptMFZRNmxhWVp6dw?oc=5",
-   "date": "2026-12-11",
-   "source": "Expatica",
-   "label": "Germany",
-   "snippet": "Learn how the German citizenship test works, who is exempt, and where to study. Our guide explains booking, scoring, and what passing means in Germany now.",
-   "lead": "Key takeaways What the German citizenship test is and what it is for Who needs to take the test and who is exempt? What is on the test and what score do you need to pass? How to book the test in Germany How to prepare using official sources Does passing the test mean you qualify for naturalisation? What happens after you pass? Disclaimers Visas & Immigration If you are living in Germany and preparing for naturalisation, the citizenship ...",
-   "image": "https://admin.expatica.com/de/wp-content/uploads/sites/6/2026/11/citizenship_test-scaled.jpg",
-   "why": [
-    "Affects citizenship"
-   ],
-   "tags": [
-    "Citizenship",
-    "Germany"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 6,
-   "priority": 46,
-   "title": "France opposes tightening EU-wide visa restrictions on Russians",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWFRoTlc5R0VvV1BfOXJlYVNoQ3RVeHAtbWt5ZXY0ZG9MSHdZZFRtdENWSXp6cl9tVERqRE01TDVvYWZpUzlJbjQxeHl0ZUNIS3hUTGhLRnFCVFdnWWZhM3FPNFVTUnoyT0d6ZEZoREY1cF9sdnFWQW1mVDdSa3ZBYlVGWFhVelZXY3Z0MC1JdkJweXprRmI3bVNR?oc=5",
-   "date": "2026-12-11",
-   "source": "TodayPress.tv",
-   "label": "France",
-   "snippet": "TodayPress TV",
-   "lead": "France does not support EU-wide restrictions on the issuance of visas to Russian citizens. Paris believes that such decisions should be made by individual European countries rather than Brussels. TodayPress TV reports that “EUobserver” disclosed the information, citing its sources. According to the sources, France plans to significantly reduce the number of arrivals from Russia in the future. However, Paris wants this to be implemented ...",
-   "image": "https://todaypress.tv/uploads/news/6b1b051a662f8.webp",
-   "why": [
-    "Announces a change"
-   ],
-   "tags": [
-    "France"
    ],
    "rank": 23,
    "must_read": false
