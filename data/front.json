@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-11",
- "built": "2026-12-11 13:48 IST",
+ "built": "2026-12-11 17:53 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25888.0,
-   "change_pct": 0.65,
-   "asof": "11 Dec 13:48 IST"
+   "value": 25922.0,
+   "change_pct": 0.79,
+   "asof": "11 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84482.0,
-   "change_pct": 0.77,
-   "asof": "11 Dec 13:33 IST"
+   "value": 84605.0,
+   "change_pct": 0.91,
+   "asof": "11 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.35,
-   "change_pct": -0.16,
-   "asof": "11 Dec 13:48 IST"
+   "value": 92.42,
+   "change_pct": -0.08,
+   "asof": "11 Dec 16:01 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 86.11,
-   "change_pct": -4.51,
-   "asof": "11 Dec 13:38 IST"
+   "value": 83.26,
+   "change_pct": -7.67,
+   "asof": "11 Dec 17:43 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3733.0,
-   "change_pct": -0.34,
-   "asof": "11 Dec 13:38 IST"
+   "value": 3754.0,
+   "change_pct": 0.23,
+   "asof": "11 Dec 17:43 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,9 +79,29 @@
  },
  "desks": {
   "Policy": {
-   "total": 505,
-   "new_today": 1,
+   "total": 506,
+   "new_today": 2,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 10,
+     "priority": 67,
+     "title": "India and Israel Conclude Third Round of FTA Negotiations in Jerusalem",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348402",
+     "date": "2026-12-11",
+     "source": "PIB",
+     "label": "Tax, Duties & Trade",
+     "snippet": "India and Israel have successfully concluded the third round of negotiations for the bilateral Free Trade Agreement (FTA), held in Jerusalem, Israel, from 6 to 9 December 2026. The negotiations are be",
+     "lead": "Ministry of Commerce & Industry India and Israel Conclude Third Round of FTA Negotiations in Jerusalem Posted On: 11 DEC 2026 4:58PM by PIB Delhi India and Israel have successfully concluded the third round of negotiations for the bilateral Free Trade Agreement (FTA), held in Jerusalem, Israel, from 6 to 9 December 2026. The negotiations are being conducted within the framework of the Terms of Reference for the FTA signed by the two ...",
+     "image": null,
+     "why": [
+      "Trade agreement",
+      "Commerce"
+     ],
+     "tags": [
+      "Tax, Duties & Trade"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 10,
@@ -141,34 +161,57 @@
      "tags": [
       "Energy & Power"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 10,
-     "priority": 67,
-     "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
-     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
-     "date": "2026-12-08",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Notifications - Reserve Bank of India",
-     "lead": "RESERVE BANK OF INDIA (Financial Markets Regulation Department) (CENTRAL OFFICE) NOTIFICATION MUMBAI, the 04th December, 2026 Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 No. FEMA.396(5)/2026-RB. — In exercise of the powers conferred by clause (a) of sub-section (2) of section 6 and section 47 of the Foreign Exchange Management Act, 1999 (42 of 1999), the Reserve Bank of India hereby makes the ...",
-     "image": null,
-     "why": [
-      "Regulator rulebook change",
-      "Rule change",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 18,
+   "new_today": 30,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 75,
+     "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+     "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+     "date": "2026-12-10",
+     "source": "TechCrunch",
+     "label": "Global · AI & Deeptech",
+     "snippet": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+     "lead": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss Jagmeet Singh 5:00 AM PST · December 10, 2026 Conduct , a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq. The round values the company at $1.35 billion after the investment. The round, which also saw participation from ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $1,350M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding",
+      "AI & Deeptech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 75,
+     "title": "Table Space Gets SEBI Nod For ₹800 Cr+ IPO",
+     "url": "https://inc42.com/buzz/table-space-gets-sebi-nod-for-%e2%82%b9800-cr-ipo/",
+     "date": "2026-12-10",
+     "source": "Inc42",
+     "label": "India · AI & Deeptech",
+     "snippet": "Table Space has received SEBI’s nod for an IPO comprising an ₹800 Cr fresh issue and an OFS of up to 6.5 Cr shares",
+     "lead": "Table Space has received SEBI’s nod for an IPO comprising an ₹800 Cr fresh issue and an OFS of up to 6.5 Cr shares. Debt repayment could ease Table Space’s financing burden, with finance costs reaching ₹469.1 Cr in FY26 while it remained loss-making. Table Space’s FY26 operating revenue rose 66.3% to ₹2,262.3 Cr, while its consolidated net loss narrowed to ₹403.4 Cr.",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/tablespace-feature-Image.jpeg",
+     "why": [
+      "IPO & Listing",
+      "Sizeable deal (about $84M)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "IPO & Listing",
+      "AI & Deeptech"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 12,
@@ -211,59 +254,37 @@
      "tags": [
       "IPO & Listing"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 12,
-     "priority": 75,
-     "title": "Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation",
-     "url": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/",
-     "date": "2026-12-08",
-     "source": "Inc42",
-     "label": "India · Other",
-     "snippet": "Jungle-backed Atomberg has set its ₹1,329 Cr IPO price band at ₹120-127 per share, valuing the consumer appliances maker at nearly ₹6,969 Cr.",
-     "lead": "Atomberg has set a ₹120–₹127 price band for its ₹1,329.4 Cr IPO, which opens on December 11. The fresh capital will fund debt repayment, marketing, and R&D, while seven existing investors will sell shares. Atomberg is targeting a ₹6,968.8 Cr valuation at the upper end. Its cofounders will not sell shares through the IPO.",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Atomberg-Financials-social-1.png",
-     "why": [
-      "IPO & Listing",
-      "Very large figure in headline (about $752M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 12,
-     "priority": 75,
-     "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
-     "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
-     "date": "2026-12-04",
-     "source": "YourStory",
-     "label": "India · Other",
-     "snippet": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion.",
-     "lead": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion. Team YS 17727 Stories Friday December 04, 2026 , 3 min Read InCred Holdings, the parent company of lending unicorn InCred Finance, has fixed the price band for its initial public offering (IPO) at Rs 123-130 per share, seeking ...",
-     "image": "https://images.yourstory.com/cs/wordpress/2017/06/Bhupi_1.jpg",
-     "why": [
-      "IPO & Listing",
-      "Very large figure in headline (about $1,000M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 16,
+   "new_today": 25,
    "items": [
     {
      "desk": "Immigration",
      "score": 6,
-     "priority": 55,
+     "priority": 46,
+     "title": "Italians in Switzerland advocate citizenship after five years of residence",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DRldVdGszSzVYZ09pU29JQVdNSjMtME5QZTZ4cDZZQUZxVFI3OEdyallWQTF6LWtqRW5MdUZMT09HZVNtcUhkaDVPZE1XQXFXclJuQ1RQMmt6dWFfTVZlQjFyRTJDdjI3N2sydElYaEVVQQ?oc=5",
+     "date": "2026-12-10",
+     "source": "Italianismo",
+     "label": "Switzerland",
+     "snippet": "Italians in Switzerland are advocating reducing from 10 to five years the time required to obtain Swiss citizenship. The proposal will be voted on in February 2027.",
+     "lead": "Associations and unions create committee to support proposal that would halve the naturalization requirement. Vote is set for February 2027. The creation of the Committee of Italian Organizations for Democracy was announced Wednesday (9) by the Italian news agency AISE . The group brings together the ACLI, FCLIS, AVS, PD and SPI organizations, as well as the Unia and Syna unions.",
+     "image": "https://italianismo.com.br/wp-content/uploads/2026/12/italia-suica.jpg",
+     "why": [
+      "Affects citizenship"
+     ],
+     "tags": [
+      "Citizenship",
+      "Switzerland"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 46,
      "title": "IRCC invites 6,000 Canadian Experience Class candidates to apply for permanent residence",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUg2d2tsM2ZxZmE3TVNPRjZFaGZkYjFNaWhoTjZqcS15OFh0Y1ZXYS1xbE5ubWRBWEcyWGFkM0xuUTRsYW83X2NCa3hDd0E4VE5mMDBBRTVoWG5LT1l1N2J4bnVrYnczTU5PSTBZSUxseE01a2UyZGVjRHJHcDRjdEV3QkJzaWw3V1BCMUphVjJVaXAyV3Ffb2NkN0xGMnlsRjFLbzU2TlZvb3ZwS19kdThIT2VyMVNvR2xsbk81X0lIS3pIMFA4N3p1bXA?oc=5",
      "date": "2026-12-09",
@@ -283,7 +304,7 @@
     {
      "desk": "Immigration",
      "score": 6,
-     "priority": 55,
+     "priority": 46,
      "title": "Denmark new work permit route 2027 for Indians: Collective Agreement Scheme from January 1, 2027 for 16 countries",
      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUTFhbDNROTE3MDZtYWJaaFZOekYzU1dEUVgwdlUxeHhXX21xenlldzluODJhSXM0Tm1ndWZMbEd3VkhNZ1dCNjJCS1ZVblIxQUxFTF81YTJVLU82T3VVQVRleElXM3Blc1pPRWpmekpsd09GMlp5czEtVFNKWnB4WlpTV2R0cHZhNmxTNFFhV29scU9aWXRKc216U3AtTUYxZ0U2RDB1MElha25YaWs4Y0tiM0hKbExZYV9YWTZZWmhGLURjemVDRnRXZDJjV1k1TnZFclVnMV9VRUVyU1RBaHpyeHhEdTJKRDhpS0R3TlM0OFRIWFdpV2R4eE9WOVkyUnU0?oc=5",
      "date": "2026-12-09",
@@ -304,7 +325,7 @@
     {
      "desk": "Immigration",
      "score": 6,
-     "priority": 55,
+     "priority": 46,
      "title": "Netherlands | New immigration fees and salary thresholds effective Jan. 1, 2027",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXJxUWRuM3k3YWNubjQ4aWNBMVdPc1czYXBkdVZSRnRZVEh3ZDNpdEsySUhLTTZyTHFWenVyb3ZreVRZeC1GRjB4dndweWhPZnBoeXNTMXpvZDZZamRjNUpDYXkwR2E3bWpCMjJBOHdhSzVGLWQ1Ri1uRGZacUx3Qk5pR20wRGpoQjQxMmhOWFhkakdIVXJrZ0RIWldsWTVzdTg3Z1dKQ19VWDJnbXloREFhRQ?oc=5",
      "date": "2026-12-09",
@@ -445,7 +466,7 @@
   },
   {
    "desk": "Immigration",
-   "score": 11,
+   "score": 13,
    "priority": 100,
    "title": "‘They moved the goalposts’: how UK earned settlement changes are putting lives on hold",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYktleHkzaDVjZ253NFFFeW5pNDhLczMxMDVUQU00VzJVVUg5SWJjMThNOC0wOEp0dGFQaVd3YnhHWmVkaXFpd3FLSFZTWmJpZW80VGpNeDdva0tFc3ZLR0Ffd1J5ZFBwMkpTd1FwbDRMdEdFdGtNWVhtUFRyN0FwcGViZGZhd3p2WEYtcWZFdWduTWdmWFdTR05xNWFGbTFtMmc?oc=5",
@@ -457,7 +478,8 @@
    "image": "https://i.guim.co.uk/img/media/d233ca33b57189a568fac479f51399d78068c3c8/498_0_6829_5464/master/6829.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f5c3edb1e66c11f0a7c851d47bc5e0e4",
    "why": [
     "Affects permanent residence",
-    "Announces a change"
+    "Announces a change",
+    "Major story (11 headlines that day)"
    ],
    "tags": [
     "PR / Settlement",
@@ -564,6 +586,29 @@
    "desk": "Startups",
    "score": 14,
    "priority": 88,
+   "title": "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation",
+   "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
+   "date": "2026-12-11",
+   "source": "Inc42",
+   "label": "India · Other",
+   "snippet": "Raphe mPhibr has raised ₹200 Cr ($21.6 Mn) in its Series C funding round at a valuation of $2.25 Bn, making it India’s 144th unicorn and first defentech unicorn",
+   "lead": "Raphe mPhibr raised ₹200 Cr at a $2.25 Bn valuation, becoming India’s first defence tech unicorn The funding will help the homegrown military dronemaker expand production and pursue long-term defence contracts Sources told Inc42 that new Indian investors would also be joining the startup’s cap table, indicating growing domestic investor interest in the segment.",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Raphe-unicorn-social.jpg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $2,250M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding"
+   ],
+   "rank": 7,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 14,
+   "priority": 88,
    "title": "Flipkart to invest Rs 57.28 Cr in Ninjacart at $700M valuation",
    "url": "https://yourstory.com/2026/12/flipkart-to-invest-rs-5728-cr-in-ninjacart-at-usd-700m-valuation",
    "date": "2026-12-11",
@@ -581,7 +626,7 @@
     "Funding",
     "Policy & Regulation"
    ],
-   "rank": 7,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -605,7 +650,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 8,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -627,7 +672,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 9,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -649,7 +694,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 10,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -673,7 +718,7 @@
     "Funding",
     "Fintech"
    ],
-   "rank": 11,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -697,7 +742,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 12,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -719,7 +764,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 13,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -741,7 +786,7 @@
    "tags": [
     "Infrastructure & Transport"
    ],
-   "rank": 14,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -764,7 +809,29 @@
    "tags": [
     "Debt & Bonds"
    ],
-   "rank": 15,
+   "rank": 16,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 75,
+   "title": "Sachin Bansal retains control of Navi with 81% stake ahead of IPO",
+   "url": "https://yourstory.com/2026/12/sachin-bansal-retains-control-navi-81-percent-stake-ahead-of-ipo",
+   "date": "2026-12-11",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue.",
+   "lead": "Sachin Bansal retains control of Navi with 81% stake ahead of IPO Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue. Rajkamal Narayanan 21 Stories Friday December 11, 2026 , 4 min Read When Navi lists, it will do so with its founder firmly in charge. Sachin Bansal holds an 81.13% ...",
+   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/SachinBansal1600x900-1796976410127.jpeg",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $316M)"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 17,
    "must_read": false
   },
   {
@@ -787,78 +854,7 @@
     "IPO & Listing",
     "Health & Wellness"
    ],
-   "rank": 16,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 75,
-   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-   "date": "2026-12-10",
-   "source": "TechCrunch",
-   "label": "Global · AI & Deeptech",
-   "snippet": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-   "lead": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss Jagmeet Singh 5:00 AM PST · December 10, 2026 Conduct , a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq. The round values the company at $1.35 billion after the investment. The round, which also saw participation from ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $1,350M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding",
-    "AI & Deeptech"
-   ],
-   "rank": 17,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 75,
-   "title": "Table Space Gets SEBI Nod For ₹800 Cr+ IPO",
-   "url": "https://inc42.com/buzz/table-space-gets-sebi-nod-for-%e2%82%b9800-cr-ipo/",
-   "date": "2026-12-10",
-   "source": "Inc42",
-   "label": "India · AI & Deeptech",
-   "snippet": "Table Space has received SEBI’s nod for an IPO comprising an ₹800 Cr fresh issue and an OFS of up to 6.5 Cr shares",
-   "lead": "Table Space has received SEBI’s nod for an IPO comprising an ₹800 Cr fresh issue and an OFS of up to 6.5 Cr shares. Debt repayment could ease Table Space’s financing burden, with finance costs reaching ₹469.1 Cr in FY26 while it remained loss-making. Table Space’s FY26 operating revenue rose 66.3% to ₹2,262.3 Cr, while its consolidated net loss narrowed to ₹403.4 Cr.",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/tablespace-feature-Image.jpeg",
-   "why": [
-    "IPO & Listing",
-    "Sizeable deal (about $84M)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "IPO & Listing",
-    "AI & Deeptech"
-   ],
    "rank": 18,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 8,
-   "priority": 73,
-   "title": "Over 8,200 approved: Luxembourg names top 3 countries gaining citizenship",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWl5Skd3WnZZX0d1VVpHOTcxaXlMbjRLRlVXcjJCRWs3Q2FyOU1uYURZTENmWkhkZUV2T1pHT1Y0YjQ2TlBkVWJ3V0pGdUFDY0o4RFcyQ1BHTVUwZ3VobkZ4TXRhU21paWoxTWY4UHJwUnhEVFZPMVBjV1JGdWhDbTJjZ0RHbjFYeEhFWDVhWkxPSTJQeTB2LU9aOEJnX3paLVk5R2hSWUVubHJs?oc=5",
-   "date": "2026-12-10",
-   "source": "Tuko News",
-   "label": "Luxembourg",
-   "snippet": "Luxembourg granted citizenship to 8,223 people in 2025, a 10.9% rise, with Brazilians leading non-resident approvals at 906, ahead of the US and France.",
-   "lead": "World Luxembourg Grants Citizenship to 8,223 Foreigners, as 3 Countries Dominate List Published 10 Dec 2026 at 6:34 PM by Shillah Mwadosho 2 min read Luxembourg granted nationality to 8,223 people in 2025, a 10.9% increase from the previous year Most approvals were granted through the option procedure, followed by naturalization and restoration Brazil, the United States and France accounted for the largest groups of successful ...",
-   "image": "https://cdn.tuko.co.ke/images/1200x675/c91d837a75581716.jpeg?v=1",
-   "why": [
-    "Affects citizenship",
-    "Announces a change"
-   ],
-   "tags": [
-    "Citizenship",
-    "Luxembourg"
-   ],
-   "rank": 19,
    "must_read": false
   },
   {
@@ -880,13 +876,58 @@
    "tags": [
     "Other Policy"
    ],
+   "rank": 19,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 8,
+   "priority": 62,
+   "title": "Over 8,200 approved: Luxembourg names top 3 countries gaining citizenship",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWl5Skd3WnZZX0d1VVpHOTcxaXlMbjRLRlVXcjJCRWs3Q2FyOU1uYURZTENmWkhkZUV2T1pHT1Y0YjQ2TlBkVWJ3V0pGdUFDY0o4RFcyQ1BHTVUwZ3VobkZ4TXRhU21paWoxTWY4UHJwUnhEVFZPMVBjV1JGdWhDbTJjZ0RHbjFYeEhFWDVhWkxPSTJQeTB2LU9aOEJnX3paLVk5R2hSWUVubHJs?oc=5",
+   "date": "2026-12-10",
+   "source": "Tuko News",
+   "label": "Luxembourg",
+   "snippet": "Luxembourg granted citizenship to 8,223 people in 2025, a 10.9% rise, with Brazilians leading non-resident approvals at 906, ahead of the US and France.",
+   "lead": "World Luxembourg Grants Citizenship to 8,223 Foreigners, as 3 Countries Dominate List Published 10 Dec 2026 at 6:34 PM by Shillah Mwadosho 2 min read Luxembourg granted nationality to 8,223 people in 2025, a 10.9% increase from the previous year Most approvals were granted through the option procedure, followed by naturalization and restoration Brazil, the United States and France accounted for the largest groups of successful ...",
+   "image": "https://cdn.tuko.co.ke/images/1200x675/c91d837a75581716.jpeg?v=1",
+   "why": [
+    "Affects citizenship",
+    "Announces a change"
+   ],
+   "tags": [
+    "Citizenship",
+    "Luxembourg"
+   ],
    "rank": 20,
    "must_read": false
   },
   {
    "desk": "Immigration",
    "score": 7,
-   "priority": 64,
+   "priority": 54,
+   "title": "Finnish Border Guard uncovers widespread citizenship fraud involving language tests",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNemRhVnhtTDJBdHFZOFBUNzVjN0VzczlkUjRrZVZKekhUbHpRQjlnTldTZmVxYUhydmJvOHNlMUFpcDdVVWROYmxBaGEwZUhRUzh1MVYxR00tZy1aVE96VDBIVFltbkZsU0hITHdXRFJpME5GUEFHUXQ4N0d4YWNtRXh2U2dMaHVjTW9vakNDZjkwWlpTaHlsNDF2ZTY0V1Q3RmVaekZ3Y1duT05jMVZ5QWpVYmc3eWVRZ3ZHN0QxaFhaVjZHN1BWNHdMOW9yUjJobHp6NUVPRkV2czRRcmNWOFRGaWNwOTYtNmc?oc=5",
+   "date": "2026-12-11",
+   "source": "Helsinki Times",
+   "label": "Finland",
+   "snippet": "Finland’s Border Guard has uncovered a citizenship fraud scheme involving forged identity documents, language tests and more than 70 criminal suspects.",
+   "lead": "Forged identity cards and the printer used to produce them. Photo: Finnish Border Guard The Finnish Border Guard has uncovered a nationwide citizenship fraud scheme in which members of a suspected criminal network took language proficiency tests on behalf of foreign nationals seeking Finnish citizenship. More than 100 people are believed to have paid for the service between 2022 and 2026, with fees ranging from €5,000 to €6,000 per ...",
+   "image": "https://www.helsinkitimes.com/images/2026/12/citizenship-fraud.jpg",
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "Finland"
+   ],
+   "rank": 21,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 54,
    "title": "German citizenship test in Germany (2026 guide)",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRUm9ZWWN0ZHBtTUJMVnpDNURaM0JlOGM3WHFwU210TDMzT1JFdW9Dek5mNjFCR3J5aFZRSFpHRDBoWUJNaHVSR1pyaGgzM0cwdDFQNGNUV21SQkFfR19BN1dRbmRPbnduTmpvSERKVEU1Z2ptMFZRNmxhWVp6dw?oc=5",
    "date": "2026-12-11",
@@ -902,13 +943,13 @@
     "Citizenship",
     "Germany"
    ],
-   "rank": 21,
+   "rank": 22,
    "must_read": false
   },
   {
    "desk": "Immigration",
    "score": 6,
-   "priority": 55,
+   "priority": 46,
    "title": "France opposes tightening EU-wide visa restrictions on Russians",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWFRoTlc5R0VvV1BfOXJlYVNoQ3RVeHAtbWt5ZXY0ZG9MSHdZZFRtdENWSXp6cl9tVERqRE01TDVvYWZpUzlJbjQxeHl0ZUNIS3hUTGhLRnFCVFdnWWZhM3FPNFVTUnoyT0d6ZEZoREY1cF9sdnFWQW1mVDdSa3ZBYlVGWFhVelZXY3Z0MC1JdkJweXprRmI3bVNR?oc=5",
    "date": "2026-12-11",
@@ -922,28 +963,6 @@
    ],
    "tags": [
     "France"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 6,
-   "priority": 55,
-   "title": "Italians in Switzerland advocate citizenship after five years of residence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DRldVdGszSzVYZ09pU29JQVdNSjMtME5QZTZ4cDZZQUZxVFI3OEdyallWQTF6LWtqRW5MdUZMT09HZVNtcUhkaDVPZE1XQXFXclJuQ1RQMmt6dWFfTVZlQjFyRTJDdjI3N2sydElYaEVVQQ?oc=5",
-   "date": "2026-12-10",
-   "source": "Italianismo",
-   "label": "Switzerland",
-   "snippet": "Italians in Switzerland are advocating reducing from 10 to five years the time required to obtain Swiss citizenship. The proposal will be voted on in February 2027.",
-   "lead": "Associations and unions create committee to support proposal that would halve the naturalization requirement. Vote is set for February 2027. The creation of the Committee of Italian Organizations for Democracy was announced Wednesday (9) by the Italian news agency AISE . The group brings together the ACLI, FCLIS, AVS, PD and SPI organizations, as well as the Unia and Syna unions.",
-   "image": "https://italianismo.com.br/wp-content/uploads/2026/12/italia-suica.jpg",
-   "why": [
-    "Affects citizenship"
-   ],
-   "tags": [
-    "Citizenship",
-    "Switzerland"
    ],
    "rank": 23,
    "must_read": false
