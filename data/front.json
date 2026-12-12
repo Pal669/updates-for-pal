@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-11",
- "built": "2026-12-11 21:13 IST",
+ "edition": "2026-12-12",
+ "built": "2026-12-12 09:13 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -19,73 +19,73 @@
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84624.0,
-   "change_pct": 0.93,
+   "value": 84605.0,
+   "change_pct": 0.91,
    "asof": "11 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.32,
-   "change_pct": -0.19,
-   "asof": "11 Dec 21:10 IST"
+   "value": 92.42,
+   "change_pct": -0.35,
+   "asof": "12 Dec 09:00 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 82.7,
-   "change_pct": -8.29,
-   "asof": "11 Dec 21:02 IST"
+   "value": 83.04,
+   "change_pct": -7.92,
+   "asof": "12 Dec 03:29 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3729.0,
-   "change_pct": -0.44,
-   "asof": "11 Dec 21:02 IST"
+   "value": 3744.0,
+   "change_pct": -0.06,
+   "asof": "12 Dec 03:29 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 4.86,
-   "change_pct": -1.42,
-   "asof": "11 Dec 20:57 IST"
+   "value": 4.88,
+   "change_pct": -0.93,
+   "asof": "12 Dec 01:29 IST"
   }
  ],
  "features": {
   "startup_file": {
-   "company": "Curefoods and Rebel Foods",
-   "tagline": "Cloud-kitchen and restaurant-brand operators",
-   "what": "Curefoods runs brands such as EatFit, Nomad Pizza, Sharief Bhai Biryani, CakeZone, Frozen Bottle and Krispy Kreme (India rights acquired last year), with 500+ kitchens in 70 cities. Rebel Foods runs Faasos, Behrouz Biryani, Oven Story, Sweet Truth and 20+ other brands across 10 countries.",
+   "company": "Angle Health",
+   "tagline": "US health-insurance startup for small businesses (YC winter 2020)",
+   "what": "AI-powered platform that helps small businesses choose and manage 'level-funded' health plans, integrating with payroll and HR systems. Level-funded sits between fully insured (carrier bears all risk, higher and predictable cost) and self-funded (employer bears cost, unpredictable): the business makes predictable payments, is insured against unusually high costs, and may get a share of the surplus back if claims stay low.",
    "how": [
-    "Both report 'operating revenue' from operating cloud kitchens and restaurant chains, i.e. selling food under their own brands.",
-    "The article gives no split between delivery, dine-in or other channels."
+    "The article does not say how Angle itself earns its revenue.",
+    "It says the startup serves 5,000+ businesses and is profitable."
    ],
-   "watch": "Growth is above 20% but both still lose money. Rebel is narrowing losses; Curefoods' loss grew in absolute terms.",
-   "sector": "Commerce & D2C",
-   "region": "India",
-   "url": "https://economictimes.indiatimes.com/tech/technology/curefoods-revenue-grows-23-yoy-rebel-foods-revenue-up-20/articleshow/134338278.cms"
+   "watch": "A profitable, non-'AI agent' company raising a large Series C is unusual per TechCrunch. The tender offer is liquidity for staff, not money into the company.",
+   "sector": "Fintech",
+   "region": "Global",
+   "url": "https://techcrunch.com/2026/09/18/y-combinator-insurance-tech-alum-angle-health-hits-2-7b-valuation/"
   },
   "country": {
-   "id": "switzerland",
-   "name": "Switzerland",
-   "trend": "Stable (population-cap vote rejected 14 June 2026)",
-   "pr": "C permit after 10 years for most non-EU nationals. The 5-year fast track applies only to certain nationalities (reported: US, Canada, UK), not India.",
-   "citizenship": "Needs the C permit or eligibility for it, typically 10 years of residence, plus canton and municipality conditions (general knowledge). Switzerland allows dual citizenship (general knowledge).",
-   "pro": "Highest pay levels and a global wealth-management centre (general knowledge).",
-   "con": "Quota system: only about 8,500 third-country places a year across the whole country.",
-   "watch": "Annual quota announcements for 2027"
+   "id": "sweden",
+   "name": "Sweden",
+   "trend": "Tightening",
+   "pr": "Work-based PR after 4 years (44 months), with net income of at least SEK 29,680 a month for the previous 12 months.",
+   "citizenship": "Since 6 June 2026: 8 years of residence, higher income test, and mandatory Swedish language and civics tests (first sitting August 2026). Adult fee rose from SEK 1,500 to SEK 2,900.",
+   "pro": "PR in 4 years.",
+   "con": "Citizenship clock stretched to 8 years with a language test.",
+   "watch": "Further income thresholds"
   }
  },
  "desks": {
   "Policy": {
    "total": 509,
-   "new_today": 5,
+   "new_today": 0,
    "items": [
     {
      "desk": "Policy",
-     "score": 11,
-     "priority": 73,
+     "score": 10,
+     "priority": 71,
      "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform Indias heritage landscape",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434",
      "date": "2026-12-09",
@@ -105,7 +105,48 @@
     {
      "desk": "Policy",
      "score": 10,
-     "priority": 67,
+     "priority": 71,
+     "title": "Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346886",
+     "date": "2026-12-08",
+     "source": "PIB",
+     "label": "Energy & Power",
+     "snippet": "The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 u",
+     "lead": "Ministry of Coal Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries Posted On: 08 DEC 2026 11:56AM by PIB Delhi The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 under the ...",
+     "image": null,
+     "why": [
+      "Subsidy or incentive",
+      "Labour and pension rule"
+     ],
+     "tags": [
+      "Energy & Power"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 10,
+     "priority": 71,
+     "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+     "date": "2026-12-08",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Notifications - Reserve Bank of India",
+     "lead": "RESERVE BANK OF INDIA (Financial Markets Regulation Department) (CENTRAL OFFICE) NOTIFICATION MUMBAI, the 04th December, 2026 Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 No. FEMA.396(5)/2026-RB. — In exercise of the powers conferred by clause (a) of sub-section (2) of section 6 and section 47 of the Foreign Exchange Management Act, 1999 (42 of 1999), the Reserve Bank of India hereby makes the ...",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 9,
+     "priority": 64,
      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026",
      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
      "date": "2026-12-11",
@@ -121,56 +162,79 @@
      "tags": [
       "Banking & Rates"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 10,
-     "priority": 67,
-     "title": "India and Israel Conclude Third Round of FTA Negotiations in Jerusalem",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348402",
-     "date": "2026-12-11",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "India and Israel have successfully concluded the third round of negotiations for the bilateral Free Trade Agreement (FTA), held in Jerusalem, Israel, from 6 to 9 December 2026. The negotiations are be",
-     "lead": "Ministry of Commerce & Industry India and Israel Conclude Third Round of FTA Negotiations in Jerusalem Posted On: 11 DEC 2026 4:58PM by PIB Delhi India and Israel have successfully concluded the third round of negotiations for the bilateral Free Trade Agreement (FTA), held in Jerusalem, Israel, from 6 to 9 December 2026. The negotiations are being conducted within the framework of the Terms of Reference for the FTA signed by the two ...",
-     "image": null,
-     "why": [
-      "Trade agreement",
-      "Commerce"
-     ],
-     "tags": [
-      "Tax, Duties & Trade"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 10,
-     "priority": 67,
-     "title": "Cabinet approves India’s ratification of the Agreement on United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction (BBNJ Agreement), Biodiversity Beyond National Jurisdiction (BBNJ) Agreement",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347874",
-     "date": "2026-12-10",
-     "source": "PIB",
-     "label": "Other Policy",
-     "snippet": "The Union Cabinet ratified the Agreement on United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdict",
-     "lead": "Ministry of Earth Sciences Cabinet approves India’s ratification of the Agreement on United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction (BBNJ Agreement), Biodiversity Beyond National Jurisdiction (BBNJ) Agreement Posted On: 10 DEC 2026 5:34PM by PIB Delhi The Union Cabinet ratified the Agreement on United Nations Convention on the ...",
-     "image": null,
-     "why": [
-      "Cabinet decision"
-     ],
-     "tags": [
-      "Other Policy"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 36,
+   "new_today": 3,
    "items": [
     {
      "desk": "Startups",
      "score": 12,
-     "priority": 75,
+     "priority": 80,
+     "title": "OYO sets IPO price brand at Rs 12-13, eyes Rs 23,000 cr valuation",
+     "url": "https://www.medianama.com/2026/12/223-oyo-ipo-price-band-rs-12-13-valuation/",
+     "date": "2026-12-08",
+     "source": "MediaNama",
+     "label": "India · Other",
+     "snippet": "OYO parent PRISM Life has set a price band of Rs 12-13 per share for its Rs 3,350 crore IPO, valuing the company at Rs 23,000 crore.",
+     "lead": "PRISM Life, the parent company of hospitality startup OYO, has set a price band of Rs 12 to Rs 13 per equity share for its upcoming Rs 3,350 crore initial public offering (IPO). At the upper end of the price band, the company is seeking a valuation of around Rs 23,000 crore (roughly $2.5 billion), its red herring prospectus (RHP) showed . The proposed IPO comprises a fresh issue of equity shares worth up to Rs 3,350 crore, with no ...",
+     "image": "https://www.medianama.com/wp-content/uploads/2020/10/oyo-rooms-cmn1.jpg.jpg",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $2,421M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 80,
+     "title": "Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation",
+     "url": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/",
+     "date": "2026-12-08",
+     "source": "Inc42",
+     "label": "India · Other",
+     "snippet": "Jungle-backed Atomberg has set its ₹1,329 Cr IPO price band at ₹120-127 per share, valuing the consumer appliances maker at nearly ₹6,969 Cr.",
+     "lead": "Atomberg has set a ₹120–₹127 price band for its ₹1,329.4 Cr IPO, which opens on December 11. The fresh capital will fund debt repayment, marketing, and R&D, while seven existing investors will sell shares. Atomberg is targeting a ₹6,968.8 Cr valuation at the upper end. Its cofounders will not sell shares through the IPO.",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Atomberg-Financials-social-1.png",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $752M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 73,
+     "title": "Sachin Bansal retains control of Navi with 81% stake ahead of IPO",
+     "url": "https://yourstory.com/2026/12/sachin-bansal-retains-control-navi-81-percent-stake-ahead-of-ipo",
+     "date": "2026-12-11",
+     "source": "YourStory",
+     "label": "India · Other",
+     "snippet": "Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue.",
+     "lead": "Sachin Bansal retains control of Navi with 81% stake ahead of IPO Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue. Rajkamal Narayanan 21 Stories Friday December 11, 2026 , 4 min Read When Navi lists, it will do so with its founder firmly in charge. Sachin Bansal holds an 81.13% ...",
+     "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/SachinBansal1600x900-1796976410127.jpeg",
+     "why": [
+      "IPO & Listing",
+      "Large deal (about $316M)"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 73,
      "title": "[Update] LIC & Singapore Govt Lead IPO-Bound PRISM’s ₹1,507 Cr Anchor Round",
      "url": "https://inc42.com/buzz/ipo-bound-prism-nets-%e2%82%b91507-cr-from-anchor-investors/",
      "date": "2026-12-11",
@@ -187,83 +251,37 @@
       "IPO & Listing",
       "Health & Wellness"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 12,
-     "priority": 75,
-     "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-     "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-     "date": "2026-12-10",
-     "source": "TechCrunch",
-     "label": "Global · AI & Deeptech",
-     "snippet": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-     "lead": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss Jagmeet Singh 5:00 AM PST · December 10, 2026 Conduct , a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq. The round values the company at $1.35 billion after the investment. The round, which also saw participation from ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $1,350M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding",
-      "AI & Deeptech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 12,
-     "priority": 75,
-     "title": "Table Space Gets SEBI Nod For ₹800 Cr+ IPO",
-     "url": "https://inc42.com/buzz/table-space-gets-sebi-nod-for-%e2%82%b9800-cr-ipo/",
-     "date": "2026-12-10",
-     "source": "Inc42",
-     "label": "India · AI & Deeptech",
-     "snippet": "Table Space has received SEBI’s nod for an IPO comprising an ₹800 Cr fresh issue and an OFS of up to 6.5 Cr shares",
-     "lead": "Table Space has received SEBI’s nod for an IPO comprising an ₹800 Cr fresh issue and an OFS of up to 6.5 Cr shares. Debt repayment could ease Table Space’s financing burden, with finance costs reaching ₹469.1 Cr in FY26 while it remained loss-making. Table Space’s FY26 operating revenue rose 66.3% to ₹2,262.3 Cr, while its consolidated net loss narrowed to ₹403.4 Cr.",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/tablespace-feature-Image.jpeg",
-     "why": [
-      "IPO & Listing",
-      "Sizeable deal (about $84M)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "IPO & Listing",
-      "AI & Deeptech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 12,
-     "priority": 75,
-     "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-     "date": "2026-12-10",
-     "source": "TechCrunch",
-     "label": "Global · AI & Deeptech",
-     "snippet": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-     "lead": "Exa Labs , an early player in the growing cadre of startups building search capabilities for AI agents , has raised a whopping $500 million Series D at a $7 billion valuation, the startup announced on Wednesday. The round was led by Menlo Ventures. This round comes just seven months after the startup raised a $250 million Series C at a $2.2 billion valuation led by Andreessen Horowitz. “Exa has grown over 10x each of the last three ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?resize=1200,725",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $7,000M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding",
-      "AI & Deeptech"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 34,
+   "new_today": 4,
    "items": [
     {
      "desk": "Immigration",
-     "score": 7,
-     "priority": 54,
+     "score": 6,
+     "priority": 50,
+     "title": "Finnish Border Guard uncovers widespread citizenship fraud involving language tests",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNemRhVnhtTDJBdHFZOFBUNzVjN0VzczlkUjRrZVZKekhUbHpRQjlnTldTZmVxYUhydmJvOHNlMUFpcDdVVWROYmxBaGEwZUhRUzh1MVYxR00tZy1aVE96VDBIVFltbkZsU0hITHdXRFJpME5GUEFHUXQ4N0d4YWNtRXh2U2dMaHVjTW9vakNDZjkwWlpTaHlsNDF2ZTY0V1Q3RmVaekZ3Y1duT05jMVZ5QWpVYmc3eWVRZ3ZHN0QxaFhaVjZHN1BWNHdMOW9yUjJobHp6NUVPRkV2czRRcmNWOFRGaWNwOTYtNmc?oc=5",
+     "date": "2026-12-11",
+     "source": "Helsinki Times",
+     "label": "Finland",
+     "snippet": "Finland’s Border Guard has uncovered a citizenship fraud scheme involving forged identity documents, language tests and more than 70 criminal suspects.",
+     "lead": "Forged identity cards and the printer used to produce them. Photo: Finnish Border Guard The Finnish Border Guard has uncovered a nationwide citizenship fraud scheme in which members of a suspected criminal network took language proficiency tests on behalf of foreign nationals seeking Finnish citizenship. More than 100 people are believed to have paid for the service between 2022 and 2026, with fees ranging from €5,000 to €6,000 per ...",
+     "image": "https://www.helsinkitimes.com/images/2026/12/citizenship-fraud.jpg",
+     "why": [
+      "Affects citizenship"
+     ],
+     "tags": [
+      "Citizenship",
+      "Finland"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 50,
      "title": "German citizenship test in Germany (2026 guide)",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRUm9ZWWN0ZHBtTUJMVnpDNURaM0JlOGM3WHFwU210TDMzT1JFdW9Dek5mNjFCR3J5aFZRSFpHRDBoWUJNaHVSR1pyaGgzM0cwdDFQNGNUV21SQkFfR19BN1dRbmRPbnduTmpvSERKVEU1Z2ptMFZRNmxhWVp6dw?oc=5",
      "date": "2026-12-11",
@@ -279,77 +297,17 @@
       "Citizenship",
       "Germany"
      ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 46,
-     "title": "France opposes tightening EU-wide visa restrictions on Russians",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWFRoTlc5R0VvV1BfOXJlYVNoQ3RVeHAtbWt5ZXY0ZG9MSHdZZFRtdENWSXp6cl9tVERqRE01TDVvYWZpUzlJbjQxeHl0ZUNIS3hUTGhLRnFCVFdnWWZhM3FPNFVTUnoyT0d6ZEZoREY1cF9sdnFWQW1mVDdSa3ZBYlVGWFhVelZXY3Z0MC1JdkJweXprRmI3bVNR?oc=5",
-     "date": "2026-12-11",
-     "source": "TodayPress.tv",
-     "label": "France",
-     "snippet": "TodayPress TV",
-     "lead": "France does not support EU-wide restrictions on the issuance of visas to Russian citizens. Paris believes that such decisions should be made by individual European countries rather than Brussels. TodayPress TV reports that “EUobserver” disclosed the information, citing its sources. According to the sources, France plans to significantly reduce the number of arrivals from Russia in the future. However, Paris wants this to be implemented ...",
-     "image": "https://todaypress.tv/uploads/news/6b1b051a662f8.webp",
-     "why": [
-      "Announces a change"
-     ],
-     "tags": [
-      "France"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 46,
-     "title": "Italians in Switzerland advocate citizenship after five years of residence",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DRldVdGszSzVYZ09pU29JQVdNSjMtME5QZTZ4cDZZQUZxVFI3OEdyallWQTF6LWtqRW5MdUZMT09HZVNtcUhkaDVPZE1XQXFXclJuQ1RQMmt6dWFfTVZlQjFyRTJDdjI3N2sydElYaEVVQQ?oc=5",
-     "date": "2026-12-10",
-     "source": "Italianismo",
-     "label": "Switzerland",
-     "snippet": "Italians in Switzerland are advocating reducing from 10 to five years the time required to obtain Swiss citizenship. The proposal will be voted on in February 2027.",
-     "lead": "Associations and unions create committee to support proposal that would halve the naturalization requirement. Vote is set for February 2027. The creation of the Committee of Italian Organizations for Democracy was announced Wednesday (9) by the Italian news agency AISE . The group brings together the ACLI, FCLIS, AVS, PD and SPI organizations, as well as the Unia and Syna unions.",
-     "image": "https://italianismo.com.br/wp-content/uploads/2026/12/italia-suica.jpg",
-     "why": [
-      "Affects citizenship"
-     ],
-     "tags": [
-      "Citizenship",
-      "Switzerland"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 46,
-     "title": "Denmark new work permit route 2027 for Indians: Collective Agreement Scheme from January 1, 2027 for 16 countries",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUTFhbDNROTE3MDZtYWJaaFZOekYzU1dEUVgwdlUxeHhXX21xenlldzluODJhSXM0Tm1ndWZMbEd3VkhNZ1dCNjJCS1ZVblIxQUxFTF81YTJVLU82T3VVQVRleElXM3Blc1pPRWpmekpsd09GMlp5czEtVFNKWnB4WlpTV2R0cHZhNmxTNFFhV29scU9aWXRKc216U3AtTUYxZ0U2RDB1MElha25YaWs4Y0tiM0hKbExZYV9YWTZZWmhGLURjemVDRnRXZDJjV1k1TnZFclVnMV9VRUVyU1RBaHpyeHhEdTJKRDhpS0R3TlM0OFRIWFdpV2R4eE9WOVkyUnU0?oc=5",
-     "date": "2026-12-09",
-     "source": "Education Times",
-     "label": "Denmark",
-     "snippet": "Denmark will open a new work permit route on January 1, 2027.",
-     "lead": "Denmark will open a new work permit route on January 1, 2027. It lets certified employers hire workers from India and 15 other countries under a scheme tied to collective labour agreements. The Collective Agreement-Based Business Scheme, also called the Certified Employer Scheme, gives Danish companies another way to recruit from overseas. For Indian professionals it adds an option, but it is not a general relaxation of Denmark's ...",
-     "image": "https://static.toiimg.com/thumb/msid-136578431,width-1280,height-720,imgsize-178680,resizemode-6,y_pad-600/photo.jpg",
-     "why": [
-      "Affects work visas",
-      "Mentions India or Indians"
-     ],
-     "tags": [
-      "Work visa",
-      "Denmark"
-     ]
     }
    ]
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 216,
+   "new_today": 0,
    "items": [
     {
      "desk": "Advisory",
-     "score": 10,
-     "priority": 77,
+     "score": 9,
+     "priority": 75,
      "title": "Board Decisions Without Boardrooms: Navigating Circular Resolutions Under SEBI InvIT Framework",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNTBqLThhOHhHWXRmWlhuNzVlWlRSa0Y0UEpjWHdMOGhyVW5KRFJYNS03N0J2N0ZleVp4UUVmenlORW1uTUU4dFBFQnhCcFFYVmd3c0t0bDY1WXJMSWRlM3hEUFlyU1FVWFNSWGtfRGIwdTRUWFNMTGVvV2d6QVdfQ3JFUDY4WlJyQ1RKZUlRcGJCOVp5Sm1WajRWeks5bmdLMEhfUXh2eVkxU1pzT19tVDA4R3BMQWc?oc=5",
      "date": "2026-12-10",
@@ -369,8 +327,8 @@
     },
     {
      "desk": "Advisory",
-     "score": 10,
-     "priority": 77,
+     "score": 9,
+     "priority": 75,
      "title": "IT selloff, Reliance decline drag Nifty nearly 1% lower after Fed rate hike",
      "url": "https://www.business-standard.com/markets/news/it-selloff-reliance-decline-drag-nifty-nearly-1-lower-after-fed-rate-hike-126121001053_1.html",
      "date": "2026-12-10",
@@ -391,8 +349,8 @@
     },
     {
      "desk": "Advisory",
-     "score": 10,
-     "priority": 77,
+     "score": 9,
+     "priority": 75,
      "title": "Fed’s hawkish rate outlook raises concerns over FII flows into India; rupee, bond yields in focus",
      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeFh2elBqYTNxSEJuSHNwM1UxTVVLNUFSZ1BVX19oNE5ZdVc0WWtOYk50Tk9pSDljbVlBdFVjLTBfX1VGdmdpTkdNS1A5bkFMa1VtXzc5U3Z0WjNoNTdWbHpEZWVDN0dpUDZaMF8wX1hfeXZfQWgySVpPQkprbjRZZmJ3ZVllbDV5RnBLN3F0ZW9zWGZPMTdxTjZqMTB5b3BtVGFYbGRDQmFmSjV2S241TDNSTXhKZ01NZkVQd0l6V2xyWmhYQjZuNnU3cExkV3BIREhmcXZjVjNSMHhRTTY4Q0NJZ0gzXzMxQ1JQSXlWVTgzTmFM0gH6AUFVX3lxTFBBd0hRanpzb0k0ZHo2cHJZY3N5bW9RdmN1R1Z0NTJzb1paeHJnVWx5QTk0c09qdndhX0JkbmFzR0JUb0ZnbHlzNFBSS1VwX2tCUXpLNkkxMDAtX3Z1dTgyZVVTUmQwSVhYQWRIclY1WEZ4YThmZTd1SjhaVUEwbnNhVEJUSTludlNNZFhmUEFvMXl0OElpem5Db2lzd3czYVB3NHJPRHAyUTVuTGJZZ1ZJZ0t5Ylo3X1IwNEZMb3FLNXhtS0ktZkZsSFRsS08wR0NyR1V3cGprWDY2dXBGbnhaekF2OVh0ck5sNXE5Mk1LUXczdWkyNXp5WHc?oc=5",
      "date": "2026-12-10",
@@ -413,8 +371,8 @@
     },
     {
      "desk": "Advisory",
-     "score": 10,
-     "priority": 77,
+     "score": 9,
+     "priority": 75,
      "title": "Asia markets stage relief rally after US Fed rate hike; Sensex, Nifty in focus",
      "url": "https://www.livemint.com/market/stock-market-news/asia-markets-stage-relief-rally-after-us-fed-rate-hike-sensex-nifty-in-focus-11796865946452.html",
      "date": "2026-12-10",
@@ -438,7 +396,7 @@
  "items": [
   {
    "desk": "Startups",
-   "score": 16,
+   "score": 15,
    "priority": 100,
    "title": "Sachin Bansal’s Navi Files DRHP For ₹3,000 Cr IPO",
    "url": "https://inc42.com/buzz/sachin-bansals-navi-files-drhp-for-%e2%82%b93000-cr-ipo/",
@@ -463,7 +421,7 @@
   },
   {
    "desk": "Immigration",
-   "score": 13,
+   "score": 12,
    "priority": 100,
    "title": "‘They moved the goalposts’: how UK earned settlement changes are putting lives on hold",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYktleHkzaDVjZ253NFFFeW5pNDhLczMxMDVUQU00VzJVVUg5SWJjMThNOC0wOEp0dGFQaVd3YnhHWmVkaXFpd3FLSFZTWmJpZW80VGpNeDdva0tFc3ZLR0Ffd1J5ZFBwMkpTd1FwbDRMdEdFdGtNWVhtUFRyN0FwcGViZGZhd3p2WEYtcWZFdWduTWdmWFdTR05xNWFGbTFtMmc?oc=5",
@@ -476,7 +434,7 @@
    "why": [
     "Affects permanent residence",
     "Announces a change",
-    "Major story (18 headlines that day)"
+    "Major story (19 headlines that day)"
    ],
    "tags": [
     "PR / Settlement",
@@ -487,7 +445,7 @@
   },
   {
    "desk": "Advisory",
-   "score": 13,
+   "score": 12,
    "priority": 100,
    "title": "Gold price prediction 2027: 10% downside or 20% rally for MCX gold rate as US Fed signals 50 bps rate hike in 2027?",
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYVFLalpiT0FIVUl1cllNMVZfQmNKUi0wWk10VW9vSjFPd3ZZZ0dlczFwejM4V1JTQnhXeHJXTnZDd3QzSjBicnltVFR6R3Y0dDVVRlpkeHNMVXdSLXNLbW9Ta1NEUXFDQWthTV9iWHhKOXZzc0dON09UdnVBSmxwZ21mRnpfM1FBNThjX1l0dDRTVUZaVEo5NmpuQnB6ZmtkYjdveEZoYWF0cHU4TEtIM1FndV93RjJpU1VBZkN3azRjSmJZclI4SzRFMHFoOFMya0hhU1hhV2hDRnZiYzVfR2JqYUN0bGlfSnNRY0JvdTUtTE9sRWRwNW4zR3hqNHgtbkxZQVJ0QU81NWJRakVN0gGUAkFVX3lxTE9jeHNZRlBoUlYwa1J3M3pzWVhvYmYxWFBiWkdESzYzZ1NzUGxsQXpMeXpMOEszaklVcHRBSmVCRVdiRjFLZmlHdFZvTU5uUFhsbG16RHlSeVM0RGFZdjhlMHpWbzVBTV8tQUI4MnpHX2VFUFg4SGdzd0QzUEg4QTVrVjQzQ0RNampvTVJXOGpUQU82VVN6ZzF3eHNSUF9TeGdtc05yZlFaX0ZfLUJpTWY4RTlISGtsOVdpemk3WGV0YVBvek1Ic1dkSWoxMS1tVlVkanA2QUpvMGozeExHTzc0ejJhQmFHdE5nMzlBRUJEcXhoVFBYQm44NnF2LUh6UlBYYVdqVlhscWd2VkdCNVhseWhORA?oc=5",
@@ -511,7 +469,7 @@
   },
   {
    "desk": "Policy",
-   "score": 15,
+   "score": 14,
    "priority": 100,
    "title": "Cabinet approves Minimum Support Price (MSP) for Copra for 2027 Season",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347448",
@@ -533,8 +491,31 @@
    "must_read": true
   },
   {
-   "desk": "Policy",
+   "desk": "Startups",
    "score": 14,
+   "priority": 93,
+   "title": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40%",
+   "url": "https://yourstory.com/2026/12/navi-ipo-sachin-bansal-firmly-in-control",
+   "date": "2026-12-12",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue.",
+   "lead": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40% Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue. Team YS 17781 Stories Saturday December 12, 2026 , 5 min Read Sachin Bansal held just 5.5% of Flipkart when he sold his entire stake to Walmart in ...",
+   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/NewPPTTemplates-2026Dec13-1796996539759.png",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $316M)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 5,
+   "must_read": true
+  },
+  {
+   "desk": "Policy",
+   "score": 13,
    "priority": 93,
    "title": "Cabinet approves continuation of the Central Sector Schemes of the Ministry of Development of North Eastern Region (MDoNER) during the 16th Finance Commission Cycle (FY 2026-27 to FY 2030-31)",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347422",
@@ -552,12 +533,36 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 13,
+   "priority": 93,
+   "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
+   "date": "2026-12-08",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 7,
+   "must_read": false
   },
   {
    "desk": "Advisory",
-   "score": 12,
+   "score": 11,
    "priority": 92,
    "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZnQzRGlwM1dndjBpb2lzWXJzMVRaWVNkVl80dlBtQmtIelNxYWh2N1lRRS1jVHVqUDVfSVV6RnpkNTBnMjUxMWNXaHowMVBHbnMyT3RoWHJ4ZEJXTUttOUhuZk9ISjRCYTZoMjJwRFgzcE5mUGNnOTZnUEdxRXFDV0w2ZldjQUhwVEFUQWh1ZHJUdkVVY0lWX3JIRkdMekhtdUpKbDU4MmZ3alFnOTB2WDdMM0Vfdw?oc=5",
@@ -576,13 +581,62 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 6,
+   "rank": 8,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 92,
+   "title": "CAS chaos continues! Sensex briefly plunges 600 points, but Nifty spikes 135 points as Sebi’s new rules face first expiry test",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/cas-chaos-continues-sensex-briefly-plunges-600-points-nifty-spikes-135-points-as-sebis-new-rules-face-first-expiry-test/articleshow/136557063.cms",
+   "date": "2026-12-08",
+   "source": "Economic Times",
+   "label": "Regulatory",
+   "snippet": "Indian equity benchmarks ended mixed on Tuesday as Sebi’s revised closing auction session (CAS) underwent its first weekly expiry-day test. Sensex plunged over 600 points before recovering most losses, while Nifty briefly surged 135 points past 26,050 before giving up much of its gains.",
+   "lead": "Listen The Indian stock market saw a mixed closing on Tuesday after Sensex saw a sharp plunge while Nifty sharply spiked during the closing auction session as market regulator SEBI’s new rules ran their first expiry day test. As per the new rules introduced by Sebi, the closing auction session (CAS) began at 3.30 pm, during which both Nifty and Sensex were trading in the green with marginal gains. Immediately after the session began, ...",
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-188368,resizemode-75,msid-136557063/markets/stocks/news/cas-chaos-continues-sensex-briefly-plunges-600-points-nifty-spikes-135-points-as-sebis-new-rules-face-first-expiry-test.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Rule or framework change",
+    "Sharp market move",
+    "Also covered by 2 other outlet(s)"
+   ],
+   "tags": [
+    "Regulatory"
+   ],
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 92,
+   "title": "Market wrap: Sensex climbs 430 points, Nifty closes near 25,700 as bank stocks rally after RBI MPC raises",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZC1fZG90VWwwTGlyY01KOTBaTDQ1SGd3SnBHOXpLdkpublExWHVsRTl2VkZ5Y2QtVHRnTS1mRVZ3RDhMeG5qODhHSFJNSThzNk85NXJwZHNJWEU0bEpLSFpTMjBrVi16U1pNZncyRkpCWU5zVGM2bjVlWVZhd0xrVlpHdjk5dVBmME9qSXBIMGRFbXlfQ1N2TjBoT2ZJMnFybWFFbDk5SjNmU2lKd2RIdG1vYzQ0YkdmN05SWVk1bDZoOEFMdkRmQVpRcy15ZGJiY2NDNTJYWnNQRjk3SFBqUTY5X0l5MHRaWkdrZkctZ2lNMW81N0Z2TmY5LVIxMUnSAYQCQVVfeXFMTi0tdUlLYTZTOFpMN0tDT0lzWFNMY0ppd0xLUWMxcWdPb09KUzlwQllwMnBQcUwxcllQNVFHRlFnZU5iNVFaNHJXTzRJY0ZzREkyblZCQ2o3X243NVFYS0tIbUhZRndXdy1laE1KbHFGM2YyTVNnc2lRWUdrSHp1RUxuUHhrOXhNRnNodER3dmFuemRRYTlYcG9hX042LTBDUF9iUUU2ZTQ5V3NMQXVfT2lkR1RiaWlOZzlwU1A5MTZLdlRMUTlLd2NweGxUME83N0Q1TXVBdmR0OGQ5UU14REdjWlp1VU5aeVhtaWJackR6cXh0NDNSZHExSGdObjhrSl8weWI?oc=5",
+   "date": "2026-12-07",
+   "source": "The Economic Times",
+   "label": "Regulatory",
+   "snippet": "Indian equity benchmarks experienced gains following the Reserve Bank of India's 50 basis point repo rate increase to 6%. The Monetary Policy Committee retained its tightening stance, opening possibilities for further adjustments. Key sectors such as banking and information technology witnessed substantial growth, while broader market ind",
+   "lead": "Listen Indian equity benchmarks ended the final trading session of the week higher after the Reserve Bank of India ( RBI ) raised the benchmark repo rate by 50 basis points to 6% in its December monetary policy review, while upgrading its growth outlook for the Indian economy. The six-member Monetary Policy Committee (MPC), headed by Governor Sanjay Malhotra, retained its calibrated tightening stance, leaving room for further policy ...",
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-259866,resizemode-75,msid-136440769/markets/stocks/news/rbi-mpc-rate-hike-impact-sensex-jumps-1000-pts-from-days-low-nifty-above-25700-bank-stocks-rally.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Sharp market move",
+    "New product or fund"
+   ],
+   "tags": [
+    "Regulatory",
+    "Banks & Financials"
+   ],
+   "rank": 10,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 14,
-   "priority": 88,
+   "score": 13,
+   "priority": 87,
    "title": "BookMyShow raises Rs 350 cr from KKR’s Broadway Asia at $662 mn valuation",
    "url": "https://www.medianama.com/2026/12/223-bookmyshow-350-cr-kkr-broadway-asia/",
    "date": "2026-12-11",
@@ -599,13 +653,13 @@
    "tags": [
     "Funding"
    ],
-   "rank": 7,
+   "rank": 11,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 14,
-   "priority": 88,
+   "score": 13,
+   "priority": 87,
    "title": "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation",
    "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
    "date": "2026-12-11",
@@ -622,13 +676,13 @@
    "tags": [
     "Funding"
    ],
-   "rank": 8,
+   "rank": 12,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 14,
-   "priority": 88,
+   "score": 13,
+   "priority": 87,
    "title": "Flipkart to invest Rs 57.28 Cr in Ninjacart at $700M valuation",
    "url": "https://yourstory.com/2026/12/flipkart-to-invest-rs-5728-cr-in-ninjacart-at-usd-700m-valuation",
    "date": "2026-12-11",
@@ -646,81 +700,13 @@
     "Funding",
     "Policy & Regulation"
    ],
-   "rank": 9,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 13,
-   "priority": 87,
-   "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
-   "date": "2026-12-08",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator rulebook change",
-    "Rule change",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 10,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 85,
-   "title": "Taming inflation dragon: RBI delivers jumbo rate hike | The Pioneer Bhubaneswar - newspaper",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON3FuQ3JPV0tBQUI2MHdub0ZfUzNSREh2ZHFkZ3lyNURzT2tXbVJIa0pXSkdvVHJSLWhZaUNsLVhNNVBZVlc4RzRqQlRMbEtYQU1TZzVmUzBLai0wcm80UnA1RUVCS2VCeWZEMGowa1lJVF83WFFTQlJCWGx1NVR1S2pxM1ZrMWw3akZHZjdvVUMwZHNfWUYwUGJfQlJxTmxkemFwSkpOaWZzWGZFd1pkX0NZNGVLUGlqeVE?oc=5",
-   "date": "2026-12-11",
-   "source": "Magzter",
-   "label": "Regulatory",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
-   "rank": 11,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 85,
-   "title": "RBI repo rate hike will leave small firms exposed | Policy Circle",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OXzFMMlJMaFZFbVNGS3ZTeTl4aElUa0dpYUtrWGFoY0diZjdCeE1nbWlOckpnSFZXNUpSYThmZGp5R0J2djdIXzdpR05YSFVndHppUjg1SzkwQ1JCRUVZbVI4WjhtLVBMcWlWVkkzc2jSAXZBVV95cUxOcGdvVm13LWdhZndUN0IyaTJLeGloLTk5dkpKTmpPWmc1NFNYdGNWRmdsNGVudjJkS0VEcWZSV3VPQW0wNVVQNi1wd0o5amt0RzZKSUtIb2FiZVJYOGNzekc5alVmQUZXMUJsSWx5bEVWcnZ3dzN3?oc=5",
-   "date": "2026-12-11",
-   "source": "Policy Circle",
-   "label": "Regulatory",
-   "snippet": "The RBI’s repo rate hike could slow consumer spending and put pressure on the credit lines small manufacturers use to fill orders. #RBI #reporate",
-   "lead": "A repo rate hike will squeeze small firms: The Reserve Bank of India raised the repo rate by 50 basis points to 6% on December 4, its second increase in two months. The decision followed a rise in headline inflation to 6.1% in October, the first reading above the RBI’s upper tolerance limit since October 2024. State Bank of India chairman CS Setty told Business Standard on December 9 that the increase could slow borrowing for ...",
-   "image": "https://www.policycircle.org/wp-content/uploads/2026/12/repo-1.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
-   "rank": 12,
+   "rank": 13,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 13,
-   "priority": 81,
+   "score": 12,
+   "priority": 80,
    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
    "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
    "date": "2026-12-11",
@@ -738,13 +724,13 @@
     "Funding",
     "Fintech"
    ],
-   "rank": 13,
+   "rank": 14,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 12,
-   "priority": 80,
+   "score": 11,
+   "priority": 79,
    "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
    "date": "2026-12-10",
@@ -762,13 +748,13 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 14,
+   "rank": 15,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 12,
-   "priority": 80,
+   "score": 11,
+   "priority": 79,
    "title": "Cabinet approves Sagarmala 2.0 with a total outlay of Rs.8,872 crore for the period of 10 years (FY 2026-27 to FY 2035-36)",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347430",
    "date": "2026-12-09",
@@ -784,13 +770,13 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 15,
+   "rank": 16,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 12,
-   "priority": 80,
+   "score": 11,
+   "priority": 79,
    "title": "Cabinet approves one multitracking project covering 03 Districts across the States of West Bengal and Jharkhand, increasing the existing network of Indian Railways by about 59 Kms",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347441",
    "date": "2026-12-09",
@@ -806,13 +792,36 @@
    "tags": [
     "Infrastructure & Transport"
    ],
-   "rank": 16,
+   "rank": 17,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 9,
+   "priority": 75,
+   "title": "2027 French presidential election: Lisnard casts himself as 'common sense' candidate, floats hard-right measures on citizenship",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcnZUUWJYNjhoaGExWmtKZjg5M2hlZmJ5eFVIaTJkSW40NUwwNF9ZZUVCWGx2UnViU3Vkb004WU1LTU5UdV9uWGFBRWladk9Nb2FySFFQZUd6b3JjTlhRbzhlLVR1a3AyOUtvQXhtWm81S1czdGI3VklfOUNEMmZhNWEyNy0xVWQ0Rmw3T2I0T3lkM1lOcHVneEJzOENrNXBZcDFSUGI0U002bGMxMUZFS0JuZC1YYnRsOXhlVURDcEtiMEZ5SlpvUUF2TTYxV2IyRTlnYXZBZEJOVG1rbFFzanFSODVmVDJwc0w4ekk4T2tmNzltZkZtdldXR1BMeEo5MC12LXhHYk42VVBjSnFNVjQ3YnMtanJCNkl1Tg?oc=5",
+   "date": "2026-12-11",
+   "source": "Le Monde.fr",
+   "label": "France",
+   "snippet": "",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Affects citizenship",
+    "Major story (8 headlines that day)"
+   ],
+   "tags": [
+    "Citizenship",
+    "France"
+   ],
+   "rank": 18,
    "must_read": false
   },
   {
    "desk": "Advisory",
-   "score": 10,
-   "priority": 77,
+   "score": 9,
+   "priority": 75,
    "title": "India bonds ride Treasury rally before new 10-year sale",
    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-ride-treasury-rally-before-new-10-year-sale/articleshow/136645142.cms",
    "date": "2026-12-11",
@@ -829,35 +838,13 @@
    "tags": [
     "Debt & Bonds"
    ],
-   "rank": 17,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 75,
-   "title": "Sachin Bansal retains control of Navi with 81% stake ahead of IPO",
-   "url": "https://yourstory.com/2026/12/sachin-bansal-retains-control-navi-81-percent-stake-ahead-of-ipo",
-   "date": "2026-12-11",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue.",
-   "lead": "Sachin Bansal retains control of Navi with 81% stake ahead of IPO Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue. Rajkamal Narayanan 21 Stories Friday December 11, 2026 , 4 min Read When Navi lists, it will do so with its founder firmly in charge. Sachin Bansal holds an 81.13% ...",
-   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/SachinBansal1600x900-1796976410127.jpeg",
-   "why": [
-    "IPO & Listing",
-    "Large deal (about $316M)"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 18,
+   "rank": 19,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 11,
-   "priority": 73,
+   "score": 10,
+   "priority": 71,
    "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
    "date": "2026-12-11",
@@ -874,13 +861,13 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 19,
+   "rank": 20,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 9,
-   "priority": 69,
+   "score": 8,
+   "priority": 67,
    "title": "Sweden Democrats urge Social Democrats to ‘join forces’ on work permit reform",
    "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQZXRMUHFhTlE4ZnByTHZ6SDFacE5HdHZUTmk0NS1GWjBtNzdqZzVCeld1S0g4N3NrazRYN2hUTmRjWjZBZXMwZDB4U2s3b0F6UUJNYnRCWlhEb2Q1bzVELXZoNVpHZTVIeUJpR2gzLXRsTElfRHVpZGF0TDFKM2YyUm13aXdrbVdMb0R0MGtDaVlMbmVrbV9WN0JHZV9WZzVRc01XNlRoaUpsQU11TkphY2dpcG14VzRjTjJCb1RiMWJLZXhQT2s3OGN0cHhfVU9LQnY5UFVxbndQbjBUSlNCd2hNcmJneG9tUkhXdnY1ekR5U2UxclNQSGtUcXJlNVgzZ0hINVR1NkVtN3hPRGRqWVhtdmRtaGxrdzU4Y2lqalhKdVFUVU5FaTBLZE1oUk15bHo3RmhOeW1LSnVOdzhsUlRHazFlcWxwSXFhNEdVZ3Y0dl9WRkMtcUZ1TlpZYXZhdEpsd3BSa2MwYXlMZkdRNC16cEpKb0FmRDlZM19FalBINVhidHRsSWRQMl9TRTAtcS1zUG5GT3ZCVkJQYVZTM3J3RkU2YUJGZlVpX1Bqd3pXQQ?oc=5",
    "date": "2026-12-11",
@@ -897,13 +884,13 @@
     "Work visa",
     "Sweden"
    ],
-   "rank": 20,
+   "rank": 21,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 8,
-   "priority": 62,
+   "score": 7,
+   "priority": 58,
    "title": "Over 8,200 approved: Luxembourg names top 3 countries gaining citizenship",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWl5Skd3WnZZX0d1VVpHOTcxaXlMbjRLRlVXcjJCRWs3Q2FyOU1uYURZTENmWkhkZUV2T1pHT1Y0YjQ2TlBkVWJ3V0pGdUFDY0o4RFcyQ1BHTVUwZ3VobkZ4TXRhU21paWoxTWY4UHJwUnhEVFZPMVBjV1JGdWhDbTJjZ0RHbjFYeEhFWDVhWkxPSTJQeTB2LU9aOEJnX3paLVk5R2hSWUVubHJs?oc=5",
    "date": "2026-12-10",
@@ -920,13 +907,13 @@
     "Citizenship",
     "Luxembourg"
    ],
-   "rank": 21,
+   "rank": 22,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 8,
-   "priority": 62,
+   "score": 7,
+   "priority": 58,
    "title": "IRCC invites 6,000 Canadian Experience Class candidates to apply for permanent residence",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUg2d2tsM2ZxZmE3TVNPRjZFaGZkYjFNaWhoTjZqcS15OFh0Y1ZXYS1xbE5ubWRBWEcyWGFkM0xuUTRsYW83X2NCa3hDd0E4VE5mMDBBRTVoWG5LT1l1N2J4bnVrYnczTU5PSTBZSUxseE01a2UyZGVjRHJHcDRjdEV3QkJzaWw3V1BCMUphVjJVaXAyV3Ffb2NkN0xGMnlsRjFLbzU2TlZvb3ZwS19kdThIT2VyMVNvR2xsbk81X0lIS3pIMFA4N3p1bXA?oc=5",
    "date": "2026-12-09",
@@ -942,28 +929,6 @@
    "tags": [
     "PR / Settlement",
     "Canada"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 54,
-   "title": "Finnish Border Guard uncovers widespread citizenship fraud involving language tests",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNemRhVnhtTDJBdHFZOFBUNzVjN0VzczlkUjRrZVZKekhUbHpRQjlnTldTZmVxYUhydmJvOHNlMUFpcDdVVWROYmxBaGEwZUhRUzh1MVYxR00tZy1aVE96VDBIVFltbkZsU0hITHdXRFJpME5GUEFHUXQ4N0d4YWNtRXh2U2dMaHVjTW9vakNDZjkwWlpTaHlsNDF2ZTY0V1Q3RmVaekZ3Y1duT05jMVZ5QWpVYmc3eWVRZ3ZHN0QxaFhaVjZHN1BWNHdMOW9yUjJobHp6NUVPRkV2czRRcmNWOFRGaWNwOTYtNmc?oc=5",
-   "date": "2026-12-11",
-   "source": "Helsinki Times",
-   "label": "Finland",
-   "snippet": "Finland’s Border Guard has uncovered a citizenship fraud scheme involving forged identity documents, language tests and more than 70 criminal suspects.",
-   "lead": "Forged identity cards and the printer used to produce them. Photo: Finnish Border Guard The Finnish Border Guard has uncovered a nationwide citizenship fraud scheme in which members of a suspected criminal network took language proficiency tests on behalf of foreign nationals seeking Finnish citizenship. More than 100 people are believed to have paid for the service between 2022 and 2026, with fees ranging from €5,000 to €6,000 per ...",
-   "image": "https://www.helsinkitimes.com/images/2026/12/citizenship-fraud.jpg",
-   "why": [
-    "Affects citizenship"
-   ],
-   "tags": [
-    "Citizenship",
-    "Finland"
    ],
    "rank": 23,
    "must_read": false
