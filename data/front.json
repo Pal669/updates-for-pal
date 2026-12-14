@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-14",
- "built": "2026-12-14 07:43 IST",
+ "built": "2026-12-14 12:16 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25922.0,
-   "change_pct": 0.79,
-   "asof": "11 Dec 15:41 IST"
+   "value": 25800.0,
+   "change_pct": -0.47,
+   "asof": "14 Dec 12:16 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84605.0,
-   "change_pct": 0.91,
-   "asof": "11 Dec 15:42 IST"
+   "value": 84270.0,
+   "change_pct": -0.4,
+   "asof": "14 Dec 12:01 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.32,
-   "change_pct": -0.46,
-   "asof": "14 Dec 07:33 IST"
+   "value": 92.12,
+   "change_pct": -0.67,
+   "asof": "14 Dec 12:16 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 83.36,
-   "change_pct": -1.66,
-   "asof": "14 Dec 07:31 IST"
+   "value": 83.93,
+   "change_pct": -0.99,
+   "asof": "14 Dec 12:06 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3731.0,
-   "change_pct": -0.33,
-   "asof": "14 Dec 07:33 IST"
+   "value": 3729.0,
+   "change_pct": -0.38,
+   "asof": "14 Dec 12:06 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -167,8 +167,29 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 0,
+   "new_today": 4,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "BookMyShow raises Rs 350 cr from KKR’s Broadway Asia at $662 mn valuation",
+     "url": "https://www.medianama.com/2026/12/223-bookmyshow-350-cr-kkr-broadway-asia/",
+     "date": "2026-12-11",
+     "source": "MediaNama",
+     "label": "India · Other",
+     "snippet": "BookMyShow has received shareholders' approval to raise Rs 350 cr in a Series E round from KKR-backed Broadway Asia at $662 million valuation",
+     "lead": "Online entertainment ticketing platform BookMyShow has received shareholder approval to raise Rs 350 crore (around $38 million) in a Series E round from KKR-backed Broadway Asia Holdings II Pte. Ltd. The approval comes days after the Competition Commission of India (CCI) cleared the deal earlier this month, following definitive agreements signed in August 2026. BookMyShow’s parent firm, Big Tree Entertainment Pvt. Ltd., has approved ...",
+     "image": "https://www.medianama.com/wp-content/uploads/2025/08/Online-Ticket-Booking-BookMyShow-scaled.png",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $662M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 11,
@@ -233,34 +254,12 @@
       "Funding",
       "Fintech"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "Exclusive: Firstclub Eyes $100 Mn Round At Over $500 Mn Valuation, Naver Set To Invest",
-     "url": "https://inc42.com/buzz/exclusive-firstclub-eyes-100-mn-round-doubles-valuation-to-500-mn-plus-naver-to-join/",
-     "date": "2026-12-08",
-     "source": "Inc42",
-     "label": "India · Commerce & D2C",
-     "snippet": "FirstClub is in talks to raise around $100 Mn at a valuation of over $515 Mn, with South Korea’s Naver expected to participate",
-     "lead": "Founded in 2024 by former Cleartrip CEO and Flipkart executive Ayyappan R, FirstClub operates a curated grocery platform focused on premium products. Its pitch centres on product selection and quality checks alongside delivery convenience, putting it in competition with Blinkit, Swiggy Instamart, and Zepto. At the time of its Series B announcement in June, FirstClub offered around 4,000 products, roughly a third of the assortment ...",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/09/firstclub-funding-social-.png",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $500M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding",
-      "Commerce & D2C"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 2,
+   "new_today": 3,
    "items": [
     {
      "desk": "Immigration",
@@ -287,45 +286,66 @@
      "desk": "Immigration",
      "score": 5,
      "priority": 50,
-     "title": "Who Are Japan’s Tightening Immigration Laws Really Targeting?",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ETnVqd19USExQVm8xeVM3djI2QlNGcnprQW1QWDZCTHJHZVBBTEkxck4yVGdHZVdEUzRTLTlDMERST3VsSXdESmRkRDR1VFpRdGdIT1JUeWxVY0pIUFBJU290djZUT24yVXpN?oc=5",
+     "title": "Visa delays hamper Korea-US shipbuilding cooperation center",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXEwOWdjYTh4NndLdFd0ZVRkY0Y5OFVNalg3U2FhOWlGbzBYRmNOUi14a05oeklGUWI4bkJMRWVsNDNKU0JfTUVNV2JBc2htZTZhMElSVzNMVXNfSUFIdWc1dzVCZWdvM21RRVd0b2dFZG9yN0g2TEVNWG5mQ1ZBcVJ30gGWAUFVX3lxTFBQVXYzSTgzT3J1ZkdqRlhLNW8xSXNGSG95Nk9fUWhzMGFwQXdhNFYzdGE3N3cxaUdJUUhyNEJOQnA4Ull6akxmcVF1M19sbDlhTHRDWE5IN0pXUi1KYng0QUtrX0o5dFo2VW9PVEZGWTNLMnU4VTZnU25WWHpBYWhyaXpESFVzV3BCR0Qxa1dybnUyZG1KQQ?oc=5",
      "date": "2026-12-14",
-     "source": "Unseen Japan",
-     "label": "Japan",
-     "snippet": "The most recent change to Japan's immigration laws won't significantly change the number of new immigrants. At least not directly.",
-     "lead": "Picture: けいわい / PIXTA(ピクスタ) Insider Who Are Japan’s Tightening Immigration Laws Really Targeting? Jay Allen · December 13, 2026 · 6 min read This article is for members of our Insider program . Read the preview below. To read the rest, become a member today . · Log in Recently, Japan announced its latest plan to “tighten” immigration. At first glance, however, it feels like a nothingburger. The government said it would seek to tighten ...",
-     "image": "https://media.unseen-japan.com/wp-content/uploads/2026/07/pixta_102861590_M.jpg",
+     "source": "Chosunbiz",
+     "label": "South Korea",
+     "snippet": "Visa delays hamper Korea-US shipbuilding cooperation center Korea-US shipbuilding center staff still await visas months after launch",
+     "lead": "조선비즈 구글 검색 먼저 보기 Four months after the launch of the Korea-U.S. Shipbuilding Cooperation Center (KUSPC), the operational hub for the \"MASGA project,\" its director and other personnel dispatched from Korea have yet to receive U.S. work visas, it has emerged. Korea established the center as a local base to support the rebuilding of the U.S. shipbuilding industry with $150 billion (about 200 trillion won) in investment. The delay has ...",
+     "image": "https://biz.chosun.com/resizer/v2/5GLRNGV3EVH2FANSLTGJC2NKI4.jpg?auth=8a897233d802bad78dd959851acc7674788b1758408c1bf0f9e627962b711f92&width=1200&height=630&smart=true",
      "why": [
       "Announces a change"
      ],
      "tags": [
-      "Japan"
+      "South Korea"
      ]
     }
    ]
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 0,
+   "new_today": 137,
    "items": [
     {
      "desk": "Advisory",
      "score": 8,
      "priority": 67,
-     "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
-     "date": "2026-12-13",
-     "source": "Bloomberg.com",
+     "title": "ARC security receipt redemptions rise 24% to record high in H1",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/arc-security-receipt-redemptions-rise-24-to-record-high-in-h1/articleshow/136713064.cms",
+     "date": "2026-12-14",
+     "source": "Economic Times",
+     "label": "REITs & InvITs",
+     "snippet": "ARCs redeemed ₹16,866 crore in security receipts from April to September, their highest half-year total on record. Recoveries from infrastructure, hospitality and real estate, aided by investor interest and new REIT structures, supported redemptions. Bad-loan acquisitions fell to ₹44,721 crore from ₹73,432 crore a year earlier as large co",
+     "lead": "Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price",
+     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-278404,resizemode-75,msid-136713064/markets/stocks/news/arc-security-receipt-redemptions-rise-24-to-record-high-in-h1.jpg",
+     "why": [
+      "REIT / InvIT news",
+      "Sharp market move"
+     ],
+     "tags": [
+      "REITs & InvITs"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 8,
+     "priority": 67,
+     "title": "Oil Prices Today: Brent Crude Steadies After Slumping To $85 A Barrel As Oversupply Concerns Weigh On Market",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSE4zbkRaQWJYNnJoOWFfc2FTY1VxTVFJT1ZySm5wRXhEMWthdmJTbTJuNGJablFzWmtSREE4aWlZdU9hRVZXdXBpN3RYNzhmYzBhUVoyc1ZqaXl5eWdxYnlIdm5fU2d1LWpuSWF5ZS15NVdycE1LSHdzLVR0SVlaRm1kM3ZKZEF2U1NLMWt5TF9ISnFDRGZ3aXc0OERfUDZHMkY2anpvUXZNSE9wamRLdW1FMjNRSWlyQVpSa3hCeUFINHdlaVR4aDZ6TnlaT3pGcV9XWS1Uc3V3bzBuWjhTaUwtYVo1VG1HMkdnWHMxZFNtRzhUZjBYT9IBgAJBVV95cUxPalU5STEzWndVQjd1R2R4NGdTX01xZHN2MmlqdWlMSnB6Wm1VTm1Ua19LNDZNLTFNdWVnSWN4WmJ5QzkwSHU5bjF5aDcwY3JqOUVBWFBRX25BRVdkcmxCSlM5SzJfVy1nRWwycWl2Nm9YcDB6TnhuWW5ucUtaaDZxNjFSblJQV1BybzJpeGpPNHNrNU5oTUtMLVhUUmtySW5CclBoT2lieDluTFVGZzUtSERpMjlUai1uXzBSeWdsYXpUa2tZREs2b2FTUnd4ejd4VDBCRXNZYl9qM2dKejZOcnVCRW5kNzFEWUZ1QVhMNFZ6bVd6VzdRYU05ckdLNXVS?oc=5",
+     "date": "2026-12-14",
+     "source": "NDTV Profit",
      "label": "Global",
      "snippet": "",
      "lead": "",
      "image": null,
      "why": [
-      "Interest-rate decision",
-      "Global macro driver"
+      "Global macro driver",
+      "Sharp market move"
      ],
      "tags": [
-      "Global"
+      "Global",
+      "Energy & Power"
      ]
     },
     {
@@ -367,27 +387,6 @@
      ],
      "tags": [
       "Debt & Bonds"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 8,
-     "priority": 67,
-     "title": "Board Decisions Without Boardrooms: Navigating Circular Resolutions Under SEBI InvIT Framework",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNTBqLThhOHhHWXRmWlhuNzVlWlRSa0Y0UEpjWHdMOGhyVW5KRFJYNS03N0J2N0ZleVp4UUVmenlORW1uTUU4dFBFQnhCcFFYVmd3c0t0bDY1WXJMSWRlM3hEUFlyU1FVWFNSWGtfRGIwdTRUWFNMTGVvV2d6QVdfQ3JFUDY4WlJyQ1RKZUlRcGJCOVp5Sm1WajRWeks5bmdLMEhfUXh2eVkxU1pzT19tVDA4R3BMQWc?oc=5",
-     "date": "2026-12-10",
-     "source": "TaxGuru",
-     "label": "REITs & InvITs",
-     "snippet": "Examine whether an InvIT investment manager can approve trust borrowing by circulation under Sections 175 and 179, SS-1 and SEBI InvIT Regulations.",
-     "lead": "Summary: Whether the board of an investment manager of an Infrastructure Investment Trust (InvIT) can approve borrowing through a circular resolution depends upon the capacity in which the board acts and the obligations assumed by the investment manager. Section 175 of the Companies Act, 2013 permits resolutions by circulation, whereas Section 179(3)(d) requires the exercise of a company’s borrowing powers through resolutions passed at ...",
-     "image": "https://taxguru.in/wp-content/uploads/tg-share/1066647-1786045605.jpg",
-     "why": [
-      "REIT / InvIT news",
-      "Regulator: SEBI or RBI",
-      "Rule or framework change"
-     ],
-     "tags": [
-      "REITs & InvITs"
      ]
     }
    ]
@@ -539,6 +538,51 @@
    "must_read": false
   },
   {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 92,
+   "title": "Traders see RBI nearing end of rate hikes despite inflation concerns",
+   "url": "https://www.business-standard.com/economy/news/traders-see-rbi-nearing-end-of-rate-hikes-despite-inflation-concerns-126121400109_1.html",
+   "date": "2026-12-14",
+   "source": "Business Standard",
+   "label": "Regulatory",
+   "snippet": "The gap between two- and 10-year swaps is close to inverting, while the one- to five-year spread has already turned negative",
+   "lead": "The Reserve Bank of India’s decision to raise rates by half a percentage point, its biggest increase in more than four years, may have reduced the need for further tightening, according to Nomura Holdings Inc | Image: Bloomberg Don't miss the most important news and views of the day. Get them on our Telegram channel",
+   "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/14/thumb/fitandfill/1200X628/1797217212-6904.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision"
+   ],
+   "tags": [
+    "Regulatory"
+   ],
+   "rank": 7,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 92,
+   "title": "Analysts favour gold rebound in coming week despite Fed rate hike setback",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcWlHMWg1SUQyVjhTYjUzUGJyTEhaZERrUW4tQ2p6NmFYLWZCYzlFT0hVUkVEaUdwZm1hSmVfckp3OTJiQVhYM1NJOVZkX3BZcUc3ellDSVV2STMweTJBRURHa0VCc1IzM2hhNnFmQmZyUFUzc19hUVhtZERyeVY2WnFpc2taWEd2OFlmNDZsdHNhZUtTNVBGWVVpSGstdXUwTzRRSm5vMk9iS09SX09XZWE2cw?oc=5",
+   "date": "2026-12-14",
+   "source": "联合早报",
+   "label": "Gold & Silver",
+   "snippet": "The global gold market has endured another bout of sharp volatility. Gold prices fell nearly 2% over the past week after the US Federal Reserve announced an interest rate hike and sent a hawkish signal of further tightening in 2027.",
+   "lead": "AI-translated article with transliterated names. Read original Chinese article here. The global gold market has endured another bout of sharp volatility. Gold prices fell nearly 2% over the past week after the US Federal Reserve announced an interest rate hike and sent a hawkish signal of further tightening in 2027. Looking ahead to the coming week, analysts remain divided on the direction of gold prices , though more expect them to ...",
+   "image": "https://cassette.sphdigital.com.sg/image/zaobao/0eeebe1036390ea0b2d693854978b176b29e3352effe39a0da3a19b78b22a83d",
+   "why": [
+    "Interest-rate decision",
+    "Precious metals",
+    "Global macro driver"
+   ],
+   "tags": [
+    "Gold & Silver"
+   ],
+   "rank": 8,
+   "must_read": false
+  },
+  {
    "desk": "Startups",
    "score": 12,
    "priority": 92,
@@ -558,7 +602,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 7,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -582,31 +626,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 8,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 92,
-   "title": "Gold price 22k today 10 gram Chennai: Latest city rates ahead of US Fed interest rate hike outcome announcement tonight",
-   "url": "https://www.livemint.com/money/personal-finance/gold-price-22k-today-10-gram-chennai-latest-city-rates-ahead-of-us-fed-interest-rate-decision-tonight-11796799667984.html",
-   "date": "2026-12-09",
-   "source": "Mint",
-   "label": "Gold & Silver",
-   "snippet": "Gold price in Chennai on 9 December 2026: Check the latest 22K, 24K and 18K gold rates per 10 grams as investors await the US Federal Reserve's interest rate decision.",
-   "lead": "Gold price in Chennai on 9 December 2026: Check the latest 22K, 24K and 18K rates per 10 grams as buyers await the US Federal Reserve's interest rate decision. Gold prices in Chennai remained in focus on Wednesday, 9 December 2026, as jewellery buyers and aspiring investors tracked bullion rates ahead of the US Federal Reserve’s monetary policy announcement scheduled for the early hours of tomorrow morning, as per Indian time. ...",
-   "image": null,
-   "why": [
-    "Interest-rate decision",
-    "Precious metals",
-    "Global macro driver",
-    "Also covered by 3 other outlet(s)"
-   ],
-   "tags": [
-    "Gold & Silver"
-   ],
-   "rank": 9,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -629,7 +649,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 10,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -652,31 +672,30 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 11,
+   "rank": 12,
    "must_read": false
   },
   {
-   "desk": "Advisory",
+   "desk": "Startups",
    "score": 11,
-   "priority": 92,
-   "title": "CAS chaos continues! Sensex briefly plunges 600 points, but Nifty spikes 135 points as Sebi’s new rules face first expiry test",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/cas-chaos-continues-sensex-briefly-plunges-600-points-nifty-spikes-135-points-as-sebis-new-rules-face-first-expiry-test/articleshow/136557063.cms",
-   "date": "2026-12-08",
-   "source": "Economic Times",
-   "label": "Regulatory",
-   "snippet": "Indian equity benchmarks ended mixed on Tuesday as Sebi’s revised closing auction session (CAS) underwent its first weekly expiry-day test. Sensex plunged over 600 points before recovering most losses, while Nifty briefly surged 135 points past 26,050 before giving up much of its gains.",
-   "lead": "Listen The Indian stock market saw a mixed closing on Tuesday after Sensex saw a sharp plunge while Nifty sharply spiked during the closing auction session as market regulator SEBI’s new rules ran their first expiry day test. As per the new rules introduced by Sebi, the closing auction session (CAS) began at 3.30 pm, during which both Nifty and Sensex were trading in the green with marginal gains. Immediately after the session began, ...",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-188368,resizemode-75,msid-136557063/markets/stocks/news/cas-chaos-continues-sensex-briefly-plunges-600-points-nifty-spikes-135-points-as-sebis-new-rules-face-first-expiry-test.jpg",
+   "priority": 85,
+   "title": "What December lull? Startups raise $403M; Empowering 5,000 women artisans in Kashmir",
+   "url": "https://yourstory.com/2026/12/what-december-lull-startups-raise-403m",
+   "date": "2026-12-14",
+   "source": "YourStory",
+   "label": "India · Fintech",
+   "snippet": "Fintech dominated funding activity last week, accounting for nearly $290 million, with significant contributions from Oolka and TBX.",
+   "lead": "What December lull? Startups raise $403M; Empowering 5,000 women artisans in Kashmir Fintech dominated funding activity last week, accounting for nearly $290 million, with significant contributions from Oolka and TBX. Team YS 17786 Stories Monday December 14, 2026 , 5 min Read Virat Kohli slammed his 56th ODI century against Sri Lanka in the series opener played at Visakhapatnam on Sunday. The landmark innings saw him surpass Sachin ...",
+   "image": "https://images.yourstory.com/cs/2/47afd43024ec11ec9ecb9b7afb0df1da/VCfundingforDC-1780408613426.jpg",
    "why": [
-    "Regulator: SEBI or RBI",
-    "Rule or framework change",
-    "Sharp market move",
-    "Also covered by 2 other outlet(s)"
+    "Funding",
+    "Large deal (about $403M)"
    ],
    "tags": [
-    "Regulatory"
+    "Funding",
+    "Fintech"
    ],
-   "rank": 12,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -697,29 +716,6 @@
    ],
    "tags": [
     "IPO & Listing"
-   ],
-   "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "BookMyShow raises Rs 350 cr from KKR’s Broadway Asia at $662 mn valuation",
-   "url": "https://www.medianama.com/2026/12/223-bookmyshow-350-cr-kkr-broadway-asia/",
-   "date": "2026-12-11",
-   "source": "MediaNama",
-   "label": "India · Other",
-   "snippet": "BookMyShow has received shareholders' approval to raise Rs 350 cr in a Series E round from KKR-backed Broadway Asia at $662 million valuation",
-   "lead": "Online entertainment ticketing platform BookMyShow has received shareholder approval to raise Rs 350 crore (around $38 million) in a Series E round from KKR-backed Broadway Asia Holdings II Pte. Ltd. The approval comes days after the Competition Commission of India (CCI) cleared the deal earlier this month, following definitive agreements signed in August 2026. BookMyShow’s parent firm, Big Tree Entertainment Pvt. Ltd., has approved ...",
-   "image": "https://www.medianama.com/wp-content/uploads/2025/08/Online-Ticket-Booking-BookMyShow-scaled.png",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $662M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding"
    ],
    "rank": 14,
    "must_read": false
