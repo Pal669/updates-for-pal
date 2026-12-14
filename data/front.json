@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-14",
- "built": "2026-12-14 16:33 IST",
+ "built": "2026-12-14 19:22 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -19,8 +19,8 @@
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84603.0,
-   "change_pct": -0.0,
+   "value": 84350.0,
+   "change_pct": -0.3,
    "asof": "14 Dec 15:42 IST"
   },
   {
@@ -33,23 +33,23 @@
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 85.98,
-   "change_pct": 1.43,
-   "asof": "14 Dec 16:23 IST"
+   "value": 85.5,
+   "change_pct": 0.86,
+   "asof": "14 Dec 19:12 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3706.0,
-   "change_pct": -0.99,
-   "asof": "14 Dec 16:23 IST"
+   "value": 3730.0,
+   "change_pct": -0.36,
+   "asof": "14 Dec 19:12 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
    "value": 4.88,
-   "change_pct": -0.93,
-   "asof": "12 Dec 01:29 IST"
+   "change_pct": -0.04,
+   "asof": "14 Dec 19:07 IST"
   }
  ],
  "features": {
@@ -79,8 +79,8 @@
  },
  "desks": {
   "Policy": {
-   "total": 514,
-   "new_today": 0,
+   "total": 515,
+   "new_today": 1,
    "items": [
     {
      "desk": "Policy",
@@ -167,8 +167,50 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 18,
+   "new_today": 27,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 92,
+     "title": "Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation",
+     "url": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/",
+     "date": "2026-12-08",
+     "source": "Inc42",
+     "label": "India · Other",
+     "snippet": "Jungle-backed Atomberg has set its ₹1,329 Cr IPO price band at ₹120-127 per share, valuing the consumer appliances maker at nearly ₹6,969 Cr.",
+     "lead": "Atomberg has set a ₹120–₹127 price band for its ₹1,329.4 Cr IPO, which opens on December 11. The fresh capital will fund debt repayment, marketing, and R&D, while seven existing investors will sell shares. Atomberg is targeting a ₹6,968.8 Cr valuation at the upper end. Its cofounders will not sell shares through the IPO.",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Atomberg-Financials-social-1.png",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $752M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "IPO-bound Navi swings to Rs 131 cr profit in H1 FY27 as revenue doubles",
+     "url": "https://www.medianama.com/2026/12/223-ipo-navi-profit-revenue-doubles/",
+     "date": "2026-12-14",
+     "source": "MediaNama",
+     "label": "India · Fintech",
+     "snippet": "IPO-bound Navi turns profitable in H1 FY27, posting Rs 130.8 crore in net profit as operating revenue rises 101%.",
+     "lead": "Public markets-bound fintech firm Navi Limited, led by Flipkart co-founder Sachin Bansal, turned profitable in the first six months of the financial year 2026-27 (H1 FY27), posting a consolidated net profit of Rs 130.8 crore. This marks a sharp turnaround from a net loss of Rs 269.4 crore recorded in the corresponding period last year (H1 FY26). Its revenue from operations more than doubled, surging 101% to Rs 2,533.2 crore in H1 FY27 ...",
+     "image": null,
+     "why": [
+      "IPO & Listing",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "IPO & Listing",
+      "Fintech"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 11,
@@ -209,93 +251,30 @@
      "tags": [
       "IPO & Listing"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "BookMyShow raises Rs 350 cr from KKR’s Broadway Asia at $662 mn valuation",
-     "url": "https://www.medianama.com/2026/12/223-bookmyshow-350-cr-kkr-broadway-asia/",
-     "date": "2026-12-11",
-     "source": "MediaNama",
-     "label": "India · Other",
-     "snippet": "BookMyShow has received shareholders' approval to raise Rs 350 cr in a Series E round from KKR-backed Broadway Asia at $662 million valuation",
-     "lead": "Online entertainment ticketing platform BookMyShow has received shareholder approval to raise Rs 350 crore (around $38 million) in a Series E round from KKR-backed Broadway Asia Holdings II Pte. Ltd. The approval comes days after the Competition Commission of India (CCI) cleared the deal earlier this month, following definitive agreements signed in August 2026. BookMyShow’s parent firm, Big Tree Entertainment Pvt. Ltd., has approved ...",
-     "image": "https://www.medianama.com/wp-content/uploads/2025/08/Online-Ticket-Booking-BookMyShow-scaled.png",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $662M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation",
-     "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
-     "date": "2026-12-11",
-     "source": "Inc42",
-     "label": "India · Other",
-     "snippet": "Raphe mPhibr has raised ₹200 Cr ($21.6 Mn) in its Series C funding round at a valuation of $2.25 Bn, making it India’s 144th unicorn and first defentech unicorn",
-     "lead": "Raphe mPhibr raised ₹200 Cr at a $2.25 Bn valuation, becoming India’s first defence tech unicorn The funding will help the homegrown military dronemaker expand production and pursue long-term defence contracts Sources told Inc42 that new Indian investors would also be joining the startup’s cap table, indicating growing domestic investor interest in the segment.",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Raphe-unicorn-social.jpg",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $2,250M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 5,
+   "new_today": 12,
    "items": [
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 60,
-     "title": "Over 8,200 approved: Luxembourg names top 3 countries gaining citizenship",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWl5Skd3WnZZX0d1VVpHOTcxaXlMbjRLRlVXcjJCRWs3Q2FyOU1uYURZTENmWkhkZUV2T1pHT1Y0YjQ2TlBkVWJ3V0pGdUFDY0o4RFcyQ1BHTVUwZ3VobkZ4TXRhU21paWoxTWY4UHJwUnhEVFZPMVBjV1JGdWhDbTJjZ0RHbjFYeEhFWDVhWkxPSTJQeTB2LU9aOEJnX3paLVk5R2hSWUVubHJs?oc=5",
-     "date": "2026-12-10",
-     "source": "Tuko News",
-     "label": "Luxembourg",
-     "snippet": "Luxembourg granted citizenship to 8,223 people in 2025, a 10.9% rise, with Brazilians leading non-resident approvals at 906, ahead of the US and France.",
-     "lead": "World Luxembourg Grants Citizenship to 8,223 Foreigners, as 3 Countries Dominate List Published 10 Dec 2026 at 6:34 PM by Shillah Mwadosho 2 min read Luxembourg granted nationality to 8,223 people in 2025, a 10.9% increase from the previous year Most approvals were granted through the option procedure, followed by naturalization and restoration Brazil, the United States and France accounted for the largest groups of successful ...",
-     "image": "https://cdn.tuko.co.ke/images/1200x675/c91d837a75581716.jpeg?v=1",
-     "why": [
-      "Affects citizenship",
-      "Announces a change"
-     ],
-     "tags": [
-      "Citizenship",
-      "Luxembourg"
-     ]
-    },
     {
      "desk": "Immigration",
      "score": 5,
      "priority": 50,
-     "title": "Visa delays hamper Korea-US shipbuilding cooperation center",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXEwOWdjYTh4NndLdFd0ZVRkY0Y5OFVNalg3U2FhOWlGbzBYRmNOUi14a05oeklGUWI4bkJMRWVsNDNKU0JfTUVNV2JBc2htZTZhMElSVzNMVXNfSUFIdWc1dzVCZWdvM21RRVd0b2dFZG9yN0g2TEVNWG5mQ1ZBcVJ30gGWAUFVX3lxTFBQVXYzSTgzT3J1ZkdqRlhLNW8xSXNGSG95Nk9fUWhzMGFwQXdhNFYzdGE3N3cxaUdJUUhyNEJOQnA4Ull6akxmcVF1M19sbDlhTHRDWE5IN0pXUi1KYng0QUtrX0o5dFo2VW9PVEZGWTNLMnU4VTZnU25WWHpBYWhyaXpESFVzV3BCR0Qxa1dybnUyZG1KQQ?oc=5",
+     "title": "Celebrity Entry Bans: What Kanye West's Australia Ban Teaches Travellers About Visa Rules",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmFBS05TbDBrVGczWUZGYXc4UkhZYklhTE9qUFlxdjl4YkJ3c1ZZeVJNWGJEaVk0aDRqTUJyNHhVX0JOY05JejNiNWg0b1hKNHNJUk1HNXhodnEwTmNBcE16aWdPLU1maHo4a1BPenhOdjc5LUNFem0wakp4Y2JXVDFBYjlsVURvVjNtTFdlVDBubXdHd19RdlVPTEhVb1dw?oc=5",
      "date": "2026-12-14",
-     "source": "Chosunbiz",
-     "label": "South Korea",
-     "snippet": "Visa delays hamper Korea-US shipbuilding cooperation center Korea-US shipbuilding center staff still await visas months after launch",
-     "lead": "조선비즈 구글 검색 먼저 보기 Four months after the launch of the Korea-U.S. Shipbuilding Cooperation Center (KUSPC), the operational hub for the \"MASGA project,\" its director and other personnel dispatched from Korea have yet to receive U.S. work visas, it has emerged. Korea established the center as a local base to support the rebuilding of the U.S. shipbuilding industry with $150 billion (about 200 trillion won) in investment. The delay has ...",
-     "image": "https://biz.chosun.com/resizer/v2/5GLRNGV3EVH2FANSLTGJC2NKI4.jpg?auth=8a897233d802bad78dd959851acc7674788b1758408c1bf0f9e627962b711f92&width=1200&height=630&smart=true",
+     "source": "Yahoo",
+     "label": "Australia",
+     "snippet": "When a famous name loses a visa, the story usually travels faster than the legal detail behind it. In July 2025, headlines said Australia had banned Kanye West, now known as Ye. The reality was narrower, and more useful for anyone who travels. Visa systems everywhere give officials wide discretion, and Australia’s is among the ...",
+     "lead": "Guides Italy Rome Celebrity Entry Bans: What Kanye West's Australia Ban Teaches Travellers About Visa Rules Travelbinger Follow Matthias Binder Mon, December 14, 2026 at 10:46 AM UTC Add to Preferred Sources Mon, December 14, 2026 at 10:46 AM UTC When a famous name loses a visa, the story usually travels faster than the legal detail behind it. In July 2025, headlines said Australia had banned Kanye West, now known as Ye. The reality ...",
+     "image": "https://s.yimg.com/lo/mysterio/api/99307d624e7bf04c6568c0479ca3eea83d3c8bc437cad25855b4858fa3aac1bf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftravelbinger_873%2Fe9b1e3525a01d6f2b5270917ac15cd0c.jpg",
      "why": [
       "Announces a change"
      ],
      "tags": [
-      "South Korea"
+      "Australia"
      ]
     }
    ]
@@ -391,6 +370,29 @@
  },
  "items": [
   {
+   "desk": "Startups",
+   "score": 13,
+   "priority": 100,
+   "title": "Monzo raises $500m at $9.4bn valuation",
+   "url": "https://sifted.eu/articles/monzo-funding-round-500/",
+   "date": "2026-12-14",
+   "source": "Sifted",
+   "label": "Global · Other",
+   "snippet": "Neobank’s valuation jumps over 60% following after reported takeover talks with Brazil’s Nubank failed.",
+   "lead": "UK digital bank Monzo has announced a nearly $500m funding round at a $9.4bn valuation, as it looks to accelerate its European expansion and grow its share of the UK banking market.",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2025/04/08105456/Monzo-Spring-2366102-scaled-e1763035965264.jpg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $9,400M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding"
+   ],
+   "rank": 1,
+   "must_read": true
+  },
+  {
    "desk": "Immigration",
    "score": 10,
    "priority": 100,
@@ -410,7 +412,7 @@
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 1,
+   "rank": 2,
    "must_read": true
   },
   {
@@ -435,7 +437,7 @@
     "Regulatory",
     "Banks & Financials"
    ],
-   "rank": 2,
+   "rank": 3,
    "must_read": true
   },
   {
@@ -460,7 +462,7 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 3,
+   "rank": 4,
    "must_read": true
   },
   {
@@ -483,7 +485,7 @@
    "tags": [
     "Agriculture & Food"
    ],
-   "rank": 4,
+   "rank": 5,
    "must_read": true
   },
   {
@@ -506,8 +508,8 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Policy",
@@ -530,7 +532,29 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 6,
+   "rank": 7,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 92,
+   "title": "Carlsberg India IPO priced at 404-425 per share; aim to raise Rs 3,673 cr",
+   "url": "https://yourstory.com/2026/12/carlsberg-india-ipo-priced-at-404-425-per-share-aim-to-raise-rs-3673-cr",
+   "date": "2026-12-14",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "The IPO of Carlsberg will be entirely an offer for sale and the company is valued at Rs 24,485 crore at the upper end of its price band.",
+   "lead": "Carlsberg India IPO priced at 404-425 per share; aim to raise Rs 3,673 cr The IPO of Carlsberg will be entirely an offer for sale and the company is valued at Rs 24,485 crore at the upper end of its price band. Press Trust of India 11343 Stories Monday December 14, 2026 , 2 min Read Carlsberg India Ltd's Rs 3,673-crore Initial Public Offering (IPO) will open for public subscription on December 17, with the Danish brewing major's Indian ...",
+   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/ipo-1787836582822-1790763685442.png",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $387M)"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 8,
    "must_read": false
   },
   {
@@ -552,7 +576,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 7,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -574,7 +598,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 8,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -597,7 +621,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 9,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -620,7 +644,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 10,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -644,7 +668,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 11,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -666,52 +690,6 @@
    ],
    "tags": [
     "IPO & Listing"
-   ],
-   "rank": 12,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 92,
-   "title": "Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation",
-   "url": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/",
-   "date": "2026-12-08",
-   "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "Jungle-backed Atomberg has set its ₹1,329 Cr IPO price band at ₹120-127 per share, valuing the consumer appliances maker at nearly ₹6,969 Cr.",
-   "lead": "Atomberg has set a ₹120–₹127 price band for its ₹1,329.4 Cr IPO, which opens on December 11. The fresh capital will fund debt repayment, marketing, and R&D, while seven existing investors will sell shares. Atomberg is targeting a ₹6,968.8 Cr valuation at the upper end. Its cofounders will not sell shares through the IPO.",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Atomberg-Financials-social-1.png",
-   "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $752M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "IPO-bound Navi swings to Rs 131 cr profit in H1 FY27 as revenue doubles",
-   "url": "https://www.medianama.com/2026/12/223-ipo-navi-profit-revenue-doubles/",
-   "date": "2026-12-14",
-   "source": "MediaNama",
-   "label": "India · Fintech",
-   "snippet": "IPO-bound Navi turns profitable in H1 FY27, posting Rs 130.8 crore in net profit as operating revenue rises 101%.",
-   "lead": "Public markets-bound fintech firm Navi Limited, led by Flipkart co-founder Sachin Bansal, turned profitable in the first six months of the financial year 2026-27 (H1 FY27), posting a consolidated net profit of Rs 130.8 crore. This marks a sharp turnaround from a net loss of Rs 269.4 crore recorded in the corresponding period last year (H1 FY26). Its revenue from operations more than doubled, surging 101% to Rs 2,533.2 crore in H1 FY27 ...",
-   "image": null,
-   "why": [
-    "IPO & Listing",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "IPO & Listing",
-    "Fintech"
    ],
    "rank": 14,
    "must_read": false
@@ -901,21 +879,21 @@
    "desk": "Immigration",
    "score": 6,
    "priority": 60,
-   "title": "Sweden Democrats urge Social Democrats to ‘join forces’ on work permit reform",
-   "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQZXRMUHFhTlE4ZnByTHZ6SDFacE5HdHZUTmk0NS1GWjBtNzdqZzVCeld1S0g4N3NrazRYN2hUTmRjWjZBZXMwZDB4U2s3b0F6UUJNYnRCWlhEb2Q1bzVELXZoNVpHZTVIeUJpR2gzLXRsTElfRHVpZGF0TDFKM2YyUm13aXdrbVdMb0R0MGtDaVlMbmVrbV9WN0JHZV9WZzVRc01XNlRoaUpsQU11TkphY2dpcG14VzRjTjJCb1RiMWJLZXhQT2s3OGN0cHhfVU9LQnY5UFVxbndQbjBUSlNCd2hNcmJneG9tUkhXdnY1ekR5U2UxclNQSGtUcXJlNVgzZ0hINVR1NkVtN3hPRGRqWVhtdmRtaGxrdzU4Y2lqalhKdVFUVU5FaTBLZE1oUk15bHo3RmhOeW1LSnVOdzhsUlRHazFlcWxwSXFhNEdVZ3Y0dl9WRkMtcUZ1TlpZYXZhdEpsd3BSa2MwYXlMZkdRNC16cEpKb0FmRDlZM19FalBINVhidHRsSWRQMl9TRTAtcS1zUG5GT3ZCVkJQYVZTM3J3RkU2YUJGZlVpX1Bqd3pXQQ?oc=5",
-   "date": "2026-12-11",
-   "source": "The Local Sweden",
-   "label": "Sweden",
-   "snippet": "",
-   "lead": "",
-   "image": null,
+   "title": "Over 8,200 approved: Luxembourg names top 3 countries gaining citizenship",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWl5Skd3WnZZX0d1VVpHOTcxaXlMbjRLRlVXcjJCRWs3Q2FyOU1uYURZTENmWkhkZUV2T1pHT1Y0YjQ2TlBkVWJ3V0pGdUFDY0o4RFcyQ1BHTVUwZ3VobkZ4TXRhU21paWoxTWY4UHJwUnhEVFZPMVBjV1JGdWhDbTJjZ0RHbjFYeEhFWDVhWkxPSTJQeTB2LU9aOEJnX3paLVk5R2hSWUVubHJs?oc=5",
+   "date": "2026-12-10",
+   "source": "Tuko News",
+   "label": "Luxembourg",
+   "snippet": "Luxembourg granted citizenship to 8,223 people in 2025, a 10.9% rise, with Brazilians leading non-resident approvals at 906, ahead of the US and France.",
+   "lead": "World Luxembourg Grants Citizenship to 8,223 Foreigners, as 3 Countries Dominate List Published 10 Dec 2026 at 6:34 PM by Shillah Mwadosho 2 min read Luxembourg granted nationality to 8,223 people in 2025, a 10.9% increase from the previous year Most approvals were granted through the option procedure, followed by naturalization and restoration Brazil, the United States and France accounted for the largest groups of successful ...",
+   "image": "https://cdn.tuko.co.ke/images/1200x675/c91d837a75581716.jpeg?v=1",
    "why": [
-    "Affects work visas",
+    "Affects citizenship",
     "Announces a change"
    ],
    "tags": [
-    "Work visa",
-    "Sweden"
+    "Citizenship",
+    "Luxembourg"
    ],
    "rank": 23,
    "must_read": false
