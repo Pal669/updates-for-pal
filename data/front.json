@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-15",
- "built": "2026-12-15 18:32 IST",
+ "built": "2026-12-15 22:36 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -26,30 +26,30 @@
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 91.99,
-   "change_pct": -0.42,
-   "asof": "15 Dec 15:32 IST"
+   "value": 91.98,
+   "change_pct": -0.43,
+   "asof": "15 Dec 20:50 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 82.8,
-   "change_pct": -2.34,
-   "asof": "15 Dec 18:22 IST"
+   "value": 81.58,
+   "change_pct": -3.77,
+   "asof": "15 Dec 22:25 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3731.0,
-   "change_pct": 1.11,
-   "asof": "15 Dec 18:22 IST"
+   "value": 3722.0,
+   "change_pct": 0.88,
+   "asof": "15 Dec 22:26 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
    "value": 4.86,
-   "change_pct": -0.49,
-   "asof": "15 Dec 01:29 IST"
+   "change_pct": -0.04,
+   "asof": "15 Dec 22:21 IST"
   }
  ],
  "features": {
@@ -79,97 +79,118 @@
  },
  "desks": {
   "Policy": {
-   "total": 519,
-   "new_today": 4,
+   "total": 524,
+   "new_today": 9,
    "items": [
     {
      "desk": "Policy",
-     "score": 10,
-     "priority": 71,
-     "title": "Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346886",
-     "date": "2026-12-08",
+     "score": 11,
+     "priority": 79,
+     "title": "Cabinet approves one multitracking project covering 03 Districts across the States of West Bengal and Jharkhand, increasing the existing network of Indian Railways by about 59 Kms",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347441",
+     "date": "2026-12-09",
      "source": "PIB",
-     "label": "Energy & Power",
-     "snippet": "The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 u",
-     "lead": "Ministry of Coal Chief Labour Commissioner (Central) engages with Coal India Limited to strengthen implementation of Labour Codes and enhance labour compliance across subsidiaries Posted On: 08 DEC 2026 11:56AM by PIB Delhi The Office of the Chief Labour Commissioner (Central), Ministry of Labour & Employment, Government of India, convened a meeting with senior officers of Coal India Limited (CIL) on 07th December 2026 under the ...",
+     "label": "Infrastructure & Transport",
+     "snippet": "The Cabinet Committee on Economic Affairs, chaired by the Prime Minister Shri Narendra Modi, today has approved Gumani – Malda Town 3rd and 4th Line (Including New Bridge Across River Ganga – Four Lin",
+     "lead": "Cabinet Committee on Economic Affairs (CCEA) Cabinet approves one multitracking project covering 03 Districts across the States of West Bengal and Jharkhand, increasing the existing network of Indian Railways by about 59 Kms The total estimated cost of the project is Rs.5,451 crore (approx.) and planned to be completed up to 2029-30 The project will also generate direct employment for about 40 lakh human-days during construction. ...",
      "image": null,
      "why": [
-      "Subsidy or incentive",
-      "Labour and pension rule"
+      "Cabinet decision",
+      "Cabinet"
      ],
      "tags": [
-      "Energy & Power"
+      "Infrastructure & Transport"
      ]
     },
     {
      "desk": "Policy",
      "score": 10,
      "priority": 71,
-     "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
-     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
-     "date": "2026-12-08",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Notifications - Reserve Bank of India",
-     "lead": "RESERVE BANK OF INDIA (Financial Markets Regulation Department) (CENTRAL OFFICE) NOTIFICATION MUMBAI, the 04th December, 2026 Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 No. FEMA.396(5)/2026-RB. — In exercise of the powers conferred by clause (a) of sub-section (2) of section 6 and section 47 of the Foreign Exchange Management Act, 1999 (42 of 1999), the Reserve Bank of India hereby makes the ...",
-     "image": null,
-     "why": [
-      "Regulator rulebook change",
-      "Rule change",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 8,
-     "priority": 57,
-     "title": "India–United States Interim Bilateral Trade Agreement",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349658",
+     "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200",
      "date": "2026-12-15",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade Agreement, marking a significant step forward in the India–U.S. Bilateral Trade Agreement. Th",
-     "lead": "Ministry of Commerce & Industry India–United States Interim Bilateral Trade Agreement Posted On: 15 DEC 2026 2:52AM by PIB Delhi India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade Agreement, marking a significant step forward in the India–U.S. Bilateral Trade Agreement. The Agreement is designed to open new opportunities for Indian MSMEs, entrepreneurs, skilled workers, farmers ...",
-     "image": null,
-     "why": [
-      "Trade agreement",
-      "Commerce"
-     ],
-     "tags": [
-      "Tax, Duties & Trade"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 8,
-     "priority": 57,
-     "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
-     "date": "2026-12-11",
      "source": "RBI",
      "label": "Banking & Rates",
      "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system. With a view to further enhance the effectiveness of internal grievance redress mechanism at the RE level and bringing greater consistency in complaint ...",
+     "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 16, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
      "image": null,
      "why": [
-      "Regulator rulebook change",
-      "Rule change",
+      "Rates and liquidity",
       "Regulator: RBI"
      ],
      "tags": [
       "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 10,
+     "priority": 71,
+     "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+     "date": "2026-12-10",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Notifications - Reserve Bank of India",
+     "lead": "",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Rule change",
+      "Touches financial markets",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 10,
+     "priority": 71,
+     "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform Indias heritage landscape",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434",
+     "date": "2026-12-09",
+     "source": "PIB",
+     "label": "Other Policy",
+     "snippet": "The Cabinet, chaired by the Hon’ble Prime Minister Shri Narendra Modi, has approved the National Policy for Heritage Public-Private Partnerships (Heritage PPP), aimed at unlocking the potential of Ind",
+     "lead": "Cabinet Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India's heritage landscape Posted On: 09 DEC 2026 3:41PM by PIB Delhi The Cabinet, chaired by the Hon’ble Prime Minister Shri Narendra Modi, has approved the National Policy for Heritage Public-Private Partnerships (Heritage PPP), aimed at unlocking the potential of India's rich cultural heritage through structured private-sector ...",
+     "image": null,
+     "why": [
+      "Cabinet decision",
+      "Cabinet"
+     ],
+     "tags": [
+      "Other Policy"
      ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 34,
+   "new_today": 42,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 92,
+     "title": "OYO sets IPO price brand at Rs 12-13, eyes Rs 23,000 cr valuation",
+     "url": "https://www.medianama.com/2026/12/223-oyo-ipo-price-band-rs-12-13-valuation/",
+     "date": "2026-12-08",
+     "source": "MediaNama",
+     "label": "India · Other",
+     "snippet": "OYO parent PRISM Life has set a price band of Rs 12-13 per share for its Rs 3,350 crore IPO, valuing the company at Rs 23,000 crore.",
+     "lead": "PRISM Life, the parent company of hospitality startup OYO, has set a price band of Rs 12 to Rs 13 per equity share for its upcoming Rs 3,350 crore initial public offering (IPO). At the upper end of the price band, the company is seeking a valuation of around Rs 23,000 crore (roughly $2.5 billion), its red herring prospectus (RHP) showed . The proposed IPO comprises a fresh issue of equity shares worth up to Rs 3,350 crore, with no ...",
+     "image": "https://www.medianama.com/wp-content/uploads/2020/10/oyo-rooms-cmn1.jpg.jpg",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $2,421M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 12,
@@ -231,50 +252,73 @@
       "Funding",
       "AI & Deeptech"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "Carlsberg India IPO priced at 404-425 per share; aim to raise Rs 3,673 cr",
-     "url": "https://yourstory.com/2026/12/carlsberg-india-ipo-priced-at-404-425-per-share-aim-to-raise-rs-3673-cr",
-     "date": "2026-12-14",
-     "source": "YourStory",
-     "label": "India · Other",
-     "snippet": "The IPO of Carlsberg will be entirely an offer for sale and the company is valued at Rs 24,485 crore at the upper end of its price band.",
-     "lead": "Carlsberg India IPO priced at 404-425 per share; aim to raise Rs 3,673 cr The IPO of Carlsberg will be entirely an offer for sale and the company is valued at Rs 24,485 crore at the upper end of its price band. Press Trust of India 11343 Stories Monday December 14, 2026 , 2 min Read Carlsberg India Ltd's Rs 3,673-crore Initial Public Offering (IPO) will open for public subscription on December 17, with the Danish brewing major's Indian ...",
-     "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/ipo-1787836582822-1790763685442.png",
-     "why": [
-      "IPO & Listing",
-      "Large deal (about $387M)"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 17,
+   "new_today": 25,
    "items": [
     {
      "desk": "Immigration",
-     "score": 5,
-     "priority": 50,
-     "title": "Visa-free entry for Japanese business travellers extended",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVViS09pQkFncGRibTNYVlB6a1VMVzNWMVp0NWs4VUU3eG1wd1ZMQlcxMy02SEg4cXlzck54V2JfT1Bldmx3YWs3dnBOVV9fY2I0cW1oZ29OWTVabDg1SFZoMmpTMWhiYUhGSm1aYlJwZVdnTENvUk9sMW11Qk8yS2Z2UTVKUGJKeklGSFNDbXExQWowQUpFYllEbFNDeURwOVBHMUttM3hEbnhId0E?oc=5",
-     "date": "2026-12-15",
-     "source": "Bangkok Post",
-     "label": "Japan",
+     "score": 7,
+     "priority": 70,
+     "title": "2027 French presidential election: Lisnard casts himself as 'common sense' candidate, floats hard-right measures on citizenship",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcnZUUWJYNjhoaGExWmtKZjg5M2hlZmJ5eFVIaTJkSW40NUwwNF9ZZUVCWGx2UnViU3Vkb004WU1LTU5UdV9uWGFBRWladk9Nb2FySFFQZUd6b3JjTlhRbzhlLVR1a3AyOUtvQXhtWm81S1czdGI3VklfOUNEMmZhNWEyNy0xVWQ0Rmw3T2I0T3lkM1lOcHVneEJzOENrNXBZcDFSUGI0U002bGMxMUZFS0JuZC1YYnRsOXhlVURDcEtiMEZ5SlpvUUF2TTYxV2IyRTlnYXZBZEJOVG1rbFFzanFSODVmVDJwc0w4ekk4T2tmNzltZkZtdldXR1BMeEo5MC12LXhHYk42VVBjSnFNVjQ3YnMtanJCNkl1Tg?oc=5",
+     "date": "2026-12-11",
+     "source": "Le Monde.fr",
+     "label": "France",
      "snippet": "",
      "lead": "",
      "image": null,
      "why": [
+      "Affects citizenship",
+      "Major story (8 headlines that day)"
+     ],
+     "tags": [
+      "Citizenship",
+      "France"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 60,
+     "title": "Denmark to Open Lower-Salary Work Permit Route for Citizens of 16 Countries on 1 January 2027",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOGs0TXB6c1g2bTN6WVhibkp0SGM2Rk04eUNHcGJFRXBVUUFsVUZKemJ4WGtELTZaMUloV2x1QmNYX0RmTG5MNVlYS3VOZW1MYUxuck5yUkxZdmlBdlUwTVEwOGt5SHd2WjN0S3RzOWtTV0I2T1ctOURIVDNwMlhXTW1tWmdiMDdPdkN4eF9PS0RvVTNFSE92US14dGN3UXVnVnNMWDBMR2JJN3lMM1ZJSFZVbFUteVRBb3VxZ3huXzFhQ0M3V3ZN?oc=5",
+     "date": "2026-12-15",
+     "source": "SchengenVisaInfo",
+     "label": "Denmark",
+     "snippet": "",
+     "lead": "",
+     "image": null,
+     "why": [
+      "Salary threshold change"
+     ],
+     "tags": [
+      "Salary threshold",
+      "Denmark"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 60,
+     "title": "Over 8,200 approved: Luxembourg names top 3 countries gaining citizenship",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWl5Skd3WnZZX0d1VVpHOTcxaXlMbjRLRlVXcjJCRWs3Q2FyOU1uYURZTENmWkhkZUV2T1pHT1Y0YjQ2TlBkVWJ3V0pGdUFDY0o4RFcyQ1BHTVUwZ3VobkZ4TXRhU21paWoxTWY4UHJwUnhEVFZPMVBjV1JGdWhDbTJjZ0RHbjFYeEhFWDVhWkxPSTJQeTB2LU9aOEJnX3paLVk5R2hSWUVubHJs?oc=5",
+     "date": "2026-12-10",
+     "source": "Tuko News",
+     "label": "Luxembourg",
+     "snippet": "Luxembourg granted citizenship to 8,223 people in 2025, a 10.9% rise, with Brazilians leading non-resident approvals at 906, ahead of the US and France.",
+     "lead": "World Luxembourg Grants Citizenship to 8,223 Foreigners, as 3 Countries Dominate List Published 10 Dec 2026 at 6:34 PM by Shillah Mwadosho 2 min read Luxembourg granted nationality to 8,223 people in 2025, a 10.9% increase from the previous year Most approvals were granted through the option procedure, followed by naturalization and restoration Brazil, the United States and France accounted for the largest groups of successful ...",
+     "image": "https://cdn.tuko.co.ke/images/1200x675/c91d837a75581716.jpeg?v=1",
+     "why": [
+      "Affects citizenship",
       "Announces a change"
      ],
      "tags": [
-      "Japan"
+      "Citizenship",
+      "Luxembourg"
      ]
     }
    ]
@@ -394,6 +438,29 @@
    "must_read": true
   },
   {
+   "desk": "Immigration",
+   "score": 10,
+   "priority": 100,
+   "title": "Seychelles visa waiver for South Korea’s official passports ready",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzbG9GN2JEWTIzejVrb3oyYnVSekpIcF9WMTR0dWh0VGRRUndNSjhKUDdUdEt0THBDVGo4Q3dYdW5YYnA2VTRxVGxJN21TbVk2U0FLMjVyWjZTdEFWTTZma1Z6S3JYd1JQUnhad0kxY1Y?oc=5",
+   "date": "2026-12-15",
+   "source": "DNE Africa",
+   "label": "South Korea",
+   "snippet": "Seychelles visa waiver with South Korea for diplomatic and official passports is ready to sign, President Herminie said as Korea's new ambassador arrived.",
+   "lead": "A Seychelles visa waiver with South Korea for holders of diplomatic and official passports is ready to sign, President Patrick Herminie said at State House in Victoria on Tuesday 15 December. The Seychelles visa waiver was announced as Herminie received the credentials of Koo Hong-seok, Korea’s new ambassador, in the year the two countries mark 50 years of diplomatic relations. The agreement covers diplomatic and official passports ...",
+   "image": "https://africa.dailynewsegypt.com/wp-content/uploads/2026/12/seychelles-korea.jpg",
+   "why": [
+    "Affects citizenship",
+    "Major story (9 headlines that day)"
+   ],
+   "tags": [
+    "Citizenship",
+    "South Korea"
+   ],
+   "rank": 2,
+   "must_read": true
+  },
+  {
    "desk": "Advisory",
    "score": 12,
    "priority": 100,
@@ -413,7 +480,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 2,
+   "rank": 3,
    "must_read": true
   },
   {
@@ -437,7 +504,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 3,
+   "rank": 4,
    "must_read": true
   },
   {
@@ -460,7 +527,7 @@
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 4,
+   "rank": 5,
    "must_read": true
   },
   {
@@ -485,8 +552,8 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Policy",
@@ -508,7 +575,7 @@
    "tags": [
     "Agriculture & Food"
    ],
-   "rank": 6,
+   "rank": 7,
    "must_read": false
   },
   {
@@ -531,7 +598,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 7,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -555,7 +622,29 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 8,
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 92,
+   "title": "InCred Holdings IPO: Early Investors Fetch Up To 4.72X Returns",
+   "url": "https://inc42.com/buzz/incred-holdings-ipo-kkr-books-loss-other-investors-fetch-up-to-4-72x-returns/",
+   "date": "2026-12-15",
+   "source": "Inc42",
+   "label": "India · Other",
+   "snippet": "KKR booked an approximately 19% loss on shares sold in the ₹1,494 Cr IPO of InCred Holdings, the parent of lending tech unicorn InCred Finance",
+   "lead": "Early investors fetched up to 4.72X returns in InCred’s IPO, while Moore Strategic Ventures exited fully at 2.41X KKR’s 0.81X sale multiple reflects a disclosed acquisition cost that includes capital invested in its lending business before the merger Sources close to InCred pegged KKR’s stake value at nearly 3X its merger-date contribution, based on the ₹130 issue price",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-2026-12-15T174823.875.jpg",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $157M)"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 10,
    "must_read": false
   },
   {
@@ -578,7 +667,7 @@
     "Acquisition",
     "Policy & Regulation"
    ],
-   "rank": 9,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -600,7 +689,7 @@
    "tags": [
     "Acquisition"
    ],
-   "rank": 10,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -623,7 +712,7 @@
    "tags": [
     "REITs & InvITs"
    ],
-   "rank": 11,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -645,7 +734,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 12,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -668,7 +757,7 @@
    "tags": [
     "Global"
    ],
-   "rank": 13,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -691,52 +780,121 @@
    "tags": [
     "Funding"
    ],
-   "rank": 14,
+   "rank": 16,
    "must_read": false
   },
   {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 92,
-   "title": "OYO sets IPO price brand at Rs 12-13, eyes Rs 23,000 cr valuation",
-   "url": "https://www.medianama.com/2026/12/223-oyo-ipo-price-band-rs-12-13-valuation/",
-   "date": "2026-12-08",
-   "source": "MediaNama",
-   "label": "India · Other",
-   "snippet": "OYO parent PRISM Life has set a price band of Rs 12-13 per share for its Rs 3,350 crore IPO, valuing the company at Rs 23,000 crore.",
-   "lead": "PRISM Life, the parent company of hospitality startup OYO, has set a price band of Rs 12 to Rs 13 per equity share for its upcoming Rs 3,350 crore initial public offering (IPO). At the upper end of the price band, the company is seeking a valuation of around Rs 23,000 crore (roughly $2.5 billion), its red herring prospectus (RHP) showed . The proposed IPO comprises a fresh issue of equity shares worth up to Rs 3,350 crore, with no ...",
-   "image": "https://www.medianama.com/wp-content/uploads/2020/10/oyo-rooms-cmn1.jpg.jpg",
+   "desk": "Immigration",
+   "score": 9,
+   "priority": 90,
+   "title": "Sweden's migration minister: The work permit salary threshold 'is set high today'",
+   "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQWE1BTlA3YjJWcG52TEdQTkRDR216S29KTjY3VTBLYTV2WnFURGpZOUxqaHgxOWlpOWdqUHg5a1NyMmxhdm5BempWem9vUDc5UWVuZU5feDV6UTZ5eGd4dXpiZ09yRmtxSkcydnZVZDB4TDRONkhadnlpWjNjaUdweVdMODFaY2cwV01ZY1ZSZkxwVGlOaGFCdDRBMm9CRkd4R0lCM2R6bmh4MUViaFRWZDUzblVZalRWcGNwS3BmRUlPVGhDME84anhpVWkwV0k3UGYzWGFSZHMtd29WS0lMUlh1WmZ2ekxOVDc4TVozcldnU1lBdXp3dm9NeTlBazVMRWpsQkc2X1dYMlh5UUFOWXU0ZlJ1a1cwS3hZU2g0ZGotTzU0SVZMYWpJUlhJTmx2U1cwRGtmaW1yVWZWZ3NtR21FTlU3S1RzVC1BOXRvdW00Rko2SVZmWWg4V0RHMFM0N1p1TkdSVi1lLWRwdmhrZWJoQXQ4d2tsdVlxUlNEWXRHMlFOdzkzOVRWa3AxXzNHeXVrMkpOLW9Ga2JQYW9PMnRPVEN3TzhZbi1UWHM3V0ctRTBZ?oc=5",
+   "date": "2026-12-15",
+   "source": "The Local Sweden",
+   "label": "Sweden",
+   "snippet": "",
+   "lead": "",
+   "image": null,
    "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $2,421M: round or valuation)",
-    "Valuation, listing or profitability signal"
+    "Salary threshold change",
+    "Announces a change"
    ],
    "tags": [
-    "IPO & Listing"
+    "Salary threshold",
+    "Sweden"
    ],
-   "rank": 15,
+   "rank": 17,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 12,
+   "priority": 86,
+   "title": "Review of Periodic Reporting format for Credit Rating Agencies",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
+   "date": "2026-12-15",
+   "source": "SEBI",
+   "label": "Markets & Regulation",
+   "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Touches financial markets",
+    "Regulator: SEBI"
+   ],
+   "tags": [
+    "Markets & Regulation"
+   ],
+   "rank": 18,
    "must_read": false
   },
   {
    "desk": "Immigration",
    "score": 8,
    "priority": 80,
-   "title": "Seychelles visa waiver for South Korea’s official passports ready",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzbG9GN2JEWTIzejVrb3oyYnVSekpIcF9WMTR0dWh0VGRRUndNSjhKUDdUdEt0THBDVGo4Q3dYdW5YYnA2VTRxVGxJN21TbVk2U0FLMjVyWjZTdEFWTTZma1Z6S3JYd1JQUnhad0kxY1Y?oc=5",
+   "title": "What sorts of volunteering count towards Austrian citizenship?",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZXoyZGZOOUdUWXJrVUVSUExwdUtidTlMR3FwaG9VNkpIZGJTT29EeGt6dmN4Rkl0MTVKZVIySXZIQ2VXaDIwNWZQQ2VqRTFNRC15UDRLdC1TQjBtbTJ3aVpRYVRXUEk3VGo0NjM1YjlTQTEzVEZ2TEpmNjYzd2xzQVVqM3ZJTkZFQmNUNmoyNC1oQnNJTzk3Vmp3?oc=5",
    "date": "2026-12-15",
-   "source": "DNE Africa",
-   "label": "South Korea",
-   "snippet": "Seychelles visa waiver with South Korea for diplomatic and official passports is ready to sign, President Herminie said as Korea's new ambassador arrived.",
-   "lead": "A Seychelles visa waiver with South Korea for holders of diplomatic and official passports is ready to sign, President Patrick Herminie said at State House in Victoria on Tuesday 15 December. The Seychelles visa waiver was announced as Herminie received the credentials of Koo Hong-seok, Korea’s new ambassador, in the year the two countries mark 50 years of diplomatic relations. The agreement covers diplomatic and official passports ...",
-   "image": "https://africa.dailynewsegypt.com/wp-content/uploads/2026/12/seychelles-korea.jpg",
+   "source": "The Local Austria",
+   "label": "Austria",
+   "snippet": "Voluntary work can help foreign residents to get citizenship faster. The Local asked the three provincial authorities which activities they actually recognise and how an applicant would go about demonstrating their contribution.",
+   "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source Voluntary work can help foreign residents to get citizenship faster. The Local asked the three provincial authorities which activities they actually recognise and how an applicant would go about demonstrating their ...",
+   "image": null,
    "why": [
     "Affects citizenship"
    ],
    "tags": [
     "Citizenship",
-    "South Korea"
+    "Austria"
    ],
-   "rank": 16,
+   "rank": 19,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 11,
+   "priority": 79,
+   "title": "Reserve Bank of India (Branch Authorisation) Amendment Directions, 2026: issued for 7 bank categories",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+   "date": "2026-12-15",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 20,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 11,
+   "priority": 79,
+   "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+   "date": "2026-12-15",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "The Reserve Bank had reviewed the Business Correspondent framework for banks and had issued the draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026 , for seeking feedback from stakeholders. 2. Feedback received on the above draft Directions has been examined and the consequent modifications have been suitably incorporated in the final Amendment Directions. A statement on the feedback received is ...",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 21,
    "must_read": false
   },
   {
@@ -758,141 +916,27 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 17,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 11,
-   "priority": 79,
-   "title": "Cabinet approves one multitracking project covering 03 Districts across the States of West Bengal and Jharkhand, increasing the existing network of Indian Railways by about 59 Kms",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347441",
-   "date": "2026-12-09",
-   "source": "PIB",
-   "label": "Infrastructure & Transport",
-   "snippet": "The Cabinet Committee on Economic Affairs, chaired by the Prime Minister Shri Narendra Modi, today has approved Gumani – Malda Town 3rd and 4th Line (Including New Bridge Across River Ganga – Four Lin",
-   "lead": "Cabinet Committee on Economic Affairs (CCEA) Cabinet approves one multitracking project covering 03 Districts across the States of West Bengal and Jharkhand, increasing the existing network of Indian Railways by about 59 Kms The total estimated cost of the project is Rs.5,451 crore (approx.) and planned to be completed up to 2029-30 The project will also generate direct employment for about 40 lakh human-days during construction. ...",
-   "image": null,
-   "why": [
-    "Cabinet decision",
-    "Cabinet"
-   ],
-   "tags": [
-    "Infrastructure & Transport"
-   ],
-   "rank": 18,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 10,
-   "priority": 71,
-   "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
-   "date": "2026-12-10",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
-    "Rule change",
-    "Touches financial markets",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 19,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 10,
-   "priority": 71,
-   "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform Indias heritage landscape",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434",
-   "date": "2026-12-09",
-   "source": "PIB",
-   "label": "Other Policy",
-   "snippet": "The Cabinet, chaired by the Hon’ble Prime Minister Shri Narendra Modi, has approved the National Policy for Heritage Public-Private Partnerships (Heritage PPP), aimed at unlocking the potential of Ind",
-   "lead": "Cabinet Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India's heritage landscape Posted On: 09 DEC 2026 3:41PM by PIB Delhi The Cabinet, chaired by the Hon’ble Prime Minister Shri Narendra Modi, has approved the National Policy for Heritage Public-Private Partnerships (Heritage PPP), aimed at unlocking the potential of India's rich cultural heritage through structured private-sector ...",
-   "image": null,
-   "why": [
-    "Cabinet decision",
-    "Cabinet"
-   ],
-   "tags": [
-    "Other Policy"
-   ],
-   "rank": 20,
+   "rank": 22,
    "must_read": false
   },
   {
    "desk": "Immigration",
    "score": 7,
    "priority": 70,
-   "title": "2027 French presidential election: Lisnard casts himself as 'common sense' candidate, floats hard-right measures on citizenship",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcnZUUWJYNjhoaGExWmtKZjg5M2hlZmJ5eFVIaTJkSW40NUwwNF9ZZUVCWGx2UnViU3Vkb004WU1LTU5UdV9uWGFBRWladk9Nb2FySFFQZUd6b3JjTlhRbzhlLVR1a3AyOUtvQXhtWm81S1czdGI3VklfOUNEMmZhNWEyNy0xVWQ0Rmw3T2I0T3lkM1lOcHVneEJzOENrNXBZcDFSUGI0U002bGMxMUZFS0JuZC1YYnRsOXhlVURDcEtiMEZ5SlpvUUF2TTYxV2IyRTlnYXZBZEJOVG1rbFFzanFSODVmVDJwc0w4ekk4T2tmNzltZkZtdldXR1BMeEo5MC12LXhHYk42VVBjSnFNVjQ3YnMtanJCNkl1Tg?oc=5",
-   "date": "2026-12-11",
-   "source": "Le Monde.fr",
-   "label": "France",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Affects citizenship",
-    "Major story (8 headlines that day)"
-   ],
-   "tags": [
-    "Citizenship",
-    "France"
-   ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 6,
-   "priority": 60,
-   "title": "Denmark to Open Lower-Salary Work Permit Route for Citizens of 16 Countries on 1 January 2027",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOGs0TXB6c1g2bTN6WVhibkp0SGM2Rk04eUNHcGJFRXBVUUFsVUZKemJ4WGtELTZaMUloV2x1QmNYX0RmTG5MNVlYS3VOZW1MYUxuck5yUkxZdmlBdlUwTVEwOGt5SHd2WjN0S3RzOWtTV0I2T1ctOURIVDNwMlhXTW1tWmdiMDdPdkN4eF9PS0RvVTNFSE92US14dGN3UXVnVnNMWDBMR2JJN3lMM1ZJSFZVbFUteVRBb3VxZ3huXzFhQ0M3V3ZN?oc=5",
+   "title": "Initiative calls for uniform criteria for naturalisation in Switzerland",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDlWYlpfRXV5dXpiUmdCVU41QjJOdDJtUnZYS2FjSVl4SGVYcmI3OGNrMjdQQVBpZ1VYV1c5Y25XQUwwUHgtMV8zbUstLThESG80Sk9ycHdHUHVkMFVGbEdLaXJwd3NoUmt2UWcwQlJoNUZ2Y2V2RG1XNFdFb0lyc2RrdnM4R3VxVXFKb0duNlZDRWRoakRjMEhudXFUMExPN2FVWkx4dHpIdm5nSHJ2cy1ab0E5WXRU?oc=5",
    "date": "2026-12-15",
-   "source": "SchengenVisaInfo",
-   "label": "Denmark",
-   "snippet": "",
+   "source": "SWI swissinfo.ch",
+   "label": "Switzerland",
+   "snippet": "Switzerland will vote in 2027 on uniform naturalisation rules after an initiative gained enough signatures; learn what criteria it proposes.",
    "lead": "",
-   "image": null,
+   "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/b9efc78b01fed9afd895d73079185bd0f73d9c2d-92546390.jpg?ver=edc79358&fit=1200,900",
    "why": [
-    "Salary threshold change"
-   ],
-   "tags": [
-    "Salary threshold",
-    "Denmark"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 6,
-   "priority": 60,
-   "title": "Over 8,200 approved: Luxembourg names top 3 countries gaining citizenship",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWl5Skd3WnZZX0d1VVpHOTcxaXlMbjRLRlVXcjJCRWs3Q2FyOU1uYURZTENmWkhkZUV2T1pHT1Y0YjQ2TlBkVWJ3V0pGdUFDY0o4RFcyQ1BHTVUwZ3VobkZ4TXRhU21paWoxTWY4UHJwUnhEVFZPMVBjV1JGdWhDbTJjZ0RHbjFYeEhFWDVhWkxPSTJQeTB2LU9aOEJnX3paLVk5R2hSWUVubHJs?oc=5",
-   "date": "2026-12-10",
-   "source": "Tuko News",
-   "label": "Luxembourg",
-   "snippet": "Luxembourg granted citizenship to 8,223 people in 2025, a 10.9% rise, with Brazilians leading non-resident approvals at 906, ahead of the US and France.",
-   "lead": "World Luxembourg Grants Citizenship to 8,223 Foreigners, as 3 Countries Dominate List Published 10 Dec 2026 at 6:34 PM by Shillah Mwadosho 2 min read Luxembourg granted nationality to 8,223 people in 2025, a 10.9% increase from the previous year Most approvals were granted through the option procedure, followed by naturalization and restoration Brazil, the United States and France accounted for the largest groups of successful ...",
-   "image": "https://cdn.tuko.co.ke/images/1200x675/c91d837a75581716.jpeg?v=1",
-   "why": [
-    "Affects citizenship",
-    "Announces a change"
+    "Affects citizenship"
    ],
    "tags": [
     "Citizenship",
-    "Luxembourg"
+    "Switzerland"
    ],
    "rank": 23,
    "must_read": false
