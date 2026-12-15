@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-15",
- "built": "2026-12-15 13:28 IST",
+ "built": "2026-12-15 18:32 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25974.0,
-   "change_pct": 0.16,
-   "asof": "15 Dec 13:28 IST"
+   "value": 25901.0,
+   "change_pct": -0.12,
+   "asof": "15 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84644.0,
-   "change_pct": 0.05,
-   "asof": "15 Dec 13:13 IST"
+   "value": 84489.0,
+   "change_pct": -0.13,
+   "asof": "15 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.08,
-   "change_pct": -0.33,
-   "asof": "15 Dec 13:28 IST"
+   "value": 91.99,
+   "change_pct": -0.42,
+   "asof": "15 Dec 15:32 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 84.81,
-   "change_pct": 0.04,
-   "asof": "15 Dec 13:17 IST"
+   "value": 82.8,
+   "change_pct": -2.34,
+   "asof": "15 Dec 18:22 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3733.0,
-   "change_pct": 1.17,
-   "asof": "15 Dec 13:18 IST"
+   "value": 3731.0,
+   "change_pct": 1.11,
+   "asof": "15 Dec 18:22 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,8 +79,8 @@
  },
  "desks": {
   "Policy": {
-   "total": 516,
-   "new_today": 1,
+   "total": 519,
+   "new_today": 4,
    "items": [
     {
      "desk": "Policy",
@@ -168,8 +168,70 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 17,
+   "new_today": 34,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 92,
+     "title": "Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation",
+     "url": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/",
+     "date": "2026-12-08",
+     "source": "Inc42",
+     "label": "India · Other",
+     "snippet": "Jungle-backed Atomberg has set its ₹1,329 Cr IPO price band at ₹120-127 per share, valuing the consumer appliances maker at nearly ₹6,969 Cr.",
+     "lead": "Atomberg has set a ₹120–₹127 price band for its ₹1,329.4 Cr IPO, which opens on December 11. The fresh capital will fund debt repayment, marketing, and R&D, while seven existing investors will sell shares. Atomberg is targeting a ₹6,968.8 Cr valuation at the upper end. Its cofounders will not sell shares through the IPO.",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Atomberg-Financials-social-1.png",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $752M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "TVS Motor Company makes Rs 500 Cr bet on two-time IPL and WPL champion RCB",
+     "url": "https://yourstory.com/2026/12/tvs-motor-to-invest-rs-500-cr-in-rcb",
+     "date": "2026-12-15",
+     "source": "YourStory",
+     "label": "India · Other",
+     "snippet": "The two-wheeler maker will acquire approximately 44.64% of Times Cricket LLP, an investment vehicle participating in the Rs 16,660 Cr acquisition of Royal Challengers Bengaluru.",
+     "lead": "TVS Motor Company makes Rs 500 Cr bet on two-time IPL and WPL champion RCB The two-wheeler maker will acquire approximately 44.64% of Times Cricket LLP, an investment vehicle participating in the Rs 16,660 Cr acquisition of Royal Challengers Bengaluru. Team YS 17811 Stories Tuesday December 15, 2026 , 2 min Read TVS Motor Company plans to invest Rs 500 crore in Times Cricket LLP, through which the Times of India Group proposes to hold ...",
+     "image": "https://images.yourstory.com/cs/wordpress/2018/01/kohli-2-1.jpeg",
+     "why": [
+      "Acquisition",
+      "Sizeable deal (about $53M)"
+     ],
+     "tags": [
+      "Acquisition"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "India’s robotics moment arrives",
+     "url": "https://economictimes.indiatimes.com/tech/technology/indias-robotics-moment-arrives/articleshow/136757556.cms",
+     "date": "2026-12-15",
+     "source": "ET Startups",
+     "label": "India · AI & Deeptech",
+     "snippet": "Despite a fivefold rise in funding to $230 million in 2026, India's robotics industry is still waiting for its first unicorn. AI is bringing the sector into sharper focus, but few startups have carried research beyond the lab and into factories. ET's Saliha Nasline explores the commercialisation hurdles and how companies can turn prototyp",
+     "lead": "",
+     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-50108,resizemode-75,msid-136757556/tech/technology/indias-robotics-moment-arrives.jpg",
+     "why": [
+      "Funding",
+      "Large deal (about $230M)"
+     ],
+     "tags": [
+      "Funding",
+      "AI & Deeptech"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 11,
@@ -189,176 +251,91 @@
      "tags": [
       "IPO & Listing"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "Atomberg IPO: Issue Subscribed 9X On Day 2 So Far",
-     "url": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far/",
-     "date": "2026-12-14",
-     "source": "Inc42",
-     "label": "India · Other",
-     "snippet": "Consumer tech company Atomberg’s ₹1,329.4 Cr IPO continues to see strong investors’ interest on the second day of bidding",
-     "lead": "Non-institutional investors have been the most bullish on the public float, oversubscribing their quota by 19.18X The issue comprises a fresh issue of shares worth ₹423.7 Cr and an offer for sale (OFS) component of ₹901.6 Cr The IPO received bids for 51.76 Cr shares as against 5.77 Cr shares on offer, as per BSE data.",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-17.jpg",
-     "why": [
-      "IPO & Listing",
-      "Large deal (about $140M)"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40%",
-     "url": "https://yourstory.com/2026/12/navi-ipo-sachin-bansal-firmly-in-control",
-     "date": "2026-12-12",
-     "source": "YourStory",
-     "label": "India · Other",
-     "snippet": "Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue.",
-     "lead": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40% Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue. Team YS 17781 Stories Saturday December 12, 2026 , 5 min Read Sachin Bansal held just 5.5% of Flipkart when he sold his entire stake to Walmart in ...",
-     "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/NewPPTTemplates-2026Dec13-1796996539759.png",
-     "why": [
-      "IPO & Listing",
-      "Large deal (about $316M)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "BookMyShow raises Rs 350 cr from KKR’s Broadway Asia at $662 mn valuation",
-     "url": "https://www.medianama.com/2026/12/223-bookmyshow-350-cr-kkr-broadway-asia/",
-     "date": "2026-12-11",
-     "source": "MediaNama",
-     "label": "India · Other",
-     "snippet": "BookMyShow has received shareholders' approval to raise Rs 350 cr in a Series E round from KKR-backed Broadway Asia at $662 million valuation",
-     "lead": "Online entertainment ticketing platform BookMyShow has received shareholder approval to raise Rs 350 crore (around $38 million) in a Series E round from KKR-backed Broadway Asia Holdings II Pte. Ltd. The approval comes days after the Competition Commission of India (CCI) cleared the deal earlier this month, following definitive agreements signed in August 2026. BookMyShow’s parent firm, Big Tree Entertainment Pvt. Ltd., has approved ...",
-     "image": "https://www.medianama.com/wp-content/uploads/2025/08/Online-Ticket-Booking-BookMyShow-scaled.png",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $662M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 8,
+   "new_today": 17,
    "items": [
     {
      "desk": "Immigration",
      "score": 5,
      "priority": 50,
-     "title": "Belgium hands citizenship to a record 69,017 foreigners as deaths outpace births for a fourth year",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdjhkNGlXa0VnNTdLbEUtMWJ3bDhta0gzMDlLRUN0ajVLQzZNZmJrcHNpSjNfeG1RWlNiQTEyM21uQkl3N09QcmhEdzZTOWNldllsZjRPVDRoRzlGaEFFZXJWeDVUNXJfUlV4eTMxLU9HenZXOS1tVzJQS0VuNTloYjNOc01kTVA1WE80WDROcjEzY3pOaWRHX3ctelVESnZpWTIzbkx4b2xlOWtGTFVyU29Ubk1mYUJ1OE84OURn0gHDAUFVX3lxTFB5ZG1QaTlteDQtMGh5TGQ3ZDhHTTI1YVZkY2pkTjRHa2RjZ2l1VXBvcVVmX3Z1V2JrTk1XUDU3dmJtNjZDd05pZjg1SDNJemNhYTRaLUw0QjdjaEFRWkE1RmcyWEk4VGdEN2x6Y2pMTXhRcUFIRVhlc3R3eUdoWjVKUG1WbHJRTW5sWkRIM0prNVZMMVd0QjIzakc3WERLSWh3N0hLelIwVktzU1hzSGd5SzZscDhlWWdVeDVyLTFPNzZaMA?oc=5",
-     "date": "2026-12-13",
-     "source": "IFN",
-     "label": "Belgium",
-     "snippet": "Belgium turned 69,017 foreign residents into citizens in 2025 — the highest number since records began in 1992 — in",
-     "lead": "Share on Twitter Share on WeChat Belgium turned 69,017 foreign residents into citizens in 2025 — the highest number since records began in 1992 — in a country where deaths have now outnumbered births for four straight years and all population growth comes from migration. According to Brussels Signal , the figure comes from the annual report of Myria, the federal migration center, published on December 1. It is roughly 15% higher than ...",
-     "image": "https://ifamnews.com/wp-content/uploads/2026/12/pexels-photo-2960888.jpeg",
+     "title": "Visa-free entry for Japanese business travellers extended",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVViS09pQkFncGRibTNYVlB6a1VMVzNWMVp0NWs4VUU3eG1wd1ZMQlcxMy02SEg4cXlzck54V2JfT1Bldmx3YWs3dnBOVV9fY2I0cW1oZ29OWTVabDg1SFZoMmpTMWhiYUhGSm1aYlJwZVdnTENvUk9sMW11Qk8yS2Z2UTVKUGJKeklGSFNDbXExQWowQUpFYllEbFNDeURwOVBHMUttM3hEbnhId0E?oc=5",
+     "date": "2026-12-15",
+     "source": "Bangkok Post",
+     "label": "Japan",
+     "snippet": "",
+     "lead": "",
+     "image": null,
      "why": [
-      "Affects citizenship"
+      "Announces a change"
      ],
      "tags": [
-      "Citizenship",
-      "Belgium"
+      "Japan"
      ]
     }
    ]
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 0,
+   "new_today": 357,
    "items": [
     {
      "desk": "Advisory",
-     "score": 8,
-     "priority": 73,
-     "title": "RBI's big rate hike: What it means for India's economy and bond markets",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNazgzeWhweVYycUppdXFqTGlEcTRnamlzYm5qbmc4bE9ZOWhMLTItUnhUX2JJd2x5eXVRRVNjRzYxbjZoSTUxa0VwNmhUTTIwUjNrdFRob3N5TDh4b0NRUEtpOGhtVGtycGdsMjdJVURFaXIxOXBHaUJHekIwYXR1X0t3d3QxV1R1RTctMzJxdVhsU1JfVllMSnYyX0VreVBSdERJdTlZX09lcXZ2M1B1MkR0U0PSAboBQVVfeXFMTTN4UnZSNGxyVm1IRDVuaVVRSjNmX1VKemFhYVI2ZmFpTnlyMy1sQmZZZ3NvWk1MdjQ5ODJjOENtU1FhcDc3UC0tYy1kVkJPeGV6UWNkZ0RERXRKN3FQYnRnTFZTUHBqbzJYUHpHNkdyUFN0X0wyalZwd3VZZ2V1cUN5ODNyMS1DUzBzc1ZXYlYzNFJVZGRxODgzWlYtcnV3WTdSWTJWZHNPbktDdk4xZXh5V0k1RGVMTmVR?oc=5",
-     "date": "2026-12-11",
-     "source": "CNBC TV18",
-     "label": "Debt & Bonds",
-     "snippet": "The RBI's larger-than-expected rate hike reflects growing inflation concerns. While another hike remains possible, active liquidity support could help stabilise government bond yields.",
-     "lead": "The RBI's larger-than-expected rate hike reflects growing inflation concerns. While another hike remains possible, active liquidity support could help stabilise government bond yields. Twitter Whatsapp Facebook LinkedIn Copy Link The Reserve Bank of India’s Monetary Policy Committee (MPC) raised the repo rate by 50 basis points (bps) on December 4 (in a 5–1 vote), taking it to 6.00% while retaining its \"calibrated tightening\" stance. ...",
-     "image": "https://images.cnbctv18.com/uploads/2026/10/cuban-foreign-minister-bruno-rodriguez-parrilla-1-2026-10-5640566c945087ff09f47efbe8ea1e42.jpg?im=FitAndFill,width=1200,height=675",
-     "why": [
-      "Regulator: SEBI or RBI",
-      "Interest-rate decision"
-     ],
-     "tags": [
-      "Debt & Bonds"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 8,
-     "priority": 73,
-     "title": "RBI sees strong demand for new 10-year G-Sec auction",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-sees-strong-demand-for-new-10-year-g-sec-auction/article71805229.ece",
-     "date": "2026-12-11",
-     "source": "BusinessLine",
-     "label": "Debt & Bonds",
-     "snippet": "RBI’s new 10-year G-Sec auction drew strong demand, with bids ~3x the cap and a 7.21% cut-off amid modest yield shifts.",
-     "lead": "' blCenterIconDiv.innerHTML = spanSvg blLoaderDiv.appendChild(blCenterLoadDiv) blLoaderDiv.appendChild(blCenterIconDiv) divInner.appendChild(blLoaderDiv) div.appendChild(divInner) var bodyIntravel = setInterval(() => { if(window.document.body) { clearInterval(bodyIntravel) window.document.body.insertBefore(div, window.document.body.firstChild) } }, 100) function addStyle(styles) { var css = document.createElement('style'); css.type = ...",
-     "image": "https://bl-i.thgim.com/public/incoming/oi9fdn/article71805268.ece/alternates/LANDSCAPE_1200/RBI-eyes-durablG48GTKPHR.3.jpg.jpg",
-     "why": [
-      "Regulator: SEBI or RBI",
-      "Government bond yields",
-      "Also covered by 1 other outlet(s)"
-     ],
-     "tags": [
-      "Debt & Bonds"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 8,
-     "priority": 73,
-     "title": "Global stock markets plunge amid concerns over AI and a Fed rate hike",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWlo1el9FVkxlUHhVTUhaSkF2b245d3hGZ3MxeUhtUk9JVVlRMzNCTVhiZG5SNHNlYlNOUnJXWjZZcWk4TjczWVJIeWhzS2cyX0l4SC1zRmwwdG5PdndEenRPbWNaVG5pV0NINHNlbV90bmhUV1QwZVFHM2VfbkNYSkJvYnNYWl9HVjR5a1FIOE50ejE5TUVv0gGWAUFVX3lxTE5NQXRlQmEwaVZqTUJTVl9VTjFVbDFFN2NTV3hUOW4ybmQ0dHJOSFRuaHVCd0I2SWt4eUNtb3gtRWZwcU03dHBMZm1EQnhvTF9Hbi0tV0tIZDBHd1VyRjlTZnhVbC1fSkdybC0yb2dPWl9TeWM2NTB1T2EzSjNQRi1UUmJsWVRWN0FzTi1YdzFNS1VxWWR2UQ?oc=5",
-     "date": "2026-12-11",
-     "source": "Українські Національні Новини (УНН)",
-     "label": "Global",
-     "snippet": "УНН Economy ✎ Asian, U.S. and European stock markets are falling amid doubts about the return on AI investments and a Fed rate hike.",
-     "lead": "",
-     "image": "https://unn.ua/img/2026/12/11/1796995535-2969-large.webp",
+     "score": 11,
+     "priority": 92,
+     "title": "Gold price can fall further on back of US Fed rate hikes – Former MIIF CEO warns",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlNIVGxiQjlSaWFnb1Byd3RPWFFkUktvT1JCZ0JlYWRqN3NHelRCQklXZkRiOU55Sm5UZWF5cjZpX0ZoMTlWMWxfcUdqNkZlOGZJeVg5M0diZmtGWkwwdm1lUV81WGZtQnNQOWJNejNyRlpHRFBLNHNoTTU1enF0dTROQjI3NWJYY3dGNUR3enpIbjd1dmhXQXVqQWd0Z2lxZXRIaEdoSjZZODQ?oc=5",
+     "date": "2026-12-15",
+     "source": "MyJoyOnline",
+     "label": "Gold & Silver",
+     "snippet": "An independent investment consultant and former Chief Executive Officer of Ghana’s Minerals Income Investment Fund (MIIF), Edward Nana Yaw Koranteng has warned that gold prices could fall further if additional US Federal Reserve rate hikes push Treasury yields.",
+     "lead": "An independent investment consultant and former Chief Executive Officer of Ghana’s Minerals Income Investment Fund (MIIF), Edward Nana Yaw Koranteng has warned that gold prices could fall further if additional US Federal Reserve rate hikes push Treasury yields. Mr Koranteng, who is currently the lead adviser to a proposed Mauritius-based mining and commodities fund and a lead adviser to the Quest-led African Continental Free Trade Area ...",
+     "image": "https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1874-640x630.png",
      "why": [
       "Interest-rate decision",
-      "Global macro driver",
-      "Sharp market move"
+      "Precious metals",
+      "Global macro driver"
      ],
      "tags": [
-      "Global",
-      "IT & Tech"
+      "Gold & Silver"
      ]
     },
     {
      "desk": "Advisory",
-     "score": 8,
-     "priority": 73,
-     "title": "Board Decisions Without Boardrooms: Navigating Circular Resolutions Under SEBI InvIT Framework",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNTBqLThhOHhHWXRmWlhuNzVlWlRSa0Y0UEpjWHdMOGhyVW5KRFJYNS03N0J2N0ZleVp4UUVmenlORW1uTUU4dFBFQnhCcFFYVmd3c0t0bDY1WXJMSWRlM3hEUFlyU1FVWFNSWGtfRGIwdTRUWFNMTGVvV2d6QVdfQ3JFUDY4WlJyQ1RKZUlRcGJCOVp5Sm1WajRWeks5bmdLMEhfUXh2eVkxU1pzT19tVDA4R3BMQWc?oc=5",
-     "date": "2026-12-10",
-     "source": "TaxGuru",
+     "score": 10,
+     "priority": 83,
+     "title": "INDIA BONDS-Indian benchmark bond yield drops to 3-week low on easing oil, Treasury yields",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTDRwYVgtdnFDSHRUY1FiNWNZSm1laHVHRnRuQmlYWEhEMDhxdkJvbkdQUEVWU2NDVnNxSWVMeEhPVTR2RF94MlBSLS1TSWt1TklMRXc2eWcxSXdsWUZ2Rzk4Z0YzX0JQOVoyUlMyaFI3Z1h3SjdTSHg2MWM1MlkxME91VE1meXgzaUNuMVQ5MTUwNUNCVE04bWxjckxrZFB2R2RoWVhmbEFGY1RIX2E4emNaZ3ljNktYV2hEeUN5SGt0RXVRU21rbnZJNGdacTBaTy1FMzVGc0laQXdpY0Nsdk9aMWLSAeoBQVVfeXFMUEFNTE56ZkYyVDdTUUhubFV1ajFhLVFzT1pkbDNhb2xOYmg4d1RCaGdFblNCV3dpYXpNMXk1WHZlcXJaZjhoTVdEVVpJTTcwQ1pkWXVZc3paTG9kZXZPSWN6YWJSMWxtREV2bkFEVlQ2RlNIZVAtcDlSLVlpT3lFcjh4ZGZDY0ZhRFYyV0hsY1lUR0VmX3FJTEVrQmU5aWRDenQzVUNoVjJUMjk3d01veHpVREx2blpFMnlJcVEwNlU3Z0VCNDdTRmZobHVIMS0tRnJSZ0lobEMxcFR3YWwtRThNaG1YWVh4UUJ3?oc=5",
+     "date": "2026-12-15",
+     "source": "bfsi.economictimes.indiatimes.com",
+     "label": "Debt & Bonds",
+     "snippet": "(Updates at market open)- Indian government bonds rose in early trade on Tuesday, with the 10-year benchmark bond yield declining to its lowest level in",
+     "lead": "",
+     "image": "https://etimg.etb2bimg.com/thumb/msid-136746559,imgsize-190570,width-1200,height=627,overlay-etbfsi,resizemode-75/articles/india-bonds-indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields.jpg",
+     "why": [
+      "Government bond yields",
+      "Also covered by 3 other outlet(s)"
+     ],
+     "tags": [
+      "Debt & Bonds"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 10,
+     "priority": 83,
+     "title": "Only Unitholders Who Vote 'No' Get An Exit: SEBI's New Sponsor-Change Exit Offer Framework For REITs And InvITs",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYjV0alV4aFhkb3NWXzhIdlRtY0wxcFIzYWYzRnJJQUwtOHh5ZEhMQWpSdVZCLVhiU28zWG5rZGFGdFk2eGF5Qk5JMzRickdrVU4xSFBOVWt0ajNWMHI0MkdSY3lOQmZ3YUJEZmhZeUMxR1dDb05WMGVSZTNnSGMzUkszM2RaZkVkdGU0bktySENmTU90bEN6Z0FrQnlLdTdIbko5QVJZZXJHRXZlQVl6MEJBUDBFNlFTUWZYT2N4YTlMNjNqTndSWm1aWmU2SzBUSXpZVmhxNDZnWTBIOGJqbzIydVJ5U1lfU1lPN0MyWWp4bGNmN0o5Vi1oZGdVNDI3?oc=5",
+     "date": "2026-12-14",
+     "source": "Legal 500",
      "label": "REITs & InvITs",
-     "snippet": "Examine whether an InvIT investment manager can approve trust borrowing by circulation under Sections 175 and 179, SS-1 and SEBI InvIT Regulations.",
-     "lead": "Summary: Whether the board of an investment manager of an Infrastructure Investment Trust (InvIT) can approve borrowing through a circular resolution depends upon the capacity in which the board acts and the obligations assumed by the investment manager. Section 175 of the Companies Act, 2013 permits resolutions by circulation, whereas Section 179(3)(d) requires the exercise of a company’s borrowing powers through resolutions passed at ...",
-     "image": "https://taxguru.in/wp-content/uploads/tg-share/1066647-1786045605.jpg",
+     "snippet": "When a REIT or an InvIT changes its sponsor, or a person acquires a large block of its units, the unitholders must approve the change. Where they do not, and…",
+     "lead": "",
+     "image": "https://www.legal500.com/intelligence-og-16x9.png",
      "why": [
       "REIT / InvIT news",
       "Regulator: SEBI or RBI",
@@ -366,6 +343,27 @@
      ],
      "tags": [
       "REITs & InvITs"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 9,
+     "priority": 75,
+     "title": "AI bubble worries keep FII inflows coming to D-Street, but will strong dollar, rising bond yields kill the party? What analysts say",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/ai-bubble-worries-keep-fii-inflows-coming-to-d-street-but-will-strong-dollar-rising-bond-yields-kill-the-party-what-analysts-say/articleshow/136747445.cms",
+     "date": "2026-12-15",
+     "source": "Economic Times",
+     "label": "Debt & Bonds",
+     "snippet": "FII inflows into Indian equities have continued in December after November's record buying spree, supported by concerns over an AI bubble in global markets. However, a strong US dollar and elevated Treasury yields pose challenges. Analysts weigh whether India's relative appeal can sustain foreign inflows or trigger a shift in investor sen",
+     "lead": "Listen FII buying has eased in December following November’s record inflows, but continued purchases are helping Indian equities outperform global peers amid AI-related concerns. A strong dollar and rising bond yields, however, remain key challenges for the market. In the first 10 days of December, FIIs remained net buyers of Indian equities in six out of eight trading sessions. This follows foreign investors pumping a record Rs 1.56 ...",
+     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-255760,resizemode-75,msid-136747445/markets/stocks/news/ai-bubble-worries-keep-fii-inflows-coming-to-d-street-but-will-strong-dollar-rising-bond-yields-kill-the-party-what-analysts-say.jpg",
+     "why": [
+      "Government bond yields",
+      "Sector or flows signal",
+      "Also covered by 1 other outlet(s)"
+     ],
+     "tags": [
+      "Debt & Bonds"
      ]
     }
    ]
@@ -396,6 +394,53 @@
    "must_read": true
   },
   {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 100,
+   "title": "SEBI proposes new rules for dormant demat accounts, debit freeze",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQ2IzdmpyVk5ua05yTHdlS0U5WVhIbkZiN2ZNNkFfc04taFJnZE10eFJjOUtPZ05qSXFFOWlpYm5CN3hpUkU4LVpPMUR4Rk95YjY2SXdkd1laWEpBdnBoX25aek9RcnhCSWd6YnI4cjRFdmRfMTRfRXU4Y2R6QW1ac2Rsbjhlcm96cWgtU0g3RnJKbDZBMVBzVGYxTlNScXlFdG1RTzVsX1pMY2tobEY4ZG9RVVZRclFPZmRmVGFHUDNGamkyTUExR2VRNTQ3MzlUUV9KeEtXTWV4SEVGdW1YWW130gHoAUFVX3lxTFBfUVFPMjg0YXo3Sy1PU2NDVE16RTlHZzlwRnRtUWpXTzJKMXdGUzNRajZDSkV2OGFTLXdzai1yYVhscXZiM1ZZa2RKZ01vYUhUaFNRTm53MGZVMXY2UTdRc2dBTUlzUzdmY3RTaHdFY2FiN0dPYzVZY1RPOV9UNkk5WXkyX09SR0I4aEJqamJySGpXWXNUb21KYWpuNS1PMlFocVJ6bDdNZlNEZHJBX0FkU1NRMVZoRDU3eEdxek9UV1RRZTRQbzBESjlOTXRtQThrd1RDdWx3Mjc1WFktbHdxVVpUYjc5SXE?oc=5",
+   "date": "2026-12-15",
+   "source": "BusinessLine",
+   "label": "Regulatory",
+   "snippet": "SEBI proposes freezing debit transactions in demat accounts inactive for five years and closing eligible zero-balance accounts after seven years.",
+   "lead": "' blCenterIconDiv.innerHTML = spanSvg blLoaderDiv.appendChild(blCenterLoadDiv) blLoaderDiv.appendChild(blCenterIconDiv) divInner.appendChild(blLoaderDiv) div.appendChild(divInner) var bodyIntravel = setInterval(() => { if(window.document.body) { clearInterval(bodyIntravel) window.document.body.insertBefore(div, window.document.body.firstChild) } }, 100) function addStyle(styles) { var css = document.createElement('style'); css.type = ...",
+   "image": "https://bl-i.thgim.com/public/todays-paper/tp-markets/ixe4y9/article70336540.ece/alternates/LANDSCAPE_1200/Will-Gen-Z-of-sGF6F7UB4K.4.jpg.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Rule or framework change",
+    "Also covered by 2 other outlet(s)"
+   ],
+   "tags": [
+    "Regulatory"
+   ],
+   "rank": 2,
+   "must_read": true
+  },
+  {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 100,
+   "title": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUXJqeU4yZVd3U1dINGtXdmJoaEQxaC1XMkY3emc2S1pmRG82bzJ1VWYyYllKZGlOcUNwTXJldzdUeVBzUGk5c2lTalRfWHpRcURoazZMdDRxdkZnb3FPdjFJZzZuM0J6MlE2SGRlOXZMeG1PVDF3Qm4td25LVnhrY2g1Tk00TkFtaGczeFU0OFgtc3EtSU9WaWRMbHFqQ3NuamtPZ0ZvUGp3Sl9uU2dxbmhjdk12Z1JLZ0djVS1FSXM3RTFjQ29rMkZPUkw2X0p0UGZabg?oc=5",
+   "date": "2026-12-15",
+   "source": "TradingView",
+   "label": "Gold & Silver",
+   "snippet": "Gold and silver futures fell Monday for the third straight session since the U.S. Federal Reserve raised rates and signaled further increases next year.The dollar held near a 21-month high, making dollar-priced bullion pricier for overseas buyers, U.S. Treasury yields edged lower, while the 2-year…",
+   "lead": "XAUUSD XAGUSD Gold and silver futures fell Monday for the third straight session since the U.S. Federal Reserve raised rates and signaled further increases next year. The dollar held near a 21-month high, making dollar-priced bullion pricier for overseas buyers, U.S. Treasury yields edged lower, while the 2-year to 10-year yield spread hit a two-year low during the session. The two-year and 10-year yields declined to 4.734% and 4.860%, ...",
+   "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+   "why": [
+    "Interest-rate decision",
+    "Precious metals",
+    "Global macro driver",
+    "Also covered by 1 other outlet(s)"
+   ],
+   "tags": [
+    "Gold & Silver"
+   ],
+   "rank": 3,
+   "must_read": true
+  },
+  {
    "desk": "Immigration",
    "score": 10,
    "priority": 100,
@@ -415,32 +460,7 @@
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 2,
-   "must_read": true
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 100,
-   "title": "YES bank raises RBI terminal repo rate forecast to 6.5%, sees two more hikes amid Fed tightening",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONkxPZ1Z4WHlNa013aUUxZWhTazRJajZQb3prRlRpMDRPUE16TnF0SEJsbWRhNUhidE12MFpyNXEtM00wUlpQMWxxd0hqQVNBejF5MjFGaEh5Rk8xRGx2V3NWTWVrb2ZTMnM2d1lsN284T1ctbG9Sbld6R0VqUGNXVnRTMWhJcW1vREJVcG01OVlTVVdtNWpXV2xiVGxxNEJ3dVgwdnBJZVZ4OHdDX1ZHNGlMYnFzNHM4RjdwNkhQM2pkOC0xWTJkVEtYMFl1YjJnNnlsQTNJUHpOZ295UzRQTl9Bem9iMkhyN0RFbXlB0gHzAUFVX3lxTE1nN3JsVzN4ajBKWjhQQkFXeHhuWXVhV2hPbHZjWHdaTTFRdENUNkQ0UDY0VHlYWkNBUlh2MWlsX2lOeW1ISm9DVVdkaUpBSnAzeEZ2SnpDTXVQMGJoaDNaakZOUkdjTUxqVGJnamw3X3pPWGV3QkIxcnJISnVvcjUyRll1WC1zeW40NjRhV3pMazA1VU10S2NnYzF0R3ktdGFmeXh1R0xmRUxGQnRzZjFXbTZfLVlQUUxMM3hYY0VrUDhRbmItUjJfempSZnlRMUpoNWlsdVB5NzY1NEhaay1UOGVmc1A3cXJmX0JBcVdJcVE4VQ?oc=5",
-   "date": "2026-12-12",
-   "source": "ETCFO.com",
-   "label": "Regulatory",
-   "snippet": "YES Bank has raised its terminal repo rate forecast for the Reserve Bank of India (RBI) to 6.50 per cent, anticipating two more rate hikes of 25 basis points each, as further monetary tightening by the US Federal Reserve could put pressure on emerging market central banks.",
-   "lead": "",
-   "image": "https://etimg.etb2bimg.com/thumb/msid-136652598,imgsize-138195,width-1200,height=627,overlay-etcfo,resizemode-75/policy/yes-bank-raises-rbi-terminal-repo-rate-forecast-to-6-5-sees-two-more-hikes-amid-fed-tightening.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Global macro driver",
-    "New product or fund"
-   ],
-   "tags": [
-    "Regulatory",
-    "Banks & Financials"
-   ],
-   "rank": 3,
+   "rank": 4,
    "must_read": true
   },
   {
@@ -464,30 +484,6 @@
    "tags": [
     "IPO & Listing",
     "Fintech"
-   ],
-   "rank": 4,
-   "must_read": true
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 100,
-   "title": "Gold price prediction 2027: 10% downside or 20% rally for MCX gold rate as US Fed signals 50 bps rate hike in 2027?",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYVFLalpiT0FIVUl1cllNMVZfQmNKUi0wWk10VW9vSjFPd3ZZZ0dlczFwejM4V1JTQnhXeHJXTnZDd3QzSjBicnltVFR6R3Y0dDVVRlpkeHNMVXdSLXNLbW9Ta1NEUXFDQWthTV9iWHhKOXZzc0dON09UdnVBSmxwZ21mRnpfM1FBNThjX1l0dDRTVUZaVEo5NmpuQnB6ZmtkYjdveEZoYWF0cHU4TEtIM1FndV93RjJpU1VBZkN3azRjSmJZclI4SzRFMHFoOFMya0hhU1hhV2hDRnZiYzVfR2JqYUN0bGlfSnNRY0JvdTUtTE9sRWRwNW4zR3hqNHgtbkxZQVJ0QU81NWJRakVN0gGUAkFVX3lxTE9jeHNZRlBoUlYwa1J3M3pzWVhvYmYxWFBiWkdESzYzZ1NzUGxsQXpMeXpMOEszaklVcHRBSmVCRVdiRjFLZmlHdFZvTU5uUFhsbG16RHlSeVM0RGFZdjhlMHpWbzVBTV8tQUI4MnpHX2VFUFg4SGdzd0QzUEg4QTVrVjQzQ0RNampvTVJXOGpUQU82VVN6ZzF3eHNSUF9TeGdtc05yZlFaX0ZfLUJpTWY4RTlISGtsOVdpemk3WGV0YVBvek1Ic1dkSWoxMS1tVlVkanA2QUpvMGozeExHTzc0ejJhQmFHdE5nMzlBRUJEcXhoVFBYQm44NnF2LUh6UlBYYVdqVlhscWd2VkdCNVhseWhORA?oc=5",
-   "date": "2026-12-10",
-   "source": "Livemint",
-   "label": "Gold & Silver",
-   "snippet": "Gold and silver fell after the Federal Reserve raised rates and signalled further tightening, weighing on non-yielding metals. The World Gold Council says gold could gain 10%-20% in 2027 if economic weakness or financial stress brings lower rates and a weaker dollar.",
-   "lead": "Gold price prediction (AI-generated image for representational purposes) Gold price prediction : Gold and silver prices came under pressure on Thursday after the US Federal Reserve raised interest rates by 25 basis points and signalled further monetary tightening in 2027. The Fed's latest projections, which point to two more rate hikes next year and potentially even a third, have raised concerns about the outlook for precious metals. ...",
-   "image": null,
-   "why": [
-    "Interest-rate decision",
-    "Precious metals",
-    "Global macro driver",
-    "Sharp market move"
-   ],
-   "tags": [
-    "Gold & Silver"
    ],
    "rank": 5,
    "must_read": true
@@ -516,54 +512,6 @@
    "must_read": false
   },
   {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 100,
-   "title": "Gold price 22k today 10 gram Chennai: Latest city rates ahead of US Fed interest rate hike outcome announcement tonight",
-   "url": "https://www.livemint.com/money/personal-finance/gold-price-22k-today-10-gram-chennai-latest-city-rates-ahead-of-us-fed-interest-rate-decision-tonight-11796799667984.html",
-   "date": "2026-12-09",
-   "source": "Mint",
-   "label": "Gold & Silver",
-   "snippet": "Gold price in Chennai on 9 December 2026: Check the latest 22K, 24K and 18K gold rates per 10 grams as investors await the US Federal Reserve's interest rate decision.",
-   "lead": "Gold price in Chennai on 9 December 2026: Check the latest 22K, 24K and 18K rates per 10 grams as buyers await the US Federal Reserve's interest rate decision. Gold prices in Chennai remained in focus on Wednesday, 9 December 2026, as jewellery buyers and aspiring investors tracked bullion rates ahead of the US Federal Reserve’s monetary policy announcement scheduled for the early hours of tomorrow morning, as per Indian time. ...",
-   "image": null,
-   "why": [
-    "Interest-rate decision",
-    "Precious metals",
-    "Global macro driver",
-    "Also covered by 3 other outlet(s)"
-   ],
-   "tags": [
-    "Gold & Silver"
-   ],
-   "rank": 7,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 100,
-   "title": "CAS chaos continues! Sensex briefly plunges 600 points, but Nifty spikes 135 points as Sebi’s new rules face first expiry test",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/cas-chaos-continues-sensex-briefly-plunges-600-points-nifty-spikes-135-points-as-sebis-new-rules-face-first-expiry-test/articleshow/136557063.cms",
-   "date": "2026-12-08",
-   "source": "Economic Times",
-   "label": "Regulatory",
-   "snippet": "Indian equity benchmarks ended mixed on Tuesday as Sebi’s revised closing auction session (CAS) underwent its first weekly expiry-day test. Sensex plunged over 600 points before recovering most losses, while Nifty briefly surged 135 points past 26,050 before giving up much of its gains.",
-   "lead": "Listen The Indian stock market saw a mixed closing on Tuesday after Sensex saw a sharp plunge while Nifty sharply spiked during the closing auction session as market regulator SEBI’s new rules ran their first expiry day test. As per the new rules introduced by Sebi, the closing auction session (CAS) began at 3.30 pm, during which both Nifty and Sensex were trading in the green with marginal gains. Immediately after the session began, ...",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-188368,resizemode-75,msid-136557063/markets/stocks/news/cas-chaos-continues-sensex-briefly-plunges-600-points-nifty-spikes-135-points-as-sebis-new-rules-face-first-expiry-test.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Rule or framework change",
-    "Sharp market move",
-    "Also covered by 2 other outlet(s)"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
-   "rank": 8,
-   "must_read": false
-  },
-  {
    "desk": "Policy",
    "score": 13,
    "priority": 93,
@@ -583,7 +531,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 9,
+   "rank": 7,
    "must_read": false
   },
   {
@@ -607,21 +555,44 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 10,
+   "rank": 8,
    "must_read": false
   },
   {
    "desk": "Startups",
    "score": 12,
    "priority": 92,
-   "title": "ixigo To Acquire Majority Stake In Yatra India For Up To ₹1,408 Cr",
-   "url": "https://inc42.com/buzz/ixigo-to-acquire-majority-stake-in-yatra-india-for-up-to-%e2%82%b91408-cr/",
+   "title": "Ixigo to acquire controlling stake in Yatra: What you need to know",
+   "url": "https://economictimes.indiatimes.com/tech/technology/ixigo-to-acquire-controlling-stake-in-yatra-what-you-need-to-know/articleshow/136754005.cms",
    "date": "2026-12-15",
-   "source": "Inc42",
+   "source": "ET Startups",
+   "label": "India · Policy & Regulation",
+   "snippet": "In the first tranche, ixigo will acquire a 55.59% stake in Yatra from THCL Travel Holding Cyprus Limited for approximately Rs 959.55 crore, take control, and become Yatra's promoter. The deal is yet to get regulatory and shareholder approvals.",
+   "lead": "",
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-147270,resizemode-75,msid-136754005/tech/technology/ixigo-to-acquire-controlling-stake-in-yatra-what-you-need-to-know.jpg",
+   "why": [
+    "Acquisition",
+    "Large deal (about $101M)"
+   ],
+   "tags": [
+    "Acquisition",
+    "Policy & Regulation"
+   ],
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 92,
+   "title": "ixigo to acquire majority stake in Yatra in Rs 1,408 cr deal",
+   "url": "https://www.medianama.com/2026/12/223-ixigo-acquire-majority-stake-yatra/",
+   "date": "2026-12-15",
+   "source": "MediaNama",
    "label": "India · Other",
-   "snippet": "Online travel aggregator (OTA) ixigo will acquire a majority stake in the Indian arm of listed rival Yatra for up to ₹1,408.3 Cr.",
-   "lead": "ixigo has signed an agreement to acquire control of Yatra India, with an outlay of up to ₹1,408.3 Cr including an open offer The acquisition would expand ixigo’s corporate travel business and deepen its hotel supply through Yatra’s customer and supplier networks ixigo will initially acquire 55.59% for ₹959.55 Cr and launch a mandatory open offer for up to another 26% at ₹110 per share",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-32-1.jpg",
+   "snippet": "ixigo to acquire up to 81.59% stake in Yatra for Rs 1,408 crore, expanding its corporate travel and hotel business.",
+   "lead": "Travel tech firm ixigo said on Monday, December 14, that it has signed a definitive share purchase agreement to acquire a controlling stake of up to 81.59% in rival Yatra in an all-cash deal valued at up to Rs 1,408.33 crore. In June this year, Yatra had denied media reports claiming ixigo was in advanced talks to buy a 15–20% stake in the company from its promoters. This marks, perhaps, the biggest consolidation deal in India’s online ...",
+   "image": null,
    "why": [
     "Acquisition",
     "Large deal (about $148M)"
@@ -629,7 +600,75 @@
    "tags": [
     "Acquisition"
    ],
+   "rank": 10,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 92,
+   "title": "Small and Medium REITs (SM REITs) in India: Eligibility, Investment Limits & SEBI’s Regulatory Framework",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUXVjd0cyenp1R2ZZZVp6RXYxVTRZT2R1bVNwSzlvc0wtYVY0UHBLWWg3M1NYUTQ2bWhjcGM1eHhlM19DblpqdGRoZkpkRFpPMTM2MURBTV9EbGJoODJwV3lGTzkwam5JZGhQblRoTVljR043SDdJRVhPdFFnam9FOGU4N29JTEZtWWpfS1h6ZW5SQzFhSkFNU2h3bzZDc0Jta3RwckdVNEUzVHlvRlUwRW5mREJwWUtwNDBpTGFnaWwyWWNzeFJ3?oc=5",
+   "date": "2026-12-15",
+   "source": "TaxGuru",
+   "label": "REITs & InvITs",
+   "snippet": "Understand QIP eligibility, shareholder approval, pricing, allotment, transfer restrictions, placement disclosures and SEBI ICDR compliance for listed companies",
+   "lead": "Summary: Qualified Institutions Placement (QIP) provides eligible listed companies with a regulated mechanism for raising capital from Qualified Institutional Buyers through private placement. Governed by Chapter VI of the SEBI ICDR Regulations, 2018, the framework prescribes issuer eligibility, shareholder approval, listing history, pricing methodology and investor allocation requirements. This article explains the statutory ...",
+   "image": "https://taxguru.in/wp-content/uploads/tg-share/1060985-1788206707.jpg",
+   "why": [
+    "REIT / InvIT news",
+    "Regulator: SEBI or RBI",
+    "Rule or framework change"
+   ],
+   "tags": [
+    "REITs & InvITs"
+   ],
    "rank": 11,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 92,
+   "title": "RBI Repo Rate Increased to 6%: Home and Car Loan EMIs May Rise",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FUEhmbFhocjdVQzBTWWxHVHVudnpDQUpRRnB2RjFLeUhWVEFxY2hIeVJObVBBY3Z0S2hmTUhqUlhXYlJtcXEycXh4QVR5NjZUWWgyNExlQUFWcU0wamk4U3NibW1ETFpIb3lYVlNxU3haVVpYaTFINkd3?oc=5",
+   "date": "2026-12-15",
+   "source": "LiveChennai",
+   "label": "Regulatory",
+   "snippet": "",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision"
+   ],
+   "tags": [
+    "Regulatory"
+   ],
+   "rank": 12,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 92,
+   "title": "Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for 2027, BoJ decisi",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxONk5wYXJKZkhjUjBGcjVlZV96SWl4T1hhZTRSQWNlaDJIWEZBOHhFbWZUQmdoeDJJdC1DMnY0UEtkc0lVWl9ON0lQM21YbkpxMC16THBWaGR0bUJqWE1Ud1ZfelpmOU1CZnh2ay04WFNKc2NXOGhnRE9nVlp5Q0I5WkkyWG8tNUNzVmNuVkNRRHpzeG96ZGdESS16d2Y3eGUzV1VNOXUxa211RVdZT2Mzb1BsSkh1SUcwXzVweFU0ZEJkal94dW8weHZsRE1mcllyMTUwR1RrM1QtUmVRclZaRHQ5akJwZnpYQm12UmlLYWdNeGh0SFNxSjdrY2p6d3BpTlZTcmlLc1MwTUdUUVI2WEM2Mk4yejhRcVkzQUhJVzg0em95bWE4TmtTSDRSSC1tWTRDWkI4TGdXbS1GSGs3WtIBxgJBVV95cUxQeHhaWlZaU1Q0a0pYYTR5NW9OcV9JZjBWck9ud1FVQkV4eUNkRFcwbnlGRDNPdGVSVGIyTTJOWVlQZ0d4cjQ4MUUtVXRZZUFSN0hkZnVubWxrLWgzcjFjZWlsSkVSb1FiMTJGa2RrYTNQLUN2aGlYQ1JNLTZXdnJFUkZZMDVaMU0yQnhNUTJCQXY3Wmo5am13QVYwdmdlblY0X1d1Rlc4eTNKVDI2TVYtaWRXQW52V19qeFZqVXJXV0lsWDlxMjFoYTVzaTRYVHVyUTFybE1wNHdMWU9qaHFtckZlRThmQXlsVjhmaHVyaWdQVDhnbnpqWGp1ejBDSUN3T0IzTWd0WFNVaU5BQi1XVklyOUZ0cDhjU3NCOFc5Vk1XSkpnTERpclNHZU9QV0cwOWt4czJFcTVsbXdzWWR2dG93dEk1Zw?oc=5",
+   "date": "2026-12-15",
+   "source": "The Economic Times",
+   "label": "Global",
+   "snippet": "Bitcoin price prediction: Bitcoin fell to around $46,000, putting the $46,200–$47,000 support zone in focus. See how Fed comments, US PPI data and central bank decisions could affect BTC.",
+   "lead": "Listen Bitcoin price (BTC USD) prediction: Bitcoin fell to the $46,000 level on Monday, leaving its price close to a key support zone as traders prepared for US inflation data and a series of central bank announcements. A break below the $46,200 to $47,000 range could expose BTC USD to a further decline below $45,000. Kyle Rodda, senior financial market analyst at Capital.com explained that, “The markets aren't behaving entirely ...",
+   "image": "https://img.etimg.com/thumb/width-1200,height-675,imgsize-96712,resizemode-75,msid-136739993/world/business/bitcoin-price-prediction-will-btc-usd-crash-below-45000-as-fed-rate-hike-bets-rise-for-2027-boj-decision-nears-us-ppi-data-loom-and-etf-inflows-return.jpg",
+   "why": [
+    "Interest-rate decision",
+    "Global macro driver",
+    "Sharp market move"
+   ],
+   "tags": [
+    "Global"
+   ],
+   "rank": 13,
    "must_read": false
   },
   {
@@ -652,7 +691,7 @@
    "tags": [
     "Funding"
    ],
-   "rank": 12,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -675,54 +714,29 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 92,
-   "title": "Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation",
-   "url": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/",
-   "date": "2026-12-08",
-   "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "Jungle-backed Atomberg has set its ₹1,329 Cr IPO price band at ₹120-127 per share, valuing the consumer appliances maker at nearly ₹6,969 Cr.",
-   "lead": "Atomberg has set a ₹120–₹127 price band for its ₹1,329.4 Cr IPO, which opens on December 11. The fresh capital will fund debt repayment, marketing, and R&D, while seven existing investors will sell shares. Atomberg is targeting a ₹6,968.8 Cr valuation at the upper end. Its cofounders will not sell shares through the IPO.",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Atomberg-Financials-social-1.png",
-   "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $752M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 14,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 9,
-   "priority": 82,
-   "title": "Sunday Review: Fed rate hikes, mining slump and cautious shoppers cloud economic outlook",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS2djOE9CZ1hxYlZGZ2NFUmFmM1Z4eWNIejlOSjFLd2VUa0J4ak1qcEpNMGJVM1JadXN1Q0U5Qm9XeVBpVEVZWEZwdzBZS25vc1AwcVI0eUZrVWFJZWNVQkNnaW1GdTNhZVpaY0dVMWRRMUQzSjdfYklxM2x2QjN2cEg2SDh3UExpOGlqUEdBc3ZMOVV0UmhDVmpWQlhQWjZDUG82RXlFYVh4bGJkSTBoeEZOVmZGblU4OEFocVVPci1NQU15b2R5dQ?oc=5",
-   "date": "2026-12-13",
-   "source": "thenational.co.za",
-   "label": "Global",
-   "snippet": "South Africa faces mounting economic headwinds.",
-   "lead": "From possible interest rate hikes to declining mining production and another factory closure, South Africa faces mounting economic headwinds as the festive season approaches. Picture: Pixabay South Africa’s economic recovery faced fresh challenges this week as a more hawkish US Federal Reserve (Fed), falling mining production , squeezed household budgets and the closure of British American Tobacco ’s (BAT) local factory highlighted the ...",
-   "image": "https://images.newsteam.io/image/400/GbSdY1y2zcnkG4c88GMeL1L1tbb5xHuv8G25kxoPkE7YqnnCj5sc1uqrSUt72FFFm8BVqz2zC5KBgfNw1YckshRGgvRLZoymMb3JXQmLgHSSvdxP4u4YbjFUcGyjcd8X3a8deocim4mRZDi1nbvhK",
-   "why": [
-    "Interest-rate decision",
-    "Global macro driver",
-    "Sharp market move"
-   ],
-   "tags": [
-    "Global",
-    "Metals & Mining"
-   ],
    "rank": 15,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 8,
+   "priority": 80,
+   "title": "Seychelles visa waiver for South Korea’s official passports ready",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzbG9GN2JEWTIzejVrb3oyYnVSekpIcF9WMTR0dWh0VGRRUndNSjhKUDdUdEt0THBDVGo4Q3dYdW5YYnA2VTRxVGxJN21TbVk2U0FLMjVyWjZTdEFWTTZma1Z6S3JYd1JQUnhad0kxY1Y?oc=5",
+   "date": "2026-12-15",
+   "source": "DNE Africa",
+   "label": "South Korea",
+   "snippet": "Seychelles visa waiver with South Korea for diplomatic and official passports is ready to sign, President Herminie said as Korea's new ambassador arrived.",
+   "lead": "A Seychelles visa waiver with South Korea for holders of diplomatic and official passports is ready to sign, President Patrick Herminie said at State House in Victoria on Tuesday 15 December. The Seychelles visa waiver was announced as Herminie received the credentials of Koo Hong-seok, Korea’s new ambassador, in the year the two countries mark 50 years of diplomatic relations. The agreement covers diplomatic and official passports ...",
+   "image": "https://africa.dailynewsegypt.com/wp-content/uploads/2026/12/seychelles-korea.jpg",
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "South Korea"
+   ],
+   "rank": 16,
    "must_read": false
   },
   {
@@ -744,7 +758,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 16,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -766,7 +780,7 @@
    "tags": [
     "Infrastructure & Transport"
    ],
-   "rank": 17,
+   "rank": 18,
    "must_read": false
   },
   {
@@ -790,7 +804,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 18,
+   "rank": 19,
    "must_read": false
   },
   {
@@ -812,7 +826,7 @@
    "tags": [
     "Other Policy"
    ],
-   "rank": 19,
+   "rank": 20,
    "must_read": false
   },
   {
@@ -835,28 +849,29 @@
     "Citizenship",
     "France"
    ],
-   "rank": 20,
+   "rank": 21,
    "must_read": false
   },
   {
    "desk": "Immigration",
    "score": 6,
    "priority": 60,
-   "title": "Why E-visa holders in Korea need permission to change jobs",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EMXd6THBaVzdJX040Wk9NUWFrZmpyYTBJMlUyQTFpTGlqNjlkZDRuZ2prSlp5NjU0R3RNVDlIa01EZTBEUHZuY0YwNU5makJSYkYyYkJUaw?oc=5",
+   "title": "Denmark to Open Lower-Salary Work Permit Route for Citizens of 16 Countries on 1 January 2027",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOGs0TXB6c1g2bTN6WVhibkp0SGM2Rk04eUNHcGJFRXBVUUFsVUZKemJ4WGtELTZaMUloV2x1QmNYX0RmTG5MNVlYS3VOZW1MYUxuck5yUkxZdmlBdlUwTVEwOGt5SHd2WjN0S3RzOWtTV0I2T1ctOURIVDNwMlhXTW1tWmdiMDdPdkN4eF9PS0RvVTNFSE92US14dGN3UXVnVnNMWDBMR2JJN3lMM1ZJSFZVbFUteVRBb3VxZ3huXzFhQ0M3V3ZN?oc=5",
    "date": "2026-12-15",
-   "source": "The Korea Herald",
-   "label": "South Korea",
-   "snippet": "For many foreign workers in South Korea, quitting a job before their contract expires is not simply a matter of handing in their resignation. Moving to another",
-   "lead": "Published : Dec. 15, 2026 - 15:16:46 Updated : Dec. 15, 2026 - 15:19:57",
-   "image": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.ed63a3fe4475472a90305a017b38496f_P1.jpg",
+   "source": "SchengenVisaInfo",
+   "label": "Denmark",
+   "snippet": "",
+   "lead": "",
+   "image": null,
    "why": [
-    "Announces a change"
+    "Salary threshold change"
    ],
    "tags": [
-    "South Korea"
+    "Salary threshold",
+    "Denmark"
    ],
-   "rank": 21,
+   "rank": 22,
    "must_read": false
   },
   {
@@ -878,28 +893,6 @@
    "tags": [
     "Citizenship",
     "Luxembourg"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 5,
-   "priority": 50,
-   "title": "New Zealand working holiday: you must work for an employer",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yclMxMnJDZ0JxQ0dxb3BHMjY0WjIwUE8tOXlGREFWdmFYZ0pHYzB0d2I2ZUNZa0JCZU91b0tHQlpkT3BlN2RJTWpzMUpuMnZjbUYxZktDaVN6WTF5Y0xkUEx6QVlmVEYzS2xJ?oc=5",
-   "date": "2026-12-14",
-   "source": "pvtistes.net",
-   "label": "New Zealand",
-   "snippet": "Since 20 April 2026, you can no longer run your own business on a New Zealand working holiday visa. Here's what the rule says.",
-   "lead": "On 20 April 2026, Immigration New Zealand changed the conditions of its open work visas . These are the visas that let you work for almost any New Zealand employer, and switch whenever you like. The working holiday visa is one of them. The type of work you can do. For working holiday visas, Immigration New Zealand says that “ any work you do must be for an employer, as an employee under an employment agreement or a contract for ...",
-   "image": "https://pvtistes.net/wp-content/uploads/2016/01/Recit-de-voyages-Emploi.jpg",
-   "why": [
-    "Affects work visas"
-   ],
-   "tags": [
-    "Work visa",
-    "New Zealand"
    ],
    "rank": 23,
    "must_read": false
