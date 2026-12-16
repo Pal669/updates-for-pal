@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-16",
- "built": "2026-12-16 13:18 IST",
+ "built": "2026-12-16 15:51 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25720.0,
-   "change_pct": -0.81,
-   "asof": "16 Dec 13:18 IST"
+   "value": 25667.0,
+   "change_pct": -1.02,
+   "asof": "16 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 83721.0,
-   "change_pct": -1.04,
-   "asof": "16 Dec 13:03 IST"
+   "value": 83528.0,
+   "change_pct": -1.27,
+   "asof": "16 Dec 15:36 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 91.94,
-   "change_pct": -0.26,
-   "asof": "16 Dec 13:18 IST"
+   "value": 92.08,
+   "change_pct": -0.11,
+   "asof": "16 Dec 15:33 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 82.28,
-   "change_pct": -1.07,
-   "asof": "16 Dec 13:05 IST"
+   "value": 82.37,
+   "change_pct": -0.96,
+   "asof": "16 Dec 15:40 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3706.0,
-   "change_pct": -0.86,
-   "asof": "16 Dec 13:08 IST"
+   "value": 3688.0,
+   "change_pct": -1.34,
+   "asof": "16 Dec 15:41 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,7 +79,7 @@
  },
  "desks": {
   "Policy": {
-   "total": 530,
+   "total": 531,
    "new_today": 2,
    "items": [
     {
@@ -168,8 +168,29 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 19,
+   "new_today": 24,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "GrowthCap Ventures targets 30 startups for its Rs 1,000 Cr second fund",
+     "url": "https://yourstory.com/2026/12/growthcap-ventures-targets-30-startups-for-its-rs-1000-cr-second-fund",
+     "date": "2026-12-16",
+     "source": "YourStory",
+     "label": "India · Fintech",
+     "snippet": "GrowthCap Ventures' latest fund will back startups across robotics, semiconductors, AI-native businesses, cybersecurity and fintech infrastructure, with half the corpus reserved for follow-on investments.",
+     "lead": "GrowthCap Ventures targets 30 startups for its Rs 1,000 Cr second fund GrowthCap Ventures' latest fund will back startups across robotics, semiconductors, AI-native businesses, cybersecurity and fintech infrastructure, with half the corpus reserved for follow-on investments. Team YS 17822 Stories Wednesday December 16, 2026 , 2 min Read Mumbai-based GrowthCap Ventures is targeting a Rs 1,000 crore corpus for its second fund, with an ...",
+     "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/GrowthCap-1797410573939.png",
+     "why": [
+      "Funding",
+      "Large deal (about $105M)"
+     ],
+     "tags": [
+      "Funding",
+      "Fintech"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 11,
@@ -230,33 +251,12 @@
       "Acquisition",
       "Policy & Regulation"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "Monzo raises $500m at $9.4bn valuation",
-     "url": "https://sifted.eu/articles/monzo-funding-round-500/",
-     "date": "2026-12-14",
-     "source": "Sifted",
-     "label": "Global · Other",
-     "snippet": "Neobank’s valuation jumps over 60% following after reported takeover talks with Brazil’s Nubank failed.",
-     "lead": "UK digital bank Monzo has announced a nearly $500m funding round at a $9.4bn valuation, as it looks to accelerate its European expansion and grow its share of the UK banking market.",
-     "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2025/04/08105456/Monzo-Spring-2366102-scaled-e1763035965264.jpg",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $9,400M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 15,
+   "new_today": 16,
    "items": [
     {
      "desk": "Immigration",
@@ -457,6 +457,29 @@
    "must_read": true
   },
   {
+   "desk": "Immigration",
+   "score": 10,
+   "priority": 100,
+   "title": "Canada: Immigration Levels Plan and Permanent Residence Updates Announced",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFhvLXV3SEE2MWk5cTEwWVFJU0MxRjlDeDdaWHZJR1E5bEQwaEhRaXBSakZmT2dNd2lLWUc3NHFaT1B1eTJ1UkdQRjA1a3hBMmhpYXByX0ZobjlucmNqOHJVckZzdElxX0I1LWZzS2JQQXdfTHBnQ0JSUC1qaU8yLWFmVl85a2xxaGZJUlkzVjFvdVNfLU5xZ0hrVQ?oc=5",
+   "date": "2026-12-16",
+   "source": "WR Immigration",
+   "label": "Canada",
+   "snippet": "Canada's Immigration Levels Plan for 2027-2029 holds PR targets at 380,000 a year. See Express Entry changes and 100,000 added PR spaces for workers.",
+   "lead": "total views 0 ) { %> , views today Canada Immigration Levels Plan 2027-2029 and PR Updates Client Payment Portal Canada: Immigration Levels Plan and Permanent Residence Updates Announced Dec 15, 2026 | Global On November 5, 2026, Immigration, Refugees and Citizenship Canada (IRCC) released its new Immigration Levels Plan, maintaining permanent resident admission targets at 380,000 annually and new temporary resident arrival targets at ...",
+   "image": "https://wolfsdorf.com/wp-content/uploads/2026/12/Geometric-Townhomes-Beneath-Red-Maples-7.png",
+   "why": [
+    "Affects permanent residence",
+    "Announces a change"
+   ],
+   "tags": [
+    "PR / Settlement",
+    "Canada"
+   ],
+   "rank": 3,
+   "must_read": true
+  },
+  {
    "desk": "Advisory",
    "score": 13,
    "priority": 100,
@@ -476,7 +499,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 3,
+   "rank": 4,
    "must_read": true
   },
   {
@@ -501,7 +524,7 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 4,
+   "rank": 5,
    "must_read": true
   },
   {
@@ -525,8 +548,8 @@
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Policy",
@@ -548,7 +571,7 @@
    "tags": [
     "Agriculture & Food"
    ],
-   "rank": 6,
+   "rank": 7,
    "must_read": false
   },
   {
@@ -571,7 +594,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 7,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -594,7 +617,7 @@
     "IPO & Listing",
     "AI & Deeptech"
    ],
-   "rank": 8,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -616,7 +639,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 9,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -639,7 +662,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 10,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -662,7 +685,7 @@
    "tags": [
     "Funding"
    ],
-   "rank": 11,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -684,29 +707,6 @@
    ],
    "tags": [
     "Mutual Funds"
-   ],
-   "rank": 12,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 9,
-   "priority": 90,
-   "title": "Canada: Immigration Levels Plan and Permanent Residence Updates Announced",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFhvLXV3SEE2MWk5cTEwWVFJU0MxRjlDeDdaWHZJR1E5bEQwaEhRaXBSakZmT2dNd2lLWUc3NHFaT1B1eTJ1UkdQRjA1a3hBMmhpYXByX0ZobjlucmNqOHJVckZzdElxX0I1LWZzS2JQQXdfTHBnQ0JSUC1qaU8yLWFmVl85a2xxaGZJUlkzVjFvdVNfLU5xZ0hrVQ?oc=5",
-   "date": "2026-12-16",
-   "source": "WR Immigration",
-   "label": "Canada",
-   "snippet": "Canada's Immigration Levels Plan for 2027-2029 holds PR targets at 380,000 a year. See Express Entry changes and 100,000 added PR spaces for workers.",
-   "lead": "total views 0 ) { %> , views today Canada Immigration Levels Plan 2027-2029 and PR Updates Client Payment Portal Canada: Immigration Levels Plan and Permanent Residence Updates Announced Dec 15, 2026 | Global On November 5, 2026, Immigration, Refugees and Citizenship Canada (IRCC) released its new Immigration Levels Plan, maintaining permanent resident admission targets at 380,000 annually and new temporary resident arrival targets at ...",
-   "image": "https://wolfsdorf.com/wp-content/uploads/2026/12/Geometric-Townhomes-Beneath-Red-Maples-7.png",
-   "why": [
-    "Affects permanent residence",
-    "Announces a change"
-   ],
-   "tags": [
-    "PR / Settlement",
-    "Canada"
    ],
    "rank": 13,
    "must_read": false
@@ -896,13 +896,13 @@
    "desk": "Policy",
    "score": 10,
    "priority": 71,
-   "title": "Reserve Bank of India (Branch Authorisation) Amendment Directions, 2026: issued for 3 bank categories",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
+   "title": "Reserve Bank of India (Branch Authorisation) Amendment Directions, 2026: issued for 2 bank categories",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
    "date": "2026-12-15",
    "source": "RBI",
    "label": "Banking & Rates",
    "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Payments Banks – Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter referred to as ‘the Directions’). 2. On a review of extant instructions on ‘Business Facilitators / Business Correspondents Model’ as contained in Chapter IV of the aforesaid ...",
+   "lead": "",
    "image": null,
    "why": [
     "Regulator rulebook change",
