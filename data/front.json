@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-17",
- "built": "2026-12-17 01:39 IST",
+ "built": "2026-12-17 04:47 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -26,30 +26,30 @@
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.09,
-   "change_pct": -0.1,
-   "asof": "17 Dec 01:20 IST"
+   "value": 92.08,
+   "change_pct": -0.11,
+   "asof": "17 Dec 04:45 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 84.89,
-   "change_pct": 2.07,
-   "asof": "17 Dec 01:27 IST"
+   "value": 84.85,
+   "change_pct": 2.02,
+   "asof": "17 Dec 04:36 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3665.0,
-   "change_pct": -1.97,
-   "asof": "17 Dec 01:29 IST"
+   "value": 3679.0,
+   "change_pct": -1.57,
+   "asof": "17 Dec 04:36 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
    "value": 4.89,
-   "change_pct": 1.12,
-   "asof": "17 Dec 01:24 IST"
+   "change_pct": 1.16,
+   "asof": "17 Dec 01:29 IST"
   }
  ],
  "features": {
@@ -165,8 +165,49 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 0,
+   "new_today": 2,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+     "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+     "date": "2026-12-16",
+     "source": "TechCrunch Venture",
+     "label": "Global · Other",
+     "snippet": "The fund will value Stripe at $159 billion.",
+     "lead": "Sequoia is raising billions for a fund that will be dedicated to its Stripe holdings and that will allow its LPs to sell and the firm to buy more shares, Axios reports. Sources told Axios that this fund will value Stripe at $159 billion, which is the same valuation the payments processing giant hit in February when it conducted its annual tender offer that allowed employees to cash out some of their shares. Investors including Thrive ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2023/06/money-grab-bryce.jpg?resize=1200,675",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $159,000M: round or valuation)"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+     "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+     "date": "2026-12-15",
+     "source": "TechCrunch",
+     "label": "Global · Other",
+     "snippet": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+     "lead": "ClickHouse, a startup that offers a database and other data infrastructure for AI agents, announced that it raised a $500 million Series E at a $25 billion valuation led by Growth Equity at Goldman Sachs Alternatives. The startup had previously raised a $400 million Series D at a $15 billion valuation in January, led by Dragoneer. ClickHouse offers a managed Postgres database service, as well as observability and security services. The ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-5.53.09-AM.png?resize=1200,788",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $25,000M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 11,
@@ -208,55 +249,12 @@
      "tags": [
       "Funding"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation",
-     "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
-     "date": "2026-12-11",
-     "source": "Inc42",
-     "label": "India · Other",
-     "snippet": "Raphe mPhibr has raised ₹200 Cr ($21.6 Mn) in its Series C funding round at a valuation of $2.25 Bn, making it India’s 144th unicorn and first defentech unicorn",
-     "lead": "Raphe mPhibr raised ₹200 Cr at a $2.25 Bn valuation, becoming India’s first defence tech unicorn The funding will help the homegrown military dronemaker expand production and pursue long-term defence contracts Sources told Inc42 that new Indian investors would also be joining the startup’s cap table, indicating growing domestic investor interest in the segment.",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Raphe-unicorn-social.jpg",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $2,250M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "Flipkart to invest Rs 57.28 Cr in Ninjacart at $700M valuation",
-     "url": "https://yourstory.com/2026/12/flipkart-to-invest-rs-5728-cr-in-ninjacart-at-usd-700m-valuation",
-     "date": "2026-12-11",
-     "source": "YourStory",
-     "label": "India · Policy & Regulation",
-     "snippet": "A regulatory filing indicates that Flipkart's stake in Ninjacart will increase to 12.29% following the proposed allotment of Series D1 compulsorily convertible preference shares. It also states the transaction will not result in a change in control of the company.",
-     "lead": "Flipkart to invest Rs 57.28 Cr in Ninjacart at $700M valuation A regulatory filing indicates that Flipkart's stake in Ninjacart will increase to 12.29% following the proposed allotment of Series D1 compulsorily convertible preference shares. It also states the transaction will not result in a change in control of the company. Team YS 17775 Stories Friday December 11, 2026 , 3 min Read Bengaluru-based agritech startup Ninjacart is set ...",
-     "image": "https://images.yourstory.com/cs/121/19c095909df611ec900713db340225f3/Image169y-1665986174853.jpg",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $700M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding",
-      "Policy & Regulation"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 1,
+   "new_today": 2,
    "items": [
     {
      "desk": "Immigration",
@@ -344,8 +342,50 @@
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 0,
+   "new_today": 15,
    "items": [
+    {
+     "desk": "Advisory",
+     "score": 10,
+     "priority": 83,
+     "title": "Nexus Select Trust Secures ₹1,080 Crore Bank Loan Under RBI’s New REIT Lending Framework for 15 Years",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZlBYUnBKZ0h0OU9nWURFeTZob24yYzJWX1lXb2N1U3E2UXRKSGRBSHBSXzVfU1VoSFNydjJuZ25sSEFuRkVSNkxjZDdJV09iWDhGVHJEUnZWZmpJVC1JMkQxenUyaDIydUpYczloTFl5V2N4ZHVrT3h1WWI4UzJWRi1uUmR6YWtqUjIxdWduSDRxMlIxUUZKTVRKUmhlRjc3TmdZYmNlZUNuTDRLeDlYTU1hbnctMVRldWtKMnowOTBTZjFYLTZESHZVZ0dtZXNrOXFTbkNB?oc=5",
+     "date": "2026-12-16",
+     "source": "Kotak Neo",
+     "label": "REITs & InvITs",
+     "snippet": "Nexus Select Trust has secured a ₹1,080 crore, 15-year bank loan under the RBI's new REIT lending framework to refinance existing debt.",
+     "lead": "",
+     "image": "https://www.kotakneo.com/uploads/nexus_select_trust_gets_1080_cr_loan_14beb5b965.webp",
+     "why": [
+      "REIT / InvIT news",
+      "Regulator: SEBI or RBI",
+      "Rule or framework change"
+     ],
+     "tags": [
+      "REITs & InvITs"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 10,
+     "priority": 83,
+     "title": "FII Investments In G-Secs Tax-Exempt: RBI Takes Measures To Attract Foreign Capital",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXVJT3FnT2pzWHkySl9BbkdhelBqd0czOUlsZ0NIbVo4NnJyaHZFRXp4SVB1UjZZSmd6eTJWYWJiSVI2SGQ1SGdobEFvcWpaVlBlMWtlRmc3YUVqbng2ZDJZVlljY09ZUUtNNEVONmk3YW96bVlOWkpQNTl5ODVQN3RqelhLTm9lTi1BZGlPU3JVSV9IUFZMSm5vRnM?oc=5",
+     "date": "2026-12-16",
+     "source": "https://www.fintechbiznews.com/",
+     "label": "Debt & Bonds",
+     "snippet": "The Government has decided to exempt investments by FPIs in Government Securities from income tax on any interest or capital gain.",
+     "lead": "Govt Facilitates Greater FPI In Equity Segment; Government announces measures to deepen G-Sec market Mumbai, 5 June 2026: In line with the Government's commitment to strengthen India's position as a leading global investment destination and to deepen the capital market, the Ministry of Finance has taken a series of measures aimed at enhancing the ease of investment for individual Persons Resident Outside India (PROIs) and Foreign ...",
+     "image": null,
+     "why": [
+      "Regulator: SEBI or RBI",
+      "Government bond yields",
+      "Sector or flows signal"
+     ],
+     "tags": [
+      "Debt & Bonds"
+     ]
+    },
     {
      "desk": "Advisory",
      "score": 9,
@@ -385,48 +425,6 @@
      "tags": [
       "Mutual Funds"
      ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 9,
-     "priority": 75,
-     "title": "Small and Medium REITs (SM REITs) in India: Eligibility, Investment Limits & SEBI’s Regulatory Framework",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUXVjd0cyenp1R2ZZZVp6RXYxVTRZT2R1bVNwSzlvc0wtYVY0UHBLWWg3M1NYUTQ2bWhjcGM1eHhlM19DblpqdGRoZkpkRFpPMTM2MURBTV9EbGJoODJwV3lGTzkwam5JZGhQblRoTVljR043SDdJRVhPdFFnam9FOGU4N29JTEZtWWpfS1h6ZW5SQzFhSkFNU2h3bzZDc0Jta3RwckdVNEUzVHlvRlUwRW5mREJwWUtwNDBpTGFnaWwyWWNzeFJ3?oc=5",
-     "date": "2026-12-15",
-     "source": "TaxGuru",
-     "label": "REITs & InvITs",
-     "snippet": "Understand QIP eligibility, shareholder approval, pricing, allotment, transfer restrictions, placement disclosures and SEBI ICDR compliance for listed companies",
-     "lead": "Summary: Qualified Institutions Placement (QIP) provides eligible listed companies with a regulated mechanism for raising capital from Qualified Institutional Buyers through private placement. Governed by Chapter VI of the SEBI ICDR Regulations, 2018, the framework prescribes issuer eligibility, shareholder approval, listing history, pricing methodology and investor allocation requirements. This article explains the statutory ...",
-     "image": "https://taxguru.in/wp-content/uploads/tg-share/1060985-1788206707.jpg",
-     "why": [
-      "REIT / InvIT news",
-      "Regulator: SEBI or RBI",
-      "Rule or framework change"
-     ],
-     "tags": [
-      "REITs & InvITs"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 9,
-     "priority": 75,
-     "title": "Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for 2027, BoJ decisi",
-     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxONk5wYXJKZkhjUjBGcjVlZV96SWl4T1hhZTRSQWNlaDJIWEZBOHhFbWZUQmdoeDJJdC1DMnY0UEtkc0lVWl9ON0lQM21YbkpxMC16THBWaGR0bUJqWE1Ud1ZfelpmOU1CZnh2ay04WFNKc2NXOGhnRE9nVlp5Q0I5WkkyWG8tNUNzVmNuVkNRRHpzeG96ZGdESS16d2Y3eGUzV1VNOXUxa211RVdZT2Mzb1BsSkh1SUcwXzVweFU0ZEJkal94dW8weHZsRE1mcllyMTUwR1RrM1QtUmVRclZaRHQ5akJwZnpYQm12UmlLYWdNeGh0SFNxSjdrY2p6d3BpTlZTcmlLc1MwTUdUUVI2WEM2Mk4yejhRcVkzQUhJVzg0em95bWE4TmtTSDRSSC1tWTRDWkI4TGdXbS1GSGs3WtIBxgJBVV95cUxQeHhaWlZaU1Q0a0pYYTR5NW9OcV9JZjBWck9ud1FVQkV4eUNkRFcwbnlGRDNPdGVSVGIyTTJOWVlQZ0d4cjQ4MUUtVXRZZUFSN0hkZnVubWxrLWgzcjFjZWlsSkVSb1FiMTJGa2RrYTNQLUN2aGlYQ1JNLTZXdnJFUkZZMDVaMU0yQnhNUTJCQXY3Wmo5am13QVYwdmdlblY0X1d1Rlc4eTNKVDI2TVYtaWRXQW52V19qeFZqVXJXV0lsWDlxMjFoYTVzaTRYVHVyUTFybE1wNHdMWU9qaHFtckZlRThmQXlsVjhmaHVyaWdQVDhnbnpqWGp1ejBDSUN3T0IzTWd0WFNVaU5BQi1XVklyOUZ0cDhjU3NCOFc5Vk1XSkpnTERpclNHZU9QV0cwOWt4czJFcTVsbXdzWWR2dG93dEk1Zw?oc=5",
-     "date": "2026-12-15",
-     "source": "The Economic Times",
-     "label": "Global",
-     "snippet": "Bitcoin price prediction: Bitcoin fell to around $46,000, putting the $46,200–$47,000 support zone in focus. See how Fed comments, US PPI data and central bank decisions could affect BTC.",
-     "lead": "Listen Bitcoin price (BTC USD) prediction: Bitcoin fell to the $46,000 level on Monday, leaving its price close to a key support zone as traders prepared for US inflation data and a series of central bank announcements. A break below the $46,200 to $47,000 range could expose BTC USD to a further decline below $45,000. Kyle Rodda, senior financial market analyst at Capital.com explained that, “The markets aren't behaving entirely ...",
-     "image": "https://img.etimg.com/thumb/width-1200,height-675,imgsize-96712,resizemode-75,msid-136739993/world/business/bitcoin-price-prediction-will-btc-usd-crash-below-45000-as-fed-rate-hike-bets-rise-for-2027-boj-decision-nears-us-ppi-data-loom-and-etf-inflows-return.jpg",
-     "why": [
-      "Interest-rate decision",
-      "Global macro driver",
-      "Sharp market move"
-     ],
-     "tags": [
-      "Global"
-     ]
     }
    ]
   }
@@ -457,6 +455,30 @@
    "must_read": true
   },
   {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 100,
+   "title": "SEBI expands framework for Electronic Gold Receipts and vaulting services",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkNuemg4ZVpHZFhmZ3BjTy1CNUtpYVEtc1FpX2pSNG9adFRLdm4zTVpnSG5mckRvRXhWdEtvaFJ4Y3pJc0o4bnZEUm1DTWk1dlBrcGQ3aUxLZ3FIWjBaNzVlRDRhM1UxY1FrSnZEZFBGbmpwaXBsSmNuSlo0WTBzM2RBc0dqQVdoSy10QVFycm1EVFNYRDVFdjRiS0FaSUhkYzg5cDNJNGRZaDVaY3NHNHR6aEd0VW4wcXBVck52LS1oamJsTGZqS1R2enMwQXZsU19hNdIB2wFBVV95cUxPZUpsTnNrR1dkSmlyZ3Z2dDM2MGk0SVZWQ3pSbjY0b1I2N0k2Q1BEU3Q1NkV4ZnA2TmJ2SDdPbHJEZmFadGtkXzN0ZGJxbktwSUVzWXo5eXAyelNGVlR3YTFwWnNNNEdPOWlUd1dvZ2ZWc2lYendGLVhjUkp4eXdUMjhCVFFoeGd4X0F3NG4yLUVrZWtqRUxIQ1RGdENMYjY0SnBRWGtjTmd3bHBTTV9BVlBUT3I3cGw3QXdtQ1J4bndQNkExc1ZhcXpTQVlJcjlpQlZnSTJoeFRKVHM?oc=5",
+   "date": "2026-12-16",
+   "source": "BusinessLine",
+   "label": "Gold & Silver",
+   "snippet": "Amendments to Vault Managers Regulations to take effect from January 7, 2027; cover bullion derivatives and ETFs",
+   "lead": "' blCenterIconDiv.innerHTML = spanSvg blLoaderDiv.appendChild(blCenterLoadDiv) blLoaderDiv.appendChild(blCenterIconDiv) divInner.appendChild(blLoaderDiv) div.appendChild(divInner) var bodyIntravel = setInterval(() => { if(window.document.body) { clearInterval(bodyIntravel) window.document.body.insertBefore(div, window.document.body.firstChild) } }, 100) function addStyle(styles) { var css = document.createElement('style'); css.type = ...",
+   "image": "https://bl-i.thgim.com/public/incoming/hmewze/article71810642.ece/alternates/LANDSCAPE_1200/SEBI-prosecutioG36GTARM5.4.jpg.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Rule or framework change",
+    "Precious metals",
+    "Also covered by 2 other outlet(s)"
+   ],
+   "tags": [
+    "Gold & Silver"
+   ],
+   "rank": 2,
+   "must_read": true
+  },
+  {
    "desk": "Policy",
    "score": 10,
    "priority": 100,
@@ -476,15 +498,15 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 2,
+   "rank": 3,
    "must_read": true
   },
   {
    "desk": "Advisory",
    "score": 12,
    "priority": 100,
-   "title": "Reserve Bank of India (Branch Authorisation) Amendment Directions, 2026: issued for 4 bank categories",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
+   "title": "Reserve Bank of India (Branch Authorisation) Amendment Directions, 2026: issued for 2 bank categories",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
    "date": "2026-12-15",
    "source": "RBI",
    "label": "Regulatory",
@@ -499,7 +521,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 3,
+   "rank": 4,
    "must_read": true
   },
   {
@@ -524,7 +546,7 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 4,
+   "rank": 5,
    "must_read": true
   },
   {
@@ -548,8 +570,31 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 92,
+   "title": "Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation",
+   "url": "https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/",
+   "date": "2026-12-17",
+   "source": "Inc42",
+   "label": "India · Other",
+   "snippet": "Kwality Wall’s (India) Ltd has signed a deal to acquire a 63.7% stake in dessert brand Go Zero’s parent entity SKKY Desserts Private Limited.",
+   "lead": "Kwality Wall’s (India) said that the transaction, which will comprise both primary and secondary share purchase, is expected to close by March 2027 The acquisition will enable Go Zero to tap into KWIL’s distribution network and supply chain capabilities to fuel its next phase of growth Post the acquisition, founder Kiran Shah will continue to lead Go Zero. Meanwhile, the brand is on track to close FY27 with a turnover of ₹200 Cr to ...",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/go-zero-social-1.jpg",
+   "why": [
+    "Funding",
+    "Sizeable deal (about $63M)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding"
+   ],
+   "rank": 7,
+   "must_read": false
   },
   {
    "desk": "Startups",
@@ -570,7 +615,7 @@
    "tags": [
     "Acquisition"
    ],
-   "rank": 6,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -593,30 +638,31 @@
    "tags": [
     "Funding"
    ],
-   "rank": 7,
+   "rank": 9,
    "must_read": false
   },
   {
    "desk": "Advisory",
    "score": 11,
    "priority": 92,
-   "title": "Sovereign gold bond premature redemption today: RBI announces ₹12,624 per unit for SGB 2020-21 Series III; check investor gains",
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORTMxZkRCZUZkQTFCeFNxRFA4VHNkMHhQMnNHUk1oSWY3V2ZVcktic2NVc1pfSHlqdU95TVBQMlo1SkdKRmlpMlMtQTlfM051UkQtUldaMmZ0SlJFVFh6UGtyeDhCZWlZaVplTTUtYjE4amZlemJ3dE9YS21JbzB6bXBHaWNGYW5FVjBCclNNdTBJQm5FUzFMRHFYcmdxMFdwZFl3ZVg0WU81bHpMSjQ2Wm44cEIwazZQVDNzNnBYX1E2RlZieUlKaDhjQi1UOG5XMWhFS3M4OW9hcEJEaDRMa0R5bXN4R1Q5aW92T1dGX1BMbFNQMC1OUVpBaml2c242SHNKZWNuV1JfNWItVktCb2JKYk5GY0lUVnZqcldPd2ttQ0sxRjc5YWZEdw?oc=5",
+   "title": "SEBI tightens vault norms for gold, silver backing ETFs, derivatives and EGRs; mandates full insurance,...",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQVHZ3Q2RtZWpnRzZaS1YxZ1VaQkdnMURtVUhuNzNVOUoyYmM4alg4MTVxaU9LSXNBVnN3OUx5UlNncWVoVGVyZkhJdTBnZ04wcWJtbmVyTmlLb0dDcVlvazlyd1dXWEh0YnBUT1pCb1NZX3dkdW44cXRQNUEwVU92U0dGQ0RDbWNDQThXcTA1d1NHcjQ0Z1pOOEtmNHRCTkdEWHpKUG9pcFZZYnRidTVkcTVldF9aYm9zeWRtTC1Ja3BOVjVaeFdDSExkYWpVQlBtM2taWnRhVE1OSFhtUndoQk1XejJqSnJLcml4bG1WUEoxU0tXTEdqV2JNNFV4VkwyRENhbWJ5LUlmdnFBd3fSAZMCQVVfeXFMT2tJc0pGQ0J0LXVfNmV3RjFkd0N6MWh1ZlQ0SzlrdlVhR1ZrdGVoU3dXa01oall3dkhKZ2E3VXROZ0FuYVJ1UkdZVFZnVnBBLUlidV94eHM4OWdqU3pLWG1nMWY3aDFGOEFpd3dFM0xoVFVMVDNwREdiREx2SlVldl80YkRLRXNoVTEtV0VDVm9Gc3Iwa1laMHJBNnhzX3VMYzQ0ZFY1MmU4OUFOdG1GelppWi1GLW5QRGVEYmdIcC1jQ1FLd1BBNC1DRTgzZm5WcjNLbzVpLTk3T0I2czhLMW5uc2hTcjdEZzFMVlVRb3JjYlhERDJMMHRIMWlWd1NHLXhjMFRjNGl0QjRvajBQNGx1ekE?oc=5",
    "date": "2026-12-16",
-   "source": "Dailyhunt",
+   "source": "Moneycontrol.com",
    "label": "Gold & Silver",
-   "snippet": "The Reserve Bank of India (RBI) has announced the premature redemption price for Sovereign Gold Bond (SGB) 2020-21 Series III at ₹12,624 per unit.",
-   "lead": "T he Reserve Bank of India (RBI) has announced the premature redemption price for Sovereign Gold Bond (SGB) 2020-21 Series III at ₹12,624 per unit. The tranche was originally issued on June 16, 2020. As per the Government of India's guidelines, investors can opt for premature redemption after completing five years from the date of issue, provided the redemption falls on an interest payment date. The RBI's notification states: ...",
-   "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/ff/c6/15/ffc615a972f6df492e1004452ddb16749ecae941472afc6fd86a11034f537324.webp",
+   "snippet": "",
+   "lead": "",
+   "image": null,
    "why": [
     "Regulator: SEBI or RBI",
+    "Rule or framework change",
     "Precious metals",
-    "Also covered by 3 other outlet(s)"
+    "Also covered by 1 other outlet(s)"
    ],
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 8,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -639,7 +685,7 @@
    "tags": [
     "Mutual Funds"
    ],
-   "rank": 9,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -664,31 +710,7 @@
     "Regulatory",
     "Banks & Financials"
    ],
-   "rank": 10,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 92,
-   "title": "Gold price prediction 2027: 10% downside or 20% rally for MCX gold rate as US Fed signals 50 bps rate hike in 2027?",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYVFLalpiT0FIVUl1cllNMVZfQmNKUi0wWk10VW9vSjFPd3ZZZ0dlczFwejM4V1JTQnhXeHJXTnZDd3QzSjBicnltVFR6R3Y0dDVVRlpkeHNMVXdSLXNLbW9Ta1NEUXFDQWthTV9iWHhKOXZzc0dON09UdnVBSmxwZ21mRnpfM1FBNThjX1l0dDRTVUZaVEo5NmpuQnB6ZmtkYjdveEZoYWF0cHU4TEtIM1FndV93RjJpU1VBZkN3azRjSmJZclI4SzRFMHFoOFMya0hhU1hhV2hDRnZiYzVfR2JqYUN0bGlfSnNRY0JvdTUtTE9sRWRwNW4zR3hqNHgtbkxZQVJ0QU81NWJRakVN0gGUAkFVX3lxTE9jeHNZRlBoUlYwa1J3M3pzWVhvYmYxWFBiWkdESzYzZ1NzUGxsQXpMeXpMOEszaklVcHRBSmVCRVdiRjFLZmlHdFZvTU5uUFhsbG16RHlSeVM0RGFZdjhlMHpWbzVBTV8tQUI4MnpHX2VFUFg4SGdzd0QzUEg4QTVrVjQzQ0RNampvTVJXOGpUQU82VVN6ZzF3eHNSUF9TeGdtc05yZlFaX0ZfLUJpTWY4RTlISGtsOVdpemk3WGV0YVBvek1Ic1dkSWoxMS1tVlVkanA2QUpvMGozeExHTzc0ejJhQmFHdE5nMzlBRUJEcXhoVFBYQm44NnF2LUh6UlBYYVdqVlhscWd2VkdCNVhseWhORA?oc=5",
-   "date": "2026-12-10",
-   "source": "Livemint",
-   "label": "Gold & Silver",
-   "snippet": "Gold and silver fell after the Federal Reserve raised rates and signalled further tightening, weighing on non-yielding metals. The World Gold Council says gold could gain 10%-20% in 2027 if economic weakness or financial stress brings lower rates and a weaker dollar.",
-   "lead": "Gold price prediction (AI-generated image for representational purposes) Gold price prediction : Gold and silver prices came under pressure on Thursday after the US Federal Reserve raised interest rates by 25 basis points and signalled further monetary tightening in 2027. The Fed's latest projections, which point to two more rate hikes next year and potentially even a third, have raised concerns about the outlook for precious metals. ...",
-   "image": null,
-   "why": [
-    "Interest-rate decision",
-    "Precious metals",
-    "Global macro driver",
-    "Sharp market move"
-   ],
-   "tags": [
-    "Gold & Silver"
-   ],
-   "rank": 11,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -712,7 +734,7 @@
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 12,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -735,7 +757,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 13,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -758,7 +780,30 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 14,
+   "rank": 15,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 85,
+   "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+   "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+   "date": "2026-12-17",
+   "source": "TechCrunch Venture",
+   "label": "Global · Fintech",
+   "snippet": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+   "lead": "Fintech VC Ribbit Capital eyes $1.5B across three new funds Jagmeet Singh 2:40 PM PST · December 16, 2026 Ribbit Capital , a Silicon Valley venture firm that has backed some of the world’s biggest fintechs, is back in the fundraising market and could raise as much as $1.5 billion, filings with the Securities and Exchange Commission (SEC) revealed Wednesday. The Palo Alto-based firm disclosed three new investment vehicles, namely Ribbit ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2018/09/fullsizeoutput_5.jpeg?resize=1200,1108",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $1,500M: round or valuation)"
+   ],
+   "tags": [
+    "Funding",
+    "Fintech"
+   ],
+   "rank": 16,
    "must_read": false
   },
   {
@@ -780,51 +825,6 @@
    "tags": [
     "IPO & Listing",
     "AI & Deeptech"
-   ],
-   "rank": 15,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-   "date": "2026-12-16",
-   "source": "TechCrunch Venture",
-   "label": "Global · Other",
-   "snippet": "The fund will value Stripe at $159 billion.",
-   "lead": "Sequoia is raising billions for a fund that will be dedicated to its Stripe holdings and that will allow its LPs to sell and the firm to buy more shares, Axios reports. Sources told Axios that this fund will value Stripe at $159 billion, which is the same valuation the payments processing giant hit in February when it conducted its annual tender offer that allowed employees to cash out some of their shares. Investors including Thrive ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/06/money-grab-bryce.jpg?resize=1200,675",
-   "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $159,000M: round or valuation)"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 16,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-   "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-   "date": "2026-12-15",
-   "source": "TechCrunch",
-   "label": "Global · Other",
-   "snippet": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-   "lead": "ClickHouse, a startup that offers a database and other data infrastructure for AI agents, announced that it raised a $500 million Series E at a $25 billion valuation led by Growth Equity at Goldman Sachs Alternatives. The startup had previously raised a $400 million Series D at a $15 billion valuation in January, led by Dragoneer. ClickHouse offers a managed Postgres database service, as well as observability and security services. The ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-5.53.09-AM.png?resize=1200,788",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $25,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding"
    ],
    "rank": 17,
    "must_read": false
