@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-16",
- "built": "2026-12-16 02:00 IST",
+ "built": "2026-12-16 10:23 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25932.0,
-   "change_pct": 0.04,
-   "asof": "15 Dec 15:41 IST"
+   "value": 25788.0,
+   "change_pct": -0.55,
+   "asof": "16 Dec 10:23 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 84603.0,
-   "change_pct": -0.0,
-   "asof": "15 Dec 15:42 IST"
+   "value": 83919.0,
+   "change_pct": -0.81,
+   "asof": "16 Dec 10:08 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 91.98,
-   "change_pct": -0.43,
-   "asof": "16 Dec 01:35 IST"
+   "value": 92.07,
+   "change_pct": -0.13,
+   "asof": "16 Dec 10:23 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 81.73,
-   "change_pct": -3.6,
-   "asof": "16 Dec 01:50 IST"
+   "value": 82.43,
+   "change_pct": -0.89,
+   "asof": "16 Dec 10:13 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3736.0,
-   "change_pct": 1.27,
-   "asof": "16 Dec 01:50 IST"
+   "value": 3707.0,
+   "change_pct": -0.84,
+   "asof": "16 Dec 10:13 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,7 +79,7 @@
  },
  "desks": {
   "Policy": {
-   "total": 526,
+   "total": 527,
    "new_today": 0,
    "items": [
     {
@@ -169,8 +169,69 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 2,
+   "new_today": 10,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+     "date": "2026-12-16",
+     "source": "TechCrunch Venture",
+     "label": "India · Other",
+     "snippet": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+     "lead": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders Jagmeet Singh 4:30 PM PST · December 15, 2026 A partnership forged through school, college, and more than a decade of investing together at Sequoia Capital’s former India arm has culminated in a new $335 million venture capital fund. The new firm aims to back some of the country’s most ambitious founders building businesses for both domestic and global ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/mettle-capital-founders.jpg?resize=1200,800",
+     "why": [
+      "Funding",
+      "Large deal (about $335M)"
+     ],
+     "tags": [
+      "Funding"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "InCred Holdings IPO: Early Investors Fetch Up To 4.72X Returns",
+     "url": "https://inc42.com/buzz/incred-holdings-ipo-kkr-books-loss-other-investors-fetch-up-to-4-72x-returns/",
+     "date": "2026-12-15",
+     "source": "Inc42",
+     "label": "India · Other",
+     "snippet": "KKR booked an approximately 19% loss on shares sold in the ₹1,494 Cr IPO of InCred Holdings, the parent of lending tech unicorn InCred Finance",
+     "lead": "Early investors fetched up to 4.72X returns in InCred’s IPO, while Moore Strategic Ventures exited fully at 2.41X KKR’s 0.81X sale multiple reflects a disclosed acquisition cost that includes capital invested in its lending business before the merger Sources close to InCred pegged KKR’s stake value at nearly 3X its merger-date contribution, based on the ₹130 issue price",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-2026-12-15T174823.875.jpg",
+     "why": [
+      "IPO & Listing",
+      "Large deal (about $157M)"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "Ixigo to acquire controlling stake in Yatra: What you need to know",
+     "url": "https://economictimes.indiatimes.com/tech/technology/ixigo-to-acquire-controlling-stake-in-yatra-what-you-need-to-know/articleshow/136754005.cms",
+     "date": "2026-12-15",
+     "source": "ET Startups",
+     "label": "India · Policy & Regulation",
+     "snippet": "In the first tranche, ixigo will acquire a 55.59% stake in Yatra from THCL Travel Holding Cyprus Limited for approximately Rs 959.55 crore, take control, and become Yatra's promoter. The deal is yet to get regulatory and shareholder approvals.",
+     "lead": "",
+     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-147270,resizemode-75,msid-136754005/tech/technology/ixigo-to-acquire-controlling-stake-in-yatra-what-you-need-to-know.jpg",
+     "why": [
+      "Acquisition",
+      "Large deal (about $101M)"
+     ],
+     "tags": [
+      "Acquisition",
+      "Policy & Regulation"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 11,
@@ -191,115 +252,73 @@
      "tags": [
       "Funding"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40%",
-     "url": "https://yourstory.com/2026/12/navi-ipo-sachin-bansal-firmly-in-control",
-     "date": "2026-12-12",
-     "source": "YourStory",
-     "label": "India · Other",
-     "snippet": "Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue.",
-     "lead": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40% Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue. Team YS 17781 Stories Saturday December 12, 2026 , 5 min Read Sachin Bansal held just 5.5% of Flipkart when he sold his entire stake to Walmart in ...",
-     "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/NewPPTTemplates-2026Dec13-1796996539759.png",
-     "why": [
-      "IPO & Listing",
-      "Large deal (about $316M)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "BookMyShow raises Rs 350 cr from KKR’s Broadway Asia at $662 mn valuation",
-     "url": "https://www.medianama.com/2026/12/223-bookmyshow-350-cr-kkr-broadway-asia/",
-     "date": "2026-12-11",
-     "source": "MediaNama",
-     "label": "India · Other",
-     "snippet": "BookMyShow has received shareholders' approval to raise Rs 350 cr in a Series E round from KKR-backed Broadway Asia at $662 million valuation",
-     "lead": "Online entertainment ticketing platform BookMyShow has received shareholder approval to raise Rs 350 crore (around $38 million) in a Series E round from KKR-backed Broadway Asia Holdings II Pte. Ltd. The approval comes days after the Competition Commission of India (CCI) cleared the deal earlier this month, following definitive agreements signed in August 2026. BookMyShow’s parent firm, Big Tree Entertainment Pvt. Ltd., has approved ...",
-     "image": "https://www.medianama.com/wp-content/uploads/2025/08/Online-Ticket-Booking-BookMyShow-scaled.png",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $662M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation",
-     "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
-     "date": "2026-12-11",
-     "source": "Inc42",
-     "label": "India · Other",
-     "snippet": "Raphe mPhibr has raised ₹200 Cr ($21.6 Mn) in its Series C funding round at a valuation of $2.25 Bn, making it India’s 144th unicorn and first defentech unicorn",
-     "lead": "Raphe mPhibr raised ₹200 Cr at a $2.25 Bn valuation, becoming India’s first defence tech unicorn The funding will help the homegrown military dronemaker expand production and pursue long-term defence contracts Sources told Inc42 that new Indian investors would also be joining the startup’s cap table, indicating growing domestic investor interest in the segment.",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Raphe-unicorn-social.jpg",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $2,250M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 0,
+   "new_today": 10,
    "items": [
     {
      "desk": "Immigration",
-     "score": 7,
-     "priority": 70,
-     "title": "Canada updates PR and citizenship processing times; parents and grandparents sponsorship wait falls, base",
-     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxON3pORnlVNXVfVG1TaEpvaU1UNUh3UU5scjNmanQyOTM5TU0zS3hmM080bXdSM3FBWG5SR1FFRklLMHVPWGxVRGNtdlNzRGJITVp6WlNjdS1QdnFyYmdMVHhyVjQwYldFTEtPQVRQdXRJMnR1eWc4TEhYWEVJYm83TmdBYnBPS2dLX2dpaUhja1F0UjF5UU1ObVJIZFlVYWxJbThEeTZFeDNGamVOVWxMN0hibEJFWG9ydUNNSEFNdThBWjNYNHJZUmVRd0RaUDVHTVR6M0RsODV2NXlJblJoVUZYS09mcTBtcTdkQ1locG1ub21OOG5mdmVhQ3Q0MlJPRTlpOTFDRW5FTHVVSFZpR1hJeFF5ckhOV0ZuYWtnMFZuQ0N0WGfSAasCQVVfeXFMT3E3eEU2UmZJN0dZNFViUGlnQ3hrUDZLeG9mckdRUjJvT1lYdG9QR0xVUFlET0lwNlNSNVZzRnl6SWFaRGt6MHRYcjduUG94Zm1oNncxLVhxbkJMUUg5SHNRNG5FOG9XNFVpbWt5OU1ScXEwTHZ5SXFPMDZ0cl84S0Fnbzl4N2tnc3hpaXN2VnVVT3pPbFF0RVlPbEJHaVVmT3lVWUJfdE1Kdi16eVB2UVFTdnppUWllOGl1WmlKZVI1N19NN1MxenRxbDJHYWI4aV8xZDhtMTlRY1ZITWZxYllQUUNuSGtEYzh1cHhyMTJKY1ZKVk1ndU0wc2hRT09PeE9Vek0yVjFLTHp2X25vZ1dmektMX1AtVldyTHAwUE5oZjdVREJzUlJ1OGc?oc=5",
-     "date": "2026-12-09",
-     "source": "The Economic Times",
-     "label": "Canada",
-     "snippet": "Canada has updated its permanent residence and citizenship processing times, with the December 7 figures showing shorter waits for some family sponsorship applications but little change across most economic immigration categories. The Parents and Grandparents Program (PGP) wait outside Quebec falls by two months to 24 months, while base P",
+     "score": 8,
+     "priority": 80,
+     "title": "Sweden's migration minister: The work permit salary threshold 'is set high today'",
+     "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQWE1BTlA3YjJWcG52TEdQTkRDR216S29KTjY3VTBLYTV2WnFURGpZOUxqaHgxOWlpOWdqUHg5a1NyMmxhdm5BempWem9vUDc5UWVuZU5feDV6UTZ5eGd4dXpiZ09yRmtxSkcydnZVZDB4TDRONkhadnlpWjNjaUdweVdMODFaY2cwV01ZY1ZSZkxwVGlOaGFCdDRBMm9CRkd4R0lCM2R6bmh4MUViaFRWZDUzblVZalRWcGNwS3BmRUlPVGhDME84anhpVWkwV0k3UGYzWGFSZHMtd29WS0lMUlh1WmZ2ekxOVDc4TVozcldnU1lBdXp3dm9NeTlBazVMRWpsQkc2X1dYMlh5UUFOWXU0ZlJ1a1cwS3hZU2g0ZGotTzU0SVZMYWpJUlhJTmx2U1cwRGtmaW1yVWZWZ3NtR21FTlU3S1RzVC1BOXRvdW00Rko2SVZmWWg4V0RHMFM0N1p1TkdSVi1lLWRwdmhrZWJoQXQ4d2tsdVlxUlNEWXRHMlFOdzkzOVRWa3AxXzNHeXVrMkpOLW9Ga2JQYW9PMnRPVEN3TzhZbi1UWHM3V0ctRTBZ?oc=5",
+     "date": "2026-12-15",
+     "source": "The Local Sweden",
+     "label": "Sweden",
+     "snippet": "",
      "lead": "",
-     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1677032,resizemode-75,msid-136582808/nri/latest-updates/canada-updates-pr-and-citizenship-processing-times-parents-and-grandparents-sponsorship-wait-falls-base-pnp-rises-to-13-months.jpg",
+     "image": null,
      "why": [
-      "Affects citizenship",
-      "Major story (10 headlines that day)"
+      "Salary threshold change",
+      "Announces a change"
      ],
      "tags": [
-      "Citizenship",
-      "Canada"
+      "Salary threshold",
+      "Sweden"
      ]
     },
     {
      "desk": "Immigration",
-     "score": 6,
-     "priority": 60,
-     "title": "Initiative calls for uniform criteria for naturalisation in Switzerland",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDlWYlpfRXV5dXpiUmdCVU41QjJOdDJtUnZYS2FjSVl4SGVYcmI3OGNrMjdQQVBpZ1VYV1c5Y25XQUwwUHgtMV8zbUstLThESG80Sk9ycHdHUHVkMFVGbEdLaXJwd3NoUmt2UWcwQlJoNUZ2Y2V2RG1XNFdFb0lyc2RrdnM4R3VxVXFKb0duNlZDRWRoakRjMEhudXFUMExPN2FVWkx4dHpIdm5nSHJ2cy1ab0E5WXRU?oc=5",
+     "score": 7,
+     "priority": 70,
+     "title": "What sorts of volunteering count towards Austrian citizenship?",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZXoyZGZOOUdUWXJrVUVSUExwdUtidTlMR3FwaG9VNkpIZGJTT29EeGt6dmN4Rkl0MTVKZVIySXZIQ2VXaDIwNWZQQ2VqRTFNRC15UDRLdC1TQjBtbTJ3aVpRYVRXUEk3VGo0NjM1YjlTQTEzVEZ2TEpmNjYzd2xzQVVqM3ZJTkZFQmNUNmoyNC1oQnNJTzk3Vmp3?oc=5",
      "date": "2026-12-15",
-     "source": "SWI swissinfo.ch",
-     "label": "Switzerland",
-     "snippet": "Switzerland will vote in 2027 on uniform naturalisation rules after an initiative gained enough signatures; learn what criteria it proposes.",
-     "lead": "",
-     "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/b9efc78b01fed9afd895d73079185bd0f73d9c2d-92546390.jpg?ver=edc79358&fit=1200,900",
+     "source": "The Local Austria",
+     "label": "Austria",
+     "snippet": "Voluntary work can help foreign residents to get citizenship faster. The Local asked the three provincial authorities which activities they actually recognise and how an applicant would go about demonstrating their contribution.",
+     "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source Voluntary work can help foreign residents to get citizenship faster. The Local asked the three provincial authorities which activities they actually recognise and how an applicant would go about demonstrating their ...",
+     "image": null,
      "why": [
       "Affects citizenship"
      ],
      "tags": [
       "Citizenship",
-      "Switzerland"
+      "Austria"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 7,
+     "priority": 70,
+     "title": "2027 French presidential election: Lisnard casts himself as 'common sense' candidate, floats hard-right measures on citizenship",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcnZUUWJYNjhoaGExWmtKZjg5M2hlZmJ5eFVIaTJkSW40NUwwNF9ZZUVCWGx2UnViU3Vkb004WU1LTU5UdV9uWGFBRWladk9Nb2FySFFQZUd6b3JjTlhRbzhlLVR1a3AyOUtvQXhtWm81S1czdGI3VklfOUNEMmZhNWEyNy0xVWQ0Rmw3T2I0T3lkM1lOcHVneEJzOENrNXBZcDFSUGI0U002bGMxMUZFS0JuZC1YYnRsOXhlVURDcEtiMEZ5SlpvUUF2TTYxV2IyRTlnYXZBZEJOVG1rbFFzanFSODVmVDJwc0w4ekk4T2tmNzltZkZtdldXR1BMeEo5MC12LXhHYk42VVBjSnFNVjQ3YnMtanJCNkl1Tg?oc=5",
+     "date": "2026-12-11",
+     "source": "Le Monde.fr",
+     "label": "France",
+     "snippet": "",
+     "lead": "",
+     "image": null,
+     "why": [
+      "Affects citizenship",
+      "Major story (8 headlines that day)"
+     ],
+     "tags": [
+      "Citizenship",
+      "France"
      ]
     },
     {
@@ -417,6 +436,51 @@
  },
  "items": [
   {
+   "desk": "Startups",
+   "score": 13,
+   "priority": 100,
+   "title": "What the India-US trade deal means for Indian businesses; ixigo to acquire controlling stake in Yatra Online",
+   "url": "https://yourstory.com/2026/12/india-us-trade-deal-ixigo-to-acquire-controlling-stake-in-yatra",
+   "date": "2026-12-16",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "India and the US have substantially concluded negotiations on an interim trade agreement, bringing the two countries a step closer to their goal of doubling bilateral trade to $500 billion by 2030.",
+   "lead": "What the India-US trade deal means for Indian businesses; ixigo to acquire controlling stake in Yatra Online India and the US have substantially concluded negotiations on an interim trade agreement, bringing the two countries a step closer to their goal of doubling bilateral trade to $500 billion by 2030. Team YS 17814 Stories Wednesday December 16, 2026 , 5 min Read TVS Motor Company is betting on two-time IPL and WPL champion RCB. It ...",
+   "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Picture114-1797344166363.jpg",
+   "why": [
+    "Acquisition",
+    "Very large figure in headline (about $500,000M: round or valuation)"
+   ],
+   "tags": [
+    "Acquisition"
+   ],
+   "rank": 1,
+   "must_read": true
+  },
+  {
+   "desk": "Startups",
+   "score": 13,
+   "priority": 100,
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "date": "2026-12-16",
+   "source": "TechCrunch",
+   "label": "Global · Other",
+   "snippet": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+   "lead": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced . The round was led by NEA. Although major labs are the creators of powerful AI models, the behavior of these models isn’t always predictable (or desirable). This startup was founded in June 2024 to help labs understand their models better. Goodfire embeds inside the labs and audits areas like model ...",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $2,100M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding"
+   ],
+   "rank": 2,
+   "must_read": true
+  },
+  {
    "desk": "Advisory",
    "score": 11,
    "priority": 100,
@@ -436,7 +500,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 1,
+   "rank": 3,
    "must_read": true
   },
   {
@@ -460,7 +524,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 2,
+   "rank": 4,
    "must_read": true
   },
   {
@@ -485,7 +549,7 @@
     "Regulatory",
     "Banks & Financials"
    ],
-   "rank": 3,
+   "rank": 5,
    "must_read": true
   },
   {
@@ -510,8 +574,8 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 4,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Immigration",
@@ -534,8 +598,8 @@
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 7,
+   "must_read": false
   },
   {
    "desk": "Advisory",
@@ -558,7 +622,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 6,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -581,7 +645,7 @@
    "tags": [
     "Agriculture & Food"
    ],
-   "rank": 7,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -604,7 +668,30 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 8,
+   "rank": 10,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 92,
+   "title": "Jensen Huang discloses more affairs, scrutiny mounts over Nvidia comeback: Reports",
+   "url": "https://yourstory.com/2026/12/jensen-huang-more-affairs-nvidia-comeback-reports",
+   "date": "2026-12-16",
+   "source": "YourStory",
+   "label": "India · AI & Deeptech",
+   "snippet": "The Nvidia co-founder has forfeited $189 million in stock awards and agreed to a $1 annual salary as US lawmakers question his reinstatement and the chipmaker’s dealings with China.",
+   "lead": "Jensen Huang discloses more affairs, scrutiny mounts over Nvidia comeback: Reports The Nvidia co-founder has forfeited $189 million in stock awards and agreed to a $1 annual salary as US lawmakers question his reinstatement and the chipmaker’s dealings with China. Team YS 17814 Stories Wednesday December 16, 2026 , 2 min Read Nvidia CEO Jensen Huang has reportedly acknowledged previously undisclosed affairs with foreign nationals, less ...",
+   "image": "https://images.yourstory.com/cs/286/1a70b4f0170611edbdd8b5d28d859895/3-1794908933466.jpg",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $189M)"
+   ],
+   "tags": [
+    "IPO & Listing",
+    "AI & Deeptech"
+   ],
+   "rank": 11,
    "must_read": false
   },
   {
@@ -626,7 +713,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 9,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -649,7 +736,7 @@
    "tags": [
     "Funding"
    ],
-   "rank": 10,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -672,7 +759,30 @@
    "tags": [
     "REITs & InvITs"
    ],
-   "rank": 11,
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 9,
+   "priority": 90,
+   "title": "Canada: Immigration Levels Plan and Permanent Residence Updates Announced",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFhvLXV3SEE2MWk5cTEwWVFJU0MxRjlDeDdaWHZJR1E5bEQwaEhRaXBSakZmT2dNd2lLWUc3NHFaT1B1eTJ1UkdQRjA1a3hBMmhpYXByX0ZobjlucmNqOHJVckZzdElxX0I1LWZzS2JQQXdfTHBnQ0JSUC1qaU8yLWFmVl85a2xxaGZJUlkzVjFvdVNfLU5xZ0hrVQ?oc=5",
+   "date": "2026-12-16",
+   "source": "WR Immigration",
+   "label": "Canada",
+   "snippet": "Canada's Immigration Levels Plan for 2027-2029 holds PR targets at 380,000 a year. See Express Entry changes and 100,000 added PR spaces for workers.",
+   "lead": "total views 0 ) { %> , views today Canada Immigration Levels Plan 2027-2029 and PR Updates Client Payment Portal Canada: Immigration Levels Plan and Permanent Residence Updates Announced Dec 15, 2026 | Global On November 5, 2026, Immigration, Refugees and Citizenship Canada (IRCC) released its new Immigration Levels Plan, maintaining permanent resident admission targets at 380,000 annually and new temporary resident arrival targets at ...",
+   "image": "https://wolfsdorf.com/wp-content/uploads/2026/12/Geometric-Townhomes-Beneath-Red-Maples-7.png",
+   "why": [
+    "Affects permanent residence",
+    "Announces a change"
+   ],
+   "tags": [
+    "PR / Settlement",
+    "Canada"
+   ],
+   "rank": 15,
    "must_read": false
   },
   {
@@ -695,97 +805,53 @@
     "Citizenship",
     "South Korea"
    ],
-   "rank": 12,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "InCred Holdings IPO: Early Investors Fetch Up To 4.72X Returns",
-   "url": "https://inc42.com/buzz/incred-holdings-ipo-kkr-books-loss-other-investors-fetch-up-to-4-72x-returns/",
-   "date": "2026-12-15",
-   "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "KKR booked an approximately 19% loss on shares sold in the ₹1,494 Cr IPO of InCred Holdings, the parent of lending tech unicorn InCred Finance",
-   "lead": "Early investors fetched up to 4.72X returns in InCred’s IPO, while Moore Strategic Ventures exited fully at 2.41X KKR’s 0.81X sale multiple reflects a disclosed acquisition cost that includes capital invested in its lending business before the merger Sources close to InCred pegged KKR’s stake value at nearly 3X its merger-date contribution, based on the ₹130 issue price",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-2026-12-15T174823.875.jpg",
-   "why": [
-    "IPO & Listing",
-    "Large deal (about $157M)"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "Ixigo to acquire controlling stake in Yatra: What you need to know",
-   "url": "https://economictimes.indiatimes.com/tech/technology/ixigo-to-acquire-controlling-stake-in-yatra-what-you-need-to-know/articleshow/136754005.cms",
-   "date": "2026-12-15",
-   "source": "ET Startups",
-   "label": "India · Policy & Regulation",
-   "snippet": "In the first tranche, ixigo will acquire a 55.59% stake in Yatra from THCL Travel Holding Cyprus Limited for approximately Rs 959.55 crore, take control, and become Yatra's promoter. The deal is yet to get regulatory and shareholder approvals.",
-   "lead": "",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-147270,resizemode-75,msid-136754005/tech/technology/ixigo-to-acquire-controlling-stake-in-yatra-what-you-need-to-know.jpg",
-   "why": [
-    "Acquisition",
-    "Large deal (about $101M)"
-   ],
-   "tags": [
-    "Acquisition",
-    "Policy & Regulation"
-   ],
-   "rank": 14,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "ixigo to acquire majority stake in Yatra in Rs 1,408 cr deal",
-   "url": "https://www.medianama.com/2026/12/223-ixigo-acquire-majority-stake-yatra/",
-   "date": "2026-12-15",
-   "source": "MediaNama",
-   "label": "India · Other",
-   "snippet": "ixigo to acquire up to 81.59% stake in Yatra for Rs 1,408 crore, expanding its corporate travel and hotel business.",
-   "lead": "Travel tech firm ixigo said on Monday, December 14, that it has signed a definitive share purchase agreement to acquire a controlling stake of up to 81.59% in rival Yatra in an all-cash deal valued at up to Rs 1,408.33 crore. In June this year, Yatra had denied media reports claiming ixigo was in advanced talks to buy a 15–20% stake in the company from its promoters. This marks, perhaps, the biggest consolidation deal in India’s online ...",
-   "image": null,
-   "why": [
-    "Acquisition",
-    "Large deal (about $148M)"
-   ],
-   "tags": [
-    "Acquisition"
-   ],
-   "rank": 15,
+   "rank": 16,
    "must_read": false
   },
   {
    "desk": "Immigration",
    "score": 8,
    "priority": 80,
-   "title": "Sweden's migration minister: The work permit salary threshold 'is set high today'",
-   "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQWE1BTlA3YjJWcG52TEdQTkRDR216S29KTjY3VTBLYTV2WnFURGpZOUxqaHgxOWlpOWdqUHg5a1NyMmxhdm5BempWem9vUDc5UWVuZU5feDV6UTZ5eGd4dXpiZ09yRmtxSkcydnZVZDB4TDRONkhadnlpWjNjaUdweVdMODFaY2cwV01ZY1ZSZkxwVGlOaGFCdDRBMm9CRkd4R0lCM2R6bmh4MUViaFRWZDUzblVZalRWcGNwS3BmRUlPVGhDME84anhpVWkwV0k3UGYzWGFSZHMtd29WS0lMUlh1WmZ2ekxOVDc4TVozcldnU1lBdXp3dm9NeTlBazVMRWpsQkc2X1dYMlh5UUFOWXU0ZlJ1a1cwS3hZU2g0ZGotTzU0SVZMYWpJUlhJTmx2U1cwRGtmaW1yVWZWZ3NtR21FTlU3S1RzVC1BOXRvdW00Rko2SVZmWWg4V0RHMFM0N1p1TkdSVi1lLWRwdmhrZWJoQXQ4d2tsdVlxUlNEWXRHMlFOdzkzOVRWa3AxXzNHeXVrMkpOLW9Ga2JQYW9PMnRPVEN3TzhZbi1UWHM3V0ctRTBZ?oc=5",
-   "date": "2026-12-15",
-   "source": "The Local Sweden",
-   "label": "Sweden",
-   "snippet": "",
-   "lead": "",
-   "image": null,
+   "title": "Germany to Cut Work Visa Allocation for 6 Countries from January 2027",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYk1ocURFQWt1SWw1a0U4VmVNSTJMNWt4Y0VJdFpjUnR0U2RhTXk3SEpRbVAxZ0VobWR5d2pMT0JlQnQxaGFmZDgyTnZ1d1d1SjVvTXBqckVEbV8yMGxzZXM5aUs3U1RMYm5MSWNzLXRvV0MxeXphNW41Z0RDRTNwS01WQ3lkM282U0xfRlMzZkR2eGVwN01QWHd3?oc=5",
+   "date": "2026-12-16",
+   "source": "Tuko News",
+   "label": "Germany",
+   "snippet": "Germany's Federal Employment Agency opposes cutting the Western Balkans work visa quota to 25,000 from 2027, saying demand already exceeded the current limit in 2025",
+   "lead": "World Germany to Cut Work Visa Allocation for 6 Countries from January 2027 Published 15 Dec 2026 at 10:30 PM by Shillah Mwadosho 3 min read Germany plans to reduce the annual work visa quota for six Western Balkan countries from 50,000 to 25,000 The Federal Employment Agency has opposed the proposed cut, saying the current limit was already insufficient to meet demand in 2025 Applications are processed through monthly quotas allocated ...",
+   "image": "https://cdn.tuko.co.ke/images/1200x675/0851378b8f620252.jpeg?v=1",
    "why": [
-    "Salary threshold change",
+    "Affects work visas",
     "Announces a change"
    ],
    "tags": [
-    "Salary threshold",
-    "Sweden"
+    "Work visa",
+    "Germany"
    ],
-   "rank": 16,
+   "rank": 17,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 8,
+   "priority": 80,
+   "title": "Switzerland: Work Permit Quotas for 2027 Announced",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BcEdrQlVQNm43cVNqQUtWNVh3Wlo1U1J4UU9xa01UVmxObkh1V3FwaVhhbHRiQUllbUVkUThYS3ozZWUyeDkxVFFHUmMzVFNaLWpmeHhCelJTdENVZVcyUFpsNUdweGYwc0QyTG9TeTB4WXFmamZpXzI4NU0?oc=5",
+   "date": "2026-12-16",
+   "source": "WR Immigration",
+   "label": "Switzerland",
+   "snippet": "Switzerland work permit quotas for 2027 are unchanged from 2026. Review L and B permit allocations for EU/EFTA, non-EU/EFTA, and UK nationals.",
+   "lead": "total views 0 ) { %> , views today Switzerland Work Permit Quotas 2027 Announced Client Payment Portal Switzerland: Work Permit Quotas for 2027 Announced Dec 15, 2026 | Global The EU/EFTA assignee and non-EU/EFTA quotas remain unchanged from 2026. As in previous years, the Swiss Federal Council has decided to implement separate quotas for employed UK nationals to enable companies in Switzerland to continue recruiting skilled workers ...",
+   "image": "https://wolfsdorf.com/wp-content/uploads/2026/12/Swiss-Marina-with-Occupied-and-Empty-Berths-17.png",
+   "why": [
+    "Quota or cap change",
+    "Announces a change"
+   ],
+   "tags": [
+    "Quota / Caps",
+    "Switzerland"
+   ],
+   "rank": 18,
    "must_read": false
   },
   {
@@ -808,7 +874,7 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 17,
+   "rank": 19,
    "must_read": false
   },
   {
@@ -830,7 +896,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 18,
+   "rank": 20,
    "must_read": false
   },
   {
@@ -852,19 +918,19 @@
    "tags": [
     "Infrastructure & Transport"
    ],
-   "rank": 19,
+   "rank": 21,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 10,
    "priority": 71,
-   "title": "Reserve Bank of India (Branch Authorisation) Amendment Directions, 2026: issued for 5 bank categories",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
+   "title": "Reserve Bank of India (Branch Authorisation) Amendment Directions, 2026: issued for 4 bank categories",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
    "date": "2026-12-15",
    "source": "RBI",
    "label": "Banking & Rates",
-   "snippet": "Separate directions issued for: Regional Rural Banks, Local Area Banks, Payments Banks, Small Finance Banks, Commercial Banks. Open the document for full details.",
+   "snippet": "Notifications - Reserve Bank of India",
    "lead": "",
    "image": null,
    "why": [
@@ -875,7 +941,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 20,
+   "rank": 22,
    "must_read": false
   },
   {
@@ -897,51 +963,6 @@
    ],
    "tags": [
     "Banking & Rates"
-   ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 70,
-   "title": "What sorts of volunteering count towards Austrian citizenship?",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZXoyZGZOOUdUWXJrVUVSUExwdUtidTlMR3FwaG9VNkpIZGJTT29EeGt6dmN4Rkl0MTVKZVIySXZIQ2VXaDIwNWZQQ2VqRTFNRC15UDRLdC1TQjBtbTJ3aVpRYVRXUEk3VGo0NjM1YjlTQTEzVEZ2TEpmNjYzd2xzQVVqM3ZJTkZFQmNUNmoyNC1oQnNJTzk3Vmp3?oc=5",
-   "date": "2026-12-15",
-   "source": "The Local Austria",
-   "label": "Austria",
-   "snippet": "Voluntary work can help foreign residents to get citizenship faster. The Local asked the three provincial authorities which activities they actually recognise and how an applicant would go about demonstrating their contribution.",
-   "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source Voluntary work can help foreign residents to get citizenship faster. The Local asked the three provincial authorities which activities they actually recognise and how an applicant would go about demonstrating their ...",
-   "image": null,
-   "why": [
-    "Affects citizenship"
-   ],
-   "tags": [
-    "Citizenship",
-    "Austria"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 70,
-   "title": "2027 French presidential election: Lisnard casts himself as 'common sense' candidate, floats hard-right measures on citizenship",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcnZUUWJYNjhoaGExWmtKZjg5M2hlZmJ5eFVIaTJkSW40NUwwNF9ZZUVCWGx2UnViU3Vkb004WU1LTU5UdV9uWGFBRWladk9Nb2FySFFQZUd6b3JjTlhRbzhlLVR1a3AyOUtvQXhtWm81S1czdGI3VklfOUNEMmZhNWEyNy0xVWQ0Rmw3T2I0T3lkM1lOcHVneEJzOENrNXBZcDFSUGI0U002bGMxMUZFS0JuZC1YYnRsOXhlVURDcEtiMEZ5SlpvUUF2TTYxV2IyRTlnYXZBZEJOVG1rbFFzanFSODVmVDJwc0w4ekk4T2tmNzltZkZtdldXR1BMeEo5MC12LXhHYk42VVBjSnFNVjQ3YnMtanJCNkl1Tg?oc=5",
-   "date": "2026-12-11",
-   "source": "Le Monde.fr",
-   "label": "France",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Affects citizenship",
-    "Major story (8 headlines that day)"
-   ],
-   "tags": [
-    "Citizenship",
-    "France"
    ],
    "rank": 23,
    "must_read": false
