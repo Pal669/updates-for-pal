@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-16",
- "built": "2026-12-16 15:51 IST",
+ "built": "2026-12-16 17:12 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -21,7 +21,7 @@
    "dp": 0,
    "value": 83528.0,
    "change_pct": -1.27,
-   "asof": "16 Dec 15:36 IST"
+   "asof": "16 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
@@ -33,16 +33,16 @@
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 82.37,
-   "change_pct": -0.96,
-   "asof": "16 Dec 15:40 IST"
+   "value": 82.81,
+   "change_pct": -0.43,
+   "asof": "16 Dec 17:01 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3688.0,
-   "change_pct": -1.34,
-   "asof": "16 Dec 15:41 IST"
+   "value": 3677.0,
+   "change_pct": -1.65,
+   "asof": "16 Dec 17:02 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,51 +79,9 @@
  },
  "desks": {
   "Policy": {
-   "total": 531,
+   "total": 532,
    "new_today": 2,
    "items": [
-    {
-     "desk": "Policy",
-     "score": 10,
-     "priority": 71,
-     "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
-     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
-     "date": "2026-12-10",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Notifications - Reserve Bank of India",
-     "lead": "",
-     "image": null,
-     "why": [
-      "Regulator rulebook change",
-      "Rule change",
-      "Touches financial markets",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 10,
-     "priority": 71,
-     "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform Indias heritage landscape",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434",
-     "date": "2026-12-09",
-     "source": "PIB",
-     "label": "Other Policy",
-     "snippet": "The Cabinet, chaired by the Hon’ble Prime Minister Shri Narendra Modi, has approved the National Policy for Heritage Public-Private Partnerships (Heritage PPP), aimed at unlocking the potential of Ind",
-     "lead": "Cabinet Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India's heritage landscape Posted On: 09 DEC 2026 3:41PM by PIB Delhi The Cabinet, chaired by the Hon’ble Prime Minister Shri Narendra Modi, has approved the National Policy for Heritage Public-Private Partnerships (Heritage PPP), aimed at unlocking the potential of India's rich cultural heritage through structured private-sector ...",
-     "image": null,
-     "why": [
-      "Cabinet decision",
-      "Cabinet"
-     ],
-     "tags": [
-      "Other Policy"
-     ]
-    },
     {
      "desk": "Policy",
      "score": 9,
@@ -163,12 +121,52 @@
      "tags": [
       "Banking & Rates"
      ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 57,
+     "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+     "date": "2026-12-11",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system. With a view to further enhance the effectiveness of internal grievance redress mechanism at the RE level and bringing greater consistency in complaint ...",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 57,
+     "title": "Cabinet approves India’s ratification of the Agreement on United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction (BBNJ Agreement), Biodiversity Beyond National Jurisdiction (BBNJ) Agreement",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347874",
+     "date": "2026-12-10",
+     "source": "PIB",
+     "label": "Other Policy",
+     "snippet": "The Union Cabinet ratified the Agreement on United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdict",
+     "lead": "Ministry of Earth Sciences Cabinet approves India’s ratification of the Agreement on United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction (BBNJ Agreement), Biodiversity Beyond National Jurisdiction (BBNJ) Agreement Posted On: 10 DEC 2026 5:34PM by PIB Delhi The Union Cabinet ratified the Agreement on United Nations Convention on the ...",
+     "image": null,
+     "why": [
+      "Cabinet decision"
+     ],
+     "tags": [
+      "Other Policy"
+     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 24,
+   "new_today": 28,
    "items": [
     {
      "desk": "Startups",
@@ -256,7 +254,7 @@
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 16,
+   "new_today": 21,
    "items": [
     {
      "desk": "Immigration",
@@ -896,13 +894,13 @@
    "desk": "Policy",
    "score": 10,
    "priority": 71,
-   "title": "Reserve Bank of India (Branch Authorisation) Amendment Directions, 2026: issued for 2 bank categories",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+   "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
    "date": "2026-12-15",
    "source": "RBI",
    "label": "Banking & Rates",
    "snippet": "Notifications - Reserve Bank of India",
-   "lead": "",
+   "lead": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Commercial Banks – Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter referred to as ‘Directions’). 2. On a review of extant instructions on ‘Business Facilitators / Business Correspondents Model’ as contained in Chapter V of the aforesaid ...",
    "image": null,
    "why": [
     "Regulator rulebook change",
@@ -919,21 +917,20 @@
    "desk": "Policy",
    "score": 10,
    "priority": 71,
-   "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
-   "date": "2026-12-15",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The Reserve Bank had reviewed the Business Correspondent framework for banks and had issued the draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026 , for seeking feedback from stakeholders. 2. Feedback received on the above draft Directions has been examined and the consequent modifications have been suitably incorporated in the final Amendment Directions. A statement on the feedback received is ...",
+   "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform Indias heritage landscape",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434",
+   "date": "2026-12-09",
+   "source": "PIB",
+   "label": "Other Policy",
+   "snippet": "The Cabinet, chaired by the Hon’ble Prime Minister Shri Narendra Modi, has approved the National Policy for Heritage Public-Private Partnerships (Heritage PPP), aimed at unlocking the potential of Ind",
+   "lead": "Cabinet Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India's heritage landscape Posted On: 09 DEC 2026 3:41PM by PIB Delhi The Cabinet, chaired by the Hon’ble Prime Minister Shri Narendra Modi, has approved the National Policy for Heritage Public-Private Partnerships (Heritage PPP), aimed at unlocking the potential of India's rich cultural heritage through structured private-sector ...",
    "image": null,
    "why": [
-    "Regulator rulebook change",
-    "Rule change",
-    "Regulator: RBI"
+    "Cabinet decision",
+    "Cabinet"
    ],
    "tags": [
-    "Banking & Rates"
+    "Other Policy"
    ],
    "rank": 23,
    "must_read": false
