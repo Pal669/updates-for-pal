@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-17",
- "built": "2026-12-17 11:10 IST",
+ "built": "2026-12-17 12:02 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25564.0,
-   "change_pct": -0.4,
-   "asof": "17 Dec 11:10 IST"
+   "value": 25616.0,
+   "change_pct": -0.2,
+   "asof": "17 Dec 12:02 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 83406.0,
-   "change_pct": -0.16,
-   "asof": "17 Dec 10:55 IST"
+   "value": 83340.0,
+   "change_pct": -0.24,
+   "asof": "17 Dec 11:46 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.18,
-   "change_pct": 0.18,
-   "asof": "17 Dec 11:10 IST"
+   "value": 92.12,
+   "change_pct": 0.12,
+   "asof": "17 Dec 12:01 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 86.29,
-   "change_pct": 0.13,
-   "asof": "17 Dec 11:00 IST"
+   "value": 86.44,
+   "change_pct": 0.3,
+   "asof": "17 Dec 11:46 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3696.0,
-   "change_pct": 1.58,
-   "asof": "17 Dec 11:00 IST"
+   "value": 3698.0,
+   "change_pct": 1.63,
+   "asof": "17 Dec 11:51 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,9 +79,30 @@
  },
  "desks": {
   "Policy": {
-   "total": 534,
-   "new_today": 1,
+   "total": 535,
+   "new_today": 2,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 80,
+     "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+     "date": "2026-12-11",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system. With a view to further enhance the effectiveness of internal grievance redress mechanism at the RE level and bringing greater consistency in complaint ...",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 8,
@@ -141,32 +162,34 @@
      "tags": [
       "Tax, Duties & Trade"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 6,
-     "priority": 60,
-     "title": "U.S. to Continue Preferential Tariff-Free Access for Indias Generic Drugs and Pharmaceutical Ingredients",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349942",
-     "date": "2026-12-15",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade Agreement, marking a significant milestone in the ongoing negotiations towards a broader Indi",
-     "lead": "Ministry of Chemicals and Fertilizers : Department of Pharmaceuticals U.S. to Continue Preferential Tariff-Free Access for India's Generic Drugs and Pharmaceutical Ingredients India–U.S. Interim Trade Agreement to Deepen Bilateral Economic Cooperation and Expand Market Opportunities Posted On: 15 DEC 2026 6:30PM by PIB Delhi India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade ...",
-     "image": null,
-     "why": [
-      "Duty or tariff change"
-     ],
-     "tags": [
-      "Tax, Duties & Trade"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 9,
+   "new_today": 10,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+     "date": "2026-12-17",
+     "source": "TechCrunch Venture",
+     "label": "Global · Fintech",
+     "snippet": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+     "lead": "Fintech VC Ribbit Capital eyes $1.5B across three new funds Jagmeet Singh 2:40 PM PST · December 16, 2026 Ribbit Capital , a Silicon Valley venture firm that has backed some of the world’s biggest fintechs, is back in the fundraising market and could raise as much as $1.5 billion, filings with the Securities and Exchange Commission (SEC) revealed Wednesday. The Palo Alto-based firm disclosed three new investment vehicles, namely Ribbit ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2018/09/fullsizeoutput_5.jpeg?resize=1200,1108",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $1,500M: round or valuation)"
+     ],
+     "tags": [
+      "Funding",
+      "Fintech"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 11,
@@ -228,33 +251,12 @@
      "tags": [
       "Funding"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40%",
-     "url": "https://yourstory.com/2026/12/navi-ipo-sachin-bansal-firmly-in-control",
-     "date": "2026-12-12",
-     "source": "YourStory",
-     "label": "India · Other",
-     "snippet": "Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue.",
-     "lead": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40% Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue. Team YS 17781 Stories Saturday December 12, 2026 , 5 min Read Sachin Bansal held just 5.5% of Flipkart when he sold his entire stake to Walmart in ...",
-     "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/NewPPTTemplates-2026Dec13-1796996539759.png",
-     "why": [
-      "IPO & Listing",
-      "Large deal (about $316M)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 7,
+   "new_today": 9,
    "items": [
     {
      "desk": "Immigration",
@@ -621,6 +623,28 @@
    "desk": "Startups",
    "score": 12,
    "priority": 92,
+   "title": "Mamaearth Parent Honasa Consumer Hits All-Time High After ₹1,636 Cr Block Deal",
+   "url": "https://inc42.com/buzz/mamaearth-parent-honasa-consumer-hits-all-time-high-after-%e2%82%b91636-cr-block-deal/",
+   "date": "2026-12-17",
+   "source": "Inc42",
+   "label": "India · Other",
+   "snippet": "Shares of Mamaearth parent Honasa Consumer rallied 8.29% to hit an all-time high of ₹571.50 apiece on the BSE today,…",
+   "lead": "Honasa Consumer shares jumped 8.29% to an all-time high of ₹571.50 on the BSE after a ₹1,636 Cr block deal The deal gives selling shareholders liquidity, with the ₹1,636 Cr going to them rather than adding fresh capital to Honasa Around 3.19 Cr shares changed hands at ₹512 apiece. The identities of the buyers and sellers were not immediately confirmed",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/01/honasa-ftr.png",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $172M)"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 92,
    "title": "Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation",
    "url": "https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/",
    "date": "2026-12-17",
@@ -637,7 +661,7 @@
    "tags": [
     "Funding"
    ],
-   "rank": 9,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -659,7 +683,7 @@
    "tags": [
     "Acquisition"
    ],
-   "rank": 10,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -682,7 +706,7 @@
    "tags": [
     "Funding"
    ],
-   "rank": 11,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -706,7 +730,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 12,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -729,7 +753,7 @@
    "tags": [
     "Mutual Funds"
    ],
-   "rank": 13,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -754,7 +778,7 @@
     "Regulatory",
     "Banks & Financials"
    ],
-   "rank": 14,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -778,7 +802,7 @@
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 15,
+   "rank": 16,
    "must_read": false
   },
   {
@@ -801,7 +825,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 16,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -824,30 +848,29 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 17,
+   "rank": 18,
    "must_read": false
   },
   {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
-   "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+   "desk": "Policy",
+   "score": 8,
+   "priority": 80,
+   "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 18, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
    "date": "2026-12-17",
-   "source": "TechCrunch Venture",
-   "label": "Global · Fintech",
-   "snippet": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
-   "lead": "Fintech VC Ribbit Capital eyes $1.5B across three new funds Jagmeet Singh 2:40 PM PST · December 16, 2026 Ribbit Capital , a Silicon Valley venture firm that has backed some of the world’s biggest fintechs, is back in the fundraising market and could raise as much as $1.5 billion, filings with the Securities and Exchange Commission (SEC) revealed Wednesday. The Palo Alto-based firm disclosed three new investment vehicles, namely Ribbit ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2018/09/fullsizeoutput_5.jpeg?resize=1200,1108",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 18, 2026 (Friday). As per the extant scheme of underwriting commitment notified on November 14, 2007, the amounts of Minimum Underwriting Commitment (MUC) and the minimum bidding commitment under Additional Competitive Underwriting (ACU) auction, applicable to each Primary Dealer (PD), are as under: ...",
+   "image": null,
    "why": [
-    "Funding",
-    "Very large figure in headline (about $1,500M: round or valuation)"
+    "Regulator: RBI",
+    "Large outlay (Rs 10,000 Cr or more)"
    ],
    "tags": [
-    "Funding",
-    "Fintech"
+    "Banking & Rates"
    ],
-   "rank": 18,
+   "rank": 19,
    "must_read": false
   },
   {
@@ -864,29 +887,6 @@
    "image": null,
    "why": [
     "New law or act",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 19,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 80,
-   "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
-   "date": "2026-12-11",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system. With a view to further enhance the effectiveness of internal grievance redress mechanism at the RE level and bringing greater consistency in complaint ...",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
-    "Rule change",
     "Regulator: RBI"
    ],
    "tags": [
