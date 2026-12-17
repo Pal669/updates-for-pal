@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 23:41 IST",
+ "updated": "2026-12-18 00:32 IST",
  "notes": [],
  "nse_stamp": "17-Dec-2026 15:40",
  "indices": [
@@ -443,7 +443,7 @@
   }
  ],
  "periods": {
-  "previousDay": "17-Dec-2026",
+  "previousDay": "16-Dec-2026",
   "oneWeekAgo": "10-Dec-2026",
   "oneMonthAgo": "16-Nov-2026",
   "oneYearAgo": "16-Dec-2025"
@@ -464,24 +464,24 @@
  "global": [
   {
    "name": "S&P 500",
-   "value": 7180.0,
+   "value": 7172.0,
    "dp": 0,
-   "d1": 2.96,
-   "w1": 1.9,
-   "m1": -2.18,
-   "y1": 6.83,
-   "asof": "17 Dec 2026 23:41 IST",
+   "d1": 2.84,
+   "w1": 1.78,
+   "m1": -2.3,
+   "y1": 6.7,
+   "asof": "18 Dec 2026 00:32 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "Nasdaq Composite",
-   "value": 24357.0,
+   "value": 24349.0,
    "dp": 0,
-   "d1": 3.87,
-   "w1": 4.38,
-   "m1": 0.12,
-   "y1": 7.33,
-   "asof": "17 Dec 2026 23:41 IST",
+   "d1": 3.84,
+   "w1": 4.35,
+   "m1": 0.08,
+   "y1": 7.3,
+   "asof": "18 Dec 2026 00:32 IST",
    "source": "Yahoo Finance"
   },
   {
@@ -543,14 +543,14 @@
  "rates_fx": [
   {
    "name": "US 10-year yield (%)",
-   "value": 4.977,
+   "value": 4.979,
    "dp": 3,
    "unit": "bp",
-   "d1": 8.2,
-   "w1": 4.8,
-   "m1": -12.6,
-   "y1": 82.6,
-   "asof": "17 Dec 2026 23:25 IST",
+   "d1": 8.4,
+   "w1": 5.0,
+   "m1": -12.4,
+   "y1": 82.8,
+   "asof": "18 Dec 2026 00:17 IST",
    "source": "Yahoo Finance"
   },
   {
@@ -562,30 +562,30 @@
    "w1": 3.8,
    "m1": -8.7,
    "y1": 111.8,
-   "asof": "17 Dec 2026 23:25 IST",
+   "asof": "18 Dec 2026 00:17 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "US 13-week bill (%)",
-   "value": 4.285,
+   "value": 4.278,
    "dp": 3,
    "unit": "bp",
-   "d1": 1.0,
-   "w1": 4.5,
-   "m1": 14.7,
-   "y1": 74.2,
-   "asof": "17 Dec 2026 23:25 IST",
+   "d1": 0.3,
+   "w1": 3.8,
+   "m1": 14.0,
+   "y1": 73.5,
+   "asof": "18 Dec 2026 00:17 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "US Dollar Index",
-   "value": 106.16,
+   "value": 106.17,
    "dp": 2,
    "d1": -0.43,
-   "w1": 0.46,
+   "w1": 0.47,
    "m1": 2.58,
    "y1": 7.92,
-   "asof": "17 Dec 2026 23:31 IST",
+   "asof": "18 Dec 2026 00:22 IST",
    "source": "Yahoo Finance"
   },
   {
@@ -614,57 +614,57 @@
  "commodities": [
   {
    "name": "Gold (USD/oz)",
-   "value": 3729.7,
+   "value": 3726.4,
    "dp": 2,
-   "d1": 2.5,
-   "w1": -0.43,
-   "m1": -3.48,
-   "y1": -14.73,
-   "asof": "17 Dec 2026 23:31 IST",
+   "d1": 2.41,
+   "w1": -0.52,
+   "m1": -3.57,
+   "y1": -14.8,
+   "asof": "18 Dec 2026 00:22 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "Silver (USD/oz)",
-   "value": 43.75,
+   "value": 43.67,
    "dp": 2,
-   "d1": 5.72,
-   "w1": -0.35,
-   "m1": -7.48,
-   "y1": -33.95,
-   "asof": "17 Dec 2026 23:31 IST",
+   "d1": 5.54,
+   "w1": -0.52,
+   "m1": -7.64,
+   "y1": -34.06,
+   "asof": "18 Dec 2026 00:22 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "Brent crude (USD/bbl)",
-   "value": 87.38,
+   "value": 87.2,
    "dp": 2,
-   "d1": 1.39,
-   "w1": -3.1,
-   "m1": -6.18,
-   "y1": 46.41,
-   "asof": "17 Dec 2026 23:30 IST",
+   "d1": 1.18,
+   "w1": -3.3,
+   "m1": -6.38,
+   "y1": 46.11,
+   "asof": "18 Dec 2026 00:21 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "WTI crude (USD/bbl)",
-   "value": 80.78,
+   "value": 80.63,
    "dp": 2,
-   "d1": 3.11,
-   "w1": -1.38,
-   "m1": -6.08,
-   "y1": 44.4,
-   "asof": "17 Dec 2026 23:31 IST",
+   "d1": 2.92,
+   "w1": -1.56,
+   "m1": -6.26,
+   "y1": 44.14,
+   "asof": "18 Dec 2026 00:22 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "Copper (USD/lb)",
-   "value": 5.483,
+   "value": 5.477,
    "dp": 3,
-   "d1": 4.99,
-   "w1": 0.15,
-   "m1": -8.25,
-   "y1": 2.23,
-   "asof": "17 Dec 2026 23:31 IST",
+   "d1": 4.87,
+   "w1": 0.04,
+   "m1": -8.35,
+   "y1": 2.12,
+   "asof": "18 Dec 2026 00:22 IST",
    "source": "Yahoo Finance"
   },
   {
@@ -690,7 +690,7 @@
    "source": "Yahoo Finance"
   }
  ],
- "gold_silver_ratio": 85.25,
+ "gold_silver_ratio": 85.33,
  "reits": [
   {
    "name": "Embassy Office Parks REIT",
