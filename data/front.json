@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-17",
- "built": "2026-12-17 12:02 IST",
+ "built": "2026-12-17 22:26 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,44 +12,44 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25616.0,
-   "change_pct": -0.2,
-   "asof": "17 Dec 12:02 IST"
+   "value": 25660.0,
+   "change_pct": -0.03,
+   "asof": "17 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 83340.0,
-   "change_pct": -0.24,
-   "asof": "17 Dec 11:46 IST"
+   "value": 83527.0,
+   "change_pct": -0.01,
+   "asof": "17 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.12,
-   "change_pct": 0.12,
-   "asof": "17 Dec 12:01 IST"
+   "value": 92.28,
+   "change_pct": 0.3,
+   "asof": "17 Dec 21:39 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 86.44,
-   "change_pct": 0.3,
-   "asof": "17 Dec 11:46 IST"
+   "value": 87.57,
+   "change_pct": 1.61,
+   "asof": "17 Dec 22:16 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3698.0,
-   "change_pct": 1.63,
-   "asof": "17 Dec 11:51 IST"
+   "value": 3695.0,
+   "change_pct": 1.54,
+   "asof": "17 Dec 22:16 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 4.89,
-   "change_pct": 1.16,
-   "asof": "17 Dec 01:29 IST"
+   "value": 4.98,
+   "change_pct": 1.76,
+   "asof": "17 Dec 22:11 IST"
   }
  ],
  "features": {
@@ -79,8 +79,8 @@
  },
  "desks": {
   "Policy": {
-   "total": 535,
-   "new_today": 2,
+   "total": 539,
+   "new_today": 6,
    "items": [
     {
      "desk": "Policy",
@@ -147,17 +147,17 @@
      "desk": "Policy",
      "score": 7,
      "priority": 70,
-     "title": "India and Israel Conclude Third Round of FTA Negotiations in Jerusalem",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348402",
-     "date": "2026-12-11",
+     "title": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351143",
+     "date": "2026-12-17",
      "source": "PIB",
      "label": "Tax, Duties & Trade",
-     "snippet": "India and Israel have successfully concluded the third round of negotiations for the bilateral Free Trade Agreement (FTA), held in Jerusalem, Israel, from 6 to 9 December 2026. The negotiations are be",
-     "lead": "Ministry of Commerce & Industry India and Israel Conclude Third Round of FTA Negotiations in Jerusalem Posted On: 11 DEC 2026 4:58PM by PIB Delhi India and Israel have successfully concluded the third round of negotiations for the bilateral Free Trade Agreement (FTA), held in Jerusalem, Israel, from 6 to 9 December 2026. The negotiations are being conducted within the framework of the Terms of Reference for the FTA signed by the two ...",
+     "snippet": "Pursuant to the announcement made in the Union Budget 2024–25, the Department of Economic Affairs (DEA), Ministry of Finance, the Government of India, has released the Framework of India’s Climate Fin",
+     "lead": "Ministry of Finance Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy The Framework seeks to enhance availability of capital for climate adaptation and mitigation and help achieve India’s climate commitments and green transition India’s Climate Finance Taxonomy Framework provides a common reference for identifying economic activities, projects, and measures to align with ...",
      "image": null,
      "why": [
-      "Trade agreement",
-      "Commerce"
+      "Rule change",
+      "Ministry of Finance"
      ],
      "tags": [
       "Tax, Duties & Trade"
@@ -167,8 +167,49 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 10,
+   "new_today": 24,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 92,
+     "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+     "date": "2026-12-16",
+     "source": "TechCrunch",
+     "label": "Global · Other",
+     "snippet": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+     "lead": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced . The round was led by NEA. Although major labs are the creators of powerful AI models, the behavior of these models isn’t always predictable (or desirable). This startup was founded in June 2024 to help labs understand their models better. Goodfire embeds inside the labs and audits areas like model ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $2,100M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "Atomberg IPO: Investors Mint Big Returns, A91 Partners Pockets ₹442 Cr",
+     "url": "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr/",
+     "date": "2026-12-17",
+     "source": "Inc42",
+     "label": "India · Other",
+     "snippet": "A91 pocketed ₹442 Cr by selling around 3.5 Cr shares at the upper end of the IPO price band of ₹120 to ₹127 per share",
+     "lead": "A91 pocketed ₹442 Cr through Atomberg’s IPO, while Survam Partners fetched the highest return multiple at 19.01X The OFS delivered ₹904.6 Cr to seven investors, who will continue to retain stakes in Atomberg post the IPOs. The cofounders did not sell shares Temasek’s V-Sciences pocketed ₹155.6 Cr, while Jungle Ventures received ₹126.3 Cr",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-2026-12-17T155533.002.jpg",
+     "why": [
+      "IPO & Listing",
+      "Sizeable deal (about $47M)"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 11,
@@ -210,54 +251,73 @@
       "IPO & Listing",
       "AI & Deeptech"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-     "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-     "date": "2026-12-16",
-     "source": "TechCrunch Venture",
-     "label": "Global · Other",
-     "snippet": "The fund will value Stripe at $159 billion.",
-     "lead": "Sequoia is raising billions for a fund that will be dedicated to its Stripe holdings and that will allow its LPs to sell and the firm to buy more shares, Axios reports. Sources told Axios that this fund will value Stripe at $159 billion, which is the same valuation the payments processing giant hit in February when it conducted its annual tender offer that allowed employees to cash out some of their shares. Investors including Thrive ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2023/06/money-grab-bryce.jpg?resize=1200,675",
-     "why": [
-      "IPO & Listing",
-      "Very large figure in headline (about $159,000M: round or valuation)"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-     "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-     "date": "2026-12-15",
-     "source": "TechCrunch",
-     "label": "Global · Other",
-     "snippet": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-     "lead": "ClickHouse, a startup that offers a database and other data infrastructure for AI agents, announced that it raised a $500 million Series E at a $25 billion valuation led by Growth Equity at Goldman Sachs Alternatives. The startup had previously raised a $400 million Series D at a $15 billion valuation in January, led by Dragoneer. ClickHouse offers a managed Postgres database service, as well as observability and security services. The ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-5.53.09-AM.png?resize=1200,788",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $25,000M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 9,
+   "new_today": 28,
    "items": [
+    {
+     "desk": "Immigration",
+     "score": 7,
+     "priority": 64,
+     "title": "103 People Obtain Dutch Citizenship During Kingdom Day Naturalization Ceremonies in Curaçao",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQlZiX3l1MnBNb3lobUtFUXl4SEZ5d2dLM01Oek1jd2lxaVZ3WjlidExvMmxRWndWZlBET1ZJd25Yc1ZDRHZaMnkzQ3NfRHh5WnBxbTFsRDhYOS11UXBycXA0OXcxbW5LUldSenZtUjZoRkZ3Z1k1R1VuWF9USE03dS1vaTJRaFRpSDBBc0hXYjdpUkV1ZU5OUnlJWUtTRmdtNlpnTHB4c1ctMUVQdFJhYXZkZWs0cy00RmhnNVBkQkQtMkpVcWpDejFFSmllX25M?oc=5",
+     "date": "2026-12-17",
+     "source": "Curaçao Chronicle",
+     "label": "Netherlands",
+     "snippet": "WILLEMSTAD – A total of 103 people acquired Dutch citizenship during two naturalization ceremonies held at the G...",
+     "lead": "WILLEMSTAD – A total of 103 people acquired Dutch citizenship during two naturalization ceremonies held at the Governor’s Palace on Tuesday, December 15, 2026, Kingdom Day. The participants made their declaration of allegiance before the Governor of Curaçao, His Excellency Mauritsz de Kort. The ceremonies took place on a particularly significant day for both Curaçao and the Kingdom of the Netherlands. In his address, the Governor ...",
+     "image": "https://www.curacaochronicle.com/media/posts/naturalization_kingdom_day.jpeg",
+     "why": [
+      "Affects citizenship"
+     ],
+     "tags": [
+      "Citizenship",
+      "Netherlands"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 7,
+     "priority": 64,
+     "title": "Finland tightens student visa rules, adds language test and family reunification wait",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbG5PS0Z2Qm9iTE8yOFVRV2FtNGxCWHhwWTluRFBqd05yRU5Ma3FZakE1c1BXd3BCeUR5Ty01bUU3NFZTTHRwa2tsbW5BcWI2eVJnQUhkczZQQzZYVjY0VTZlMzRzMWJEdk95bzAxOWE5MW9XRTJxeVpYT0lIWFI0ajgtM0ItX3AzVDlOM3cwdVVnQ3plLWRfeUs1NlBzOG53UWEtM3FzU25QX1hVcWpHVUwyNVpJb2dCbkN0WUdoZ3k2Y2k5LTdlSFhiUkx4c3JnSjN2cnkzajVYYlVuTVpLeXlR0gHnAUFVX3lxTE03ZDNIX3Y0UXc0blZCMHpGWE5sX0I5OVFuNGRSQkxJMnNhcVVTUURxTzZ1TlNPdUo0WVJ0ZjhvR3RpR2p3ZlNweTMwQmtVUFpDa2V0R2pVSWZ2X3ZkNTJ1VE5oX0k0Rmc1Q1ZoajJoanFVaDYyU2VuNkd6R3ItWS16eWxfcDNtZHBrbTNyd2tCT0VERnVZNDA3R2ZNekU0c00tZTAzRGw3bXVOZXdFZzNnbHBGNG5rZVhoTXJsSUZBWHVMck1jYnJKaXMxMTJuUGcwakYwYjVCRWs2WlZiVnhDcmRCZTdrTQ?oc=5",
+     "date": "2026-12-17",
+     "source": "The Economic Times",
+     "label": "Finland",
+     "snippet": "Finland will introduce stricter residence permit requirements for international students in 2027, including proof of language proficiency and a one-year waiting period for family reunification. From October 4, non-EU, EEA and Swiss students must provide evidence of proficiency in the language of instruction. From April 5, students will ge",
+     "lead": "Listen Finland soon to make inadequate language skills an explicit ground for refusing or revoking international students' residence permits under amendments to its Aliens Act approved by the country's president on December 11. From October 4, 2027, students from outside the EU, EEA and Switzerland must submit proof of proficiency in the language of instruction when applying for a residence permit. “Educational institutions will ...",
+     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1572558,resizemode-75,msid-136815112/nri/study/finland-tightens-student-visa-rules-adds-language-test-and-family-reunification-wait.jpg",
+     "why": [
+      "Announces a change"
+     ],
+     "tags": [
+      "Student / Graduate",
+      "Finland"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 7,
+     "priority": 64,
+     "title": "Campaign launched for bid to shorten residency requirements for Swiss citizenship",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3d6cmNILUQwdmRORERFLXBZQU93SkRvYmd5WFFNNGVxVXNqWElpdGN6SE5DNG9GbkgtNWFaRmhtelZmNjNjdlRwdW1DSDA5TUcxd0FFQ2Via3BTU3cwc3YtY1lLTTVROFRNbzdRODBKcWtzNkdXdlZ1WHVHdlNJajJnZzJWSVRtcmJJa2xkRGNNMWJTdzhRU3VEMWNuU3NGdzFXc2lFeVBNeU01SUZpeTkydEU?oc=5",
+     "date": "2026-12-16",
+     "source": "The Local Switzerland",
+     "label": "Switzerland",
+     "snippet": "A campaign has been launched in Switzerland to gain support for an initiative that  would cut the required residency time before a foreigner can apply for Swiss citizenship.",
+     "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Local directory Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source A campaign has been launched in Switzerland to gain support for an initiative that would cut the required residency time before a foreigner can apply for Swiss citizenship. Aside from cutting the ...",
+     "image": null,
+     "why": [
+      "Affects citizenship"
+     ],
+     "tags": [
+      "Citizenship",
+      "Switzerland"
+     ]
+    },
     {
      "desk": "Immigration",
      "score": 7,
@@ -277,66 +337,6 @@
      "tags": [
       "Citizenship",
       "France"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 55,
-     "title": "Indian family's New Zealand dream shattered by immigration adviser's blunder",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDV0RU9jei10LVRPNDBqTWRJeWlPN0t1djZWYS1mQmxLa2Z4TXhHRC1xNDA4VnQwb3FTbWRuaU10TTNGRXZYVm84cVhrZkd5cmRHb3pIUzV5S3ZyU1NkRmlqRnU4cVlaYUpoVVZpUi1IUGFZMTg2cldhUkpDdFliXzJzenpVeGNfbklVUnNaWERhTUZKSzhXNXZlTWJWTjRwNHdYVXdER0g4ekJZX0ViUQ?oc=5",
-     "date": "2026-12-17",
-     "source": "https://awaaz.co.nz/",
-     "label": "New Zealand",
-     "snippet": "He secured a job in New Zealand only to be refused a work visa over misleading information he never supplied.",
-     "lead": "s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > FACEBOOK s.setAttribute('style', 'filter: brightness(0) invert(1)'));\" onmouseout=\"this.style.backgroundColor='white'; this.style.color='#333'; this.querySelectorAll('svg').forEach(s => s.removeAttribute('style'));\" > TWITTER ...",
-     "image": "https://awaaz.co.nz/published-media/93078d43f52d2427d8b227f79496ecb54a537f402a51b32dc8a788fddafc04df.jpg",
-     "why": [
-      "Mentions India or Indians"
-     ],
-     "tags": [
-      "New Zealand"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 55,
-     "title": "What sorts of volunteering count towards Austrian citizenship?",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZXoyZGZOOUdUWXJrVUVSUExwdUtidTlMR3FwaG9VNkpIZGJTT29EeGt6dmN4Rkl0MTVKZVIySXZIQ2VXaDIwNWZQQ2VqRTFNRC15UDRLdC1TQjBtbTJ3aVpRYVRXUEk3VGo0NjM1YjlTQTEzVEZ2TEpmNjYzd2xzQVVqM3ZJTkZFQmNUNmoyNC1oQnNJTzk3Vmp3?oc=5",
-     "date": "2026-12-15",
-     "source": "The Local Austria",
-     "label": "Austria",
-     "snippet": "Voluntary work can help foreign residents to get citizenship faster. The Local asked the three provincial authorities which activities they actually recognise and how an applicant would go about demonstrating their contribution.",
-     "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source Voluntary work can help foreign residents to get citizenship faster. The Local asked the three provincial authorities which activities they actually recognise and how an applicant would go about demonstrating their ...",
-     "image": null,
-     "why": [
-      "Affects citizenship"
-     ],
-     "tags": [
-      "Citizenship",
-      "Austria"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 55,
-     "title": "Over 8,200 approved: Luxembourg names top 3 countries gaining citizenship",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWl5Skd3WnZZX0d1VVpHOTcxaXlMbjRLRlVXcjJCRWs3Q2FyOU1uYURZTENmWkhkZUV2T1pHT1Y0YjQ2TlBkVWJ3V0pGdUFDY0o4RFcyQ1BHTVUwZ3VobkZ4TXRhU21paWoxTWY4UHJwUnhEVFZPMVBjV1JGdWhDbTJjZ0RHbjFYeEhFWDVhWkxPSTJQeTB2LU9aOEJnX3paLVk5R2hSWUVubHJs?oc=5",
-     "date": "2026-12-10",
-     "source": "Tuko News",
-     "label": "Luxembourg",
-     "snippet": "Luxembourg granted citizenship to 8,223 people in 2025, a 10.9% rise, with Brazilians leading non-resident approvals at 906, ahead of the US and France.",
-     "lead": "World Luxembourg Grants Citizenship to 8,223 Foreigners, as 3 Countries Dominate List Published 10 Dec 2026 at 6:34 PM by Shillah Mwadosho 2 min read Luxembourg granted nationality to 8,223 people in 2025, a 10.9% increase from the previous year Most approvals were granted through the option procedure, followed by naturalization and restoration Brazil, the United States and France accounted for the largest groups of successful ...",
-     "image": "https://cdn.tuko.co.ke/images/1200x675/c91d837a75581716.jpeg?v=1",
-     "why": [
-      "Affects citizenship",
-      "Announces a change"
-     ],
-     "tags": [
-      "Citizenship",
-      "Luxembourg"
      ]
     }
    ]
@@ -623,6 +623,30 @@
    "desk": "Startups",
    "score": 12,
    "priority": 92,
+   "title": "Men’s Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
+   "url": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/",
+   "date": "2026-12-17",
+   "source": "Inc42",
+   "label": "India · Commerce & D2C",
+   "snippet": "Men’s fashion startup Drip Club has raised $9 Mn (about ₹83 Cr) in a seed funding round at a valuation…",
+   "lead": "Operated by Audacity Club Pvt Ltd, Drip was founded by Akshay Pruthi and Abhay Pruthi. Abhay was a founding team member at CRED, and Akshay previously founded Alora. The startup runs an invite-only shopping app for men, combining clothing discovery with advice on choosing and styling outfits. Users can browse recommendations based on their skin tone and body type, alongside suggestions on pairing clothes. The app also features product ...",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/05/zunroof-funding-social-1.jpeg",
+   "why": [
+    "Funding",
+    "Sizeable deal (about $30M)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding",
+    "Commerce & D2C"
+   ],
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 92,
    "title": "Mamaearth Parent Honasa Consumer Hits All-Time High After ₹1,636 Cr Block Deal",
    "url": "https://inc42.com/buzz/mamaearth-parent-honasa-consumer-hits-all-time-high-after-%e2%82%b91636-cr-block-deal/",
    "date": "2026-12-17",
@@ -638,7 +662,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 9,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -661,7 +685,7 @@
    "tags": [
     "Funding"
    ],
-   "rank": 10,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -682,29 +706,6 @@
    ],
    "tags": [
     "Acquisition"
-   ],
-   "rank": 11,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 92,
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "date": "2026-12-16",
-   "source": "TechCrunch",
-   "label": "Global · Other",
-   "snippet": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-   "lead": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced . The round was led by NEA. Although major labs are the creators of powerful AI models, the behavior of these models isn’t always predictable (or desirable). This startup was founded in June 2024 to help labs understand their models better. Goodfire embeds inside the labs and audits areas like model ...",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $2,100M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding"
    ],
    "rank": 12,
    "must_read": false
@@ -796,7 +797,7 @@
    "why": [
     "Affects permanent residence",
     "Announces a change",
-    "Major story (22 headlines that day)"
+    "Major story (21 headlines that day)"
    ],
    "tags": [
     "PR / Settlement",
@@ -899,6 +900,51 @@
    "desk": "Immigration",
    "score": 8,
    "priority": 73,
+   "title": "New minimum salary threshold in Germany from Jan 1st 2027",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOWlUOGRmN0JQU21hWDJzNnJQeEhCd0sxdzQ5TmlFamg1VEJpcVVWMXhxdGs0dUFtZ1J3Sl9rNERJODExU29MNk5DZkc3UGFhUlFpN3NkVUlaVGpoX3dhXzZKemkyRlozVnBLZFljVWdxcXJjRC0yYWxDVzFERWZienJsSTg2Ym1VZzRB?oc=5",
+   "date": "2026-12-17",
+   "source": "Newland Chase",
+   "label": "Germany",
+   "snippet": "Germany has confirmed its immigration salary thresholds for 2027. The annual contribution assessment ceiling (Beitragsbemessungsgrenze) for Germany",
+   "lead": "Germany has confirmed its immigration salary thresholds for 2027. The annual contribution assessment ceiling (Beitragsbemessungsgrenze) for Germany’s general statutory pension insurance in 2027 has been approved and will be 106.200€ taking effect on January 1st. Employers who may be affected are encouraged to contact a Newland Chase immigration specialist for case-specific advice.",
+   "image": "https://newlandchase.com/wp-content/uploads/2023/11/5-1-1024x605.png",
+   "why": [
+    "Salary threshold change",
+    "Announces a change"
+   ],
+   "tags": [
+    "Salary threshold",
+    "Germany"
+   ],
+   "rank": 21,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 8,
+   "priority": 73,
+   "title": "New Zealand investment and business routes to be suspended for permanent residence; effective 2027",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOM1Y1MEw5dmxqcGJ6c05OYUxUWGx5NU15M2pGUlFwMnd6dTB1a1dDMDg5WmhkT2FaelI0Q2NPeEpHOVc3aEJxejgzU1JkQlBzaU1yOUFhaEVIWl84MDVadE83QjN0ZHlGNE0zMk95ZnM5OG9KaFpuaEpsb2hGZzgxZzdqSnh6TW1jY1JaX3dST3VRSzZValBvXzIyTG9GQWFxUno3ZXlpSFZNMUxvQUlvMzNDM0c2QmtDZ0JvVWc0UFIxMlhwaWRqcExDQzNGcjlOQlJBZVZySjVQYlU5TWFlV21aWm1tWWJGcnNiNW5LN3MxV05NLW4yV0RVaGZhOFHSAYQCQVVfeXFMUElEOFBEcFFXS25qQ1MzWndTV0ZpVjZaMWNoeXZwN2RRdzF2Z1ZFNjVMYmllMUlSUGJUVk1IWHVOZXpQRDBsc0Z1Rk04RzdkRl9mUmxYMTBUS3RWcTdHcndsb2E3NXBzSC1NN21HSmpaNk1pcFRUSlhuTElYRWRLaldOcmlpbFlUR2FrbDBIZGhiVzI1U21aSWQyNlBqbGZVLWNXdUVsRG9Fb2poQXIxVVgzLVBmX2k5YkV1aENlSFRrcmpHSHl3UlRLMGZMaHN1VXFTQkx1TENVZ2xpb2FqOTZwTFhUUDdXSXloYTRJUjExYl9ZcTZLaWRsOFRYeHBzRW9sVGM?oc=5",
+   "date": "2026-12-17",
+   "source": "The Economic Times",
+   "label": "New Zealand",
+   "snippet": "New Zealand will suspend two pathways for demonstrating commitment to the country when applying for a Permanent Resident Visa from May 30, 2027. Applicants will no longer be able to use a NZD 1 million investment held for at least two years or ownership of a qualifying New Zealand business to meet the requirement. Immigration New Zealand ",
+   "lead": "",
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-922484,resizemode-75,msid-136812168/nri/latest-updates/new-zealand-investment-and-business-routes-to-be-suspended-for-permanent-residence-effective-2027.jpg",
+   "why": [
+    "Affects permanent residence"
+   ],
+   "tags": [
+    "PR / Settlement",
+    "New Zealand"
+   ],
+   "rank": 22,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 8,
+   "priority": 73,
    "title": "Seychelles visa waiver for South Korea’s official passports ready",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzbG9GN2JEWTIzejVrb3oyYnVSekpIcF9WMTR0dWh0VGRRUndNSjhKUDdUdEt0THBDVGo4Q3dYdW5YYnA2VTRxVGxJN21TbVk2U0FLMjVyWjZTdEFWTTZma1Z6S3JYd1JQUnhad0kxY1Y?oc=5",
    "date": "2026-12-15",
@@ -914,51 +960,6 @@
    "tags": [
     "Citizenship",
     "South Korea"
-   ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 64,
-   "title": "Campaign launched for bid to shorten residency requirements for Swiss citizenship",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3d6cmNILUQwdmRORERFLXBZQU93SkRvYmd5WFFNNGVxVXNqWElpdGN6SE5DNG9GbkgtNWFaRmhtelZmNjNjdlRwdW1DSDA5TUcxd0FFQ2Via3BTU3cwc3YtY1lLTTVROFRNbzdRODBKcWtzNkdXdlZ1WHVHdlNJajJnZzJWSVRtcmJJa2xkRGNNMWJTdzhRU3VEMWNuU3NGdzFXc2lFeVBNeU01SUZpeTkydEU?oc=5",
-   "date": "2026-12-16",
-   "source": "The Local Switzerland",
-   "label": "Switzerland",
-   "snippet": "A campaign has been launched in Switzerland to gain support for an initiative that  would cut the required residency time before a foreigner can apply for Swiss citizenship.",
-   "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Local directory Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source A campaign has been launched in Switzerland to gain support for an initiative that would cut the required residency time before a foreigner can apply for Swiss citizenship. Aside from cutting the ...",
-   "image": null,
-   "why": [
-    "Affects citizenship"
-   ],
-   "tags": [
-    "Citizenship",
-    "Switzerland"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 64,
-   "title": "Germany to Cut Work Visa Allocation for 6 Countries from January 2027",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYk1ocURFQWt1SWw1a0U4VmVNSTJMNWt4Y0VJdFpjUnR0U2RhTXk3SEpRbVAxZ0VobWR5d2pMT0JlQnQxaGFmZDgyTnZ1d1d1SjVvTXBqckVEbV8yMGxzZXM5aUs3U1RMYm5MSWNzLXRvV0MxeXphNW41Z0RDRTNwS01WQ3lkM282U0xfRlMzZkR2eGVwN01QWHd3?oc=5",
-   "date": "2026-12-16",
-   "source": "Tuko News",
-   "label": "Germany",
-   "snippet": "Germany's Federal Employment Agency opposes cutting the Western Balkans work visa quota to 25,000 from 2027, saying demand already exceeded the current limit in 2025",
-   "lead": "World Germany to Cut Work Visa Allocation for 6 Countries from January 2027 Published 15 Dec 2026 at 10:30 PM by Shillah Mwadosho 3 min read Germany plans to reduce the annual work visa quota for six Western Balkan countries from 50,000 to 25,000 The Federal Employment Agency has opposed the proposed cut, saying the current limit was already insufficient to meet demand in 2025 Applications are processed through monthly quotas allocated ...",
-   "image": "https://cdn.tuko.co.ke/images/1200x675/0851378b8f620252.jpeg?v=1",
-   "why": [
-    "Affects work visas",
-    "Announces a change"
-   ],
-   "tags": [
-    "Work visa",
-    "Germany"
    ],
    "rank": 23,
    "must_read": false
