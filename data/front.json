@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-18",
- "built": "2026-12-18 11:22 IST",
+ "built": "2026-12-18 22:02 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,44 +12,44 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25757.0,
-   "change_pct": 0.38,
-   "asof": "18 Dec 11:22 IST"
+   "value": 25729.0,
+   "change_pct": 0.27,
+   "asof": "18 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 83864.0,
-   "change_pct": 0.33,
-   "asof": "18 Dec 11:07 IST"
+   "value": 83912.0,
+   "change_pct": 0.39,
+   "asof": "18 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
    "value": 92.29,
-   "change_pct": 0.21,
-   "asof": "18 Dec 11:22 IST"
+   "change_pct": 0.22,
+   "asof": "18 Dec 20:53 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 87.52,
-   "change_pct": -2.39,
-   "asof": "18 Dec 11:12 IST"
+   "value": 87.85,
+   "change_pct": -2.02,
+   "asof": "18 Dec 21:52 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3692.0,
-   "change_pct": -1.13,
-   "asof": "18 Dec 11:12 IST"
+   "value": 3666.0,
+   "change_pct": -1.84,
+   "asof": "18 Dec 21:52 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 4.97,
-   "change_pct": 1.55,
-   "asof": "18 Dec 01:29 IST"
+   "value": 4.98,
+   "change_pct": 0.2,
+   "asof": "18 Dec 21:47 IST"
   }
  ],
  "features": {
@@ -79,13 +79,53 @@
  },
  "desks": {
   "Policy": {
-   "total": 539,
-   "new_today": 0,
+   "total": 546,
+   "new_today": 7,
    "items": [
     {
      "desk": "Policy",
+     "score": 7,
+     "priority": 58,
+     "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204",
+     "date": "2026-12-16",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "",
+     "image": null,
+     "why": [
+      "New law or act",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 7,
+     "priority": 58,
+     "title": "India and Israel Conclude Third Round of FTA Negotiations in Jerusalem",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348402",
+     "date": "2026-12-11",
+     "source": "PIB",
+     "label": "Tax, Duties & Trade",
+     "snippet": "India and Israel have successfully concluded the third round of negotiations for the bilateral Free Trade Agreement (FTA), held in Jerusalem, Israel, from 6 to 9 December 2026. The negotiations are be",
+     "lead": "Ministry of Commerce & Industry India and Israel Conclude Third Round of FTA Negotiations in Jerusalem Posted On: 11 DEC 2026 4:58PM by PIB Delhi India and Israel have successfully concluded the third round of negotiations for the bilateral Free Trade Agreement (FTA), held in Jerusalem, Israel, from 6 to 9 December 2026. The negotiations are being conducted within the framework of the Terms of Reference for the FTA signed by the two ...",
+     "image": null,
+     "why": [
+      "Trade agreement",
+      "Commerce"
+     ],
+     "tags": [
+      "Tax, Duties & Trade"
+     ]
+    },
+    {
+     "desk": "Policy",
      "score": 6,
-     "priority": 67,
+     "priority": 50,
      "title": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351143",
      "date": "2026-12-17",
@@ -105,72 +145,73 @@
     {
      "desk": "Policy",
      "score": 5,
-     "priority": 56,
-     "title": "U.S. to Continue Preferential Tariff-Free Access for Indias Generic Drugs and Pharmaceutical Ingredients",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349942",
-     "date": "2026-12-15",
+     "priority": 42,
+     "title": "PM-SETU Approves ₹200 Crore Investment Plan for Bharuch–Ankleshwar ITI Cluster in Gujarat",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351317",
+     "date": "2026-12-18",
      "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade Agreement, marking a significant milestone in the ongoing negotiations towards a broader Indi",
-     "lead": "Ministry of Chemicals and Fertilizers : Department of Pharmaceuticals U.S. to Continue Preferential Tariff-Free Access for India's Generic Drugs and Pharmaceutical Ingredients India–U.S. Interim Trade Agreement to Deepen Bilateral Economic Cooperation and Expand Market Opportunities Posted On: 15 DEC 2026 6:30PM by PIB Delhi India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade ...",
+     "label": "Labour & Social",
+     "snippet": "The 8th National Steering Committee (NSC) meeting of the Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU) was held under the chairpersonship of Smt. Debashree M",
+     "lead": "Ministry of Skill Development and Entrepreneurship PM-SETU Approves ₹200 Crore Investment Plan for Bharuch–Ankleshwar ITI Cluster in Gujarat Total approved investment under PM-SETU reaches ₹5,655 crore across 24 ITI clusters Posted On: 18 DEC 2026 1:29PM by PIB Delhi The 8th National Steering Committee (NSC) meeting of the Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU) was held under the ...",
      "image": null,
      "why": [
-      "Duty or tariff change"
+      "High on the desk's ranking"
      ],
      "tags": [
-      "Tax, Duties & Trade"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 5,
-     "priority": 56,
-     "title": "India–United States Interim Bilateral Trade Agreement",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349658",
-     "date": "2026-12-15",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade Agreement, marking a significant step forward in the India–U.S. Bilateral Trade Agreement. Th",
-     "lead": "Ministry of Commerce & Industry India–United States Interim Bilateral Trade Agreement Posted On: 15 DEC 2026 2:52AM by PIB Delhi India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade Agreement, marking a significant step forward in the India–U.S. Bilateral Trade Agreement. The Agreement is designed to open new opportunities for Indian MSMEs, entrepreneurs, skilled workers, farmers ...",
-     "image": null,
-     "why": [
-      "Trade agreement",
-      "Commerce"
-     ],
-     "tags": [
-      "Tax, Duties & Trade"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 5,
-     "priority": 56,
-     "title": "India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348984",
-     "date": "2026-12-13",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "Prime Minister of Canada Mr. Mark Carney and Prime Minister of India Shri Narendra Modi today welcomed the successful conclusion of negotiations for the India-Canada Comprehensive Economic Partnership",
-     "lead": "Ministry of Commerce & Industry India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA) India-Canada CEPA to Support Shared Bilateral Trade Target of CAD 70 Billion (INR 4.65 lakh crore) by 2030 CEPA to Expand Market Access Across Manufacturing, Agriculture, Labour-Intensive Sectors, Energy, Critical Minerals and Industrial Goods, While Safeguarding Sensitive Areas and Strengthening ...",
-     "image": null,
-     "why": [
-      "Trade agreement",
-      "Commerce"
-     ],
-     "tags": [
-      "Tax, Duties & Trade"
+      "Labour & Social"
      ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 11,
+   "new_today": 33,
    "items": [
     {
      "desk": "Startups",
      "score": 11,
-     "priority": 85,
+     "priority": 79,
+     "title": "Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation",
+     "url": "https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/",
+     "date": "2026-12-17",
+     "source": "Inc42",
+     "label": "India · Other",
+     "snippet": "Kwality Wall’s (India) Ltd has signed a deal to acquire a 63.7% stake in dessert brand Go Zero’s parent entity SKKY Desserts Private Limited.",
+     "lead": "Kwality Wall’s (India) said that the transaction, which will comprise both primary and secondary share purchase, is expected to close by March 2027 The acquisition will enable Go Zero to tap into KWIL’s distribution network and supply chain capabilities to fuel its next phase of growth Post the acquisition, founder Kiran Shah will continue to lead Go Zero. Meanwhile, the brand is on track to close FY27 with a turnover of ₹200 Cr to ...",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/go-zero-social-1.jpg",
+     "why": [
+      "Funding",
+      "Sizeable deal (about $63M)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 79,
+     "title": "What the India-US trade deal means for Indian businesses; ixigo to acquire controlling stake in Yatra Online",
+     "url": "https://yourstory.com/2026/12/india-us-trade-deal-ixigo-to-acquire-controlling-stake-in-yatra",
+     "date": "2026-12-16",
+     "source": "YourStory",
+     "label": "India · Other",
+     "snippet": "India and the US have substantially concluded negotiations on an interim trade agreement, bringing the two countries a step closer to their goal of doubling bilateral trade to $500 billion by 2030.",
+     "lead": "What the India-US trade deal means for Indian businesses; ixigo to acquire controlling stake in Yatra Online India and the US have substantially concluded negotiations on an interim trade agreement, bringing the two countries a step closer to their goal of doubling bilateral trade to $500 billion by 2030. Team YS 17814 Stories Wednesday December 16, 2026 , 5 min Read TVS Motor Company is betting on two-time IPL and WPL champion RCB. It ...",
+     "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Picture114-1797344166363.jpg",
+     "why": [
+      "Acquisition",
+      "Very large figure in headline (about $500,000M: round or valuation)"
+     ],
+     "tags": [
+      "Acquisition"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 79,
      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
      "date": "2026-12-16",
@@ -191,7 +232,7 @@
     {
      "desk": "Startups",
      "score": 11,
-     "priority": 85,
+     "priority": 79,
      "title": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40%",
      "url": "https://yourstory.com/2026/12/navi-ipo-sachin-bansal-firmly-in-control",
      "date": "2026-12-12",
@@ -208,74 +249,72 @@
      "tags": [
       "IPO & Listing"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "BookMyShow raises Rs 350 cr from KKR’s Broadway Asia at $662 mn valuation",
-     "url": "https://www.medianama.com/2026/12/223-bookmyshow-350-cr-kkr-broadway-asia/",
-     "date": "2026-12-11",
-     "source": "MediaNama",
-     "label": "India · Other",
-     "snippet": "BookMyShow has received shareholders' approval to raise Rs 350 cr in a Series E round from KKR-backed Broadway Asia at $662 million valuation",
-     "lead": "Online entertainment ticketing platform BookMyShow has received shareholder approval to raise Rs 350 crore (around $38 million) in a Series E round from KKR-backed Broadway Asia Holdings II Pte. Ltd. The approval comes days after the Competition Commission of India (CCI) cleared the deal earlier this month, following definitive agreements signed in August 2026. BookMyShow’s parent firm, Big Tree Entertainment Pvt. Ltd., has approved ...",
-     "image": "https://www.medianama.com/wp-content/uploads/2025/08/Online-Ticket-Booking-BookMyShow-scaled.png",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $662M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 11,
-     "priority": 85,
-     "title": "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation",
-     "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
-     "date": "2026-12-11",
-     "source": "Inc42",
-     "label": "India · Other",
-     "snippet": "Raphe mPhibr has raised ₹200 Cr ($21.6 Mn) in its Series C funding round at a valuation of $2.25 Bn, making it India’s 144th unicorn and first defentech unicorn",
-     "lead": "Raphe mPhibr raised ₹200 Cr at a $2.25 Bn valuation, becoming India’s first defence tech unicorn The funding will help the homegrown military dronemaker expand production and pursue long-term defence contracts Sources told Inc42 that new Indian investors would also be joining the startup’s cap table, indicating growing domestic investor interest in the segment.",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Raphe-unicorn-social.jpg",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $2,250M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 2,
+   "new_today": 14,
    "items": [
     {
      "desk": "Immigration",
      "score": 7,
      "priority": 70,
-     "title": "2027 French presidential election: Lisnard casts himself as 'common sense' candidate, floats hard-right measures on citizenship",
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcnZUUWJYNjhoaGExWmtKZjg5M2hlZmJ5eFVIaTJkSW40NUwwNF9ZZUVCWGx2UnViU3Vkb004WU1LTU5UdV9uWGFBRWladk9Nb2FySFFQZUd6b3JjTlhRbzhlLVR1a3AyOUtvQXhtWm81S1czdGI3VklfOUNEMmZhNWEyNy0xVWQ0Rmw3T2I0T3lkM1lOcHVneEJzOENrNXBZcDFSUGI0U002bGMxMUZFS0JuZC1YYnRsOXhlVURDcEtiMEZ5SlpvUUF2TTYxV2IyRTlnYXZBZEJOVG1rbFFzanFSODVmVDJwc0w4ekk4T2tmNzltZkZtdldXR1BMeEo5MC12LXhHYk42VVBjSnFNVjQ3YnMtanJCNkl1Tg?oc=5",
-     "date": "2026-12-11",
-     "source": "Le Monde.fr",
-     "label": "France",
-     "snippet": "",
+     "title": "New Zealand investment and business routes to be suspended for permanent residence; effective 2027",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOM1Y1MEw5dmxqcGJ6c05OYUxUWGx5NU15M2pGUlFwMnd6dTB1a1dDMDg5WmhkT2FaelI0Q2NPeEpHOVc3aEJxejgzU1JkQlBzaU1yOUFhaEVIWl84MDVadE83QjN0ZHlGNE0zMk95ZnM5OG9KaFpuaEpsb2hGZzgxZzdqSnh6TW1jY1JaX3dST3VRSzZValBvXzIyTG9GQWFxUno3ZXlpSFZNMUxvQUlvMzNDM0c2QmtDZ0JvVWc0UFIxMlhwaWRqcExDQzNGcjlOQlJBZVZySjVQYlU5TWFlV21aWm1tWWJGcnNiNW5LN3MxV05NLW4yV0RVaGZhOFHSAYQCQVVfeXFMUElEOFBEcFFXS25qQ1MzWndTV0ZpVjZaMWNoeXZwN2RRdzF2Z1ZFNjVMYmllMUlSUGJUVk1IWHVOZXpQRDBsc0Z1Rk04RzdkRl9mUmxYMTBUS3RWcTdHcndsb2E3NXBzSC1NN21HSmpaNk1pcFRUSlhuTElYRWRLaldOcmlpbFlUR2FrbDBIZGhiVzI1U21aSWQyNlBqbGZVLWNXdUVsRG9Fb2poQXIxVVgzLVBmX2k5YkV1aENlSFRrcmpHSHl3UlRLMGZMaHN1VXFTQkx1TENVZ2xpb2FqOTZwTFhUUDdXSXloYTRJUjExYl9ZcTZLaWRsOFRYeHBzRW9sVGM?oc=5",
+     "date": "2026-12-17",
+     "source": "The Economic Times",
+     "label": "New Zealand",
+     "snippet": "New Zealand will suspend two pathways for demonstrating commitment to the country when applying for a Permanent Resident Visa from May 30, 2027. Applicants will no longer be able to use a NZD 1 million investment held for at least two years or ownership of a qualifying New Zealand business to meet the requirement. Immigration New Zealand ",
      "lead": "",
-     "image": null,
+     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-922484,resizemode-75,msid-136812168/nri/latest-updates/new-zealand-investment-and-business-routes-to-be-suspended-for-permanent-residence-effective-2027.jpg",
+     "why": [
+      "Affects permanent residence"
+     ],
+     "tags": [
+      "PR / Settlement",
+      "New Zealand"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 7,
+     "priority": 70,
+     "title": "Seychelles visa waiver for South Korea’s official passports ready",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzbG9GN2JEWTIzejVrb3oyYnVSekpIcF9WMTR0dWh0VGRRUndNSjhKUDdUdEt0THBDVGo4Q3dYdW5YYnA2VTRxVGxJN21TbVk2U0FLMjVyWjZTdEFWTTZma1Z6S3JYd1JQUnhad0kxY1Y?oc=5",
+     "date": "2026-12-15",
+     "source": "DNE Africa",
+     "label": "South Korea",
+     "snippet": "Seychelles visa waiver with South Korea for diplomatic and official passports is ready to sign, President Herminie said as Korea's new ambassador arrived.",
+     "lead": "A Seychelles visa waiver with South Korea for holders of diplomatic and official passports is ready to sign, President Patrick Herminie said at State House in Victoria on Tuesday 15 December. The Seychelles visa waiver was announced as Herminie received the credentials of Koo Hong-seok, Korea’s new ambassador, in the year the two countries mark 50 years of diplomatic relations. The agreement covers diplomatic and official passports ...",
+     "image": "https://africa.dailynewsegypt.com/wp-content/uploads/2026/12/seychelles-korea.jpg",
      "why": [
       "Affects citizenship",
-      "Major story (8 headlines that day)"
+      "Major story (10 headlines that day)"
      ],
      "tags": [
       "Citizenship",
-      "France"
+      "South Korea"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 60,
+     "title": "Denmark Opens New Work Visa Route for Citizens of 16 Countries in 2027, With KSh 6.6m Minimum Salary",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaVMxdGJ2U3V6aXl3TVZfYTFOSEZTTURvdGpUZnFjX29jSGJDODNQSDZ6aHhyY09aT3VfdXdGb1VEREpJOERoci1CSk8wMElVMXoyTmx5NFVnVWt0X09UTC1zZGlETWtWVFdkOHoxbThqUUJvNDQ2OXVJcGlqVExOblVnTWFQbWNISWFETGFEVHY0SnNtejIwRF9wZ2dMZ0lNNGE4TXp1dUZBU01DT0ZvQzJDZGtUSXkzUUN5d1BidXRLUQ?oc=5",
+     "date": "2026-12-18",
+     "source": "Tuko News",
+     "label": "Denmark",
+     "snippet": "Denmark’s new work visa offers a lower salary threshold from 2027, but only citizens of 16 countries qualify. Kenyan workers must use other permit routes too.",
+     "lead": "Business and Economy Denmark Opens New Work Visa Route for Citizens of 16 Countries in 2027, With KSh 6.6m Minimum Salary Published 18 Dec 2026 at 8:18 AM by Elijah Ntongai 4 min read Denmark approved a new work visa route in September 2026 that lowers the minimum salary threshold for eligible foreign nationals Only citizens of 16 designated countries can apply under the Collective Agreement-Based Business Scheme Certified Danish ...",
+     "image": "https://cdn.tuko.co.ke/images/1200x675/a981e656d76593ce.jpeg?v=1",
+     "why": [
+      "Salary threshold change"
+     ],
+     "tags": [
+      "Salary threshold",
+      "Denmark"
      ]
     },
     {
@@ -296,46 +335,6 @@
      "tags": [
       "Citizenship",
       "Netherlands"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 60,
-     "title": "Finland tightens student visa rules, adds language test and family reunification wait",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbG5PS0Z2Qm9iTE8yOFVRV2FtNGxCWHhwWTluRFBqd05yRU5Ma3FZakE1c1BXd3BCeUR5Ty01bUU3NFZTTHRwa2tsbW5BcWI2eVJnQUhkczZQQzZYVjY0VTZlMzRzMWJEdk95bzAxOWE5MW9XRTJxeVpYT0lIWFI0ajgtM0ItX3AzVDlOM3cwdVVnQ3plLWRfeUs1NlBzOG53UWEtM3FzU25QX1hVcWpHVUwyNVpJb2dCbkN0WUdoZ3k2Y2k5LTdlSFhiUkx4c3JnSjN2cnkzajVYYlVuTVpLeXlR0gHnAUFVX3lxTE03ZDNIX3Y0UXc0blZCMHpGWE5sX0I5OVFuNGRSQkxJMnNhcVVTUURxTzZ1TlNPdUo0WVJ0ZjhvR3RpR2p3ZlNweTMwQmtVUFpDa2V0R2pVSWZ2X3ZkNTJ1VE5oX0k0Rmc1Q1ZoajJoanFVaDYyU2VuNkd6R3ItWS16eWxfcDNtZHBrbTNyd2tCT0VERnVZNDA3R2ZNekU0c00tZTAzRGw3bXVOZXdFZzNnbHBGNG5rZVhoTXJsSUZBWHVMck1jYnJKaXMxMTJuUGcwakYwYjVCRWs2WlZiVnhDcmRCZTdrTQ?oc=5",
-     "date": "2026-12-17",
-     "source": "The Economic Times",
-     "label": "Finland",
-     "snippet": "Finland will introduce stricter residence permit requirements for international students in 2027, including proof of language proficiency and a one-year waiting period for family reunification. From October 4, non-EU, EEA and Swiss students must provide evidence of proficiency in the language of instruction. From April 5, students will ge",
-     "lead": "Listen Finland soon to make inadequate language skills an explicit ground for refusing or revoking international students' residence permits under amendments to its Aliens Act approved by the country's president on December 11. From October 4, 2027, students from outside the EU, EEA and Switzerland must submit proof of proficiency in the language of instruction when applying for a residence permit. “Educational institutions will ...",
-     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1572558,resizemode-75,msid-136815112/nri/study/finland-tightens-student-visa-rules-adds-language-test-and-family-reunification-wait.jpg",
-     "why": [
-      "Announces a change"
-     ],
-     "tags": [
-      "Student / Graduate",
-      "Finland"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 60,
-     "title": "Campaign launched for bid to shorten residency requirements for Swiss citizenship",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3d6cmNILUQwdmRORERFLXBZQU93SkRvYmd5WFFNNGVxVXNqWElpdGN6SE5DNG9GbkgtNWFaRmhtelZmNjNjdlRwdW1DSDA5TUcxd0FFQ2Via3BTU3cwc3YtY1lLTTVROFRNbzdRODBKcWtzNkdXdlZ1WHVHdlNJajJnZzJWSVRtcmJJa2xkRGNNMWJTdzhRU3VEMWNuU3NGdzFXc2lFeVBNeU01SUZpeTkydEU?oc=5",
-     "date": "2026-12-16",
-     "source": "The Local Switzerland",
-     "label": "Switzerland",
-     "snippet": "A campaign has been launched in Switzerland to gain support for an initiative that  would cut the required residency time before a foreigner can apply for Swiss citizenship.",
-     "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Local directory Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source A campaign has been launched in Switzerland to gain support for an initiative that would cut the required residency time before a foreigner can apply for Swiss citizenship. Aside from cutting the ...",
-     "image": null,
-     "why": [
-      "Affects citizenship"
-     ],
-     "tags": [
-      "Citizenship",
-      "Switzerland"
      ]
     }
    ]
@@ -434,15 +433,15 @@
  "items": [
   {
    "desk": "Policy",
-   "score": 9,
+   "score": 12,
    "priority": 100,
-   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 17, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208",
-   "date": "2026-12-17",
+   "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+   "date": "2026-12-18",
    "source": "RBI",
    "label": "Banking & Rates",
    "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Thursday, December 17, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+   "lead": "The sixty fourth meeting of the Monetary Policy Committee (MPC), constituted under Section 45ZB of the Reserve Bank of India Act, 1934, was held during December 2 to 4, 2026. 2. The meeting was chaired by Shri Sanjay Malhotra, Governor and was attended by all the members – Dr. Nagesh Kumar, Director and Chief Executive, Institute for Studies in Industrial Development, New Delhi; Shri Saugata Bhattacharya, Economist, Mumbai; Professor ...",
    "image": null,
    "why": [
     "Rates and liquidity",
@@ -452,6 +451,52 @@
     "Banking & Rates"
    ],
    "rank": 1,
+   "must_read": true
+  },
+  {
+   "desk": "Startups",
+   "score": 14,
+   "priority": 100,
+   "title": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr",
+   "url": "https://yourstory.com/2026/12/oyo-parent-oravel-stays-shares-jump-over-13-in-market-debut-market-valuation-at-rs-25994-cr",
+   "date": "2026-12-18",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore.",
+   "lead": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore. Press Trust of India 11353 Stories Friday December 18, 2026 , 1 min Read Shares of Oravel Stays Ltd, the parent company of hospitality firm OYO, on Friday ended over 13% higher against the issue price of ...",
+   "image": "https://images.yourstory.com/cs/7/3fb20ae02dc911e9af58c17e6cc3d915/Imagedj6x-1610122030996.jpg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $2,736M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding"
+   ],
+   "rank": 2,
+   "must_read": true
+  },
+  {
+   "desk": "Immigration",
+   "score": 10,
+   "priority": 100,
+   "title": "Guidance: EU Settlement Scheme: caseworker guidance",
+   "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
+   "date": "2026-12-18",
+   "source": "GOV.UK (UK Visas and Immigration)",
+   "label": "United Kingdom",
+   "snippet": "Immigration staff guidance on applications under the EU Settlement Scheme.",
+   "lead": "Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and living abroad Visas and immigration Working, jobs and pensions ...",
+   "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+   "why": [
+    "Affects permanent residence",
+    "Official government notice"
+   ],
+   "tags": [
+    "PR / Settlement",
+    "United Kingdom"
+   ],
+   "rank": 3,
    "must_read": true
   },
   {
@@ -475,7 +520,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 2,
+   "rank": 4,
    "must_read": true
   },
   {
@@ -493,13 +538,13 @@
    "why": [
     "Affects permanent residence",
     "Announces a change",
-    "Major story (8 headlines that day)"
+    "Major story (9 headlines that day)"
    ],
    "tags": [
     "PR / Settlement",
     "Canada"
    ],
-   "rank": 3,
+   "rank": 5,
    "must_read": true
   },
   {
@@ -523,31 +568,8 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 4,
-   "must_read": true
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 100,
-   "title": "Review of Periodic Reporting format for Credit Rating Agencies",
-   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
-   "date": "2026-12-15",
-   "source": "SEBI",
-   "label": "Markets & Regulation",
-   "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Touches financial markets",
-    "Regulator: SEBI"
-   ],
-   "tags": [
-    "Markets & Regulation"
-   ],
-   "rank": 5,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Advisory",
@@ -569,7 +591,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 6,
+   "rank": 7,
    "must_read": false
   },
   {
@@ -594,13 +616,13 @@
     "Regulatory",
     "Banks & Financials"
    ],
-   "rank": 7,
+   "rank": 8,
    "must_read": false
   },
   {
    "desk": "Startups",
    "score": 13,
-   "priority": 100,
+   "priority": 93,
    "title": "Sachin Bansal’s Navi Files DRHP For ₹3,000 Cr IPO",
    "url": "https://inc42.com/buzz/sachin-bansals-navi-files-drhp-for-%e2%82%b93000-cr-ipo/",
    "date": "2026-12-11",
@@ -619,54 +641,7 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 8,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 10,
-   "priority": 100,
-   "title": "‘They moved the goalposts’: how UK earned settlement changes are putting lives on hold",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYktleHkzaDVjZ253NFFFeW5pNDhLczMxMDVUQU00VzJVVUg5SWJjMThNOC0wOEp0dGFQaVd3YnhHWmVkaXFpd3FLSFZTWmJpZW80VGpNeDdva0tFc3ZLR0Ffd1J5ZFBwMkpTd1FwbDRMdEdFdGtNWVhtUFRyN0FwcGViZGZhd3p2WEYtcWZFdWduTWdmWFdTR05xNWFGbTFtMmc?oc=5",
-   "date": "2026-12-11",
-   "source": "The Guardian",
-   "label": "United Kingdom",
-   "snippet": "Shifting rules for permanent residency are taking a severe toll on mental health – forcing people to delay buying homes, starting families and planning futures",
-   "lead": "Yashvee Gandhi, 25, a drug and alcohol counsellor, paid £6,000 for a work visa, thinking she would have three years to wait before settling in the UK. Hours later, Shabana Mahmood changed the rules. Photograph: Anna Gordon/The Guardian View image in fullscreen Yashvee Gandhi, 25, a drug and alcohol counsellor, paid £6,000 for a work visa, thinking she would have three years to wait before settling in the UK. Hours later, Shabana ...",
-   "image": "https://i.guim.co.uk/img/media/d233ca33b57189a568fac479f51399d78068c3c8/498_0_6829_5464/master/6829.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f5c3edb1e66c11f0a7c851d47bc5e0e4",
-   "why": [
-    "Affects permanent residence",
-    "Announces a change",
-    "Major story (21 headlines that day)"
-   ],
-   "tags": [
-    "PR / Settlement",
-    "United Kingdom"
-   ],
    "rank": 9,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 92,
-   "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
-   "url": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
-   "date": "2026-12-17",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "Mettle Capital’s founders bring experience from their time at Sequoia Capital India and Peak XV Partners, where they worked with companies including Groww, Razorpay, Honasa, Moglix, Scapia, GoKwik and Atlan Data.",
-   "lead": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026 Mettle Capital’s founders bring experience from their time at Sequoia Capital India and Peak XV Partners, where they worked with companies including Groww, Razorpay, Honasa, Moglix, Scapia, GoKwik and Atlan Data. Team YS 17828 Stories Thursday December 17, 2026 , 5 min Read Indian Premier League franchises turned this year’s mini auction into a mega spending ...",
-   "image": "https://images.yourstory.com/cs/2/47afd43024ec11ec9ecb9b7afb0df1da/mettlecapitalforDC-1797433800735.jpg",
-   "why": [
-    "Funding",
-    "Large deal (about $335M)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding"
-   ],
-   "rank": 10,
    "must_read": false
   },
   {
@@ -689,24 +664,46 @@
    "tags": [
     "AIF"
    ],
+   "rank": 10,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 86,
+   "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
+   "url": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
+   "date": "2026-12-17",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "Mettle Capital’s founders bring experience from their time at Sequoia Capital India and Peak XV Partners, where they worked with companies including Groww, Razorpay, Honasa, Moglix, Scapia, GoKwik and Atlan Data.",
+   "lead": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026 Mettle Capital’s founders bring experience from their time at Sequoia Capital India and Peak XV Partners, where they worked with companies including Groww, Razorpay, Honasa, Moglix, Scapia, GoKwik and Atlan Data. Team YS 17828 Stories Thursday December 17, 2026 , 5 min Read Indian Premier League franchises turned this year’s mini auction into a mega spending ...",
+   "image": "https://images.yourstory.com/cs/2/47afd43024ec11ec9ecb9b7afb0df1da/mettlecapitalforDC-1797433800735.jpg",
+   "why": [
+    "Funding",
+    "Large deal (about $335M)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding"
+   ],
    "rank": 11,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 8,
-   "priority": 89,
-   "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
-   "date": "2026-12-15",
+   "score": 10,
+   "priority": 83,
+   "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
+   "date": "2026-12-18",
    "source": "RBI",
    "label": "Banking & Rates",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Commercial Banks – Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter referred to as ‘Directions’). 2. On a review of extant instructions on ‘Business Facilitators / Business Correspondents Model’ as contained in Chapter V of the aforesaid ...",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 21, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
    "image": null,
    "why": [
-    "Regulator rulebook change",
-    "Rule change",
+    "Rates and liquidity",
     "Regulator: RBI"
    ],
    "tags": [
@@ -716,117 +713,26 @@
    "must_read": false
   },
   {
-   "desk": "Policy",
+   "desk": "Immigration",
    "score": 8,
-   "priority": 89,
-   "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
-   "date": "2026-12-11",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system. With a view to further enhance the effectiveness of internal grievance redress mechanism at the RE level and bringing greater consistency in complaint ...",
-   "image": null,
+   "priority": 80,
+   "title": "Austria Work Visa Reforms 2026: Red-White-Red Card and 45-Day Employer Switch",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4zektZOGJ6ZnRsNXlBdnowbFNoaDE4QUw4Rk5jaG8yeFRvTWVITGdVTkJTRmhsMUtfRVI0?oc=5",
+   "date": "2026-12-18",
+   "source": "Howl.link",
+   "label": "Austria",
+   "snippet": "Austria work visa reforms explained: Red-White-Red Card eligibility, employer changes, application timelines and family permits.",
+   "lead": "Facebook X Instagram WhatsApp YouTube Search BoldVoices Visa & Immigration Desk Austria Work Visa Reforms 2026: Red-White-Red Card and 45-Day Employer Switch December 18, 2026 · 2:53 pm IST By Hanna Gruber | Correspondent | Vienna, Austria | December 18, 2026 Austria’s immigration reforms, effective 7 August 2026, give eligible international professionals more flexibility when applying for residence and changing jobs. The changes ...",
+   "image": "https://i0.wp.com/boldvoices.in/wp-content/uploads/2026/12/austria-thumbnail.webp?fit=640%2C360&ssl=1",
    "why": [
-    "Regulator rulebook change",
-    "Rule change",
-    "Regulator: RBI"
+    "Affects work visas",
+    "Announces a change"
    ],
    "tags": [
-    "Banking & Rates"
+    "Work visa",
+    "Austria"
    ],
    "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "Men’s Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
-   "url": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/",
-   "date": "2026-12-17",
-   "source": "Inc42",
-   "label": "India · Commerce & D2C",
-   "snippet": "Men’s fashion startup Drip Club has raised $9 Mn (about ₹83 Cr) in a seed funding round at a valuation…",
-   "lead": "Operated by Audacity Club Pvt Ltd, Drip was founded by Akshay Pruthi and Abhay Pruthi. Abhay was a founding team member at CRED, and Akshay previously founded Alora. The startup runs an invite-only shopping app for men, combining clothing discovery with advice on choosing and styling outfits. Users can browse recommendations based on their skin tone and body type, alongside suggestions on pairing clothes. The app also features product ...",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/05/zunroof-funding-social-1.jpeg",
-   "why": [
-    "Funding",
-    "Sizeable deal (about $30M)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding",
-    "Commerce & D2C"
-   ],
-   "rank": 14,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "Mamaearth Parent Honasa Consumer Hits All-Time High After ₹1,636 Cr Block Deal",
-   "url": "https://inc42.com/buzz/mamaearth-parent-honasa-consumer-hits-all-time-high-after-%e2%82%b91636-cr-block-deal/",
-   "date": "2026-12-17",
-   "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "Shares of Mamaearth parent Honasa Consumer rallied 8.29% to hit an all-time high of ₹571.50 apiece on the BSE today,…",
-   "lead": "Honasa Consumer shares jumped 8.29% to an all-time high of ₹571.50 on the BSE after a ₹1,636 Cr block deal The deal gives selling shareholders liquidity, with the ₹1,636 Cr going to them rather than adding fresh capital to Honasa Around 3.19 Cr shares changed hands at ₹512 apiece. The identities of the buyers and sellers were not immediately confirmed",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/01/honasa-ftr.png",
-   "why": [
-    "IPO & Listing",
-    "Large deal (about $172M)"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 15,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation",
-   "url": "https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/",
-   "date": "2026-12-17",
-   "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "Kwality Wall’s (India) Ltd has signed a deal to acquire a 63.7% stake in dessert brand Go Zero’s parent entity SKKY Desserts Private Limited.",
-   "lead": "Kwality Wall’s (India) said that the transaction, which will comprise both primary and secondary share purchase, is expected to close by March 2027 The acquisition will enable Go Zero to tap into KWIL’s distribution network and supply chain capabilities to fuel its next phase of growth Post the acquisition, founder Kiran Shah will continue to lead Go Zero. Meanwhile, the brand is on track to close FY27 with a turnover of ₹200 Cr to ...",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/go-zero-social-1.jpg",
-   "why": [
-    "Funding",
-    "Sizeable deal (about $63M)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding"
-   ],
-   "rank": 16,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "What the India-US trade deal means for Indian businesses; ixigo to acquire controlling stake in Yatra Online",
-   "url": "https://yourstory.com/2026/12/india-us-trade-deal-ixigo-to-acquire-controlling-stake-in-yatra",
-   "date": "2026-12-16",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "India and the US have substantially concluded negotiations on an interim trade agreement, bringing the two countries a step closer to their goal of doubling bilateral trade to $500 billion by 2030.",
-   "lead": "What the India-US trade deal means for Indian businesses; ixigo to acquire controlling stake in Yatra Online India and the US have substantially concluded negotiations on an interim trade agreement, bringing the two countries a step closer to their goal of doubling bilateral trade to $500 billion by 2030. Team YS 17814 Stories Wednesday December 16, 2026 , 5 min Read TVS Motor Company is betting on two-time IPL and WPL champion RCB. It ...",
-   "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Picture114-1797344166363.jpg",
-   "why": [
-    "Acquisition",
-    "Very large figure in headline (about $500,000M: round or valuation)"
-   ],
-   "tags": [
-    "Acquisition"
-   ],
-   "rank": 17,
    "must_read": false
   },
   {
@@ -849,13 +755,194 @@
     "Salary threshold",
     "Germany"
    ],
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 79,
+   "title": "Blume Ventures closes Fund V at Rs 2,400 Cr",
+   "url": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore",
+   "date": "2026-12-18",
+   "source": "YourStory",
+   "label": "India · Fintech",
+   "snippet": "Blume Ventures will invest in startups across the sectors of deeptech, AI, consumer and fintech from Fund V.",
+   "lead": "Blume Ventures closes Fund V at Rs 2,400 Cr Blume Ventures will invest in startups across the sectors of deeptech, AI, consumer and fintech from Fund V. Team YS 17844 Stories Friday December 18, 2026 , 2 min Read Blume Ventures, an early stage venture capital firm, announced the final close of its Fund V at Rs 2,400 crore as it looks to strengthen the bets across the segments of deeptech, AI infrastructure, consumer & SMB and fintech. ...",
+   "image": "https://images.yourstory.com/cs/2/07f6d7f0ed8e11ed819979969b4b51e2/rossb4-1771403746138.png",
+   "why": [
+    "Funding",
+    "Large deal (about $253M)"
+   ],
+   "tags": [
+    "Funding",
+    "Fintech"
+   ],
+   "rank": 15,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 79,
+   "title": "Men’s Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
+   "url": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/",
+   "date": "2026-12-17",
+   "source": "Inc42",
+   "label": "India · Commerce & D2C",
+   "snippet": "Men’s fashion startup Drip Club has raised $9 Mn (about ₹83 Cr) in a seed funding round at a valuation…",
+   "lead": "Operated by Audacity Club Pvt Ltd, Drip was founded by Akshay Pruthi and Abhay Pruthi. Abhay was a founding team member at CRED, and Akshay previously founded Alora. The startup runs an invite-only shopping app for men, combining clothing discovery with advice on choosing and styling outfits. Users can browse recommendations based on their skin tone and body type, alongside suggestions on pairing clothes. The app also features product ...",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/05/zunroof-funding-social-1.jpeg",
+   "why": [
+    "Funding",
+    "Sizeable deal (about $30M)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding",
+    "Commerce & D2C"
+   ],
+   "rank": 16,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 79,
+   "title": "Mamaearth Parent Honasa Consumer Hits All-Time High After ₹1,636 Cr Block Deal",
+   "url": "https://inc42.com/buzz/mamaearth-parent-honasa-consumer-hits-all-time-high-after-%e2%82%b91636-cr-block-deal/",
+   "date": "2026-12-17",
+   "source": "Inc42",
+   "label": "India · Other",
+   "snippet": "Shares of Mamaearth parent Honasa Consumer rallied 8.29% to hit an all-time high of ₹571.50 apiece on the BSE today,…",
+   "lead": "Honasa Consumer shares jumped 8.29% to an all-time high of ₹571.50 on the BSE after a ₹1,636 Cr block deal The deal gives selling shareholders liquidity, with the ₹1,636 Cr going to them rather than adding fresh capital to Honasa Around 3.19 Cr shares changed hands at ₹512 apiece. The identities of the buyers and sellers were not immediately confirmed",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/01/honasa-ftr.png",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $172M)"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 17,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 75,
+   "title": "A big gift for farmers of Uttar Pradesh and Chhattisgarh: Union Minister Shri Shivraj Singh Chouhan approves procurement of over 3 lakh metric tonnes of pulses and oilseeds at MSP",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351620",
+   "date": "2026-12-18",
+   "source": "PIB",
+   "label": "Energy & Power",
+   "snippet": "Union Minister for Agriculture & Farmers' Welfare and Rural Development, Shri Shivraj Singh Chouhan has provided significant relief to farmers in Uttar Pradesh and Chhattisgarh by approving the large-",
+   "lead": "Ministry of Agriculture & Farmers Welfare A big gift for farmers of Uttar Pradesh and Chhattisgarh: Union Minister Shri Shivraj Singh Chouhan approves procurement of over 3 lakh metric tonnes of pulses and oilseeds at MSP A major initiative to increase farmers' income: 2.74 lakh metric tonnes of Urad in UP and Moong, Tur and Groundnut in Chhattisgarh to be procured at MSP - Shri Shivraj Singh Chouhan Relief from distress sales: Union ...",
+   "image": null,
+   "why": [
+    "Subsidy or incentive"
+   ],
+   "tags": [
+    "Energy & Power"
+   ],
    "rank": 18,
    "must_read": false
   },
   {
    "desk": "Policy",
+   "score": 9,
+   "priority": 75,
+   "title": "Review of Periodic Reporting format for Credit Rating Agencies",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
+   "date": "2026-12-15",
+   "source": "SEBI",
+   "label": "Markets & Regulation",
+   "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Touches financial markets",
+    "Regulator: SEBI"
+   ],
+   "tags": [
+    "Markets & Regulation"
+   ],
+   "rank": 19,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
    "score": 7,
-   "priority": 78,
+   "priority": 70,
+   "title": "France drops plans for steep rises in residency card and citizenship application fees",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWhDSXhubnpkcFhpMGwzTVZaZXhzRXkzN3hyY0F2UEhOSGsydUFCYUNXUHJ5bGZzZGZfZHpUUERGYUhMazlGMkJSM2VIX1RpLTlHSGRVX3phVWVQWmVLczZJVEVpRzNGb2x1U0FhV2htZTIzbGJMeXVJamZDUmNNUHhScVFnZUlmWmNINVZqd0tqQng2aGNkblBYLU8tY251UkMzdG16NkFtVUZFcDZ4cnU5bk1EU3E4X0FlOW5JbGtpSWl0aERPZDh2OHJHR3VhVGxsRXRzaUt4dHdncFhZLTNqTVY?oc=5",
+   "date": "2026-12-18",
+   "source": "The Connexion",
+   "label": "France",
+   "snippet": "Plan would have doubled or quadrupled cost of some applications",
+   "lead": "Amendment to double or quadruple fees removed from final text of 2027 budget Fees will remain at current levels, set in May 2026 BalkansCat/Shutterstock Zane Lilley Zane Lilley Editorial Team - The Connexion Published Friday 18 December 2026 - 12:02 Modified Friday 18 December 2026 - 14:27 Make us preferred on Google Plans to double residency card application fees – and quadruple citizenship fees – have not been included in the final ...",
+   "image": "https://image.connexionfrance.com/836681.jpg?imageId=836681&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=600",
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "France"
+   ],
+   "rank": 20,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 8,
+   "priority": 67,
+   "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
+   "date": "2026-12-15",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Commercial Banks – Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter referred to as ‘Directions’). 2. On a review of extant instructions on ‘Business Facilitators / Business Correspondents Model’ as contained in Chapter V of the aforesaid ...",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 21,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 8,
+   "priority": 67,
+   "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+   "date": "2026-12-11",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system. With a view to further enhance the effectiveness of internal grievance redress mechanism at the RE level and bringing greater consistency in complaint ...",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 22,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 7,
+   "priority": 58,
    "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 18, 2026",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
    "date": "2026-12-17",
@@ -870,95 +957,6 @@
    ],
    "tags": [
     "Banking & Rates"
-   ],
-   "rank": 19,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 7,
-   "priority": 78,
-   "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204",
-   "date": "2026-12-16",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "",
-   "image": null,
-   "why": [
-    "New law or act",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 20,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 7,
-   "priority": 78,
-   "title": "India and Israel Conclude Third Round of FTA Negotiations in Jerusalem",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348402",
-   "date": "2026-12-11",
-   "source": "PIB",
-   "label": "Tax, Duties & Trade",
-   "snippet": "India and Israel have successfully concluded the third round of negotiations for the bilateral Free Trade Agreement (FTA), held in Jerusalem, Israel, from 6 to 9 December 2026. The negotiations are be",
-   "lead": "Ministry of Commerce & Industry India and Israel Conclude Third Round of FTA Negotiations in Jerusalem Posted On: 11 DEC 2026 4:58PM by PIB Delhi India and Israel have successfully concluded the third round of negotiations for the bilateral Free Trade Agreement (FTA), held in Jerusalem, Israel, from 6 to 9 December 2026. The negotiations are being conducted within the framework of the Terms of Reference for the FTA signed by the two ...",
-   "image": null,
-   "why": [
-    "Trade agreement",
-    "Commerce"
-   ],
-   "tags": [
-    "Tax, Duties & Trade"
-   ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 70,
-   "title": "New Zealand investment and business routes to be suspended for permanent residence; effective 2027",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOM1Y1MEw5dmxqcGJ6c05OYUxUWGx5NU15M2pGUlFwMnd6dTB1a1dDMDg5WmhkT2FaelI0Q2NPeEpHOVc3aEJxejgzU1JkQlBzaU1yOUFhaEVIWl84MDVadE83QjN0ZHlGNE0zMk95ZnM5OG9KaFpuaEpsb2hGZzgxZzdqSnh6TW1jY1JaX3dST3VRSzZValBvXzIyTG9GQWFxUno3ZXlpSFZNMUxvQUlvMzNDM0c2QmtDZ0JvVWc0UFIxMlhwaWRqcExDQzNGcjlOQlJBZVZySjVQYlU5TWFlV21aWm1tWWJGcnNiNW5LN3MxV05NLW4yV0RVaGZhOFHSAYQCQVVfeXFMUElEOFBEcFFXS25qQ1MzWndTV0ZpVjZaMWNoeXZwN2RRdzF2Z1ZFNjVMYmllMUlSUGJUVk1IWHVOZXpQRDBsc0Z1Rk04RzdkRl9mUmxYMTBUS3RWcTdHcndsb2E3NXBzSC1NN21HSmpaNk1pcFRUSlhuTElYRWRLaldOcmlpbFlUR2FrbDBIZGhiVzI1U21aSWQyNlBqbGZVLWNXdUVsRG9Fb2poQXIxVVgzLVBmX2k5YkV1aENlSFRrcmpHSHl3UlRLMGZMaHN1VXFTQkx1TENVZ2xpb2FqOTZwTFhUUDdXSXloYTRJUjExYl9ZcTZLaWRsOFRYeHBzRW9sVGM?oc=5",
-   "date": "2026-12-17",
-   "source": "The Economic Times",
-   "label": "New Zealand",
-   "snippet": "New Zealand will suspend two pathways for demonstrating commitment to the country when applying for a Permanent Resident Visa from May 30, 2027. Applicants will no longer be able to use a NZD 1 million investment held for at least two years or ownership of a qualifying New Zealand business to meet the requirement. Immigration New Zealand ",
-   "lead": "",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-922484,resizemode-75,msid-136812168/nri/latest-updates/new-zealand-investment-and-business-routes-to-be-suspended-for-permanent-residence-effective-2027.jpg",
-   "why": [
-    "Affects permanent residence"
-   ],
-   "tags": [
-    "PR / Settlement",
-    "New Zealand"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 70,
-   "title": "Seychelles visa waiver for South Korea’s official passports ready",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzbG9GN2JEWTIzejVrb3oyYnVSekpIcF9WMTR0dWh0VGRRUndNSjhKUDdUdEt0THBDVGo4Q3dYdW5YYnA2VTRxVGxJN21TbVk2U0FLMjVyWjZTdEFWTTZma1Z6S3JYd1JQUnhad0kxY1Y?oc=5",
-   "date": "2026-12-15",
-   "source": "DNE Africa",
-   "label": "South Korea",
-   "snippet": "Seychelles visa waiver with South Korea for diplomatic and official passports is ready to sign, President Herminie said as Korea's new ambassador arrived.",
-   "lead": "A Seychelles visa waiver with South Korea for holders of diplomatic and official passports is ready to sign, President Patrick Herminie said at State House in Victoria on Tuesday 15 December. The Seychelles visa waiver was announced as Herminie received the credentials of Koo Hong-seok, Korea’s new ambassador, in the year the two countries mark 50 years of diplomatic relations. The agreement covers diplomatic and official passports ...",
-   "image": "https://africa.dailynewsegypt.com/wp-content/uploads/2026/12/seychelles-korea.jpg",
-   "why": [
-    "Affects citizenship",
-    "Major story (10 headlines that day)"
-   ],
-   "tags": [
-    "Citizenship",
-    "South Korea"
    ],
    "rank": 23,
    "must_read": false
