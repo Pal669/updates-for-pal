@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 23:27 IST",
+ "updated": "2026-12-19 00:27 IST",
  "notes": [],
  "nse_stamp": "18-Dec-2026 15:40",
  "indices": [
@@ -443,7 +443,7 @@
   }
  ],
  "periods": {
-  "previousDay": "18-Dec-2026",
+  "previousDay": "17-Dec-2026",
   "oneWeekAgo": "11-Dec-2026",
   "oneMonthAgo": "17-Nov-2026",
   "oneYearAgo": "17-Dec-2025"
@@ -464,24 +464,24 @@
  "global": [
   {
    "name": "S&P 500",
-   "value": 7286.0,
+   "value": 7296.0,
    "dp": 0,
-   "d1": 1.24,
-   "w1": 3.11,
-   "m1": -0.51,
-   "y1": 7.55,
-   "asof": "18 Dec 2026 23:27 IST",
+   "d1": 1.38,
+   "w1": 3.25,
+   "m1": -0.38,
+   "y1": 7.69,
+   "asof": "19 Dec 2026 00:27 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "Nasdaq Composite",
-   "value": 24730.0,
+   "value": 24778.0,
    "dp": 0,
-   "d1": 1.27,
-   "w1": 4.84,
-   "m1": 1.23,
-   "y1": 7.49,
-   "asof": "18 Dec 2026 23:27 IST",
+   "d1": 1.47,
+   "w1": 5.05,
+   "m1": 1.43,
+   "y1": 7.7,
+   "asof": "19 Dec 2026 00:27 IST",
    "source": "Yahoo Finance"
   },
   {
@@ -543,26 +543,26 @@
  "rates_fx": [
   {
    "name": "US 10-year yield (%)",
-   "value": 4.979,
+   "value": 4.981,
    "dp": 3,
    "unit": "bp",
-   "d1": 0.8,
-   "w1": 9.6,
-   "m1": -8.7,
-   "y1": 86.3,
-   "asof": "18 Dec 2026 23:12 IST",
+   "d1": 1.0,
+   "w1": 9.8,
+   "m1": -8.5,
+   "y1": 86.5,
+   "asof": "19 Dec 2026 00:12 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "US 5-year yield (%)",
-   "value": 4.816,
+   "value": 4.818,
    "dp": 3,
    "unit": "bp",
-   "d1": 1.1,
-   "w1": 8.2,
-   "m1": -6.8,
-   "y1": 115.6,
-   "asof": "18 Dec 2026 23:12 IST",
+   "d1": 1.3,
+   "w1": 8.4,
+   "m1": -6.6,
+   "y1": 115.8,
+   "asof": "19 Dec 2026 00:12 IST",
    "source": "Yahoo Finance"
   },
   {
@@ -574,18 +574,18 @@
    "w1": 4.2,
    "m1": 14.2,
    "y1": 76.5,
-   "asof": "18 Dec 2026 23:12 IST",
+   "asof": "19 Dec 2026 00:12 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "US Dollar Index",
    "value": 106.29,
    "dp": 2,
-   "d1": 0.22,
+   "d1": 0.23,
    "w1": 0.74,
    "m1": 2.34,
-   "y1": 7.98,
-   "asof": "18 Dec 2026 23:17 IST",
+   "y1": 7.99,
+   "asof": "19 Dec 2026 00:17 IST",
    "source": "Yahoo Finance"
   },
   {
@@ -596,75 +596,75 @@
    "w1": -0.49,
    "m1": -1.26,
    "y1": 2.08,
-   "asof": "18 Dec 2026 20:53 IST",
+   "asof": "19 Dec 2026 00:07 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "EUR/INR",
-   "value": 98.55,
+   "value": 98.63,
    "dp": 2,
-   "d1": 0.35,
-   "w1": -1.16,
-   "m1": -4.02,
-   "y1": -7.1,
-   "asof": "18 Dec 2026 21:20 IST",
+   "d1": 0.43,
+   "w1": -1.08,
+   "m1": -3.94,
+   "y1": -7.02,
+   "asof": "19 Dec 2026 00:25 IST",
    "source": "Yahoo Finance"
   }
  ],
  "commodities": [
   {
    "name": "Gold (USD/oz)",
-   "value": 3673.4,
+   "value": 3674.1,
    "dp": 2,
-   "d1": -1.64,
-   "w1": -1.88,
-   "m1": -1.83,
-   "y1": -15.83,
-   "asof": "18 Dec 2026 23:17 IST",
+   "d1": -1.62,
+   "w1": -1.86,
+   "m1": -1.81,
+   "y1": -15.82,
+   "asof": "19 Dec 2026 00:17 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "Silver (USD/oz)",
-   "value": 43.15,
+   "value": 43.04,
    "dp": 2,
-   "d1": -0.41,
-   "w1": -0.34,
-   "m1": -4.12,
-   "y1": -33.2,
-   "asof": "18 Dec 2026 23:17 IST",
+   "d1": -0.65,
+   "w1": -0.58,
+   "m1": -4.35,
+   "y1": -33.37,
+   "asof": "19 Dec 2026 00:17 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "Brent crude (USD/bbl)",
-   "value": 88.14,
+   "value": 88.09,
    "dp": 2,
-   "d1": -1.7,
-   "w1": 3.98,
-   "m1": -4.14,
-   "y1": 47.34,
-   "asof": "18 Dec 2026 23:17 IST",
+   "d1": -1.75,
+   "w1": 3.92,
+   "m1": -4.2,
+   "y1": 47.26,
+   "asof": "19 Dec 2026 00:16 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "WTI crude (USD/bbl)",
-   "value": 81.14,
+   "value": 81.15,
    "dp": 2,
-   "d1": -0.45,
-   "w1": 5.1,
-   "m1": -2.55,
-   "y1": 44.51,
-   "asof": "18 Dec 2026 23:17 IST",
+   "d1": -0.44,
+   "w1": 5.12,
+   "m1": -2.53,
+   "y1": 44.52,
+   "asof": "19 Dec 2026 00:17 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "Copper (USD/lb)",
-   "value": 5.452,
+   "value": 5.464,
    "dp": 3,
-   "d1": 0.75,
-   "w1": 1.17,
-   "m1": -3.67,
-   "y1": 1.59,
-   "asof": "18 Dec 2026 23:17 IST",
+   "d1": 0.97,
+   "w1": 1.39,
+   "m1": -3.45,
+   "y1": 1.82,
+   "asof": "19 Dec 2026 00:16 IST",
    "source": "Yahoo Finance"
   },
   {
@@ -690,7 +690,7 @@
    "source": "Yahoo Finance"
   }
  ],
- "gold_silver_ratio": 85.13,
+ "gold_silver_ratio": 85.36,
  "reits": [
   {
    "name": "Embassy Office Parks REIT",
