@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-18",
- "built": "2026-12-18 22:02 IST",
+ "edition": "2026-12-19",
+ "built": "2026-12-19 02:24 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,15 +12,15 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25729.0,
-   "change_pct": 0.27,
+   "value": 25660.0,
+   "change_pct": -0.03,
    "asof": "18 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 83912.0,
-   "change_pct": 0.39,
+   "value": 83587.0,
+   "change_pct": 0.06,
    "asof": "18 Dec 15:42 IST"
   },
   {
@@ -28,104 +28,64 @@
    "dp": 2,
    "value": 92.29,
    "change_pct": 0.22,
-   "asof": "18 Dec 20:53 IST"
+   "asof": "19 Dec 01:20 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 87.85,
-   "change_pct": -2.02,
-   "asof": "18 Dec 21:52 IST"
+   "value": 88.07,
+   "change_pct": -1.77,
+   "asof": "19 Dec 02:10 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3666.0,
-   "change_pct": -1.84,
-   "asof": "18 Dec 21:52 IST"
+   "value": 3672.0,
+   "change_pct": -1.68,
+   "asof": "19 Dec 02:14 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
    "value": 4.98,
-   "change_pct": 0.2,
-   "asof": "18 Dec 21:47 IST"
+   "change_pct": 0.16,
+   "asof": "19 Dec 01:29 IST"
   }
  ],
  "features": {
   "startup_file": {
-   "company": "Curefoods and Rebel Foods",
-   "tagline": "Cloud-kitchen and restaurant-brand operators",
-   "what": "Curefoods runs brands such as EatFit, Nomad Pizza, Sharief Bhai Biryani, CakeZone, Frozen Bottle and Krispy Kreme (India rights acquired last year), with 500+ kitchens in 70 cities. Rebel Foods runs Faasos, Behrouz Biryani, Oven Story, Sweet Truth and 20+ other brands across 10 countries.",
+   "company": "Angle Health",
+   "tagline": "US health-insurance startup for small businesses (YC winter 2020)",
+   "what": "AI-powered platform that helps small businesses choose and manage 'level-funded' health plans, integrating with payroll and HR systems. Level-funded sits between fully insured (carrier bears all risk, higher and predictable cost) and self-funded (employer bears cost, unpredictable): the business makes predictable payments, is insured against unusually high costs, and may get a share of the surplus back if claims stay low.",
    "how": [
-    "Both report 'operating revenue' from operating cloud kitchens and restaurant chains, i.e. selling food under their own brands.",
-    "The article gives no split between delivery, dine-in or other channels."
+    "The article does not say how Angle itself earns its revenue.",
+    "It says the startup serves 5,000+ businesses and is profitable."
    ],
-   "watch": "Growth is above 20% but both still lose money. Rebel is narrowing losses; Curefoods' loss grew in absolute terms.",
-   "sector": "Commerce & D2C",
-   "region": "India",
-   "url": "https://economictimes.indiatimes.com/tech/technology/curefoods-revenue-grows-23-yoy-rebel-foods-revenue-up-20/articleshow/134338278.cms"
+   "watch": "A profitable, non-'AI agent' company raising a large Series C is unusual per TechCrunch. The tender offer is liquidity for staff, not money into the company.",
+   "sector": "Fintech",
+   "region": "Global",
+   "url": "https://techcrunch.com/2026/09/18/y-combinator-insurance-tech-alum-angle-health-hits-2-7b-valuation/"
   },
   "country": {
-   "id": "austria",
-   "name": "Austria",
-   "trend": "Stable but strict",
-   "pr": "Red-White-Red Card Plus after about 21 months (no longer tied to one employer). EU permanent residence after 5 years of continuous legal residence.",
-   "citizenship": "10 years standard, 6 years for well-integrated applicants (B2 German, volunteering or professional achievement). Needs B2 German, self-sufficiency and, in general, renunciation of prior citizenship (sources conflict on exceptions; India requires renunciation anyway).",
-   "pro": "Card Plus after about 21 months removes employer dependence.",
-   "con": "Citizenship takes 10 years (6 if well integrated) and needs B2 German.",
-   "watch": "Annual Red-White-Red quota"
+   "id": "norway",
+   "name": "Norway",
+   "trend": "Stable",
+   "pr": "Permanent residence after 3 years (fee NOK 4,000), requiring an oral Norwegian test at A2, a social studies test and self-support.",
+   "citizenship": "7 years of total residence (within the last 10), PR, Norwegian and social studies tests, clean record. Norway allows dual citizenship (general knowledge).",
+   "pro": "Fastest PR among the Nordic countries here: 3 years.",
+   "con": "Job offer required before applying; no job-seeker route.",
+   "watch": "Salary-floor updates"
   }
  },
  "desks": {
   "Policy": {
    "total": 546,
-   "new_today": 7,
+   "new_today": 0,
    "items": [
     {
      "desk": "Policy",
-     "score": 7,
-     "priority": 58,
-     "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204",
-     "date": "2026-12-16",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "",
-     "image": null,
-     "why": [
-      "New law or act",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 7,
-     "priority": 58,
-     "title": "India and Israel Conclude Third Round of FTA Negotiations in Jerusalem",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348402",
-     "date": "2026-12-11",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "India and Israel have successfully concluded the third round of negotiations for the bilateral Free Trade Agreement (FTA), held in Jerusalem, Israel, from 6 to 9 December 2026. The negotiations are be",
-     "lead": "Ministry of Commerce & Industry India and Israel Conclude Third Round of FTA Negotiations in Jerusalem Posted On: 11 DEC 2026 4:58PM by PIB Delhi India and Israel have successfully concluded the third round of negotiations for the bilateral Free Trade Agreement (FTA), held in Jerusalem, Israel, from 6 to 9 December 2026. The negotiations are being conducted within the framework of the Terms of Reference for the FTA signed by the two ...",
-     "image": null,
-     "why": [
-      "Trade agreement",
-      "Commerce"
-     ],
-     "tags": [
-      "Tax, Duties & Trade"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 6,
-     "priority": 50,
+     "score": 5,
+     "priority": 45,
      "title": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351143",
      "date": "2026-12-17",
@@ -145,32 +105,72 @@
     {
      "desk": "Policy",
      "score": 5,
-     "priority": 42,
-     "title": "PM-SETU Approves ₹200 Crore Investment Plan for Bharuch–Ankleshwar ITI Cluster in Gujarat",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351317",
-     "date": "2026-12-18",
+     "priority": 45,
+     "title": "U.S. to Continue Preferential Tariff-Free Access for Indias Generic Drugs and Pharmaceutical Ingredients",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349942",
+     "date": "2026-12-15",
      "source": "PIB",
-     "label": "Labour & Social",
-     "snippet": "The 8th National Steering Committee (NSC) meeting of the Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU) was held under the chairpersonship of Smt. Debashree M",
-     "lead": "Ministry of Skill Development and Entrepreneurship PM-SETU Approves ₹200 Crore Investment Plan for Bharuch–Ankleshwar ITI Cluster in Gujarat Total approved investment under PM-SETU reaches ₹5,655 crore across 24 ITI clusters Posted On: 18 DEC 2026 1:29PM by PIB Delhi The 8th National Steering Committee (NSC) meeting of the Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU) was held under the ...",
+     "label": "Tax, Duties & Trade",
+     "snippet": "India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade Agreement, marking a significant milestone in the ongoing negotiations towards a broader Indi",
+     "lead": "Ministry of Chemicals and Fertilizers : Department of Pharmaceuticals U.S. to Continue Preferential Tariff-Free Access for India's Generic Drugs and Pharmaceutical Ingredients India–U.S. Interim Trade Agreement to Deepen Bilateral Economic Cooperation and Expand Market Opportunities Posted On: 15 DEC 2026 6:30PM by PIB Delhi India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade ...",
      "image": null,
      "why": [
-      "High on the desk's ranking"
+      "Duty or tariff change"
      ],
      "tags": [
-      "Labour & Social"
+      "Tax, Duties & Trade"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 5,
+     "priority": 45,
+     "title": "India–United States Interim Bilateral Trade Agreement",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349658",
+     "date": "2026-12-15",
+     "source": "PIB",
+     "label": "Tax, Duties & Trade",
+     "snippet": "India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade Agreement, marking a significant step forward in the India–U.S. Bilateral Trade Agreement. Th",
+     "lead": "Ministry of Commerce & Industry India–United States Interim Bilateral Trade Agreement Posted On: 15 DEC 2026 2:52AM by PIB Delhi India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade Agreement, marking a significant step forward in the India–U.S. Bilateral Trade Agreement. The Agreement is designed to open new opportunities for Indian MSMEs, entrepreneurs, skilled workers, farmers ...",
+     "image": null,
+     "why": [
+      "Trade agreement",
+      "Commerce"
+     ],
+     "tags": [
+      "Tax, Duties & Trade"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 5,
+     "priority": 45,
+     "title": "India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348984",
+     "date": "2026-12-13",
+     "source": "PIB",
+     "label": "Tax, Duties & Trade",
+     "snippet": "Prime Minister of Canada Mr. Mark Carney and Prime Minister of India Shri Narendra Modi today welcomed the successful conclusion of negotiations for the India-Canada Comprehensive Economic Partnership",
+     "lead": "Ministry of Commerce & Industry India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA) India-Canada CEPA to Support Shared Bilateral Trade Target of CAD 70 Billion (INR 4.65 lakh crore) by 2030 CEPA to Expand Market Access Across Manufacturing, Agriculture, Labour-Intensive Sectors, Energy, Critical Minerals and Industrial Goods, While Safeguarding Sensitive Areas and Strengthening ...",
+     "image": null,
+     "why": [
+      "Trade agreement",
+      "Commerce"
+     ],
+     "tags": [
+      "Tax, Duties & Trade"
      ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 33,
+   "new_today": 2,
    "items": [
     {
      "desk": "Startups",
-     "score": 11,
-     "priority": 79,
+     "score": 10,
+     "priority": 77,
      "title": "Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation",
      "url": "https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/",
      "date": "2026-12-17",
@@ -190,8 +190,8 @@
     },
     {
      "desk": "Startups",
-     "score": 11,
-     "priority": 79,
+     "score": 10,
+     "priority": 77,
      "title": "What the India-US trade deal means for Indian businesses; ixigo to acquire controlling stake in Yatra Online",
      "url": "https://yourstory.com/2026/12/india-us-trade-deal-ixigo-to-acquire-controlling-stake-in-yatra",
      "date": "2026-12-16",
@@ -210,8 +210,8 @@
     },
     {
      "desk": "Startups",
-     "score": 11,
-     "priority": 79,
+     "score": 10,
+     "priority": 77,
      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
      "date": "2026-12-16",
@@ -231,35 +231,55 @@
     },
     {
      "desk": "Startups",
-     "score": 11,
-     "priority": 79,
-     "title": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40%",
-     "url": "https://yourstory.com/2026/12/navi-ipo-sachin-bansal-firmly-in-control",
-     "date": "2026-12-12",
-     "source": "YourStory",
-     "label": "India · Other",
-     "snippet": "Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue.",
-     "lead": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40% Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue. Team YS 17781 Stories Saturday December 12, 2026 , 5 min Read Sachin Bansal held just 5.5% of Flipkart when he sold his entire stake to Walmart in ...",
-     "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/NewPPTTemplates-2026Dec13-1796996539759.png",
+     "score": 10,
+     "priority": 77,
+     "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+     "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+     "date": "2026-12-15",
+     "source": "TechCrunch",
+     "label": "Global · Other",
+     "snippet": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+     "lead": "ClickHouse, a startup that offers a database and other data infrastructure for AI agents, announced that it raised a $500 million Series E at a $25 billion valuation led by Growth Equity at Goldman Sachs Alternatives. The startup had previously raised a $400 million Series D at a $15 billion valuation in January, led by Dragoneer. ClickHouse offers a managed Postgres database service, as well as observability and security services. The ...",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-5.53.09-AM.png?resize=1200,788",
      "why": [
-      "IPO & Listing",
-      "Large deal (about $316M)",
+      "Funding",
+      "Very large figure in headline (about $25,000M: round or valuation)",
       "Valuation, listing or profitability signal"
      ],
      "tags": [
-      "IPO & Listing"
+      "Funding"
      ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 14,
+   "new_today": 0,
    "items": [
     {
      "desk": "Immigration",
-     "score": 7,
-     "priority": 70,
+     "score": 6,
+     "priority": 67,
+     "title": "France drops plans for steep rises in residency card and citizenship application fees",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWhDSXhubnpkcFhpMGwzTVZaZXhzRXkzN3hyY0F2UEhOSGsydUFCYUNXUHJ5bGZzZGZfZHpUUERGYUhMazlGMkJSM2VIX1RpLTlHSGRVX3phVWVQWmVLczZJVEVpRzNGb2x1U0FhV2htZTIzbGJMeXVJamZDUmNNUHhScVFnZUlmWmNINVZqd0tqQng2aGNkblBYLU8tY251UkMzdG16NkFtVUZFcDZ4cnU5bk1EU3E4X0FlOW5JbGtpSWl0aERPZDh2OHJHR3VhVGxsRXRzaUt4dHdncFhZLTNqTVY?oc=5",
+     "date": "2026-12-18",
+     "source": "The Connexion",
+     "label": "France",
+     "snippet": "Plan would have doubled or quadrupled cost of some applications",
+     "lead": "Amendment to double or quadruple fees removed from final text of 2027 budget Fees will remain at current levels, set in May 2026 BalkansCat/Shutterstock Zane Lilley Zane Lilley Editorial Team - The Connexion Published Friday 18 December 2026 - 12:02 Modified Friday 18 December 2026 - 14:27 Make us preferred on Google Plans to double residency card application fees – and quadruple citizenship fees – have not been included in the final ...",
+     "image": "https://image.connexionfrance.com/836681.jpg?imageId=836681&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=600",
+     "why": [
+      "Affects citizenship"
+     ],
+     "tags": [
+      "Citizenship",
+      "France"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 67,
      "title": "New Zealand investment and business routes to be suspended for permanent residence; effective 2027",
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOM1Y1MEw5dmxqcGJ6c05OYUxUWGx5NU15M2pGUlFwMnd6dTB1a1dDMDg5WmhkT2FaelI0Q2NPeEpHOVc3aEJxejgzU1JkQlBzaU1yOUFhaEVIWl84MDVadE83QjN0ZHlGNE0zMk95ZnM5OG9KaFpuaEpsb2hGZzgxZzdqSnh6TW1jY1JaX3dST3VRSzZValBvXzIyTG9GQWFxUno3ZXlpSFZNMUxvQUlvMzNDM0c2QmtDZ0JvVWc0UFIxMlhwaWRqcExDQzNGcjlOQlJBZVZySjVQYlU5TWFlV21aWm1tWWJGcnNiNW5LN3MxV05NLW4yV0RVaGZhOFHSAYQCQVVfeXFMUElEOFBEcFFXS25qQ1MzWndTV0ZpVjZaMWNoeXZwN2RRdzF2Z1ZFNjVMYmllMUlSUGJUVk1IWHVOZXpQRDBsc0Z1Rk04RzdkRl9mUmxYMTBUS3RWcTdHcndsb2E3NXBzSC1NN21HSmpaNk1pcFRUSlhuTElYRWRLaldOcmlpbFlUR2FrbDBIZGhiVzI1U21aSWQyNlBqbGZVLWNXdUVsRG9Fb2poQXIxVVgzLVBmX2k5YkV1aENlSFRrcmpHSHl3UlRLMGZMaHN1VXFTQkx1TENVZ2xpb2FqOTZwTFhUUDdXSXloYTRJUjExYl9ZcTZLaWRsOFRYeHBzRW9sVGM?oc=5",
      "date": "2026-12-17",
@@ -278,29 +298,8 @@
     },
     {
      "desk": "Immigration",
-     "score": 7,
-     "priority": 70,
-     "title": "Seychelles visa waiver for South Korea’s official passports ready",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzbG9GN2JEWTIzejVrb3oyYnVSekpIcF9WMTR0dWh0VGRRUndNSjhKUDdUdEt0THBDVGo4Q3dYdW5YYnA2VTRxVGxJN21TbVk2U0FLMjVyWjZTdEFWTTZma1Z6S3JYd1JQUnhad0kxY1Y?oc=5",
-     "date": "2026-12-15",
-     "source": "DNE Africa",
-     "label": "South Korea",
-     "snippet": "Seychelles visa waiver with South Korea for diplomatic and official passports is ready to sign, President Herminie said as Korea's new ambassador arrived.",
-     "lead": "A Seychelles visa waiver with South Korea for holders of diplomatic and official passports is ready to sign, President Patrick Herminie said at State House in Victoria on Tuesday 15 December. The Seychelles visa waiver was announced as Herminie received the credentials of Koo Hong-seok, Korea’s new ambassador, in the year the two countries mark 50 years of diplomatic relations. The agreement covers diplomatic and official passports ...",
-     "image": "https://africa.dailynewsegypt.com/wp-content/uploads/2026/12/seychelles-korea.jpg",
-     "why": [
-      "Affects citizenship",
-      "Major story (10 headlines that day)"
-     ],
-     "tags": [
-      "Citizenship",
-      "South Korea"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 60,
+     "score": 5,
+     "priority": 56,
      "title": "Denmark Opens New Work Visa Route for Citizens of 16 Countries in 2027, With KSh 6.6m Minimum Salary",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaVMxdGJ2U3V6aXl3TVZfYTFOSEZTTURvdGpUZnFjX29jSGJDODNQSDZ6aHhyY09aT3VfdXdGb1VEREpJOERoci1CSk8wMElVMXoyTmx5NFVnVWt0X09UTC1zZGlETWtWVFdkOHoxbThqUUJvNDQ2OXVJcGlqVExOblVnTWFQbWNISWFETGFEVHY0SnNtejIwRF9wZ2dMZ0lNNGE4TXp1dUZBU01DT0ZvQzJDZGtUSXkzUUN5d1BidXRLUQ?oc=5",
      "date": "2026-12-18",
@@ -319,8 +318,8 @@
     },
     {
      "desk": "Immigration",
-     "score": 6,
-     "priority": 60,
+     "score": 5,
+     "priority": 56,
      "title": "103 People Obtain Dutch Citizenship During Kingdom Day Naturalization Ceremonies in Curaçao",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQlZiX3l1MnBNb3lobUtFUXl4SEZ5d2dLM01Oek1jd2lxaVZ3WjlidExvMmxRWndWZlBET1ZJd25Yc1ZDRHZaMnkzQ3NfRHh5WnBxbTFsRDhYOS11UXBycXA0OXcxbW5LUldSenZtUjZoRkZ3Z1k1R1VuWF9USE03dS1vaTJRaFRpSDBBc0hXYjdpUkV1ZU5OUnlJWUtTRmdtNlpnTHB4c1ctMUVQdFJhYXZkZWs0cy00RmhnNVBkQkQtMkpVcWpDejFFSmllX25M?oc=5",
      "date": "2026-12-17",
@@ -341,54 +340,12 @@
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 3,
+   "new_today": 1,
    "items": [
     {
      "desk": "Advisory",
      "score": 10,
-     "priority": 91,
-     "title": "SEBI Prescribes Framework For Issuance Of Depository Receipts On Units Of InvITs And REITs",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTC1PdTRURlpxVVNnaHVmZkNzalZsOEMxejlTdWZJc3hqME4zbVB1VTdrOEV5LUFVVnRPcXJqMmZMaUdlZ3JuWlc4TXl5NjZudGQ5b1VHbEhkTDNtdDc3MlNlRk9jOXdheE9oWlNLbWdkWEdZYnpGUmZOT3hEMlc0QmlELXFUZVZndndtNEVmMEZ6b2FXMmJnbW1yOFBtcUlCM2VVNl8yeG5WOEM1WG5jQlpEdXZDWkxtT19RS3BxZGJ1b1l4SkM1ZHJ5amtBSy02N3hVY3hqajFFcU9SckZwVVRfTXJ1ZVNyM3c?oc=5",
-     "date": "2026-12-17",
-     "source": "Legal 500",
-     "label": "REITs & InvITs",
-     "snippet": "The Securities and Exchange Board of India has introduced a comprehensive framework enabling Infrastructure Investment Trusts and Real Estate Investment Trusts…",
-     "lead": "",
-     "image": "https://www.legal500.com/intelligence-og-16x9.png",
-     "why": [
-      "REIT / InvIT news",
-      "Regulator: SEBI or RBI",
-      "Rule or framework change"
-     ],
-     "tags": [
-      "REITs & InvITs"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 10,
-     "priority": 91,
-     "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
-     "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
-     "date": "2026-12-17",
-     "source": "Economic Times",
-     "label": "Debt & Bonds",
-     "snippet": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could expand India’s import bill, pressure the rupee and fuel inflation. November inflation was 6.17%, above the RBI’s tolerance band for a second mo",
-     "lead": "Listen Indian government bonds declined early Thursday as fresh geopolitical tensions in the Middle East pushed up oil prices, stoking inflation concerns. India's benchmark 6.94% 2036 bond yield was at 7.2355% as of 0950 IST, after ending Wednesday at 7.2115%. Yields move inversely to prices. Bonds Corner Powered By RBI swaps near-term bonds worth Rs 1.25 lakh crore The Reserve Bank held a bond switch auction on Wednesday, involving ...",
-     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-55564,resizemode-75,msid-136810686/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries.jpg",
-     "why": [
-      "Global macro driver",
-      "Sharp market move",
-      "Also covered by 2 other outlet(s)"
-     ],
-     "tags": [
-      "Debt & Bonds"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 10,
-     "priority": 91,
+     "priority": 77,
      "title": "Sebi rationalises remuneration disclosure norms for mutual funds' executives",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQzB3VFNMZS1rMlFqWDBVZmhLVXpzUUxROGlpSEFuSnlyaEJZaXRLLWU2TmZ1WWhESzNwZTNGTm1CNExHWllZU1FTWGNRa00tbjc4cXpyOTV0bzg5Z0pCeHdUUkJ2SVJDY1ZVM2RaQTAyNl9PYmV2NmFUQ2xPN0x2MEhJbGNlRlFBOWNtallfU3lUXzZlV09tM3FsSHExVWtiVnk0MmNCNDk3RVNqcFNfSkcxRVNEUmVVaHd5czE4aHhKZVRPRjkyOU5wYy1wc21PMlNkM21qb9IB3AFBVV95cUxOSGRzeWZ6NEswa041cDJXYjV5VnFwTWYwb1ZudTZSQmh1QlAxQmMwbkFlWVhhMEhTbXdCVjEwUWFiWEZVdzY2aXBNeE1JTHJwVWRkNHJKS2xCV0xodWRmVjJWVURldG1EUnBYWmwxZWFfSXZNTDNUcWNvTW9pQ21XS3RZWnpYZ1JXUzVPTmV1alQtN0RJMmJ0YlhWaFJvOHhFRzBJRXdCT0VPWVJpT1ZhdTBlYmQ1VnZUNjktcklEOGh0RmlSRzhGcFljSEJuVUk3WEtmY1FTVjBncmlk?oc=5",
      "date": "2026-12-15",
@@ -409,22 +366,61 @@
     {
      "desk": "Advisory",
      "score": 9,
-     "priority": 82,
-     "title": "Nexus Select Trust Secures ₹1,080 Crore Bank Loan Under RBI’s New REIT Lending Framework for 15 Years",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZlBYUnBKZ0h0OU9nWURFeTZob24yYzJWX1lXb2N1U3E2UXRKSGRBSHBSXzVfU1VoSFNydjJuZ25sSEFuRkVSNkxjZDdJV09iWDhGVHJEUnZWZmpJVC1JMkQxenUyaDIydUpYczloTFl5V2N4ZHVrT3h1WWI4UzJWRi1uUmR6YWtqUjIxdWduSDRxMlIxUUZKTVRKUmhlRjc3TmdZYmNlZUNuTDRLeDlYTU1hbnctMVRldWtKMnowOTBTZjFYLTZESHZVZ0dtZXNrOXFTbkNB?oc=5",
-     "date": "2026-12-16",
-     "source": "Kotak Neo",
-     "label": "REITs & InvITs",
-     "snippet": "Nexus Select Trust has secured a ₹1,080 crore, 15-year bank loan under the RBI's new REIT lending framework to refinance existing debt.",
+     "priority": 69,
+     "title": "Regulating The Fund Manager, Not The Fund: SEBI’s Reported Rethink Of AIF Oversight",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORkZZdWhwUktSMEtCaDVIbUZGYXl3OXpJaTV5RG9FYmRoRnNBM2dwSnluWWtoa0luUTlCVHptZkZPUkRmX0hlRUl2Sk1wSWl5dk5Gbkl6U3BNQWx6TU9RMGRISGd2andlSXpBeTEwOWJ1YVFBNTNFZUNjTzdMdGVUdDNmUk5jNVE5MEVHRnpOSklreUlzQnJ6UVd4cy1oUGNKMTFxbUNRa1FZZW1mRENkYUJkQjJpU2todURWeHRRa3VHWUozMFlqQ09QeEJVMks4U0FmQ1NZT0JuOUNM?oc=5",
+     "date": "2026-12-18",
+     "source": "Legal 500",
+     "label": "AIF",
+     "snippet": "In June and July 2025, the Securities and Exchange Board of India (“SEBI”) penalised India Asset Growth Fund and India Asset Growth Fund II, together with…",
      "lead": "",
-     "image": "https://www.kotakneo.com/uploads/nexus_select_trust_gets_1080_cr_loan_14beb5b965.webp",
+     "image": "https://www.legal500.com/intelligence-og-16x9.png",
      "why": [
-      "REIT / InvIT news",
-      "Regulator: SEBI or RBI",
-      "Rule or framework change"
+      "AIF news",
+      "Regulator: SEBI or RBI"
      ],
      "tags": [
-      "REITs & InvITs"
+      "AIF"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 9,
+     "priority": 69,
+     "title": "RBI G-Sec Auction 2026: What the Rs 33,000 Crore Underwriting Signals for Home Loan EMIs and FD Rates",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPYlctZDBkRmU2TE1mS3o4ZDNuOGdrYW9MRWJMR0Z0WXBLNGh2cFh1Mlp4V2UxbHNCME9MeFJfdGliQkE0OHN6LVJ0TGZ3RW1hQjlDYmNjX1RqS3ZZRzRPTVhfZHpKYlMzbTNzamdzWFR3M29kUllRZ0RPbDFvcTV6LTFyNlNwM096ekQxS2FiR3k0NHIwY1pmYjl3OU1uYkN3WElWRlR5ME5uQWZDQ3RDY280VzRFLWxTdk9oanZfSWhkaTRpcmF0ZVpjVWR6SEZUeGF2Q0dCMDlfZVBOMVRhaVp0SWFXeFZPRmEzck5idkswanp3TVh1RUVMbEZOX09UMk5sem1Yd2xrOUpXVUpiaTJQcXY1RjRpcTRYcG9B?oc=5",
+     "date": "2026-12-18",
+     "source": "Dailyhunt",
+     "label": "Debt & Bonds",
+     "snippet": "RBI G-Sec Auction 2026: The Reserve Bank of India has scheduled a pivotal Government Securities underwriting and bond auction worth Rs 33,000 crore on December",
+     "lead": "R BI G-Sec Auction 2026: The Reserve Bank of India has scheduled a pivotal Government Securities underwriting and bond auction worth Rs 33,000 crore on December 18, 2026, through its Core Banking Solution e-Kuber platform. Conducted on behalf of the Government of India, this weekly sovereign borrowing exercise involves re-issuing two benchmark securities: the 6.53% GS 2031 maturing on September 7, 2031, for Rs 19,000 crore, and the ...",
+     "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/d6/21/0d/d6210df53800f79f2913d2aa28e6e986d0f1c73e551700bf6310890d60b95904.webp",
+     "why": [
+      "Regulator: SEBI or RBI",
+      "Government bond yields"
+     ],
+     "tags": [
+      "Debt & Bonds"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 9,
+     "priority": 69,
+     "title": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVGF1bG15OGQ4RXR5ZlRhSXdHRW9uTDR2aHFKekpjTTU1Y2ZkYTlNRkVhRmw2Q0lUWU5Xd28tVl9xSEJMTnpkcGF1NjdVQjdqMDNQZjlra3hDU1FsWDFEOXVHUmxlTWpVbkZibEFyUnN2dmVKS1N6dk1OdkMxREpmVEhoZUg4UGpVbnVfalZhMS0zNzVyU2xqYXNybFZTOTZzeUQxRi0waDJyQ3FRcGVtV3UxQzAtZDJtOTk1VFZLZHdHdFlBdTlRdFFTRU15cGFzWG1MU1BHUTVnd0xWM3BLeGwyQzEwRlBnMmhrOTcyZUkydUZjRnhHMHl1VdIB-wFBVV95cUxNVGF1bG15OGQ4RXR5ZlRhSXdHRW9uTDR2aHFKekpjTTU1Y2ZkYTlNRkVhRmw2Q0lUWU5Xd28tVl9xSEJMTnpkcGF1NjdVQjdqMDNQZjlra3hDU1FsWDFEOXVHUmxlTWpVbkZibEFyUnN2dmVKS1N6dk1OdkMxREpmVEhoZUg4UGpVbnVfalZhMS0zNzVyU2xqYXNybFZTOTZzeUQxRi0waDJyQ3FRcGVtV3UxQzAtZDJtOTk1VFZLZHdHdFlBdTlRdFFTRU15cGFzWG1MU1BHUTVnd0xWM3BLeGwyQzEwRlBnMmhrOTcyZUkydUZjRnhHMHl1VQ?oc=5",
+     "date": "2026-12-18",
+     "source": "cfo.economictimes.indiatimes.com",
+     "label": "AIF",
+     "snippet": "Aavishkaar India Micro Venture Capital Fund settled with Sebi after its scheme, expired in August 2019, was liquidated and distributed only in July 2024. It paid Rs 10.87 lakh to resolve alleged violations without admitting or denying Sebi’s findings. Separately, Stakeboat Capital Trust II, its manager and four executives paid Rs 15 lakh ",
+     "lead": "We encourage you to review our Terms of Service , and Privacy Policy . By continuing, you agree to the Terms listed here. In case you want to opt out, please click \"Do Not Sell or Share My Personal Information\" link in the footer of this page. We won't sell or share your personal information to inform the ads you see. You may still see interest-based ads if your information is sold or shared by other companies or was sold or shared ...",
+     "image": "https://etimg.etb2bimg.com/thumb/msid-136837852,imgsize-77864,width-1200,height=627,overlay-etcfo,resizemode-75/governance-risk-compliance/aavishkaar-india-micro-venture-capital-fund-settles-sebi-case-pays-rs-10-87-lakh.jpg",
+     "why": [
+      "AIF news",
+      "Regulator: SEBI or RBI"
+     ],
+     "tags": [
+      "AIF"
      ]
     }
    ]
@@ -433,7 +429,7 @@
  "items": [
   {
    "desk": "Policy",
-   "score": 12,
+   "score": 11,
    "priority": 100,
    "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
@@ -455,7 +451,7 @@
   },
   {
    "desk": "Startups",
-   "score": 14,
+   "score": 13,
    "priority": 100,
    "title": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr",
    "url": "https://yourstory.com/2026/12/oyo-parent-oravel-stays-shares-jump-over-13-in-market-debut-market-valuation-at-rs-25994-cr",
@@ -478,7 +474,7 @@
   },
   {
    "desk": "Immigration",
-   "score": 10,
+   "score": 9,
    "priority": 100,
    "title": "Guidance: EU Settlement Scheme: caseworker guidance",
    "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
@@ -501,31 +497,30 @@
   },
   {
    "desk": "Advisory",
-   "score": 11,
+   "score": 13,
    "priority": 100,
-   "title": "Holding gold through Electronic Gold Receipts (EGRs)? Here's how SEBI's new rules from January 7 address insurance, vault security, gold storage, investor protection and more",
-   "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNTkJoQ0gtWmFGNUdQam8zTjV2dHhaUWNNbGhya1NOWDNFNTBzTU0yMDJjczBDSUF3SUY3d2o5SVpxYS1EcFp0QXd4VGU0cE4xUHpLOHA2YVZEUExSOW1nMWE5SDhmR1lwdmFaTkdGak9meC1IYlV0dndhclQ2MFI2T3lBdFBieThfeWhEemZQVGZnZ0pyTFhVZ280SzlEUXBiay12QW5FM1diUGRvT01XSmp6T1F6NDVmbU8ySEVFQnBwc01tN3c0VU0xUHM1SWNMalI5bXhWcW5rUGxwU1hfQU4wVEUzZF9jYmIxM2MyRkhKRTd6R1dtaXlpNlpld3VhMmhCcmJ0N3o5MGZsdUdKZlRtVktDUzZIQlE2R0F3Nlk5aGxLV0Rham5uUWlUdVdqY2RjdTRqM0VETllQSU9UOXJwR0Fnb1ZrcG15UWRFWURBeTVlTmNGcVFCcVA5dUJIbXpNMjdR?oc=5",
-   "date": "2026-12-17",
-   "source": "Dailyhunt",
-   "label": "Gold & Silver",
-   "snippet": "Gold has always been a popular investment choice for Indian households. Whether it is buying jewellery, coins, bars or investing through Gold ETFs, investors lo",
-   "lead": "G old has always been a popular investment choice for Indian households. Whether it is buying jewellery, coins, bars or investing through Gold ETFs, investors look for safety, transparency and confidence that their gold is backed by actual physical bullion. Markets regulator SEBI on Wednesday came out with a comprehensive framework for electronic gold receipts (EGRs) and standard operating procedures for vault managers providing ...",
-   "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/da/f5/a1/daf5a121ca9fbf51cfcfc1a8d7fd42ff6275cbad2cb92784b6def1ec23a02dc7.webp",
+   "title": "Rate cuts off the table for now, no preset path for monetary policy: RBI Governor Sanjay Malhotra",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRTRyQ3JSeC14Ry1NM2RBS0lPVjZGVEdISVdfcVlaWlcwamtJVXpOT0pDTWRDZmRPMWtLa0hCRFN2Zzl6TXp2aDQ0bkE4LXlkNkt3M2JFZ1pGU3dvVGJYN1pFekhQbGtwT0ZYT08wWExQenI3NHpzY0RSdXlBaGpaS1ZDeXJXZ1c4SWM5RXpKLTBVeHdkc1NjTWVDTXVCc2NDT0VIcUtnNU5fdjM0UG5oV3dSZVNHZktBZjVsX1JlSEFOVnA5azJNMXd4czVhd09teWlkcVU2VjVWRlFEV24yVDFQTTNzSjQzcVYweUtaMmEtMm41cEHSAfsBQVVfeXFMT3lHaDAzdzJzRDFiemYzSUFEb3hyajJSa1pia0hOYjRKdzdlbUlpVmRkRzd3a19WcEJDaTNZRWY1X2JRcnl0VWt6VVE1LThQMzNjTlVxRnJEa1huTjdHUHBrdTJkN0hURi10RnlhQ3hFb19jd1FGa1M1cHhCbTdQNGtBRlhSRzZLdmFJbDlUbUd6djlBb2RZeVd5dDVDWHE1cHFFenlFSVp4eWJkREtXU00wWlBoOXhVZGVaNTY4NTVWandzdExWUTQ3cWNWSUt3X0swNUEzTEl6WlU1TGRZX2VQSk1wWjNobzhzYUQtZ1dnX0RVYkxsdkRZbHc?oc=5",
+   "date": "2026-12-18",
+   "source": "Business Today",
+   "label": "Regulatory",
+   "snippet": "According to the minutes of the Monetary Policy Committee (MPC) meeting released on Friday, Malhotra supported retaining the calibrated tightening stance as inflation is expected to remain above the central bank's 4% target throughout the forecast period.",
+   "lead": "Basudha Das Updated Dec 18, 2026 8:11 PM IST The MPC, which met from December 2 to 4, decided by a majority vote to raise the benchmark repo rate by 50 basis points to 6%. Reserve Bank of India (RBI) Governor Sanjay Malhotra has ruled out interest rate cuts in the near term, citing persistent inflationary pressures, while emphasising that the central bank has not committed to a predetermined monetary policy trajectory amid economic ...",
+   "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b254582db804-the-mpc--which-met-from-december-2-to-4--decided-by-a-majority-vote-to-raise-the-benchmark-repo-rate-183857675-16x9.jpg",
    "why": [
     "Regulator: SEBI or RBI",
-    "Rule or framework change",
-    "Precious metals",
-    "Also covered by 1 other outlet(s)"
+    "Interest-rate decision",
+    "Also covered by 3 other outlet(s)"
    ],
    "tags": [
-    "Gold & Silver"
+    "Regulatory"
    ],
    "rank": 4,
    "must_read": true
   },
   {
    "desk": "Immigration",
-   "score": 10,
+   "score": 9,
    "priority": 100,
    "title": "Canada: Immigration Levels Plan and Permanent Residence Updates Announced",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFhvLXV3SEE2MWk5cTEwWVFJU0MxRjlDeDdaWHZJR1E5bEQwaEhRaXBSakZmT2dNd2lLWUc3NHFaT1B1eTJ1UkdQRjA1a3hBMmhpYXByX0ZobjlucmNqOHJVckZzdElxX0I1LWZzS2JQQXdfTHBnQ0JSUC1qaU8yLWFmVl85a2xxaGZJUlkzVjFvdVNfLU5xZ0hrVQ?oc=5",
@@ -549,128 +544,30 @@
   },
   {
    "desk": "Advisory",
-   "score": 11,
-   "priority": 100,
-   "title": "SEBI expands framework for Electronic Gold Receipts and vaulting services",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkNuemg4ZVpHZFhmZ3BjTy1CNUtpYVEtc1FpX2pSNG9adFRLdm4zTVpnSG5mckRvRXhWdEtvaFJ4Y3pJc0o4bnZEUm1DTWk1dlBrcGQ3aUxLZ3FIWjBaNzVlRDRhM1UxY1FrSnZEZFBGbmpwaXBsSmNuSlo0WTBzM2RBc0dqQVdoSy10QVFycm1EVFNYRDVFdjRiS0FaSUhkYzg5cDNJNGRZaDVaY3NHNHR6aEd0VW4wcXBVck52LS1oamJsTGZqS1R2enMwQXZsU19hNdIB2wFBVV95cUxPZUpsTnNrR1dkSmlyZ3Z2dDM2MGk0SVZWQ3pSbjY0b1I2N0k2Q1BEU3Q1NkV4ZnA2TmJ2SDdPbHJEZmFadGtkXzN0ZGJxbktwSUVzWXo5eXAyelNGVlR3YTFwWnNNNEdPOWlUd1dvZ2ZWc2lYendGLVhjUkp4eXdUMjhCVFFoeGd4X0F3NG4yLUVrZWtqRUxIQ1RGdENMYjY0SnBRWGtjTmd3bHBTTV9BVlBUT3I3cGw3QXdtQ1J4bndQNkExc1ZhcXpTQVlJcjlpQlZnSTJoeFRKVHM?oc=5",
-   "date": "2026-12-16",
-   "source": "BusinessLine",
-   "label": "Gold & Silver",
-   "snippet": "Amendments to Vault Managers Regulations to take effect from January 7, 2027; cover bullion derivatives and ETFs",
-   "lead": "' blCenterIconDiv.innerHTML = spanSvg blLoaderDiv.appendChild(blCenterLoadDiv) blLoaderDiv.appendChild(blCenterIconDiv) divInner.appendChild(blLoaderDiv) div.appendChild(divInner) var bodyIntravel = setInterval(() => { if(window.document.body) { clearInterval(bodyIntravel) window.document.body.insertBefore(div, window.document.body.firstChild) } }, 100) function addStyle(styles) { var css = document.createElement('style'); css.type = ...",
-   "image": "https://bl-i.thgim.com/public/incoming/hmewze/article71810642.ece/alternates/LANDSCAPE_1200/SEBI-prosecutioG36GTARM5.4.jpg.jpg",
+   "score": 12,
+   "priority": 92,
+   "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+   "date": "2026-12-18",
+   "source": "RBI",
+   "label": "Regulatory",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "The sixty fourth meeting of the Monetary Policy Committee (MPC), constituted under Section 45ZB of the Reserve Bank of India Act, 1934, was held during December 2 to 4, 2026. 2. The meeting was chaired by Shri Sanjay Malhotra, Governor and was attended by all the members – Dr. Nagesh Kumar, Director and Chief Executive, Institute for Studies in Industrial Development, New Delhi; Shri Saugata Bhattacharya, Economist, Mumbai; Professor ...",
+   "image": null,
    "why": [
-    "Regulator: SEBI or RBI",
-    "Rule or framework change",
-    "Precious metals",
-    "Also covered by 2 other outlet(s)"
+    "Interest-rate decision",
+    "Official notice"
    ],
    "tags": [
-    "Gold & Silver"
+    "Regulatory"
    ],
    "rank": 6,
    "must_read": false
   },
   {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 100,
-   "title": "Reserve Bank of India (Branch Authorisation) Amendment Directions, 2026: issued for 2 bank categories",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
-   "date": "2026-12-15",
-   "source": "RBI",
-   "label": "Regulatory",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Official notice",
-    "Also covered by 3 other outlet(s)"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
-   "rank": 7,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 100,
-   "title": "YES bank raises RBI terminal repo rate forecast to 6.5%, sees two more hikes amid Fed tightening",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONkxPZ1Z4WHlNa013aUUxZWhTazRJajZQb3prRlRpMDRPUE16TnF0SEJsbWRhNUhidE12MFpyNXEtM00wUlpQMWxxd0hqQVNBejF5MjFGaEh5Rk8xRGx2V3NWTWVrb2ZTMnM2d1lsN284T1ctbG9Sbld6R0VqUGNXVnRTMWhJcW1vREJVcG01OVlTVVdtNWpXV2xiVGxxNEJ3dVgwdnBJZVZ4OHdDX1ZHNGlMYnFzNHM4RjdwNkhQM2pkOC0xWTJkVEtYMFl1YjJnNnlsQTNJUHpOZ295UzRQTl9Bem9iMkhyN0RFbXlB0gHzAUFVX3lxTE1nN3JsVzN4ajBKWjhQQkFXeHhuWXVhV2hPbHZjWHdaTTFRdENUNkQ0UDY0VHlYWkNBUlh2MWlsX2lOeW1ISm9DVVdkaUpBSnAzeEZ2SnpDTXVQMGJoaDNaakZOUkdjTUxqVGJnamw3X3pPWGV3QkIxcnJISnVvcjUyRll1WC1zeW40NjRhV3pMazA1VU10S2NnYzF0R3ktdGFmeXh1R0xmRUxGQnRzZjFXbTZfLVlQUUxMM3hYY0VrUDhRbmItUjJfempSZnlRMUpoNWlsdVB5NzY1NEhaay1UOGVmc1A3cXJmX0JBcVdJcVE4VQ?oc=5",
-   "date": "2026-12-12",
-   "source": "ETCFO.com",
-   "label": "Regulatory",
-   "snippet": "YES Bank has raised its terminal repo rate forecast for the Reserve Bank of India (RBI) to 6.50 per cent, anticipating two more rate hikes of 25 basis points each, as further monetary tightening by the US Federal Reserve could put pressure on emerging market central banks.",
-   "lead": "",
-   "image": "https://etimg.etb2bimg.com/thumb/msid-136652598,imgsize-138195,width-1200,height=627,overlay-etcfo,resizemode-75/policy/yes-bank-raises-rbi-terminal-repo-rate-forecast-to-6-5-sees-two-more-hikes-amid-fed-tightening.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Global macro driver",
-    "New product or fund"
-   ],
-   "tags": [
-    "Regulatory",
-    "Banks & Financials"
-   ],
-   "rank": 8,
-   "must_read": false
-  },
-  {
    "desk": "Startups",
-   "score": 13,
-   "priority": 93,
-   "title": "Sachin Bansal’s Navi Files DRHP For ₹3,000 Cr IPO",
-   "url": "https://inc42.com/buzz/sachin-bansals-navi-files-drhp-for-%e2%82%b93000-cr-ipo/",
-   "date": "2026-12-11",
-   "source": "Inc42",
-   "label": "India · Fintech",
-   "snippet": "The proposed IPO comprises only a fresh issue of shares, with OFS component. Navi may also consider a pre-IPO placement of up to ₹600 Cr",
-   "lead": "Navi has filed draft papers for a ₹3,000 Cr IPO comprising only a fresh issue, with no offer for sale Navi will inject ₹1,200 Cr into its lending arm, while ₹500 Cr will go towards repayment, prepayment, or redemption of certain outstanding borrowings Navi posted a ₹130.8 Cr consolidated profit in H1 FY27, reversing a ₹269.4 Cr loss, while revenue doubled",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2022/09/sachin-bansal-social.png",
-   "why": [
-    "IPO & Listing",
-    "Large deal (about $316M)",
-    "Valuation, listing or profitability signal",
-    "Also covered by 2 other outlet(s)"
-   ],
-   "tags": [
-    "IPO & Listing",
-    "Fintech"
-   ],
-   "rank": 9,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 10,
-   "priority": 91,
-   "title": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/aavishkaar-india-micro-venture-capital-fund-settles-sebi-case-pays-rs-10-87-lakh/articleshow/136826063.cms",
-   "date": "2026-12-17",
-   "source": "Economic Times",
-   "label": "AIF",
-   "snippet": "Aavishkaar India Micro Venture Capital Fund settled with Sebi after its scheme, expired in August 2019, was liquidated and distributed only in July 2024. It paid Rs 10.87 lakh to resolve alleged violations without admitting or denying Sebi’s findings. Separately, Stakeboat Capital Trust II, its manager and four executives paid Rs 15 lakh ",
-   "lead": "Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-77864,resizemode-75,msid-136826063/markets/stocks/news/aavishkaar-india-micro-venture-capital-fund-settles-sebi-case-pays-rs-10-87-lakh.jpg",
-   "why": [
-    "AIF news",
-    "Regulator: SEBI or RBI",
-    "Also covered by 1 other outlet(s)"
-   ],
-   "tags": [
-    "AIF"
-   ],
-   "rank": 10,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 86,
+   "score": 11,
+   "priority": 85,
    "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
    "url": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
    "date": "2026-12-17",
@@ -687,13 +584,36 @@
    "tags": [
     "Funding"
    ],
-   "rank": 11,
+   "rank": 7,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 85,
+   "title": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40%",
+   "url": "https://yourstory.com/2026/12/navi-ipo-sachin-bansal-firmly-in-control",
+   "date": "2026-12-12",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue.",
+   "lead": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40% Sachin Bansal holds an 81% stake in Navi ahead of its proposed Rs 3,000 crore IPO, retaining control despite investments by Prosus and Elevation Capital, and will not be selling any shares in the public issue. Team YS 17781 Stories Saturday December 12, 2026 , 5 min Read Sachin Bansal held just 5.5% of Flipkart when he sold his entire stake to Walmart in ...",
+   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/NewPPTTemplates-2026Dec13-1796996539759.png",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $316M)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 8,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 10,
-   "priority": 83,
+   "score": 9,
+   "priority": 82,
    "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
    "date": "2026-12-18",
@@ -709,13 +629,36 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 12,
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 82,
+   "title": "Review of Periodic Reporting format for Credit Rating Agencies",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
+   "date": "2026-12-15",
+   "source": "SEBI",
+   "label": "Markets & Regulation",
+   "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Touches financial markets",
+    "Regulator: SEBI"
+   ],
+   "tags": [
+    "Markets & Regulation"
+   ],
+   "rank": 10,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 8,
-   "priority": 80,
+   "score": 7,
+   "priority": 78,
    "title": "Austria Work Visa Reforms 2026: Red-White-Red Card and 45-Day Employer Switch",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4zektZOGJ6ZnRsNXlBdnowbFNoaDE4QUw4Rk5jaG8yeFRvTWVITGdVTkJTRmhsMUtfRVI0?oc=5",
    "date": "2026-12-18",
@@ -732,13 +675,13 @@
     "Work visa",
     "Austria"
    ],
-   "rank": 13,
+   "rank": 11,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 8,
-   "priority": 80,
+   "score": 7,
+   "priority": 78,
    "title": "New minimum salary threshold in Germany from Jan 1st 2027",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOWlUOGRmN0JQU21hWDJzNnJQeEhCd0sxdzQ5TmlFamg1VEJpcVVWMXhxdGs0dUFtZ1J3Sl9rNERJODExU29MNk5DZkc3UGFhUlFpN3NkVUlaVGpoX3dhXzZKemkyRlozVnBLZFljVWdxcXJjRC0yYWxDVzFERWZienJsSTg2Ym1VZzRB?oc=5",
    "date": "2026-12-17",
@@ -755,13 +698,36 @@
     "Salary threshold",
     "Germany"
    ],
-   "rank": 14,
+   "rank": 12,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 78,
+   "title": "Seychelles visa waiver for South Korea’s official passports ready",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzbG9GN2JEWTIzejVrb3oyYnVSekpIcF9WMTR0dWh0VGRRUndNSjhKUDdUdEt0THBDVGo4Q3dYdW5YYnA2VTRxVGxJN21TbVk2U0FLMjVyWjZTdEFWTTZma1Z6S3JYd1JQUnhad0kxY1Y?oc=5",
+   "date": "2026-12-15",
+   "source": "DNE Africa",
+   "label": "South Korea",
+   "snippet": "Seychelles visa waiver with South Korea for diplomatic and official passports is ready to sign, President Herminie said as Korea's new ambassador arrived.",
+   "lead": "A Seychelles visa waiver with South Korea for holders of diplomatic and official passports is ready to sign, President Patrick Herminie said at State House in Victoria on Tuesday 15 December. The Seychelles visa waiver was announced as Herminie received the credentials of Koo Hong-seok, Korea’s new ambassador, in the year the two countries mark 50 years of diplomatic relations. The agreement covers diplomatic and official passports ...",
+   "image": "https://africa.dailynewsegypt.com/wp-content/uploads/2026/12/seychelles-korea.jpg",
+   "why": [
+    "Affects citizenship",
+    "Major story (10 headlines that day)"
+   ],
+   "tags": [
+    "Citizenship",
+    "South Korea"
+   ],
+   "rank": 13,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 11,
-   "priority": 79,
+   "score": 10,
+   "priority": 77,
    "title": "Blume Ventures closes Fund V at Rs 2,400 Cr",
    "url": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore",
    "date": "2026-12-18",
@@ -778,13 +744,59 @@
     "Funding",
     "Fintech"
    ],
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 10,
+   "priority": 77,
+   "title": "Small And Medium REITs (SM REITs) In India: Eligibility, Investment Limits And SEBI’s Regulatory Framework",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSm5nRWc1OEx4MG90X2dkSzFyc3J1X2lHV0RRTVZWdkFPNkxxMGotblJMQ2R4QVRicGgtb2doTWdIX25lSUFTV2lVLXJLWjF6YWtSWTBxclFleVhxTmZsREFGTUR0SkZUMnpFZXJTNzFpc1RtZGJ0SlZuY3NQbUx3UnM5d3d5ZFNYalBXLUkwUGFUNFAtRlpLR0l2a2M5QWpUd3ZjUVlrUDhYMElBMjFKblFielZxZExvY0FRSzBpRXN3REdZSkx6QVIzMEJNRjdrdnJvY0pqdE1XUkE3MFNUUkVuVzVlUmliMjRBUGI3UXB4cDhPa3Q4LQ?oc=5",
+   "date": "2026-12-18",
+   "source": "Legal 500",
+   "label": "REITs & InvITs",
+   "snippet": "Real Estate Investment Trusts (REITs) provide investors with an opportunity to participate in income-generating real estate without directly purchasing or…",
+   "lead": "King Stubb & Kasiva is few of the top corporate law firms in India with offices in Bengaluru,...",
+   "image": "https://www.legal500.com/assets/dynamic/6025c9610c1d842f9f8f6886b054cbc5ad0c4597e16a835de3dbdf9e54bb3014/ksk.jpg",
+   "why": [
+    "REIT / InvIT news",
+    "Regulator: SEBI or RBI",
+    "Rule or framework change"
+   ],
+   "tags": [
+    "REITs & InvITs"
+   ],
    "rank": 15,
    "must_read": false
   },
   {
+   "desk": "Advisory",
+   "score": 10,
+   "priority": 77,
+   "title": "Gold, silver prices fall again amid fears of further Fed rate hikes",
+   "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html",
+   "date": "2026-12-18",
+   "source": "Business Standard",
+   "label": "Gold & Silver",
+   "snippet": "At the time of writing, gold futures on Comex were trading at around $3,695 per ounce, while silver was hovering around $43 per ounce",
+   "lead": "The benchmark February 2027 gold futures contract on MCX opened ₹950 lower at ₹1,26,123 per 10 grams, against the previous close of ₹1,27,073 | Image: Bloomberg Don't miss the most important news and views of the day. Get them on our Telegram channel",
+   "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-06/03/thumb/fitandfill/1200X628/1780456847-2904.jpg",
+   "why": [
+    "Interest-rate decision",
+    "Precious metals",
+    "Global macro driver"
+   ],
+   "tags": [
+    "Gold & Silver"
+   ],
+   "rank": 16,
+   "must_read": false
+  },
+  {
    "desk": "Startups",
-   "score": 11,
-   "priority": 79,
+   "score": 10,
+   "priority": 77,
    "title": "Men’s Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
    "url": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/",
    "date": "2026-12-17",
@@ -802,13 +814,13 @@
     "Funding",
     "Commerce & D2C"
    ],
-   "rank": 16,
+   "rank": 17,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 11,
-   "priority": 79,
+   "score": 10,
+   "priority": 77,
    "title": "Mamaearth Parent Honasa Consumer Hits All-Time High After ₹1,636 Cr Block Deal",
    "url": "https://inc42.com/buzz/mamaearth-parent-honasa-consumer-hits-all-time-high-after-%e2%82%b91636-cr-block-deal/",
    "date": "2026-12-17",
@@ -824,13 +836,37 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 17,
+   "rank": 18,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 10,
+   "priority": 77,
+   "title": "Holding gold through Electronic Gold Receipts (EGRs)? Here's how SEBI's new rules from January 7 address insurance, vault security, gold storage, investor protection and more",
+   "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNTkJoQ0gtWmFGNUdQam8zTjV2dHhaUWNNbGhya1NOWDNFNTBzTU0yMDJjczBDSUF3SUY3d2o5SVpxYS1EcFp0QXd4VGU0cE4xUHpLOHA2YVZEUExSOW1nMWE5SDhmR1lwdmFaTkdGak9meC1IYlV0dndhclQ2MFI2T3lBdFBieThfeWhEemZQVGZnZ0pyTFhVZ280SzlEUXBiay12QW5FM1diUGRvT01XSmp6T1F6NDVmbU8ySEVFQnBwc01tN3c0VU0xUHM1SWNMalI5bXhWcW5rUGxwU1hfQU4wVEUzZF9jYmIxM2MyRkhKRTd6R1dtaXlpNlpld3VhMmhCcmJ0N3o5MGZsdUdKZlRtVktDUzZIQlE2R0F3Nlk5aGxLV0Rham5uUWlUdVdqY2RjdTRqM0VETllQSU9UOXJwR0Fnb1ZrcG15UWRFWURBeTVlTmNGcVFCcVA5dUJIbXpNMjdR?oc=5",
+   "date": "2026-12-17",
+   "source": "Dailyhunt",
+   "label": "Gold & Silver",
+   "snippet": "Gold has always been a popular investment choice for Indian households. Whether it is buying jewellery, coins, bars or investing through Gold ETFs, investors lo",
+   "lead": "G old has always been a popular investment choice for Indian households. Whether it is buying jewellery, coins, bars or investing through Gold ETFs, investors look for safety, transparency and confidence that their gold is backed by actual physical bullion. Markets regulator SEBI on Wednesday came out with a comprehensive framework for electronic gold receipts (EGRs) and standard operating procedures for vault managers providing ...",
+   "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/da/f5/a1/daf5a121ca9fbf51cfcfc1a8d7fd42ff6275cbad2cb92784b6def1ec23a02dc7.webp",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Rule or framework change",
+    "Precious metals",
+    "Also covered by 1 other outlet(s)"
+   ],
+   "tags": [
+    "Gold & Silver"
+   ],
+   "rank": 19,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 9,
-   "priority": 75,
+   "score": 8,
+   "priority": 73,
    "title": "A big gift for farmers of Uttar Pradesh and Chhattisgarh: Union Minister Shri Shivraj Singh Chouhan approves procurement of over 3 lakh metric tonnes of pulses and oilseeds at MSP",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351620",
    "date": "2026-12-18",
@@ -845,58 +881,13 @@
    "tags": [
     "Energy & Power"
    ],
-   "rank": 18,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 75,
-   "title": "Review of Periodic Reporting format for Credit Rating Agencies",
-   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
-   "date": "2026-12-15",
-   "source": "SEBI",
-   "label": "Markets & Regulation",
-   "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Touches financial markets",
-    "Regulator: SEBI"
-   ],
-   "tags": [
-    "Markets & Regulation"
-   ],
-   "rank": 19,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 70,
-   "title": "France drops plans for steep rises in residency card and citizenship application fees",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWhDSXhubnpkcFhpMGwzTVZaZXhzRXkzN3hyY0F2UEhOSGsydUFCYUNXUHJ5bGZzZGZfZHpUUERGYUhMazlGMkJSM2VIX1RpLTlHSGRVX3phVWVQWmVLczZJVEVpRzNGb2x1U0FhV2htZTIzbGJMeXVJamZDUmNNUHhScVFnZUlmWmNINVZqd0tqQng2aGNkblBYLU8tY251UkMzdG16NkFtVUZFcDZ4cnU5bk1EU3E4X0FlOW5JbGtpSWl0aERPZDh2OHJHR3VhVGxsRXRzaUt4dHdncFhZLTNqTVY?oc=5",
-   "date": "2026-12-18",
-   "source": "The Connexion",
-   "label": "France",
-   "snippet": "Plan would have doubled or quadrupled cost of some applications",
-   "lead": "Amendment to double or quadruple fees removed from final text of 2027 budget Fees will remain at current levels, set in May 2026 BalkansCat/Shutterstock Zane Lilley Zane Lilley Editorial Team - The Connexion Published Friday 18 December 2026 - 12:02 Modified Friday 18 December 2026 - 14:27 Make us preferred on Google Plans to double residency card application fees – and quadruple citizenship fees – have not been included in the final ...",
-   "image": "https://image.connexionfrance.com/836681.jpg?imageId=836681&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=600",
-   "why": [
-    "Affects citizenship"
-   ],
-   "tags": [
-    "Citizenship",
-    "France"
-   ],
    "rank": 20,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 8,
-   "priority": 67,
+   "priority": 73,
    "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
    "date": "2026-12-15",
@@ -918,31 +909,8 @@
   },
   {
    "desk": "Policy",
-   "score": 8,
-   "priority": 67,
-   "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
-   "date": "2026-12-11",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system. With a view to further enhance the effectiveness of internal grievance redress mechanism at the RE level and bringing greater consistency in complaint ...",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
-    "Rule change",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 7,
-   "priority": 58,
+   "score": 6,
+   "priority": 55,
    "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 18, 2026",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
    "date": "2026-12-17",
@@ -954,6 +922,28 @@
    "why": [
     "Regulator: RBI",
     "Large outlay (Rs 10,000 Cr or more)"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 22,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 6,
+   "priority": 55,
+   "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204",
+   "date": "2026-12-16",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "",
+   "image": null,
+   "why": [
+    "New law or act",
+    "Regulator: RBI"
    ],
    "tags": [
     "Banking & Rates"
