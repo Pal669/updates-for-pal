@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-19",
- "built": "2026-12-19 08:14 IST",
+ "built": "2026-12-19 10:32 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -26,22 +26,22 @@
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.29,
-   "change_pct": -0.0,
-   "asof": "19 Dec 06:43 IST"
+   "value": 92.31,
+   "change_pct": 0.02,
+   "asof": "19 Dec 09:00 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 88.23,
-   "change_pct": -1.59,
+   "value": 90.02,
+   "change_pct": 0.4,
    "asof": "19 Dec 03:29 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3675.0,
-   "change_pct": -1.59,
+   "value": 3678.0,
+   "change_pct": -1.52,
    "asof": "19 Dec 03:29 IST"
   },
   {
@@ -79,9 +79,28 @@
  },
  "desks": {
   "Policy": {
-   "total": 546,
-   "new_today": 0,
+   "total": 547,
+   "new_today": 1,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 5,
+     "priority": 45,
+     "title": "Designed in India, Owned by India, Built for the World: Union Minister Ashwini Vaishnaw Launches Design Pillar under Semicon 2.0",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749",
+     "date": "2026-12-19",
+     "source": "PIB",
+     "label": "Industry & Manufacturing",
+     "snippet": "Union Minister for Electronics & Information Technology, Railways and Information & Broadcasting,, Shri Ashwini Vaishnaw launched the Design Pillar (Pillar 1: Design of Chips) under Semicon 2.0, a",
+     "lead": "Ministry of Electronics & IT Designed in India, Owned by India, Built for the World: Union Minister Ashwini Vaishnaw Launches Design Pillar under Semicon 2.0 10 Indian-Designed Chips – from Radar to Wearables, Down to 12 nm – Unveiled Semicon 2.0 aims to bring 200 companies into chip design with 40% of the global chip design workforce in India by 2032 and an Indian company in the world’s top five by 2037 Posted On: 19 DEC 2026 9:22AM ...",
+     "image": null,
+     "why": [
+      "Strategic sector"
+     ],
+     "tags": [
+      "Industry & Manufacturing"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 5,
@@ -140,33 +159,33 @@
      "tags": [
       "Tax, Duties & Trade"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 5,
-     "priority": 45,
-     "title": "India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348984",
-     "date": "2026-12-13",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "Prime Minister of Canada Mr. Mark Carney and Prime Minister of India Shri Narendra Modi today welcomed the successful conclusion of negotiations for the India-Canada Comprehensive Economic Partnership",
-     "lead": "Ministry of Commerce & Industry India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA) India-Canada CEPA to Support Shared Bilateral Trade Target of CAD 70 Billion (INR 4.65 lakh crore) by 2030 CEPA to Expand Market Access Across Manufacturing, Agriculture, Labour-Intensive Sectors, Energy, Critical Minerals and Industrial Goods, While Safeguarding Sensitive Areas and Strengthening ...",
-     "image": null,
-     "why": [
-      "Trade agreement",
-      "Commerce"
-     ],
-     "tags": [
-      "Tax, Duties & Trade"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 3,
+   "new_today": 4,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 77,
+     "title": "Mamaearth Parent Honasa Consumer Hits All-Time High After ₹1,636 Cr Block Deal",
+     "url": "https://inc42.com/buzz/mamaearth-parent-honasa-consumer-hits-all-time-high-after-%e2%82%b91636-cr-block-deal/",
+     "date": "2026-12-17",
+     "source": "Inc42",
+     "label": "India · Other",
+     "snippet": "Shares of Mamaearth parent Honasa Consumer rallied 8.29% to hit an all-time high of ₹571.50 apiece on the BSE today,…",
+     "lead": "Honasa Consumer shares jumped 8.29% to an all-time high of ₹571.50 on the BSE after a ₹1,636 Cr block deal The deal gives selling shareholders liquidity, with the ₹1,636 Cr going to them rather than adding fresh capital to Honasa Around 3.19 Cr shares changed hands at ₹512 apiece. The identities of the buyers and sellers were not immediately confirmed",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/01/honasa-ftr.png",
+     "why": [
+      "IPO & Listing",
+      "Large deal (about $172M)"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 10,
@@ -228,51 +247,30 @@
      "tags": [
       "Funding"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 77,
-     "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-     "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-     "date": "2026-12-15",
-     "source": "TechCrunch",
-     "label": "Global · Other",
-     "snippet": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-     "lead": "ClickHouse, a startup that offers a database and other data infrastructure for AI agents, announced that it raised a $500 million Series E at a $25 billion valuation led by Growth Equity at Goldman Sachs Alternatives. The startup had previously raised a $400 million Series D at a $15 billion valuation in January, led by Dragoneer. ClickHouse offers a managed Postgres database service, as well as observability and security services. The ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-5.53.09-AM.png?resize=1200,788",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $25,000M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 0,
+   "new_today": 3,
    "items": [
     {
      "desk": "Immigration",
      "score": 6,
      "priority": 67,
-     "title": "France drops plans for steep rises in residency card and citizenship application fees",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWhDSXhubnpkcFhpMGwzTVZaZXhzRXkzN3hyY0F2UEhOSGsydUFCYUNXUHJ5bGZzZGZfZHpUUERGYUhMazlGMkJSM2VIX1RpLTlHSGRVX3phVWVQWmVLczZJVEVpRzNGb2x1U0FhV2htZTIzbGJMeXVJamZDUmNNUHhScVFnZUlmWmNINVZqd0tqQng2aGNkblBYLU8tY251UkMzdG16NkFtVUZFcDZ4cnU5bk1EU3E4X0FlOW5JbGtpSWl0aERPZDh2OHJHR3VhVGxsRXRzaUt4dHdncFhZLTNqTVY?oc=5",
-     "date": "2026-12-18",
-     "source": "The Connexion",
+     "title": "France refused your 10-year resident card after Blue Card years in Germany or another EU country: does that time count, and how do you appeal",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZkpHWG1IaVdxeHgzM0t4bktTTmxCNTA3cmxaX0ptT3Nid1hEeS1Ua0VLMmRBLXdDeEpXaVFYRW5SOGRPN0NDbHZjaG9TbnJaNm5FMnZXRm4zX3JhcnNOZ3ZrNktWRHFkcWYxWWNKTWIyOVl4eTRlT3JtY2VQc3RhbXRIR25NbFFTVWtrN1FMZW5Lbk1vcjF2M0xZUE5mMklhSVFEelowMkJxQnc?oc=5",
+     "date": "2026-12-19",
+     "source": "Hassan KOHEN",
      "label": "France",
-     "snippet": "Plan would have doubled or quadrupled cost of some applications",
-     "lead": "Amendment to double or quadruple fees removed from final text of 2027 budget Fees will remain at current levels, set in May 2026 BalkansCat/Shutterstock Zane Lilley Zane Lilley Editorial Team - The Connexion Published Friday 18 December 2026 - 12:02 Modified Friday 18 December 2026 - 14:27 Make us preferred on Google Plans to double residency card application fees – and quadruple citizenship fees – have not been included in the final ...",
-     "image": "https://image.connexionfrance.com/836681.jpg?imageId=836681&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=600",
+     "snippet": "Blue Card years in Germany or another EU country can count toward France's 10-year EU long-term resident card: what article L. 421-12 requires and how to challenge a refusal.",
+     "lead": "1 month ago I highly recommend this lawyer for his professionalism, honesty, and transparency. He helped me successfully and guided me through the process with great care and expertise. What I particularly appreciated was his honest approach and the fact that he recommended practical, cost-effective options instead of immediately pushing for the most expensive solution. He genuinely focused on finding the right approach for my ...",
+     "image": "https://kohenavocats.com/wp-content/uploads/2024/08/yohan-marion-UYA82FGMzFE-unsplash-1024x683.webp",
      "why": [
-      "Affects citizenship"
+      "Affects work visas"
      ],
      "tags": [
-      "Citizenship",
+      "Work visa",
       "France"
      ]
     },
@@ -591,6 +589,29 @@
    "desk": "Startups",
    "score": 11,
    "priority": 85,
+   "title": "From Skillmatics To Country Delight — Indian Startups Raised Over $253 Mn This Week",
+   "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "date": "2026-12-19",
+   "source": "Inc42",
+   "label": "India · AI & Deeptech",
+   "snippet": "Despite this, fresh capital deployment took a sharp hit this week. Indian startups lapped up $253.1 Mn between December 14 and December 18.",
+   "lead": "Indian startups lapped up $253.1 Mn between December 14 and December 18, down 38% decline from $410.2 Mn bagged last week Buoyed primarily by Skillmatics’ $65 Mn round, ecommerce emerged as the most funded sector and raised $134.9 Mn across six deals Meanwhile, early-stage funding activity also remained strong, with seven pre-seed and seed stage startups raising a total of $20.1 Mn",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Funding-Galore_Dec-18-Soc-100.jpg",
+   "why": [
+    "Funding",
+    "Large deal (about $253M)"
+   ],
+   "tags": [
+    "Funding",
+    "AI & Deeptech"
+   ],
+   "rank": 8,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 85,
    "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
    "url": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
    "date": "2026-12-17",
@@ -607,7 +628,7 @@
    "tags": [
     "Funding"
    ],
-   "rank": 8,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -630,7 +651,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 9,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -652,7 +673,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 10,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -675,7 +696,7 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 11,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -698,7 +719,7 @@
     "Work visa",
     "Austria"
    ],
-   "rank": 12,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -721,7 +742,7 @@
     "Salary threshold",
     "Germany"
    ],
-   "rank": 13,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -744,7 +765,7 @@
     "Citizenship",
     "South Korea"
    ],
-   "rank": 14,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -767,7 +788,7 @@
    "tags": [
     "REITs & InvITs"
    ],
-   "rank": 15,
+   "rank": 16,
    "must_read": false
   },
   {
@@ -790,7 +811,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 16,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -813,28 +834,6 @@
    "tags": [
     "Funding",
     "Commerce & D2C"
-   ],
-   "rank": 17,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 77,
-   "title": "Mamaearth Parent Honasa Consumer Hits All-Time High After ₹1,636 Cr Block Deal",
-   "url": "https://inc42.com/buzz/mamaearth-parent-honasa-consumer-hits-all-time-high-after-%e2%82%b91636-cr-block-deal/",
-   "date": "2026-12-17",
-   "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "Shares of Mamaearth parent Honasa Consumer rallied 8.29% to hit an all-time high of ₹571.50 apiece on the BSE today,…",
-   "lead": "Honasa Consumer shares jumped 8.29% to an all-time high of ₹571.50 on the BSE after a ₹1,636 Cr block deal The deal gives selling shareholders liquidity, with the ₹1,636 Cr going to them rather than adding fresh capital to Honasa Around 3.19 Cr shares changed hands at ₹512 apiece. The identities of the buyers and sellers were not immediately confirmed",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/01/honasa-ftr.png",
-   "why": [
-    "IPO & Listing",
-    "Large deal (about $172M)"
-   ],
-   "tags": [
-    "IPO & Listing"
    ],
    "rank": 18,
    "must_read": false
