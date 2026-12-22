@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-22",
- "built": "2026-12-22 12:31 IST",
+ "built": "2026-12-22 23:13 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,44 +12,44 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25310.0,
-   "change_pct": -0.99,
-   "asof": "22 Dec 12:31 IST"
+   "value": 25465.0,
+   "change_pct": -0.38,
+   "asof": "22 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 82416.0,
-   "change_pct": -1.04,
-   "asof": "22 Dec 12:16 IST"
+   "value": 82756.0,
+   "change_pct": -0.63,
+   "asof": "22 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.63,
-   "change_pct": 0.35,
-   "asof": "22 Dec 12:31 IST"
+   "value": 92.78,
+   "change_pct": 0.52,
+   "asof": "22 Dec 20:19 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 88.35,
-   "change_pct": -2.49,
-   "asof": "22 Dec 12:21 IST"
+   "value": 91.2,
+   "change_pct": 0.65,
+   "asof": "22 Dec 23:02 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3610.0,
-   "change_pct": -0.72,
-   "asof": "22 Dec 12:21 IST"
+   "value": 3605.0,
+   "change_pct": -0.84,
+   "asof": "22 Dec 23:03 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
    "value": 5.01,
-   "change_pct": 0.62,
-   "asof": "22 Dec 01:29 IST"
+   "change_pct": -0.02,
+   "asof": "22 Dec 22:58 IST"
   }
  ],
  "features": {
@@ -79,61 +79,23 @@
  },
  "desks": {
   "Policy": {
-   "total": 550,
-   "new_today": 0,
+   "total": 572,
+   "new_today": 22,
    "items": [
     {
      "desk": "Policy",
-     "score": 5,
-     "priority": 56,
-     "title": "U.S. to Continue Preferential Tariff-Free Access for Indias Generic Drugs and Pharmaceutical Ingredients",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349942",
-     "date": "2026-12-15",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade Agreement, marking a significant milestone in the ongoing negotiations towards a broader Indi",
-     "lead": "Ministry of Chemicals and Fertilizers : Department of Pharmaceuticals U.S. to Continue Preferential Tariff-Free Access for India's Generic Drugs and Pharmaceutical Ingredients India–U.S. Interim Trade Agreement to Deepen Bilateral Economic Cooperation and Expand Market Opportunities Posted On: 15 DEC 2026 6:30PM by PIB Delhi India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade ...",
-     "image": null,
-     "why": [
-      "Duty or tariff change"
-     ],
-     "tags": [
-      "Tax, Duties & Trade"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 5,
-     "priority": 56,
-     "title": "India–United States Interim Bilateral Trade Agreement",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349658",
-     "date": "2026-12-15",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade Agreement, marking a significant step forward in the India–U.S. Bilateral Trade Agreement. Th",
-     "lead": "Ministry of Commerce & Industry India–United States Interim Bilateral Trade Agreement Posted On: 15 DEC 2026 2:52AM by PIB Delhi India and the United States (U.S.) have announced the substantial conclusion of an Interim Bilateral Trade Agreement, marking a significant step forward in the India–U.S. Bilateral Trade Agreement. The Agreement is designed to open new opportunities for Indian MSMEs, entrepreneurs, skilled workers, farmers ...",
-     "image": null,
-     "why": [
-      "Trade agreement",
-      "Commerce"
-     ],
-     "tags": [
-      "Tax, Duties & Trade"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 4,
-     "priority": 44,
-     "title": "Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
-     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13794&Mode=0",
-     "date": "2026-12-21",
+     "score": 9,
+     "priority": 69,
+     "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+     "date": "2026-12-18",
      "source": "RBI",
      "label": "Banking & Rates",
-     "snippet": "Notifications - Reserve Bank of India",
-     "lead": "",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "The sixty fourth meeting of the Monetary Policy Committee (MPC), constituted under Section 45ZB of the Reserve Bank of India Act, 1934, was held during December 2 to 4, 2026. 2. The meeting was chaired by Shri Sanjay Malhotra, Governor and was attended by all the members – Dr. Nagesh Kumar, Director and Chief Executive, Institute for Studies in Industrial Development, New Delhi; Shri Saugata Bhattacharya, Economist, Mumbai; Professor ...",
      "image": null,
      "why": [
+      "Rates and liquidity",
       "Regulator: RBI"
      ],
      "tags": [
@@ -142,45 +104,106 @@
     },
     {
      "desk": "Policy",
-     "score": 4,
-     "priority": 44,
-     "title": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351143",
-     "date": "2026-12-17",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "Pursuant to the announcement made in the Union Budget 2024–25, the Department of Economic Affairs (DEA), Ministry of Finance, the Government of India, has released the Framework of India’s Climate Fin",
-     "lead": "Ministry of Finance Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy The Framework seeks to enhance availability of capital for climate adaptation and mitigation and help achieve India’s climate commitments and green transition India’s Climate Finance Taxonomy Framework provides a common reference for identifying economic activities, projects, and measures to align with ...",
+     "score": 9,
+     "priority": 69,
+     "title": "Review of Periodic Reporting format for Credit Rating Agencies",
+     "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
+     "date": "2026-12-15",
+     "source": "SEBI",
+     "label": "Markets & Regulation",
+     "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
+     "lead": "",
      "image": null,
      "why": [
-      "Rule change",
-      "Ministry of Finance"
+      "Rates and liquidity",
+      "Touches financial markets",
+      "Regulator: SEBI"
      ],
      "tags": [
-      "Tax, Duties & Trade"
+      "Markets & Regulation"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 62,
+     "title": "RULES UNDER COASTAL SHIPPING ACT, 2025",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353133",
+     "date": "2026-12-22",
+     "source": "PIB",
+     "label": "Infrastructure & Transport",
+     "snippet": "Under the Coastal Shipping Act, 2025, two rules have been notified as detailed below:\r\n\r\nThe Coastal Shipping (Strategy Plan and National Database) Rules, 2026- Notified vide G.S.R. 361 (E) dated 13.0",
+     "lead": "Ministry of Ports, Shipping and Waterways RULES UNDER COASTAL SHIPPING ACT, 2025 Posted On: 22 DEC 2026 5:07PM by PIB Delhi Under the Coastal Shipping Act, 2025, two rules have been notified as detailed below: The Coastal Shipping (Strategy Plan and National Database) Rules, 2026- Notified vide G.S.R. 361 (E) dated 13.05.2026; The Coastal Shipping (Licencing of Foreign Vessels) Rules, 2026-Notified vide G.S.R. 884 (E) dated 14.10.2026.",
+     "image": null,
+     "why": [
+      "New law or act",
+      "Rule change"
+     ],
+     "tags": [
+      "Infrastructure & Transport"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 7,
+     "priority": 54,
+     "title": "Strict Action Against Diversion of Subsidized Urea in Punjab: Smt. Anupriya Patel",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353321",
+     "date": "2026-12-22",
+     "source": "PIB",
+     "label": "Agriculture & Food",
+     "snippet": "In order to address the issues of black-marketing, hoarding, diversion of fertilizers and other malpractices, fertilizers are declared as an essential commodity under the Essential Commodities Act-195",
+     "lead": "Ministry of Chemicals and Fertilizers : Department of Fertilizers Strict Action Against Diversion of Subsidized Urea in Punjab: Smt. Anupriya Patel Posted On: 22 DEC 2026 7:11PM by PIB Delhi In order to address the issues of black-marketing, hoarding, diversion of fertilizers and other malpractices, fertilizers are declared as an essential commodity under the Essential Commodities Act-1955 and notified under Fertilizer Control Order- ...",
+     "image": null,
+     "why": [
+      "Subsidy or incentive"
+     ],
+     "tags": [
+      "Agriculture & Food"
      ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 10,
+   "new_today": 36,
    "items": [
     {
      "desk": "Startups",
-     "score": 10,
-     "priority": 71,
-     "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
-     "url": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
-     "date": "2026-12-17",
+     "score": 11,
+     "priority": 79,
+     "title": "Battery Smart files draft papers with SEBI for Rs 1,650 cr IPO",
+     "url": "https://www.medianama.com/2026/12/223-battery-smart-sebi-1650-cr-ipo/",
+     "date": "2026-12-21",
+     "source": "MediaNama",
+     "label": "India · Mobility & EV",
+     "snippet": "Battery swapping company Battery Smart plans a Rs 1,650 crore IPO, comprising a Rs 1,500 crore fresh issue and a Rs 150 crore offer for sale.",
+     "lead": "Battery-swapping company Battery Smart has filed its draft red herring prospectus (DRHP) with the Securities and Exchange Board of India (SEBI) for an initial public offering (IPO) worth up to Rs 1,650 crore. The proposed IPO comprises a fresh issue of equity shares aggregating up to Rs 1,500 crore and an offer for sale (OFS) of shares of up to Rs 150 crore. Existing investors in the company, including Tiger Global, Blume Ventures and ...",
+     "image": "https://www.medianama.com/wp-content/uploads/2021/03/NEW-1280X720-FEATURED-14-1.png",
+     "why": [
+      "IPO & Listing",
+      "Large deal (about $174M)"
+     ],
+     "tags": [
+      "IPO & Listing",
+      "Mobility & EV"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 79,
+     "title": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr",
+     "url": "https://yourstory.com/2026/12/oyo-parent-oravel-stays-shares-jump-over-13-in-market-debut-market-valuation-at-rs-25994-cr",
+     "date": "2026-12-18",
      "source": "YourStory",
      "label": "India · Other",
-     "snippet": "Mettle Capital’s founders bring experience from their time at Sequoia Capital India and Peak XV Partners, where they worked with companies including Groww, Razorpay, Honasa, Moglix, Scapia, GoKwik and Atlan Data.",
-     "lead": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026 Mettle Capital’s founders bring experience from their time at Sequoia Capital India and Peak XV Partners, where they worked with companies including Groww, Razorpay, Honasa, Moglix, Scapia, GoKwik and Atlan Data. Team YS 17828 Stories Thursday December 17, 2026 , 5 min Read Indian Premier League franchises turned this year’s mini auction into a mega spending ...",
-     "image": "https://images.yourstory.com/cs/2/47afd43024ec11ec9ecb9b7afb0df1da/mettlecapitalforDC-1797433800735.jpg",
+     "snippet": "Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore.",
+     "lead": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore. Press Trust of India 11353 Stories Friday December 18, 2026 , 1 min Read Shares of Oravel Stays Ltd, the parent company of hospitality firm OYO, on Friday ended over 13% higher against the issue price of ...",
+     "image": "https://images.yourstory.com/cs/7/3fb20ae02dc911e9af58c17e6cc3d915/Imagedj6x-1610122030996.jpg",
      "why": [
       "Funding",
-      "Large deal (about $335M)",
+      "Very large figure in headline (about $2,736M: round or valuation)",
       "Valuation, listing or profitability signal"
      ],
      "tags": [
@@ -191,38 +214,17 @@
      "desk": "Startups",
      "score": 10,
      "priority": 71,
-     "title": "What the India-US trade deal means for Indian businesses; ixigo to acquire controlling stake in Yatra Online",
-     "url": "https://yourstory.com/2026/12/india-us-trade-deal-ixigo-to-acquire-controlling-stake-in-yatra",
-     "date": "2026-12-16",
-     "source": "YourStory",
+     "title": "Triton Investment Advisors Closes Second Fund At ₹275 Cr",
+     "url": "https://inc42.com/buzz/triton-investment-advisors-closes-second-fund-at-%e2%82%b9275-cr/",
+     "date": "2026-12-22",
+     "source": "Inc42",
      "label": "India · Other",
-     "snippet": "India and the US have substantially concluded negotiations on an interim trade agreement, bringing the two countries a step closer to their goal of doubling bilateral trade to $500 billion by 2030.",
-     "lead": "What the India-US trade deal means for Indian businesses; ixigo to acquire controlling stake in Yatra Online India and the US have substantially concluded negotiations on an interim trade agreement, bringing the two countries a step closer to their goal of doubling bilateral trade to $500 billion by 2030. Team YS 17814 Stories Wednesday December 16, 2026 , 5 min Read TVS Motor Company is betting on two-time IPL and WPL champion RCB. It ...",
-     "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Picture114-1797344166363.jpg",
-     "why": [
-      "Acquisition",
-      "Very large figure in headline (about $500,000M: round or valuation)"
-     ],
-     "tags": [
-      "Acquisition"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 71,
-     "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-     "date": "2026-12-16",
-     "source": "TechCrunch",
-     "label": "Global · Other",
-     "snippet": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-     "lead": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced . The round was led by NEA. Although major labs are the creators of powerful AI models, the behavior of these models isn’t always predictable (or desirable). This startup was founded in June 2024 to help labs understand their models better. Goodfire embeds inside the labs and audits areas like model ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
+     "snippet": "Venture capital (VC) firm Triton Investment Advisors has closed its second fund at ₹275 Cr, exceeding its target corpus of ₹240 Cr",
+     "lead": "Venture capital (VC) firm Triton Investment Advisors has closed its second fund at ₹275 Cr, exceeding its target corpus of ₹240 Cr The Mumbai-based firm marked the first close of Triton Fund II at ₹120 Cr in February 2025 Triton Fund II will invest in B2B startups across enterprise SaaS, SMB technology, agentic AI, deeptech, among others",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Triton-Pradyumna-Dalmia-SM.png",
      "why": [
       "Funding",
-      "Very large figure in headline (about $2,100M: round or valuation)",
-      "Valuation, listing or profitability signal"
+      "Sizeable deal (about $29M)"
      ],
      "tags": [
       "Funding"
@@ -232,18 +234,17 @@
      "desk": "Startups",
      "score": 10,
      "priority": 71,
-     "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-     "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-     "date": "2026-12-15",
-     "source": "TechCrunch",
-     "label": "Global · Other",
-     "snippet": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-     "lead": "ClickHouse, a startup that offers a database and other data infrastructure for AI agents, announced that it raised a $500 million Series E at a $25 billion valuation led by Growth Equity at Goldman Sachs Alternatives. The startup had previously raised a $400 million Series D at a $15 billion valuation in January, led by Dragoneer. ClickHouse offers a managed Postgres database service, as well as observability and security services. The ...",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-5.53.09-AM.png?resize=1200,788",
+     "title": "[Update] Exclusive: Traya Raises ₹500 Cr From Verlinvest",
+     "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/",
+     "date": "2026-12-22",
+     "source": "Inc42",
+     "label": "India · Other",
+     "snippet": "Traya is in talks to raise around ₹300 Cr from Verlinvest at a valuation of ₹2,500 Cr-₹3,000 Cr, with the funding amount yet to be finalised",
+     "lead": "Traya is in talks to raise around ₹300 Cr from Verlinvest at a valuation of ₹2,500 Cr-₹3,000 Cr, with the funding amount yet to be finalised The talks come as Traya clocks an annualised revenue rate of ₹900 Cr-₹1,000 Cr and expands its offline presence beyond 20 centres The funding talks come amid what sources described as strong growth in recent months, with Traya currently clocking an annualised revenue rate of ₹900 Cr to ₹1,000 Cr.",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Traya-Funding-Social.jpg",
      "why": [
       "Funding",
-      "Very large figure in headline (about $25,000M: round or valuation)",
-      "Valuation, listing or profitability signal"
+      "Sizeable deal (about $53M)"
      ],
      "tags": [
       "Funding"
@@ -253,26 +254,46 @@
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 10,
+   "new_today": 18,
    "items": [
     {
      "desk": "Immigration",
-     "score": 5,
-     "priority": 56,
-     "title": "Denmark's New Immigration Strategy: Opening the Door to International Talent While Protecting the Danish Labor Model",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXBoOS1RVzdpT2JtZTBkQmN6VVNlYnItblduOVFDVkx4Um1xSUE3MGQ5V1JueGQtOHdzWTNHMkYzaFNoZHRzZmZBUHY4NDJqYndTazZXVDQzUGJ0MzUtaDZ2S3dHTW1fTG1NeTlnamRYMnhMRzRiblM3UkVRT3VmeUxmX21HeHZOOFZnNUxXcktUY01vanFudVJQZ0NkVFpnUmRRelNKM0QyeElmcUpXVG14aDA1N0tzbHZpdzYyU1lLVVpWZFh5XzRydVBoZVphX2xoRzlsaTVhN2xOc0ctRmpQNXBwTnZ0?oc=5",
+     "score": 7,
+     "priority": 78,
+     "title": "France Talent Family visa refused while your spouse is waiting for the physical residence card: how to appeal",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVTdpcHZtR29TcVlwMU4zVl8wZXhYNzl4LUhjanUzVlVrekdmWmJfS1dyMG91bDJHNXNCVS1qMHMzaHBkaDE3M3BGOEJocHZuTW10cFBJa2xrbUhsMUNmT2NTS2hlRUJDOWd2T0tyUWctRXhmeTh4Nk5SQTN6alg4TWpJTUZUN2NoSWZMQ0lkQ2p5cWFPUm94cGVn?oc=5",
+     "date": "2026-12-22",
+     "source": "Hassan KOHEN",
+     "label": "France",
+     "snippet": "What to file if France refuses your Talent Family visa while your spouse’s approved residence card is being made, and how to challenge the refusal.",
+     "lead": "1 month ago I highly recommend this lawyer for his professionalism, honesty, and transparency. He helped me successfully and guided me through the process with great care and expertise. What I particularly appreciated was his honest approach and the fact that he recommended practical, cost-effective options instead of immediately pushing for the most expensive solution. He genuinely focused on finding the right approach for my ...",
+     "image": "https://kohenavocats.com/wp-content/uploads/2024/08/julio-wolf-_eilSGpKYlY-unsplash-1024x683.webp",
+     "why": [
+      "Affects permanent residence"
+     ],
+     "tags": [
+      "PR / Settlement",
+      "France"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 67,
+     "title": "Sweden Democrats warn government against softening work permit rules",
+     "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOLXFGWkNQR2wtbElpVmJwdlpXQWhwUWRzQ1h6VHZ2OXFiOU81TkowMVNTTk15YzN4LWVJWDlGQUkyaXFQTVpuR1g4QW1aTnN3RjUxRmljbVU0U0I0ZmpQY2oyckFnOGVBQlIxbmZENlpnTEtleTJGdmtTd3VBajcyb3pwcElEOHdkRkdTa3Z6M181TndlVlZrZFhvME5MM2dqLV90d083NzJrODY0aTA3cEJtTW05eFRScTBIUzdwdlA1d1hRYllFQVFENWtrVU5Qem5tZ2pHZ2J1ellndlJISzhEZGpzRUJINlpZeS1mZTV2Qm1aSERuaDBfeklERWhzUWFSaC1jY3RZN2M2cDdvbmZQazFMUVZsazhfR0g5UlFQazZfOHFISHJ4RktKVmN4WHhJWWczRHZ1RWdDSlZDZUsxV0NDSmVkVGsydklQOWNpZjdlZF8zcnNZSk1LbDRJMmprZEltVDVvNGVuSnpKQ1JLa1Vqdk1IN2VKSUh5eUQwSTlNajFLekVvLW5oSEMyRk8ydWVzUzRlUS1YNWRMOVB3ZGJCenVD?oc=5",
      "date": "2026-12-21",
-     "source": "Fragomen",
-     "label": "Denmark",
-     "snippet": "Manager Guel Walls examines Denmark",
-     "lead": "Denmark has long been known for its highly regulated labor market, strong collective bargaining traditions and relatively strict approach to labor immigration. While the country continues to attract international businesses and skilled professionals, employers seeking to recruit talent from outside the European Union have traditionally faced comparatively high-salary requirements. However, Denmark has gradually been introducing more ...",
-     "image": "https://www.fragomen.com/a/web/kH5H4xbVbAunX8Mr5wzP2Y/eUw7f2/denmarks-new-immigration-strategy-open-graph.jpg",
+     "source": "The Local Sweden",
+     "label": "Sweden",
+     "snippet": "",
+     "lead": "",
+     "image": null,
      "why": [
       "Affects work visas"
      ],
      "tags": [
       "Work visa",
-      "Denmark"
+      "Sweden"
      ]
     },
     {
@@ -314,26 +335,6 @@
      "tags": [
       "Work visa",
       "Austria"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 5,
-     "priority": 56,
-     "title": "Campaign launched for bid to shorten residency requirements for Swiss citizenship",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3d6cmNILUQwdmRORERFLXBZQU93SkRvYmd5WFFNNGVxVXNqWElpdGN6SE5DNG9GbkgtNWFaRmhtelZmNjNjdlRwdW1DSDA5TUcxd0FFQ2Via3BTU3cwc3YtY1lLTTVROFRNbzdRODBKcWtzNkdXdlZ1WHVHdlNJajJnZzJWSVRtcmJJa2xkRGNNMWJTdzhRU3VEMWNuU3NGdzFXc2lFeVBNeU01SUZpeTkydEU?oc=5",
-     "date": "2026-12-16",
-     "source": "The Local Switzerland",
-     "label": "Switzerland",
-     "snippet": "A campaign has been launched in Switzerland to gain support for an initiative that  would cut the required residency time before a foreigner can apply for Swiss citizenship.",
-     "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Local directory Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source A campaign has been launched in Switzerland to gain support for an initiative that would cut the required residency time before a foreigner can apply for Swiss citizenship. Aside from cutting the ...",
-     "image": null,
-     "why": [
-      "Affects citizenship"
-     ],
-     "tags": [
-      "Citizenship",
-      "Switzerland"
      ]
     }
    ]
@@ -429,6 +430,30 @@
  },
  "items": [
   {
+   "desk": "Policy",
+   "score": 13,
+   "priority": 100,
+   "title": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
+   "date": "2026-12-22",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Credit Information Companies) Directions, 2025 on November 28, 2025 . 2. In line with the Reserve Bank’s ongoing efforts to strengthen governance framework of regulated entities and align it with the evolving best practices, it has been decided to issue directions related to Compliance Function and ...",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
+    "Rule change",
+    "Touches financial markets",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 1,
+   "must_read": true
+  },
+  {
    "desk": "Startups",
    "score": 14,
    "priority": 100,
@@ -448,28 +473,6 @@
    "tags": [
     "IPO & Listing",
     "Fintech"
-   ],
-   "rank": 1,
-   "must_read": true
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 100,
-   "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 22, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64232",
-   "date": "2026-12-21",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 22, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
    ],
    "rank": 2,
    "must_read": true
@@ -544,28 +547,6 @@
    "must_read": true
   },
   {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 100,
-   "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
-   "date": "2026-12-18",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The sixty fourth meeting of the Monetary Policy Committee (MPC), constituted under Section 45ZB of the Reserve Bank of India Act, 1934, was held during December 2 to 4, 2026. 2. The meeting was chaired by Shri Sanjay Malhotra, Governor and was attended by all the members – Dr. Nagesh Kumar, Director and Chief Executive, Institute for Studies in Industrial Development, New Delhi; Shri Saugata Bhattacharya, Economist, Mumbai; Professor ...",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 6,
-   "must_read": false
-  },
-  {
    "desk": "Immigration",
    "score": 9,
    "priority": 100,
@@ -586,28 +567,53 @@
     "PR / Settlement",
     "Canada"
    ],
+   "rank": 6,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 13,
+   "priority": 93,
+   "title": "Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr",
+   "url": "https://inc42.com/buzz/acko-raised-%e2%82%b9550-cr-ahead-of-drhp-filing-general-atlantic-invested-%e2%82%b9285-cr/",
+   "date": "2026-12-22",
+   "source": "Inc42",
+   "label": "India · Fintech",
+   "snippet": "Acko offered 88 Lakh equity shares to existing shareholders on June 5 at ₹625 apiece. It allotted nearly 88 Lakh shares in three tranches between July and August",
+   "lead": "Acko raised ₹550 Cr through a rights issue ahead of its IPO, with General Atlantic investing ₹285.1 Cr Acko plans ₹800 Cr in IPO-funded infusions into its insurers, with its general insurance arm’s solvency buffer narrowing ECH HoldCo invested ₹150 Cr, RPS Ventures contributed ₹50 Cr, and cofounder Varun Dua put in ₹15 Cr",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/04/Acko-social.png",
+   "why": [
+    "IPO & Listing",
+    "Sizeable deal (about $58M)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "IPO & Listing",
+    "Fintech"
+   ],
    "rank": 7,
    "must_read": false
   },
   {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 100,
-   "title": "Review of Periodic Reporting format for Credit Rating Agencies",
-   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
-   "date": "2026-12-15",
-   "source": "SEBI",
-   "label": "Markets & Regulation",
-   "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
-   "lead": "",
-   "image": null,
+   "desk": "Startups",
+   "score": 13,
+   "priority": 93,
+   "title": "Quantum Systems hits $11bn valuation with fresh funding",
+   "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
+   "date": "2026-12-22",
+   "source": "Sifted",
+   "label": "Global · AI & Deeptech",
+   "snippet": "Startup’s valuation jumps nearly 40% since July as investors continue to pile into European defence tech.",
+   "lead": "German defence tech Quantum Systems has secured fresh investment at an $11bn valuation, cementing its position as one of Europe’s most valuable startups.",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2024/07/01170116/original-93EAEEDF-C7AA-44DC-B34A-5E8F85635F82-1-scaled-e1747141232347.jpeg",
    "why": [
-    "Rates and liquidity",
-    "Touches financial markets",
-    "Regulator: SEBI"
+    "Funding",
+    "Very large figure in headline (about $11,000M: round or valuation)",
+    "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "Markets & Regulation"
+    "Funding",
+    "AI & Deeptech"
    ],
    "rank": 8,
    "must_read": false
@@ -659,16 +665,62 @@
    "must_read": false
   },
   {
-   "desk": "Policy",
+   "desk": "Immigration",
    "score": 8,
    "priority": 89,
-   "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
-   "date": "2026-12-15",
+   "title": "Earned Settlement: What The Government’s Final Plans Mean For People Living In The UK",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM1JfTGQzbDlNNUl0OHJNVHNzNnV2cFFyNlZudnhNX2RRUEYyZGd5TFduV3NxQ2dfNjZvNGNDd0Q3N2xTMk1RMnFzdVdJVmxnNjFQaFdoYTIwWUUyTG96ekJweURJXzZrVm5XTUZmem1NeW9lcGtVeTctYjZ1cDk3eVo3YjllWTNQamFaMU1MU0ZmdFloc1ZOV1R1WnpDRUpLanp4aEoxN2pOb2R1dzZsOEVOLWphQ3RHUVFPZ0liRjVVZGdrV2tSbVFuNkplckF1WTN3OVlWRXVXWF9YUVVPWlJn?oc=5",
+   "date": "2026-12-21",
+   "source": "Legal 500",
+   "label": "United Kingdom",
+   "snippet": "On 2 November 2026 the government published its response to the earned settlement consultation, ‘A Fairer Pathway to Settlement’. It confirmed that the…",
+   "lead": "",
+   "image": "https://www.legal500.com/intelligence-og-16x9.png",
+   "why": [
+    "Affects permanent residence",
+    "Announces a change"
+   ],
+   "tags": [
+    "PR / Settlement",
+    "United Kingdom"
+   ],
+   "rank": 11,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 86,
+   "title": "Zerodha makes investment banking debut with Acko IPO",
+   "url": "https://yourstory.com/2026/12/zerodha-makes-investment-banking-debut-with-acko-ipo",
+   "date": "2026-12-22",
+   "source": "YourStory",
+   "label": "India · Fintech",
+   "snippet": "Zerodha Corporate Advisors is among the book-running lead managers for Acko’s proposed IPO, which includes a fresh issue of up to Rs 1,250 crore.",
+   "lead": "Zerodha makes investment banking debut with Acko IPO Zerodha Corporate Advisors is among the book-running lead managers for Acko’s proposed IPO, which includes a fresh issue of up to Rs 1,250 crore. Team YS 17866 Stories Tuesday December 22, 2026 , 2 min Read Zerodha has entered the investment banking business, with its merchant banking arm named among the lead managers for the proposed initial public offering (IPO) of Acko Technology ...",
+   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/Zerodha-nikhil-1787127102613.png",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $132M)"
+   ],
+   "tags": [
+    "IPO & Listing",
+    "Fintech"
+   ],
+   "rank": 12,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 11,
+   "priority": 85,
+   "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
+   "date": "2026-12-22",
    "source": "RBI",
    "label": "Banking & Rates",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Commercial Banks – Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter referred to as ‘Directions’). 2. On a review of extant instructions on ‘Business Facilitators / Business Correspondents Model’ as contained in Chapter V of the aforesaid ...",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "The Reserve Bank of India had issued the Draft Directions harmonising and consolidating instructions on Control Functions, applicable to all regulated entities, on June 10, 2026, inviting feedback from regulated entities, members of public and other stakeholders. 2. Feedback received on the above Draft Directions have been examined and the consequent modifications have been suitably incorporated in the final Amendment Directions. A ...",
    "image": null,
    "why": [
     "Regulator rulebook change",
@@ -678,53 +730,97 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 11,
+   "rank": 13,
    "must_read": false
   },
   {
    "desk": "Startups",
    "score": 11,
    "priority": 79,
-   "title": "Battery Smart files draft papers with SEBI for Rs 1,650 cr IPO",
-   "url": "https://www.medianama.com/2026/12/223-battery-smart-sebi-1650-cr-ipo/",
-   "date": "2026-12-21",
+   "title": "Nazara’s Nitish Mittersain Sells Stake Worth ₹350 Cr After Board Exit",
+   "url": "https://inc42.com/buzz/nazaras-nitish-mittersain-sells-stake-worth-%e2%82%b9350-cr-after-board-exit/",
+   "date": "2026-12-22",
+   "source": "Inc42",
+   "label": "India · Media, Gaming & Creators",
+   "snippet": "Nazara’s founder and former CEO Nitish Mittersain sold a combined 2.42% stake in the gaming company for around ₹350 Cr via bulk deals on the BSE",
+   "lead": "Nazara’s founder and former CEO Nitish Mittersain sold a combined 2.42% stake in the gaming company for around ₹350 Cr via bulk deals on the BSE. The shares were offloaded through two routes — Nitish Mittersain directly and Mitter Infotech LLP. In total, 93.24 lakh shares worth ₹349.63 Cr were sold to buyers that are yet to be discerned. As per Nazara’s disclosure to the exchange, Mittersain sold 60 Lakh shares at ₹375 apiece, ...",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Nazara-social.jpg",
+   "why": [
+    "Acquisition",
+    "Sizeable deal (about $37M)"
+   ],
+   "tags": [
+    "Acquisition",
+    "Media, Gaming & Creators"
+   ],
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 79,
+   "title": "IPO-bound Battery Smart’s FY26 loss widens to Rs 280 cr, revenue jumps 33%",
+   "url": "https://www.medianama.com/2026/12/223-battery-smart-fy26-loss-revenue-growth/",
+   "date": "2026-12-22",
    "source": "MediaNama",
    "label": "India · Mobility & EV",
-   "snippet": "Battery swapping company Battery Smart plans a Rs 1,650 crore IPO, comprising a Rs 1,500 crore fresh issue and a Rs 150 crore offer for sale.",
-   "lead": "Battery-swapping company Battery Smart has filed its draft red herring prospectus (DRHP) with the Securities and Exchange Board of India (SEBI) for an initial public offering (IPO) worth up to Rs 1,650 crore. The proposed IPO comprises a fresh issue of equity shares aggregating up to Rs 1,500 crore and an offer for sale (OFS) of shares of up to Rs 150 crore. Existing investors in the company, including Tiger Global, Blume Ventures and ...",
-   "image": "https://www.medianama.com/wp-content/uploads/2021/03/NEW-1280X720-FEATURED-14-1.png",
+   "snippet": "Battery Smart reported a net loss of Rs 280.1 crore in FY26, while revenue from operations rose 32.7% to Rs 314.7 crore.",
+   "lead": "Battery Smart, the Tiger Global-backed battery-swapping company for electric two-wheelers and three-wheelers, posted a consolidated net loss of Rs 280.1 crore in the financial year ended March 2026 (FY26), widening marginally by 1.6% from Rs 275.7 crore in the previous fiscal year, according to its draft red herring prospectus (DRHP) filed with market regulator SEBI. The Gurugram-based company’s revenue from operations rose 32.7% ...",
+   "image": "https://www.medianama.com/wp-content/uploads/2018/05/electric-vehicles-cmn.jpg.jpg",
    "why": [
     "IPO & Listing",
-    "Large deal (about $174M)"
+    "Sizeable deal (about $29M)"
    ],
    "tags": [
     "IPO & Listing",
     "Mobility & EV"
    ],
-   "rank": 12,
+   "rank": 15,
    "must_read": false
   },
   {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 79,
-   "title": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr",
-   "url": "https://yourstory.com/2026/12/oyo-parent-oravel-stays-shares-jump-over-13-in-market-debut-market-valuation-at-rs-25994-cr",
-   "date": "2026-12-18",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore.",
-   "lead": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore. Press Trust of India 11353 Stories Friday December 18, 2026 , 1 min Read Shares of Oravel Stays Ltd, the parent company of hospitality firm OYO, on Friday ended over 13% higher against the issue price of ...",
-   "image": "https://images.yourstory.com/cs/7/3fb20ae02dc911e9af58c17e6cc3d915/Imagedj6x-1610122030996.jpg",
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 78,
+   "title": "Denmark Ranks No. 1 in Globevisa’s Updated 2027 Passport Ranking",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeGhISjFucWYzUGpVRHQ5LTNpNVVCd1pYejV0QUF3ZHNLMlZIaHpEWUVtTVNOQzJHYlNmSEVnYmpqc0FfMmZHUUNSSm9vNGJsSHU2TlVuaHhySFBySWkyaWlkQUktX0RuTXhYYzRQd25EVGVkNEtKOUJ0eTAtTG1vMG5sTzlTVzJRR19wb3c5WndQLUpLMW5udDdkSEpGblVFQ1oxNFlYYzRKcWRLeFNuR19WQW4?oc=5",
+   "date": "2026-12-22",
+   "source": "USA Today",
+   "label": "Denmark",
+   "snippet": "",
+   "lead": "",
+   "image": null,
    "why": [
-    "Funding",
-    "Very large figure in headline (about $2,736M: round or valuation)",
-    "Valuation, listing or profitability signal"
+    "Affects citizenship"
    ],
    "tags": [
-    "Funding"
+    "Citizenship",
+    "Denmark"
    ],
-   "rank": 13,
+   "rank": 16,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 78,
+   "title": "Uzbek-Born Boxer Choe Si-ro Applies for South Korean Naturalization",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2hfSkFCQ0Z6MDJRYzJBZ2xkV2JTT3R5Mm9KMmI5aDZuekNMLTRONmhVYTR3aVB2OVhJMjlqcXJ6Rk1OOGgzQ0xXbkJsRW1sX1JJenpUTU9GZWxRdE03M0ZmdXVIakhDNVc0SVdlaUNHMmM2S1ZmalBSZURRemJnYUNsUERLNHhjclpZOHhB?oc=5",
+   "date": "2026-12-22",
+   "source": "조선일보",
+   "label": "South Korea",
+   "snippet": "Uzbek-Born Boxer Choe Si-ro Applies for South Korean Naturalization Undefeated boxer aims to compete for South Korea at the 2028 Los Angeles Olympics",
+   "lead": "",
+   "image": "https://www.chosun.com/resizer/v2/GI2DIMRYMNSGMMRWHE2DSNJVHE.jpg?auth=792b043e730d4c0c54330972e75a5e9da6e7dc394c562d0d3a5727e998e36536&width=700&height=367&smart=true",
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "South Korea"
+   ],
+   "rank": 17,
    "must_read": false
   },
   {
@@ -746,205 +842,112 @@
     "Citizenship",
     "Germany"
    ],
-   "rank": 14,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 78,
-   "title": "France Talent Family visa refused while your spouse is waiting for the physical residence card: how to appeal",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVTdpcHZtR29TcVlwMU4zVl8wZXhYNzl4LUhjanUzVlVrekdmWmJfS1dyMG91bDJHNXNCVS1qMHMzaHBkaDE3M3BGOEJocHZuTW10cFBJa2xrbUhsMUNmT2NTS2hlRUJDOWd2T0tyUWctRXhmeTh4Nk5SQTN6alg4TWpJTUZUN2NoSWZMQ0lkQ2p5cWFPUm94cGVn?oc=5",
-   "date": "2026-12-22",
-   "source": "Hassan KOHEN",
-   "label": "France",
-   "snippet": "What to file if France refuses your Talent Family visa while your spouse’s approved residence card is being made, and how to challenge the refusal.",
-   "lead": "1 month ago I highly recommend this lawyer for his professionalism, honesty, and transparency. He helped me successfully and guided me through the process with great care and expertise. What I particularly appreciated was his honest approach and the fact that he recommended practical, cost-effective options instead of immediately pushing for the most expensive solution. He genuinely focused on finding the right approach for my ...",
-   "image": "https://kohenavocats.com/wp-content/uploads/2024/08/julio-wolf-_eilSGpKYlY-unsplash-1024x683.webp",
-   "why": [
-    "Affects permanent residence"
-   ],
-   "tags": [
-    "PR / Settlement",
-    "France"
-   ],
-   "rank": 15,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 78,
-   "title": "Guidance: EU Settlement Scheme: caseworker guidance",
-   "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
-   "date": "2026-12-18",
-   "source": "GOV.UK (UK Visas and Immigration)",
-   "label": "United Kingdom",
-   "snippet": "Immigration staff guidance on applications under the EU Settlement Scheme.",
-   "lead": "Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and living abroad Visas and immigration Working, jobs and pensions ...",
-   "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-   "why": [
-    "Affects permanent residence",
-    "Official government notice"
-   ],
-   "tags": [
-    "PR / Settlement",
-    "United Kingdom"
-   ],
-   "rank": 16,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 71,
-   "title": "IPO-Bound Battery Smart Posts ₹280.1 Cr Loss In FY26, Revenue Rises 33% YoY",
-   "url": "https://inc42.com/buzz/ipo-bound-battery-smart-posts-%e2%82%b9280-1-cr-loss-in-fy26-revenue-rises-33-yoy/",
-   "date": "2026-12-21",
-   "source": "Inc42",
-   "label": "India · Mobility & EV",
-   "snippet": "In Q1 FY27, it reported restated consolidated net loss of ₹83.9 Cr against operating revenue of ₹83.6 Cr.",
-   "lead": "Battery Smart’s consolidated net loss widened marginally to ₹280.1 Cr in FY26 from ₹275.7 Cr in FY25 In Q1 FY27, it reported restated consolidated net loss of ₹83.9 Cr against operating revenue of ₹83.6 Cr In FY26, its operating revenue grew 32.7% YoY to ₹314.7 Cr from ₹237.2 Cr",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Battery-smart-WTF-social.jpg",
-   "why": [
-    "IPO & Listing",
-    "Sizeable deal (about $29M)"
-   ],
-   "tags": [
-    "IPO & Listing",
-    "Mobility & EV"
-   ],
-   "rank": 17,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 71,
-   "title": "SpiceJet suitor seeks Rs 3,000 Cr from govt; How a CA built a fitness community of 24,000",
-   "url": "https://yourstory.com/2026/12/december-deals-keep-capital-flowing-three-decades-of-mind-body-fitness",
-   "date": "2026-12-21",
-   "source": "YourStory",
-   "label": "India · AI & Deeptech",
-   "snippet": "The third week of December saw a total fundraise of $368 million from 30 deals, with investor bets across consumer brands, healthtech, defencetech, spacetech and hardware.",
-   "lead": "SpiceJet suitor seeks Rs 3,000 Cr from govt; How a CA built a fitness community of 24,000 Founder Laxmi Prasad Palaypu tells YourStory that government funding is not a prerequisite for the acquisition. The US-led consortium plans to submit its proposal to SpiceJet on December 21. Team YS 17849 Stories Monday December 21, 2026 , 5 min Read Will the government put Rs 3,000 crore into SpiceJet? US-based Cow Group has sought an equity ...",
-   "image": "https://images.yourstory.com/cs/2/d99b1110116911ed9e63f54395117598/SpiceJet1-1797782102628.png",
-   "why": [
-    "Funding",
-    "Large deal (about $316M)"
-   ],
-   "tags": [
-    "Funding",
-    "AI & Deeptech"
-   ],
    "rank": 18,
    "must_read": false
   },
   {
-   "desk": "Startups",
+   "desk": "Policy",
    "score": 10,
-   "priority": 71,
-   "title": "New-Age Tech Stocks Add $3.2 Bn In M-Cap This Week, Ather And Honasa Hit Fresh Highs",
-   "url": "https://inc42.com/buzz/new-age-tech-stocks-add-3-2-bn-in-m-cap-this-week-ather-and-honasa-hit-fresh-highs/",
-   "date": "2026-12-19",
-   "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "Of the 70 new-age tech companies tracked by Inc42, 27 gained in a range of 0.72% to about 14% while 42 slipped in a range of 0.03% to over 13%",
-   "lead": "Four startups — InCred, Fibe, Atomberg and PRISM — made their stock market debuts in a record IPO week Ather Energy and Honasa Consumer touched fresh all-time highs, extending their rallies The 74-stock new-age tech basket remained divided, with 27 stocks gaining and 42 declining during the week",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Tech-Stocks_Dec-18-Soc-100.jpg",
+   "priority": 77,
+   "title": "TRAI releases Telecommunication Tariff (73d Amendment) Order, 2026 regarding \"Tariffs for Domestic Leased Circuits (DLCs)”",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352971",
+   "date": "2026-12-22",
+   "source": "PIB",
+   "label": "Tax, Duties & Trade",
+   "snippet": "The Telecom Regulatory Authority of India (TRAI) has today released the Telecommunication Tariff (73rd Amendment) Order, 2026, placing tariffs for all Domestic Leased Circuits (DLCs) under forbearance",
+   "lead": "Ministry of Communications TRAI releases Telecommunication Tariff (73d Amendment) Order, 2026 regarding \"Tariffs for Domestic Leased Circuits (DLCs)” Posted On: 22 DEC 2026 2:43PM by PIB Delhi The Telecom Regulatory Authority of India (TRAI) has today released the Telecommunication Tariff (73rd Amendment) Order, 2026, placing tariffs for all Domestic Leased Circuits (DLCs) under forbearance, irrespective of the underlying technology or ...",
+   "image": null,
    "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $3,200M: round or valuation)"
+    "Duty or tariff change",
+    "Rule change"
    ],
    "tags": [
-    "IPO & Listing"
+    "Tax, Duties & Trade"
    ],
    "rank": 19,
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 6,
-   "priority": 67,
-   "title": "Sweden Democrats warn government against softening work permit rules",
-   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOLXFGWkNQR2wtbElpVmJwdlpXQWhwUWRzQ1h6VHZ2OXFiOU81TkowMVNTTk15YzN4LWVJWDlGQUkyaXFQTVpuR1g4QW1aTnN3RjUxRmljbVU0U0I0ZmpQY2oyckFnOGVBQlIxbmZENlpnTEtleTJGdmtTd3VBajcyb3pwcElEOHdkRkdTa3Z6M181TndlVlZrZFhvME5MM2dqLV90d083NzJrODY0aTA3cEJtTW05eFRScTBIUzdwdlA1d1hRYllFQVFENWtrVU5Qem5tZ2pHZ2J1ellndlJISzhEZGpzRUJINlpZeS1mZTV2Qm1aSERuaDBfeklERWhzUWFSaC1jY3RZN2M2cDdvbmZQazFMUVZsazhfR0g5UlFQazZfOHFISHJ4RktKVmN4WHhJWWczRHZ1RWdDSlZDZUsxV0NDSmVkVGsydklQOWNpZjdlZF8zcnNZSk1LbDRJMmprZEltVDVvNGVuSnpKQ1JLa1Vqdk1IN2VKSUh5eUQwSTlNajFLekVvLW5oSEMyRk8ydWVzUzRlUS1YNWRMOVB3ZGJCenVD?oc=5",
-   "date": "2026-12-21",
-   "source": "The Local Sweden",
-   "label": "Sweden",
-   "snippet": "",
-   "lead": "",
+   "desk": "Policy",
+   "score": 10,
+   "priority": 77,
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239",
+   "date": "2026-12-22",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 23, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank's Press Release 2021-2022/1572 dated January 20, 2022 .",
    "image": null,
    "why": [
-    "Affects work visas"
+    "Rates and liquidity",
+    "Regulator: RBI"
    ],
    "tags": [
-    "Work visa",
-    "Sweden"
+    "Banking & Rates"
    ],
    "rank": 20,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 6,
-   "priority": 67,
-   "title": "A big gift for farmers of Uttar Pradesh and Chhattisgarh: Union Minister Shri Shivraj Singh Chouhan approves procurement of over 3 lakh metric tonnes of pulses and oilseeds at MSP",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351620",
-   "date": "2026-12-18",
+   "score": 9,
+   "priority": 69,
+   "title": "PLI Scheme",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352959",
+   "date": "2026-12-22",
    "source": "PIB",
-   "label": "Energy & Power",
-   "snippet": "Union Minister for Agriculture & Farmers' Welfare and Rural Development, Shri Shivraj Singh Chouhan has provided significant relief to farmers in Uttar Pradesh and Chhattisgarh by approving the large-",
-   "lead": "Ministry of Agriculture & Farmers Welfare A big gift for farmers of Uttar Pradesh and Chhattisgarh: Union Minister Shri Shivraj Singh Chouhan approves procurement of over 3 lakh metric tonnes of pulses and oilseeds at MSP A major initiative to increase farmers' income: 2.74 lakh metric tonnes of Urad in UP and Moong, Tur and Groundnut in Chhattisgarh to be procured at MSP - Shri Shivraj Singh Chouhan Relief from distress sales: Union ...",
+   "label": "Industry & Manufacturing",
+   "snippet": "The Government of India has opened the application portal of the PLI Scheme for Textiles (Round 4) from 01.11.2026 till 31.12.2026. As on 17.12.2026, a total of 02 applications have been received on t",
+   "lead": "Ministry of Textiles PLI Scheme Posted On: 22 DEC 2026 2:12PM by PIB Delhi The Government of India has opened the application portal of the PLI Scheme for Textiles (Round 4) from 01.11.2026 till 31.12.2026. As on 17.12.2026, a total of 02 applications have been received on the application portal. Further, a total of 170 companies have been selected under the scheme in the previous 3 rounds. The 02 applicants who have applied under ...",
    "image": null,
    "why": [
     "Subsidy or incentive"
    ],
    "tags": [
-    "Energy & Power"
+    "Industry & Manufacturing"
    ],
    "rank": 21,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 6,
-   "priority": 67,
-   "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204",
-   "date": "2026-12-16",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "",
+   "score": 9,
+   "priority": 69,
+   "title": "Seven-City CEO Roundtable Series Explores Indias Medical Device Manufacturing Potential under PLI-MD 2.0",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353432",
+   "date": "2026-12-22",
+   "source": "PIB",
+   "label": "Agriculture & Food",
+   "snippet": "The Production Linked Incentive (PLI) Scheme for Promotion of Domestic Manufacturing of Medical Devices (PLI-MD 2.0) aims to strengthen India's medical device manufacturing ecosystem, promote domestic",
+   "lead": "Ministry of Chemicals and Fertilizers : Department of Pharmaceuticals Seven-City CEO Roundtable Series Explores India's Medical Device Manufacturing Potential under PLI-MD 2.0 Industry Leaders Deliberate on Investment Opportunities, Domestic Manufacturing and Strengthening India's Medical Device Ecosystem Posted On: 22 DEC 2026 8:35PM by PIB Delhi The Production Linked Incentive (PLI) Scheme for Promotion of Domestic Manufacturing of ...",
    "image": null,
    "why": [
-    "New law or act",
-    "Regulator: RBI"
+    "Subsidy or incentive"
    ],
    "tags": [
-    "Banking & Rates"
+    "Agriculture & Food"
    ],
    "rank": 22,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 5,
-   "priority": 56,
-   "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 18, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
-   "date": "2026-12-17",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 18, 2026 (Friday). As per the extant scheme of underwriting commitment notified on November 14, 2007, the amounts of Minimum Underwriting Commitment (MUC) and the minimum bidding commitment under Additional Competitive Underwriting (ACU) auction, applicable to each Primary Dealer (PD), are as under: ...",
+   "score": 9,
+   "priority": 69,
+   "title": "Government Boosts Pharmaceutical and Medical Devices Manufacturing Through PLI Schemes",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353040",
+   "date": "2026-12-22",
+   "source": "PIB",
+   "label": "Agriculture & Food",
+   "snippet": "Government's PLI Push Strengthens India's Position as a Global Pharmaceutical and Medical Devices Manufacturing Hub. The details of projects/applicants approved and commissioned under the PLI schemes",
+   "lead": "Ministry of Chemicals and Fertilizers : Department of Pharmaceuticals Government Boosts Pharmaceutical and Medical Devices Manufacturing Through PLI Schemes Posted On: 22 DEC 2026 3:50PM by PIB Delhi Government's PLI Push Strengthens India's Position as a Global Pharmaceutical and Medical Devices Manufacturing Hub. The details of projects/applicants approved and commissioned under the PLI schemes for Pharmaceuticals, PLI Scheme for ...",
    "image": null,
    "why": [
-    "Regulator: RBI",
-    "Large outlay (Rs 10,000 Cr or more)"
+    "Subsidy or incentive"
    ],
    "tags": [
-    "Banking & Rates"
+    "Agriculture & Food"
    ],
    "rank": 23,
    "must_read": false
