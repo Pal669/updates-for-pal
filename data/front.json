@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-22",
- "built": "2026-12-22 23:13 IST",
+ "edition": "2026-12-23",
+ "built": "2026-12-23 03:13 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,15 +12,15 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25465.0,
-   "change_pct": -0.38,
+   "value": 25563.0,
+   "change_pct": -0.65,
    "asof": "22 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 82756.0,
-   "change_pct": -0.63,
+   "value": 83278.0,
+   "change_pct": -0.45,
    "asof": "22 Dec 15:42 IST"
   },
   {
@@ -28,105 +28,83 @@
    "dp": 2,
    "value": 92.78,
    "change_pct": 0.52,
-   "asof": "22 Dec 20:19 IST"
+   "asof": "23 Dec 03:05 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 91.2,
-   "change_pct": 0.65,
-   "asof": "22 Dec 23:02 IST"
+   "value": 91.42,
+   "change_pct": 0.89,
+   "asof": "23 Dec 03:01 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3605.0,
-   "change_pct": -0.84,
-   "asof": "22 Dec 23:03 IST"
+   "value": 3613.0,
+   "change_pct": -0.63,
+   "asof": "23 Dec 03:02 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
    "value": 5.01,
-   "change_pct": -0.02,
-   "asof": "22 Dec 22:58 IST"
+   "change_pct": 0.02,
+   "asof": "23 Dec 01:29 IST"
   }
  ],
  "features": {
   "startup_file": {
-   "company": "Kuku Technologies (Kuku FM)",
-   "tagline": "Audio and microdrama OTT, IPO cleared by SEBI",
-   "what": "Founded in 2018 by Lal Chand Bisu, Vikas Goyal and Vinod Meena. Offers audiobooks, podcasts and original audio shows under Kuku FM, plus microdrama platform Kuku TV and microlearning platform Guru. Content library of 20,000+ titles in seven languages; it claims 1 Cr+ listeners and creators and 400 Mn app downloads across its portfolio.",
+   "company": "DheyaTech",
+   "tagline": "Bengaluru aerospace propulsion startup",
+   "what": "Founded in 2018 by aerospace engineers Gurushankara KC, Abhinav Alva and Chetan Kumar. Develops small gas turbine engines (20 kgf to 400 kgf thrust) for aerial platforms and energy systems, with the design, assembly and testing pipeline and its engine control unit built in-house. Expanding into hydrogen-based technology and distributed power generation, including a 60 kW turbogenerator with a hydrogen flexi-fuel combustor developed with IISc.",
    "how": [
-    "The article does not explain the revenue model.",
-    "Not stated: whether income comes from subscriptions, pay-per-content or ads. Check the DRHP when it becomes public."
+    "Sells engines to OEMs: the company says it already has orders from Indian and global OEMs but did not disclose names or values.",
+    "Inferred: revenue is hardware sales; the article gives no pricing or revenue figures."
    ],
-   "watch": "Fresh-issue money is planned for tech, AI infrastructure, content production and geographic expansion. Competitors named: Pocket FM, Flick TV, ReelSaga, Miniplix and OTT majors (Amazon, JioHotstar, Zee5).",
-   "sector": "Media, Gaming & Creators",
+   "watch": "Pre-revenue-scale hardware: certification timelines and first commercial deliveries are the milestones to track. Article also notes rising investor interest in aerospace and spacetech (D-Propulse Rs 25 Cr in January; InspeCity Rs 100 Cr in August).",
+   "sector": "AI & Deeptech",
    "region": "India",
-   "url": "https://inc42.com/buzz/sebi-greenlights-kuku-technologies-%e2%82%b93500-cr-ipo/"
+   "url": "https://inc42.com/buzz/dheyatech-bags-%e2%82%b943-cr-to-scale-indigenous-gas-turbine-engines/"
   },
   "country": {
-   "id": "japan",
-   "name": "Japan",
-   "trend": "Mixed (fast PR, slower citizenship)",
-   "pr": "PR after 3 years at 70 points, or 1 year at 80 points. J-Skip: PR after 1 year with a master's or 10+ years of experience and annual income of at least JPY 20 million.",
-   "citizenship": "One source reports naturalisation now needs 10 years of residence from April 2026 (verify). Requires giving up the original nationality, adequate Japanese, and a clean tax and pension record.",
-   "pro": "Fastest PR on this list for high scorers: 1 to 3 years.",
-   "con": "Citizenship reportedly 10 years plus renunciation.",
-   "watch": "Confirm the April 2026 naturalisation change"
+   "id": "korea",
+   "name": "South Korea",
+   "trend": "Stable (not verified in detail)",
+   "pr": "F-5 permanent residence after 5 consecutive years on qualifying work or resident visas, or after 3+ years on F-2-7. Requires KIIP level 5 or a score of 60+ on the PR comprehensive evaluation.",
+   "citizenship": "Naturalisation after at least 3 years on F-5 (so 8 years or more overall); renunciation of original citizenship within 1 year is generally required.",
+   "pro": "Clear points-based PR route.",
+   "con": "Korean is single-country and hard.",
+   "watch": "Points-table changes"
   }
  },
  "desks": {
   "Policy": {
-   "total": 572,
-   "new_today": 22,
+   "total": 573,
+   "new_today": 0,
    "items": [
     {
      "desk": "Policy",
-     "score": 9,
-     "priority": 69,
-     "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
-     "date": "2026-12-18",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "The sixty fourth meeting of the Monetary Policy Committee (MPC), constituted under Section 45ZB of the Reserve Bank of India Act, 1934, was held during December 2 to 4, 2026. 2. The meeting was chaired by Shri Sanjay Malhotra, Governor and was attended by all the members – Dr. Nagesh Kumar, Director and Chief Executive, Institute for Studies in Industrial Development, New Delhi; Shri Saugata Bhattacharya, Economist, Mumbai; Professor ...",
-     "image": null,
-     "why": [
-      "Rates and liquidity",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 9,
-     "priority": 69,
-     "title": "Review of Periodic Reporting format for Credit Rating Agencies",
-     "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
-     "date": "2026-12-15",
-     "source": "SEBI",
-     "label": "Markets & Regulation",
-     "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
-     "lead": "",
-     "image": null,
-     "why": [
-      "Rates and liquidity",
-      "Touches financial markets",
-      "Regulator: SEBI"
-     ],
-     "tags": [
-      "Markets & Regulation"
-     ]
-    },
-    {
-     "desk": "Policy",
      "score": 8,
-     "priority": 62,
+     "priority": 67,
+     "title": "Government Boosts Pharmaceutical and Medical Devices Manufacturing Through PLI Schemes",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353040",
+     "date": "2026-12-22",
+     "source": "PIB",
+     "label": "Agriculture & Food",
+     "snippet": "Government's PLI Push Strengthens India's Position as a Global Pharmaceutical and Medical Devices Manufacturing Hub. The details of projects/applicants approved and commissioned under the PLI schemes",
+     "lead": "Ministry of Chemicals and Fertilizers : Department of Pharmaceuticals Government Boosts Pharmaceutical and Medical Devices Manufacturing Through PLI Schemes Posted On: 22 DEC 2026 3:50PM by PIB Delhi Government's PLI Push Strengthens India's Position as a Global Pharmaceutical and Medical Devices Manufacturing Hub. The details of projects/applicants approved and commissioned under the PLI schemes for Pharmaceuticals, PLI Scheme for ...",
+     "image": null,
+     "why": [
+      "Subsidy or incentive"
+     ],
+     "tags": [
+      "Agriculture & Food"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 7,
+     "priority": 58,
      "title": "RULES UNDER COASTAL SHIPPING ACT, 2025",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353133",
      "date": "2026-12-22",
@@ -145,8 +123,8 @@
     },
     {
      "desk": "Policy",
-     "score": 7,
-     "priority": 54,
+     "score": 6,
+     "priority": 50,
      "title": "Strict Action Against Diversion of Subsidized Urea in Punjab: Smt. Anupriya Patel",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353321",
      "date": "2026-12-22",
@@ -161,28 +139,68 @@
      "tags": [
       "Agriculture & Food"
      ]
+    },
+    {
+     "desk": "Policy",
+     "score": 6,
+     "priority": 50,
+     "title": "Rabi 2026-27 Nutrient-Based Subsidy Rates Announced: N at ₹94.21/kg, P at ₹66.11/kg, K at ₹2.38/kg, and S at ₹10.42/kg",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353302",
+     "date": "2026-12-22",
+     "source": "PIB",
+     "label": "Agriculture & Food",
+     "snippet": "The details of funds allocated and disbursed under the Nutrient Based Subsidy (NBS) Scheme for Phosphatic and Potassic (P&K) fertilizers during the last three years i.e. 2023-24 to 2025-26 by the Gove",
+     "lead": "Ministry of Chemicals and Fertilizers : Department of Fertilizers Rabi 2026-27 Nutrient-Based Subsidy Rates Announced: N at ₹94.21/kg, P at ₹66.11/kg, K at ₹2.38/kg, and S at ₹10.42/kg Government Details NBS Subsidy Allocation, Approved Rabi 2026-27 Rates, and Measures for Fertilizer Affordability Posted On: 22 DEC 2026 6:58PM by PIB Delhi The details of funds allocated and disbursed under the Nutrient Based Subsidy (NBS) Scheme for ...",
+     "image": null,
+     "why": [
+      "Subsidy or incentive"
+     ],
+     "tags": [
+      "Agriculture & Food"
+     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 36,
+   "new_today": 0,
    "items": [
     {
      "desk": "Startups",
-     "score": 11,
-     "priority": 79,
-     "title": "Battery Smart files draft papers with SEBI for Rs 1,650 cr IPO",
-     "url": "https://www.medianama.com/2026/12/223-battery-smart-sebi-1650-cr-ipo/",
-     "date": "2026-12-21",
+     "score": 10,
+     "priority": 77,
+     "title": "Nazara’s Nitish Mittersain Sells Stake Worth ₹350 Cr After Board Exit",
+     "url": "https://inc42.com/buzz/nazaras-nitish-mittersain-sells-stake-worth-%e2%82%b9350-cr-after-board-exit/",
+     "date": "2026-12-22",
+     "source": "Inc42",
+     "label": "India · Media, Gaming & Creators",
+     "snippet": "Nazara’s founder and former CEO Nitish Mittersain sold a combined 2.42% stake in the gaming company for around ₹350 Cr via bulk deals on the BSE",
+     "lead": "Nazara’s founder and former CEO Nitish Mittersain sold a combined 2.42% stake in the gaming company for around ₹350 Cr via bulk deals on the BSE. The shares were offloaded through two routes — Nitish Mittersain directly and Mitter Infotech LLP. In total, 93.24 lakh shares worth ₹349.63 Cr were sold to buyers that are yet to be discerned. As per Nazara’s disclosure to the exchange, Mittersain sold 60 Lakh shares at ₹375 apiece, ...",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Nazara-social.jpg",
+     "why": [
+      "Acquisition",
+      "Sizeable deal (about $37M)"
+     ],
+     "tags": [
+      "Acquisition",
+      "Media, Gaming & Creators"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 77,
+     "title": "IPO-bound Battery Smart’s FY26 loss widens to Rs 280 cr, revenue jumps 33%",
+     "url": "https://www.medianama.com/2026/12/223-battery-smart-fy26-loss-revenue-growth/",
+     "date": "2026-12-22",
      "source": "MediaNama",
      "label": "India · Mobility & EV",
-     "snippet": "Battery swapping company Battery Smart plans a Rs 1,650 crore IPO, comprising a Rs 1,500 crore fresh issue and a Rs 150 crore offer for sale.",
-     "lead": "Battery-swapping company Battery Smart has filed its draft red herring prospectus (DRHP) with the Securities and Exchange Board of India (SEBI) for an initial public offering (IPO) worth up to Rs 1,650 crore. The proposed IPO comprises a fresh issue of equity shares aggregating up to Rs 1,500 crore and an offer for sale (OFS) of shares of up to Rs 150 crore. Existing investors in the company, including Tiger Global, Blume Ventures and ...",
-     "image": "https://www.medianama.com/wp-content/uploads/2021/03/NEW-1280X720-FEATURED-14-1.png",
+     "snippet": "Battery Smart reported a net loss of Rs 280.1 crore in FY26, while revenue from operations rose 32.7% to Rs 314.7 crore.",
+     "lead": "Battery Smart, the Tiger Global-backed battery-swapping company for electric two-wheelers and three-wheelers, posted a consolidated net loss of Rs 280.1 crore in the financial year ended March 2026 (FY26), widening marginally by 1.6% from Rs 275.7 crore in the previous fiscal year, according to its draft red herring prospectus (DRHP) filed with market regulator SEBI. The Gurugram-based company’s revenue from operations rose 32.7% ...",
+     "image": "https://www.medianama.com/wp-content/uploads/2018/05/electric-vehicles-cmn.jpg.jpg",
      "why": [
       "IPO & Listing",
-      "Large deal (about $174M)"
+      "Sizeable deal (about $29M)"
      ],
      "tags": [
       "IPO & Listing",
@@ -191,60 +209,40 @@
     },
     {
      "desk": "Startups",
-     "score": 11,
-     "priority": 79,
-     "title": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr",
-     "url": "https://yourstory.com/2026/12/oyo-parent-oravel-stays-shares-jump-over-13-in-market-debut-market-valuation-at-rs-25994-cr",
-     "date": "2026-12-18",
+     "score": 10,
+     "priority": 77,
+     "title": "New-Age Tech Stocks Add $3.2 Bn In M-Cap This Week, Ather And Honasa Hit Fresh Highs",
+     "url": "https://inc42.com/buzz/new-age-tech-stocks-add-3-2-bn-in-m-cap-this-week-ather-and-honasa-hit-fresh-highs/",
+     "date": "2026-12-19",
+     "source": "Inc42",
+     "label": "India · Other",
+     "snippet": "Of the 70 new-age tech companies tracked by Inc42, 27 gained in a range of 0.72% to about 14% while 42 slipped in a range of 0.03% to over 13%",
+     "lead": "Four startups — InCred, Fibe, Atomberg and PRISM — made their stock market debuts in a record IPO week Ather Energy and Honasa Consumer touched fresh all-time highs, extending their rallies The 74-stock new-age tech basket remained divided, with 27 stocks gaining and 42 declining during the week",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Tech-Stocks_Dec-18-Soc-100.jpg",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $3,200M: round or valuation)"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 77,
+     "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
+     "url": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
+     "date": "2026-12-17",
      "source": "YourStory",
      "label": "India · Other",
-     "snippet": "Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore.",
-     "lead": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore. Press Trust of India 11353 Stories Friday December 18, 2026 , 1 min Read Shares of Oravel Stays Ltd, the parent company of hospitality firm OYO, on Friday ended over 13% higher against the issue price of ...",
-     "image": "https://images.yourstory.com/cs/7/3fb20ae02dc911e9af58c17e6cc3d915/Imagedj6x-1610122030996.jpg",
+     "snippet": "Mettle Capital’s founders bring experience from their time at Sequoia Capital India and Peak XV Partners, where they worked with companies including Groww, Razorpay, Honasa, Moglix, Scapia, GoKwik and Atlan Data.",
+     "lead": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026 Mettle Capital’s founders bring experience from their time at Sequoia Capital India and Peak XV Partners, where they worked with companies including Groww, Razorpay, Honasa, Moglix, Scapia, GoKwik and Atlan Data. Team YS 17828 Stories Thursday December 17, 2026 , 5 min Read Indian Premier League franchises turned this year’s mini auction into a mega spending ...",
+     "image": "https://images.yourstory.com/cs/2/47afd43024ec11ec9ecb9b7afb0df1da/mettlecapitalforDC-1797433800735.jpg",
      "why": [
       "Funding",
-      "Very large figure in headline (about $2,736M: round or valuation)",
+      "Large deal (about $335M)",
       "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 71,
-     "title": "Triton Investment Advisors Closes Second Fund At ₹275 Cr",
-     "url": "https://inc42.com/buzz/triton-investment-advisors-closes-second-fund-at-%e2%82%b9275-cr/",
-     "date": "2026-12-22",
-     "source": "Inc42",
-     "label": "India · Other",
-     "snippet": "Venture capital (VC) firm Triton Investment Advisors has closed its second fund at ₹275 Cr, exceeding its target corpus of ₹240 Cr",
-     "lead": "Venture capital (VC) firm Triton Investment Advisors has closed its second fund at ₹275 Cr, exceeding its target corpus of ₹240 Cr The Mumbai-based firm marked the first close of Triton Fund II at ₹120 Cr in February 2025 Triton Fund II will invest in B2B startups across enterprise SaaS, SMB technology, agentic AI, deeptech, among others",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Triton-Pradyumna-Dalmia-SM.png",
-     "why": [
-      "Funding",
-      "Sizeable deal (about $29M)"
-     ],
-     "tags": [
-      "Funding"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 71,
-     "title": "[Update] Exclusive: Traya Raises ₹500 Cr From Verlinvest",
-     "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/",
-     "date": "2026-12-22",
-     "source": "Inc42",
-     "label": "India · Other",
-     "snippet": "Traya is in talks to raise around ₹300 Cr from Verlinvest at a valuation of ₹2,500 Cr-₹3,000 Cr, with the funding amount yet to be finalised",
-     "lead": "Traya is in talks to raise around ₹300 Cr from Verlinvest at a valuation of ₹2,500 Cr-₹3,000 Cr, with the funding amount yet to be finalised The talks come as Traya clocks an annualised revenue rate of ₹900 Cr-₹1,000 Cr and expands its offline presence beyond 20 centres The funding talks come amid what sources described as strong growth in recent months, with Traya currently clocking an annualised revenue rate of ₹900 Cr to ₹1,000 Cr.",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Traya-Funding-Social.jpg",
-     "why": [
-      "Funding",
-      "Sizeable deal (about $53M)"
      ],
      "tags": [
       "Funding"
@@ -254,12 +252,12 @@
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 18,
+   "new_today": 0,
    "items": [
     {
      "desk": "Immigration",
-     "score": 7,
-     "priority": 78,
+     "score": 6,
+     "priority": 67,
      "title": "France Talent Family visa refused while your spouse is waiting for the physical residence card: how to appeal",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVTdpcHZtR29TcVlwMU4zVl8wZXhYNzl4LUhjanUzVlVrekdmWmJfS1dyMG91bDJHNXNCVS1qMHMzaHBkaDE3M3BGOEJocHZuTW10cFBJa2xrbUhsMUNmT2NTS2hlRUJDOWd2T0tyUWctRXhmeTh4Nk5SQTN6alg4TWpJTUZUN2NoSWZMQ0lkQ2p5cWFPUm94cGVn?oc=5",
      "date": "2026-12-22",
@@ -274,46 +272,6 @@
      "tags": [
       "PR / Settlement",
       "France"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 67,
-     "title": "Sweden Democrats warn government against softening work permit rules",
-     "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOLXFGWkNQR2wtbElpVmJwdlpXQWhwUWRzQ1h6VHZ2OXFiOU81TkowMVNTTk15YzN4LWVJWDlGQUkyaXFQTVpuR1g4QW1aTnN3RjUxRmljbVU0U0I0ZmpQY2oyckFnOGVBQlIxbmZENlpnTEtleTJGdmtTd3VBajcyb3pwcElEOHdkRkdTa3Z6M181TndlVlZrZFhvME5MM2dqLV90d083NzJrODY0aTA3cEJtTW05eFRScTBIUzdwdlA1d1hRYllFQVFENWtrVU5Qem5tZ2pHZ2J1ellndlJISzhEZGpzRUJINlpZeS1mZTV2Qm1aSERuaDBfeklERWhzUWFSaC1jY3RZN2M2cDdvbmZQazFMUVZsazhfR0g5UlFQazZfOHFISHJ4RktKVmN4WHhJWWczRHZ1RWdDSlZDZUsxV0NDSmVkVGsydklQOWNpZjdlZF8zcnNZSk1LbDRJMmprZEltVDVvNGVuSnpKQ1JLa1Vqdk1IN2VKSUh5eUQwSTlNajFLekVvLW5oSEMyRk8ydWVzUzRlUS1YNWRMOVB3ZGJCenVD?oc=5",
-     "date": "2026-12-21",
-     "source": "The Local Sweden",
-     "label": "Sweden",
-     "snippet": "",
-     "lead": "",
-     "image": null,
-     "why": [
-      "Affects work visas"
-     ],
-     "tags": [
-      "Work visa",
-      "Sweden"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 5,
-     "priority": 56,
-     "title": "US, UK, Canada, Australia and New Zealand: Check new student visa funds, part-time work limits and rules",
-     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPSzlJUGVsZkZHa1VyajdZNnJubm9QNzJxZ3JrN0pmWE9mdmpzblhFT091cjZ6OWVhVVlMRE52TjI3QjdJdDNIaVZjQ3otTGRZUTB6UmJWZzh3c1pPakhuanNHUGlJVXpTOTZDeUU2ZmJOUGE1WjZjQUlTUVZCY2tSMzJHaGVuckNvMU1RR1pudmJkbXRIOThpbGhBSTRwQzl0VEY1SlpxWi0wYnc0VjBieDY3ZFhuQ0hiaWJ3MHQyZU5nRW9HR0NWekVUWXd2QlVMZzFZemxQbFlQU1M0QzViRnN4RW5lR252ajVtb0RoUHViaWJQT2Q2Wm1zVGplYnJPZ0Y4THdGemNUN2o2Y1p5LTZycXhMY3dEYm9ZTVozME1wUnlNMFVadmtkd0dBZ2tySU5DbXJfVGRUYUc4N3fSAcMCQVVfeXFMUEF5WmNlQy1aZnJLSmpxYjIxZUMyOE1kMmxBRWtwbXNKZWpBdjFQZUxla3BoNEdtV2F0LVA1OUo1WHI4LXVIWkh4NVN4NElSN0hwTElVRE5hd1lqcGdQT18yU1B5d09jNmNLbVU1b2E1OHh2R2tETUpOR0NuQ2tzV2Jodk9EUmFzTXkzZ1VIaExDalRRRHlVcWxhMVRJT3NrZ0NlbUloVmd2ZmFDdmVYSkVhUUdtTDJiOUFOOFc0T3ZXZ0VpLWFZNGMxZ2JPclIzaFdDelhmQ2ltT2dlQ3R0TThzV1lGbWRzLW1Fd0xmLWFlcmpxZmc3Y3dNdDNaRGFMU3ZZN0cxVk9GbjhLREtTVERhSEVnVEsyQzV0enh1dm1ITjlJbUNtc1lEZmJUTEZhOTQ4TTQxWGhCb0xITi12NzZMZk0?oc=5",
-     "date": "2026-12-21",
-     "source": "The Times of India",
-     "label": "New Zealand",
-     "snippet": "For Indian students planning to study abroad in 2027, securing admission may be only the beginning of an increasingly expensive exercise. Governments across major education destinations are tightening financial requirements, reviewing student applications more closely and changing the conditions under which international graduates can wor",
-     "lead": "Our Privacy Policy has been revised. Please review updated ';P+=' Privacy Policy Here ';P+='",
-     "image": "https://static.toiimg.com/thumb/msid-136909382,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-     "why": [
-      "High on the desk's ranking"
-     ],
-     "tags": [
-      "Student / Graduate",
-      "New Zealand"
      ]
     },
     {
@@ -341,44 +299,24 @@
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 14,
+   "new_today": 12,
    "items": [
     {
      "desk": "Advisory",
      "score": 10,
-     "priority": 91,
-     "title": "Sebi rationalises remuneration disclosure norms for mutual funds' executives",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQzB3VFNMZS1rMlFqWDBVZmhLVXpzUUxROGlpSEFuSnlyaEJZaXRLLWU2TmZ1WWhESzNwZTNGTm1CNExHWllZU1FTWGNRa00tbjc4cXpyOTV0bzg5Z0pCeHdUUkJ2SVJDY1ZVM2RaQTAyNl9PYmV2NmFUQ2xPN0x2MEhJbGNlRlFBOWNtallfU3lUXzZlV09tM3FsSHExVWtiVnk0MmNCNDk3RVNqcFNfSkcxRVNEUmVVaHd5czE4aHhKZVRPRjkyOU5wYy1wc21PMlNkM21qb9IB3AFBVV95cUxOSGRzeWZ6NEswa041cDJXYjV5VnFwTWYwb1ZudTZSQmh1QlAxQmMwbkFlWVhhMEhTbXdCVjEwUWFiWEZVdzY2aXBNeE1JTHJwVWRkNHJKS2xCV0xodWRmVjJWVURldG1EUnBYWmwxZWFfSXZNTDNUcWNvTW9pQ21XS3RZWnpYZ1JXUzVPTmV1alQtN0RJMmJ0YlhWaFJvOHhFRzBJRXdCT0VPWVJpT1ZhdTBlYmQ1VnZUNjktcklEOGh0RmlSRzhGcFljSEJuVUk3WEtmY1FTVjBncmlk?oc=5",
-     "date": "2026-12-15",
-     "source": "The Economic Times",
-     "label": "Mutual Funds",
-     "snippet": "Sebi has revised mutual fund remuneration disclosure norms, requiring consolidated pay details for top executives and highest-paid employees while addressing privacy concerns.",
-     "lead": "Listen Markets regulator Sebi on Tuesday rationalised executive remuneration disclosure norms for mutual fund houses in a bid to balance transparency for investors amid concerns over employee privacy and data protection. Under the revised framework, asset management companies (AMCs) will be required to disclose consolidated remuneration details of their chief executive officer, chief investment officer and chief operations officer, ...",
-     "image": "https://img.etimg.com/thumb/msid-136760744,width-1200,height-900,imgsize-114648,overlay-etwealthmutualfunds/articleshow.jpg",
-     "why": [
-      "Regulator: SEBI or RBI",
-      "Rule or framework change",
-      "Also covered by 3 other outlet(s)"
-     ],
-     "tags": [
-      "Mutual Funds"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 9,
-     "priority": 82,
-     "title": "New direction mandates RBI approval for non-banks to short-sell GSecs",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/new-direction-mandates-rbi-approval-for-non-banks-to-short-sell-gsecs/article71842350.ece",
+     "priority": 77,
+     "title": "Nigeria’s Eurobond yields rise 30 basis points after Fed’s December rate hike",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHRXTXd4SU1pUWhmSmhGejNYTFVlckNBRnBuYUtCVl95STA3SlgyMkVvMEZBbGRoRGVhOVhTTUxSaDFpYXktVzRmM2JtbWw5N213UnBmM2ZZemVIX1NLZzJEY0l6R1NMMXdPS1gteGkwMW40QXF0YnFuVVlvQ1hZNXdLOWZuRlQzU2VBM01TTjJ3Z2d1T1RBOHM3VXgtbkVRRmZ1ZWFYTFRlQWJDRkJub0hn?oc=5",
      "date": "2026-12-21",
-     "source": "BusinessLine",
+     "source": "Nairametrics",
      "label": "Debt & Bonds",
-     "snippet": "Short selling government securities (G-Secs) by non-banking entities too need approval from the Reserve Bank of India (RBI) , according to a direction released  on Monday",
-     "lead": "' blCenterIconDiv.innerHTML = spanSvg blLoaderDiv.appendChild(blCenterLoadDiv) blLoaderDiv.appendChild(blCenterIconDiv) divInner.appendChild(blLoaderDiv) div.appendChild(divInner) var bodyIntravel = setInterval(() => { if(window.document.body) { clearInterval(bodyIntravel) window.document.body.insertBefore(div, window.document.body.firstChild) } }, 100) function addStyle(styles) { var css = document.createElement('style'); css.type = ...",
-     "image": "https://bl-i.thgim.com/public/incoming/yrb7vb/article71842499.ece/alternates/LANDSCAPE_1200/2026-12-18T132412Z_2006676163_RC2V80AVAAC5_RTRMADP_3_INDIA-ECONOMY-RATES-MINUTES.JPG",
+     "snippet": "Nigeria's Eurobond yields increased by an average of 30 basis points between December 9 and December 16, 2026.",
+     "lead": "",
+     "image": "https://cdn.nairametrics.com/wp-content/uploads/2023/08/Nigerias-Eurobonds.jpg",
      "why": [
-      "Regulator: SEBI or RBI",
-      "Government bond yields"
+      "Interest-rate decision",
+      "Government bond yields",
+      "Global macro driver"
      ],
      "tags": [
       "Debt & Bonds"
@@ -386,43 +324,65 @@
     },
     {
      "desk": "Advisory",
-     "score": 9,
-     "priority": 82,
-     "title": "Foreign-held PMS assets rise ₹17,604 crore in November amid market rally",
-     "url": "https://www.thehindubusinessline.com/markets/foreign-held-pms-assets-rise-17604-crore-in-november-amid-market-rally/article71841411.ece",
-     "date": "2026-12-21",
+     "score": 10,
+     "priority": 77,
+     "title": "SEBI expands framework for Electronic Gold Receipts and vaulting services",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkNuemg4ZVpHZFhmZ3BjTy1CNUtpYVEtc1FpX2pSNG9adFRLdm4zTVpnSG5mckRvRXhWdEtvaFJ4Y3pJc0o4bnZEUm1DTWk1dlBrcGQ3aUxLZ3FIWjBaNzVlRDRhM1UxY1FrSnZEZFBGbmpwaXBsSmNuSlo0WTBzM2RBc0dqQVdoSy10QVFycm1EVFNYRDVFdjRiS0FaSUhkYzg5cDNJNGRZaDVaY3NHNHR6aEd0VW4wcXBVck52LS1oamJsTGZqS1R2enMwQXZsU19hNdIB2wFBVV95cUxPZUpsTnNrR1dkSmlyZ3Z2dDM2MGk0SVZWQ3pSbjY0b1I2N0k2Q1BEU3Q1NkV4ZnA2TmJ2SDdPbHJEZmFadGtkXzN0ZGJxbktwSUVzWXo5eXAyelNGVlR3YTFwWnNNNEdPOWlUd1dvZ2ZWc2lYendGLVhjUkp4eXdUMjhCVFFoeGd4X0F3NG4yLUVrZWtqRUxIQ1RGdENMYjY0SnBRWGtjTmd3bHBTTV9BVlBUT3I3cGw3QXdtQ1J4bndQNkExc1ZhcXpTQVlJcjlpQlZnSTJoeFRKVHM?oc=5",
+     "date": "2026-12-16",
      "source": "BusinessLine",
-     "label": "PMS",
-     "snippet": "Foreign-held PMS assets rose 8% MoM to ₹2.37 lakh crore in November amid market rally, FPIs and NRIs driving growth.",
+     "label": "Gold & Silver",
+     "snippet": "Amendments to Vault Managers Regulations to take effect from January 7, 2027; cover bullion derivatives and ETFs",
      "lead": "' blCenterIconDiv.innerHTML = spanSvg blLoaderDiv.appendChild(blCenterLoadDiv) blLoaderDiv.appendChild(blCenterIconDiv) divInner.appendChild(blLoaderDiv) div.appendChild(divInner) var bodyIntravel = setInterval(() => { if(window.document.body) { clearInterval(bodyIntravel) window.document.body.insertBefore(div, window.document.body.firstChild) } }, 100) function addStyle(styles) { var css = document.createElement('style'); css.type = ...",
-     "image": "https://bl-i.thgim.com/public/incoming/ezhmh/article71842468.ece/alternates/LANDSCAPE_1200/PF_Alerts_pictuGVPG61HG7.3.jpg.jpg",
+     "image": "https://bl-i.thgim.com/public/incoming/hmewze/article71810642.ece/alternates/LANDSCAPE_1200/SEBI-prosecutioG36GTARM5.4.jpg.jpg",
      "why": [
-      "PMS news",
-      "Sharp market move",
-      "Also covered by 1 other outlet(s)"
+      "Regulator: SEBI or RBI",
+      "Rule or framework change",
+      "Precious metals",
+      "Also covered by 2 other outlet(s)"
      ],
      "tags": [
-      "PMS"
+      "Gold & Silver"
      ]
     },
     {
      "desk": "Advisory",
-     "score": 8,
-     "priority": 73,
-     "title": "Mirae Asset, Axis AMC file draft papers with SEBI for BSE top 10 banks ETF and Accelerate hybrid long-short fund",
-     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOQVpqNERSQ04wall5VDNsTUdTZzNPbUE1akFycGgwNmFaMjdFS2RURndEemRQWmoxQU9iREhudElvaGtLdUVCNHAzU0ZYUlZJOGwxMUNxWWhueFJ3RDhBckw1RkpxY2wweVRfSGtod1dVRzk2Q29JR20zR1VqQnMtM2V5NWxpOXNZQmVoTGpETWZ2dUMwVXB5V19RcWFURVZkZ2tmUTRHb3pkV01Wd1J2QlRqYlNIWTFtOF9pS0M4b0RiNFVKRU53alhQUE5WSmpjdmxDdTlqeEVQdkVQYmJrWUh4RTZ4emJnZ28zMlVSUnFYdUpXc2ZfcE1JME40cmFwWEI1R1NuR3RPU3pXdEdzd19ENURhLUJuUGg4?oc=5",
-     "date": "2026-12-22",
-     "source": "Dailyhunt",
-     "label": "Mutual Funds",
-     "snippet": "Mirae Asset Mutual Fund and Axis Asset Management have submitted draft offer documents to the Securities and Exchange Board of India (SEBI) for two new offering",
-     "lead": "M irae Asset Mutual Fund and Axis Asset Management have submitted draft offer documents to the Securities and Exchange Board of India (SEBI) for two new offerings on December 21. Mirae Asset Mutual Fund has filed a draft Scheme Information Document (SID) for the Mirae Asset BSE Top 10 Banks ETF, while Axis Asset Management Company has filed an Investment Strategy Information Document (ISID) for the Accelerate Hybrid Long-Short Fund ...",
-     "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/7f/40/f4/7f40f4f7623404aed4f4a126ccf51070fff736942e10d03afbec6b948974679b.webp",
+     "score": 9,
+     "priority": 69,
+     "title": "SEBI Reduces Cooling-off Period For Offer For Sale By Illiquid Private Listed InvITs",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNzFVajRSbzIxLVZQel9GRjZqWl93dHEtRTVGZHRNek5PSm91YWZqc2w5dVZKNG4tck85TWpCOU5CYUprVWZlM0xGR0ZEbUFVY1lIb25XcGo2dTNJSU14T0hfdHdCbGJhMGFVSkVNM1BRbDV6eWh1REF6clN2eXlQdzhQQ2hEODhmeGtHTmU3VUZlS1BmaE5WZlZWQk5lU0RKVjFaRVZjcS1hbjQycDNsU3dTaDVabVF0WWFsejZfN2VSamttdUx4WWdqNDY0MkRZTW4tRkNLMGZuV0ZRU1lmU2V3?oc=5",
+     "date": "2026-12-23",
+     "source": "Legal 500",
+     "label": "REITs & InvITs",
+     "snippet": "The Securities and Exchange Board of India has introduced significant changes to the Offer for Sale framework for Infrastructure Investment Trusts…",
+     "lead": "",
+     "image": "https://www.legal500.com/intelligence-og-16x9.png",
      "why": [
+      "REIT / InvIT news",
       "Regulator: SEBI or RBI"
      ],
      "tags": [
-      "Mutual Funds",
-      "Banks & Financials"
+      "REITs & InvITs"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 9,
+     "priority": 69,
+     "title": "Brokerages Forecast More Fed Rate Hikes in 2027",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yVE12SFRjVEhscHNKd2llTGJzOEVtN0c1alItQ3hXUDZSYjA5QTJFd1hrcjRiNzY1dEJxY1h2aWhSS0VweVRqTUtZb0FxSGNCRTBadm82TC1BTnl4WE9ta1NzLVNDRVBQLXByZU5Qb1ZrZzRkN29qaVNRaw?oc=5",
+     "date": "2026-12-22",
+     "source": "BeritaJejaring.co.id",
+     "label": "Global",
+     "snippet": "Major Wall Street brokerages expect up to three Fed rate hikes in 2027 as inflation persists, with most forecasting the first increase in January.",
+     "lead": "Home Business Brokerages Forecast More Fed Rate Hikes in 2027 Brokerages Forecast More Fed Rate Hikes in 2027 Hardiyansah Published Dec 23, 2026 - 00:04 2 Reads Last Update Dec 23, 2026 - 00:04 Share WhatsApp Smallest Font Largest Font Major Wall Street financial institutions expect the US Federal Reserve to continue tightening monetary policy in 2027, with several forecasting additional interest rate increases as inflation remains ...",
+     "image": "https://cdn.beritajejaring.co.id/media/images/2026/12/Kgb3kukSuC.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+     "why": [
+      "Interest-rate decision",
+      "Global macro driver",
+      "Also covered by 1 other outlet(s)"
+     ],
+     "tags": [
+      "Global"
      ]
     }
    ]
@@ -431,7 +391,7 @@
  "items": [
   {
    "desk": "Policy",
-   "score": 13,
+   "score": 12,
    "priority": 100,
    "title": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
@@ -455,7 +415,7 @@
   },
   {
    "desk": "Startups",
-   "score": 14,
+   "score": 13,
    "priority": 100,
    "title": "Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue",
    "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/",
@@ -479,71 +439,26 @@
   },
   {
    "desk": "Advisory",
-   "score": 11,
+   "score": 13,
    "priority": 100,
-   "title": "Nigeria’s Eurobond yields rise 30 basis points after Fed’s December rate hike",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHRXTXd4SU1pUWhmSmhGejNYTFVlckNBRnBuYUtCVl95STA3SlgyMkVvMEZBbGRoRGVhOVhTTUxSaDFpYXktVzRmM2JtbWw5N213UnBmM2ZZemVIX1NLZzJEY0l6R1NMMXdPS1gteGkwMW40QXF0YnFuVVlvQ1hZNXdLOWZuRlQzU2VBM01TTjJ3Z2d1T1RBOHM3VXgtbkVRRmZ1ZWFYTFRlQWJDRkJub0hn?oc=5",
-   "date": "2026-12-21",
-   "source": "Nairametrics",
-   "label": "Debt & Bonds",
-   "snippet": "Nigeria's Eurobond yields increased by an average of 30 basis points between December 9 and December 16, 2026.",
-   "lead": "",
-   "image": "https://cdn.nairametrics.com/wp-content/uploads/2023/08/Nigerias-Eurobonds.jpg",
+   "title": "SEBI board meeting: Market regulator sets 75% investor consent rule for AIFs, mandates registered vault managers for gold and silver ETFs",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOeGZUbWJYNzlYT3VwaTNwWldIclBnRnJpOHFXMlVCWVZYWXo4OWk5dW51ZUJzQndYSXcxVkUwY0xydXRUTjdlY2J3YUE3aDNwNzNQUmFaRlQtbmkzSFJYcmdRam43aDVWN2ZYUVdNRkExRldwX1RWV243X2NVUEZxYWNpNm5tMFR6dzhzNXZ6dTEyY1d6cGMxRTJJblpvRzZCQXdUVWtkcGktUlk3SVhvcnpxcnZSazhyUUxiSzh6OFZPYjNVdlp5QUxGWFN1WE5JMUdjejc0LUk0S1hJcExmMUcxLUszNHpNcVNya0t3TW5Lc1FEYWQ2RWZ2TUNldVBNbVRUMFFnMFZfMmFQOFdIc3lyRWdVcTRQWVN5dTRKajFJMFdfZXBhMkZkQVZrYjZTN3FiS0lSbmpUR1E?oc=5",
+   "date": "2026-12-22",
+   "source": "Dailyhunt",
+   "label": "AIF",
+   "snippet": "The Securities and Exchange Board of India (SEBI) held its 216th board meeting in Mumbai today, December 22, 2026. In the meeting, the market regulator approved",
+   "lead": "T he Securities and Exchange Board of India (SEBI) held its 216th board meeting in Mumbai today, December 22, 2026. In the meeting, the market regulator approved several major announcements for investors, including revised rules for Alternative Investment Funds (AIFs) and stricter safekeeping norms for gold and silver Exchange Traded Funds (ETFs). SEBI board meeting: Key changes announced for AIFs and gold and silver ETFs Here is a ...",
+   "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/bd/70/c8/bd70c8e1fbad985ca98467d6179e6712ff4af28bd3d3e0a24014fce3e8f95d89.webp",
    "why": [
-    "Interest-rate decision",
-    "Government bond yields",
-    "Global macro driver"
+    "AIF news",
+    "Regulator: SEBI or RBI",
+    "Rule or framework change",
+    "Precious metals"
    ],
    "tags": [
-    "Debt & Bonds"
+    "AIF"
    ],
    "rank": 3,
-   "must_read": true
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 100,
-   "title": "Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13794&Mode=0",
-   "date": "2026-12-21",
-   "source": "RBI",
-   "label": "Regulatory",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Official notice",
-    "Also covered by 1 other outlet(s)"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
-   "rank": 4,
-   "must_read": true
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 100,
-   "title": "RBI rate hikes aren't over yet, but India's earnings rally has more room to run: Garima Kapoor",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdzBVUVI5NjlZQ2dCWkNmbnFWUU1FLXpybDJkSWpHMkc3aDdGeklXRDljS2F3NXlOTFlYSTd1d3g3M2FMZW56ZmdjVWdhNi1mNk5CcmNCbVBGT1Zpei1lZWUzSEJyTG9MOWFwaERBTllZSmZzajJDSlVZenZUQnhITjZuazJQOFo3bV9BdlZUU08wdjVMMkl0MXJuM1Y4bzJUTXBjRVlhamsyeENlX1JEM3IxWGNDa0tqWm1KXzI1NlNnd2I2MU1HOEFGbzN4ZkZBRDVIU2xEcnpsRUZjUk9SdUl4Q3RvTkdzVFJ1dEhTQmdOekY1ZEh30gH8AUFVX3lxTFAzSHZma29nSG1PaEdnOTVEcHZLQnlDQVN4MWlFaENDOU9EOGFGZ25qWTNZa3RkT3VldHJCbUJ0OURtTlVXN3dhX05XTGZBWUNYaXFocWk5U0o5Q1AwSU1GQ1dzVWM5czdkcHFIWXV3RnBWbjB3dzNaZVBVTVhuTFhzTXNyV0UtVjN6UllPM0NGMDI1YU5EanByNHF3UWNaLUZxOUY2c0JyckZxeV8zNlBxNS1sN0VCUnlLSWRLUjRxOExxVXFmTlRNZkVrel9sNUxrMGZ4UVppbnZQdVo0RXBuRGRXSHhGMVJnTUdiNElEd3NPazdDWTdBaVJhMQ?oc=5",
-   "date": "2026-12-20",
-   "source": "The Economic Times",
-   "label": "Regulatory",
-   "snippet": "Elara Capital’s Garima Kapoor believes India’s corporate earnings recovery has further room to run, despite rising borrowing costs and global bond yield pressures. She expects the RBI to hike rates by another 25 basis points by April, taking the repo rate to 6.25–6.5%, where it could remain until end-2027. Kapoor also discusses improving ",
-   "lead": "Top Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-348792,resizemode-75,msid-136891375/markets/expert-view/rbi-rate-hikes-arent-over-yet-but-indias-earnings-rally-has-more-room-to-run-garima-kapoor.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Sharp market move"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
-   "rank": 5,
    "must_read": true
   },
   {
@@ -567,13 +482,13 @@
     "PR / Settlement",
     "Canada"
    ],
-   "rank": 6,
-   "must_read": false
+   "rank": 4,
+   "must_read": true
   },
   {
    "desk": "Startups",
-   "score": 13,
-   "priority": 93,
+   "score": 12,
+   "priority": 92,
    "title": "Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr",
    "url": "https://inc42.com/buzz/acko-raised-%e2%82%b9550-cr-ahead-of-drhp-filing-general-atlantic-invested-%e2%82%b9285-cr/",
    "date": "2026-12-22",
@@ -591,13 +506,13 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 7,
-   "must_read": false
+   "rank": 5,
+   "must_read": true
   },
   {
    "desk": "Startups",
-   "score": 13,
-   "priority": 93,
+   "score": 12,
+   "priority": 92,
    "title": "Quantum Systems hits $11bn valuation with fresh funding",
    "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
    "date": "2026-12-22",
@@ -615,82 +530,58 @@
     "Funding",
     "AI & Deeptech"
    ],
+   "rank": 6,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 92,
+   "title": "SEBI Approves Removal of Additional Disclosure Framework for Foreign Portfolio Investors",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU3UtNGdJakZjWGtTbm1zRHRMcEx5SVFzUkNGNHhuOEdjSVNlVElLMkJPblMweHhZbjdxZmU5ZVhYdm1sQ3dUbi05cWk0S1IxZ0hiZlZKeTFmaEZtbXBYRUlEdnV6VDZNVHRmRHlld1VuYUpJS2ZfUVZ0ZUxlZkRkOUR5Yl83ZzZZY2hCc21mYXJfeWlmeUMxajY2WGR5MFNUWUJna3lzamRpR1pSNUozYjBDNTFhUE5uVnhj?oc=5",
+   "date": "2026-12-22",
+   "source": "DD India",
+   "label": "Regulatory",
+   "snippet": "The Securities and Exchange Board of India (SEBI) has approved the removal of its Additional Disclosure Framework (ADF) for Foreign Portfolio Investors (FPIs), aimed at easing compliance requirements and making Indian markets more attractive to overseas investors. The decision was taken at a SEBI Board meeting on Tuesday, following recomm",
+   "lead": "SEBI | FPI | Foreign portfolio investors | Securities and Exchange Board of India | Additional Disclosure Framework The Securities and Exchange Board of India (SEBI) has approved the removal of its Additional Disclosure Framework (ADF) for Foreign Portfolio Investors (FPIs), aimed at easing compliance requirements and making Indian markets more attractive to overseas investors. The decision was taken at a SEBI Board meeting on Tuesday, ...",
+   "image": "https://ddindia.co.in/wp-content/uploads/2024/08/sebi_991f.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Rule or framework change",
+    "Also covered by 3 other outlet(s)"
+   ],
+   "tags": [
+    "Regulatory"
+   ],
+   "rank": 7,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 85,
+   "title": "RBI Repo Rate Hiked to 6% After Three Years: Home, Car and Personal Loan EMIs May Increase",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51UW1pUVFieXpETldwODY1OXMyUnF3d0Z3Sk1yemIyc0tpWEVydzktellMSG1YLWZuWElsU0pOLWVveHEtcy1iMUdlb1JTa1JHeVJSWlJqeXpPQmg5TnNIbkZtelQ3R05TcW84OUJHc2RsZw?oc=5",
+   "date": "2026-12-23",
+   "source": "LiveChennai",
+   "label": "Regulatory",
+   "snippet": "",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision"
+   ],
+   "tags": [
+    "Regulatory"
+   ],
    "rank": 8,
    "must_read": false
   },
   {
-   "desk": "Advisory",
-   "score": 10,
-   "priority": 91,
-   "title": "RBI monitoring NBFC gold loans; no proposal to change existing norms, says Sitharaman",
-   "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-monitoring-nbfc-gold-loans-no-proposal-to-change-existing-norms-says-sitharaman/article71840988.ece",
-   "date": "2026-12-21",
-   "source": "BusinessLine",
-   "label": "Gold & Silver",
-   "snippet": "RBI keeps gold loan norms unchanged, outlining safeguards on collateral valuation, auctions, borrower relief, and rising digital payments in India.",
-   "lead": "' blCenterIconDiv.innerHTML = spanSvg blLoaderDiv.appendChild(blCenterLoadDiv) blLoaderDiv.appendChild(blCenterIconDiv) divInner.appendChild(blLoaderDiv) div.appendChild(divInner) var bodyIntravel = setInterval(() => { if(window.document.body) { clearInterval(bodyIntravel) window.document.body.insertBefore(div, window.document.body.firstChild) } }, 100) function addStyle(styles) { var css = document.createElement('style'); css.type = ...",
-   "image": "https://bl-i.thgim.com/public/incoming/4m2cjb/article71841110.ece/alternates/LANDSCAPE_1200/20261221126L.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Rule or framework change",
-    "Precious metals"
-   ],
-   "tags": [
-    "Gold & Silver"
-   ],
-   "rank": 9,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 10,
-   "priority": 91,
-   "title": "RBI monitoring NBFCs' gold loan portfolios amid surge in margin calls: FM",
-   "url": "https://www.business-standard.com/finance/news/rbi-monitoring-nbfcs-gold-loan-portfolios-amid-surge-in-margin-calls-fm-126122100866_1.html",
-   "date": "2026-12-21",
-   "source": "Business Standard",
-   "label": "Gold & Silver",
-   "snippet": "Public sector banks issued 53,406 margin-call notices in H1FY27, more than double the number issued in FY26, as the fall in gold prices put pressure on gold loan borrowers",
-   "lead": "Don't miss the most important news and views of the day. Get them on our Telegram channel",
-   "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-08/17/thumb/fitandfill/1200X628/1786952476-3717.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Precious metals",
-    "Sharp market move"
-   ],
-   "tags": [
-    "Gold & Silver"
-   ],
-   "rank": 10,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 8,
-   "priority": 89,
-   "title": "Earned Settlement: What The Government’s Final Plans Mean For People Living In The UK",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM1JfTGQzbDlNNUl0OHJNVHNzNnV2cFFyNlZudnhNX2RRUEYyZGd5TFduV3NxQ2dfNjZvNGNDd0Q3N2xTMk1RMnFzdVdJVmxnNjFQaFdoYTIwWUUyTG96ekJweURJXzZrVm5XTUZmem1NeW9lcGtVeTctYjZ1cDk3eVo3YjllWTNQamFaMU1MU0ZmdFloc1ZOV1R1WnpDRUpLanp4aEoxN2pOb2R1dzZsOEVOLWphQ3RHUVFPZ0liRjVVZGdrV2tSbVFuNkplckF1WTN3OVlWRXVXWF9YUVVPWlJn?oc=5",
-   "date": "2026-12-21",
-   "source": "Legal 500",
-   "label": "United Kingdom",
-   "snippet": "On 2 November 2026 the government published its response to the earned settlement consultation, ‘A Fairer Pathway to Settlement’. It confirmed that the…",
-   "lead": "",
-   "image": "https://www.legal500.com/intelligence-og-16x9.png",
-   "why": [
-    "Affects permanent residence",
-    "Announces a change"
-   ],
-   "tags": [
-    "PR / Settlement",
-    "United Kingdom"
-   ],
-   "rank": 11,
-   "must_read": false
-  },
-  {
    "desk": "Startups",
-   "score": 12,
-   "priority": 86,
+   "score": 11,
+   "priority": 85,
    "title": "Zerodha makes investment banking debut with Acko IPO",
    "url": "https://yourstory.com/2026/12/zerodha-makes-investment-banking-debut-with-acko-ipo",
    "date": "2026-12-22",
@@ -707,13 +598,83 @@
     "IPO & Listing",
     "Fintech"
    ],
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 85,
+   "title": "Zee Business. . SEBI Board Meeting Full Press Conference | SME IPO फ्रेमवर्क में बड़े बदलावों को सेबी बोर्ड की मंजूरी 1000 Cr तक Mcap कंपनियों के लिए SME प्लेटफॉर्म अनिवार्य AIF नियमों में भी बड़े बदलावों को सेबी बोर्ड से मंजूरी FPI के एडिशनल डिस्क्लोजर फ्रेमवर्क को खत्म करने की मंजूरी #SEBI #SEBIBoardMeeting #TuhinKantaPandey #SEBIChairman #SEBIPressConference #FullPressConference",
+   "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxOXzAwUzFVQTFtcWxzNDhyTjlWWFc2NnJYSVlQTWlFSDVsQWk3RjJ0NWdBR1FpenZnako2ZGpZazR5ZUFRX3BZclRuT3ZYVThibHdDSjVZX3h1cjBMT3hza2ZKYS12NkwwbzZKT3hReEladkxCMElIWm5SNTZPWVJrWmlxUFkyekRFVmpLaC1Ib0NNSG03ejJLcVpuU0l2ejdzR1NmY1dZM0lqdHhtZFRtdVY5bElqVEkwN2ZmLWZGeW94M19TNjVFd2pRRzBQc3o0dF9tY042bmZPNFl5ZWZNeUc1UEZTTzV5XzdPdXRLYlNfWWthT1dkRC1HOUp6RVEyeVRWVTZHekhZVXhqWlU4VkdzcFZrQjVMem4zS3ViNWZMSUJSdXJWYi03MVRKcGpmSHhla0UzTUJYYVEtSGNqVWt0N21wNDg5Wm4ybUlsVUtjcGk1MFFkbFBvM2ZBSXI2WUtPNkpKaldJdFM0T2V2OUtMX1M0d2tJc0R4NXk0MlIzYk5MUVpUMWpYV0NPQkZTS1pTQktMY28wVHJOc1R1blZtZkxyNGFqaTdEeHE1WmJ1RTJ3a2hoLVQxNTRndGlsNlI5V0FoQmlicmNkalZRd09NZXBSdHZXNERPWGlzWUc1QTkzenNIOFYtbDhhYlVaeVJmX096UQ?oc=5",
+   "date": "2026-12-22",
+   "source": "Facebook",
+   "label": "AIF",
+   "snippet": "SEBI Board Meeting Full Press Conference |\n\nSME IPO फ्रेमवर्क में बड़े बदलावों को सेबी बोर्ड की मंजूरी\n\n1000 Cr तक Mcap कंपनियों के लिए SME प्लेटफॉर्म अनिवार्य\n\nAIF नियमों में भी बड़े बदलावों को सेबी...",
+   "lead": "",
+   "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/899635025_1128884126849541_3731139501914623220_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=GYZxGNUW_qgQ7kNvwGe2Uzt&_nc_oc=Adrdf_5o-MDgi6uKUgjkYlCbC0Rq7lPh34NNdxQQa_ATK_xRUpSseZ6rjoWKtbClB5E&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=-DoamhWyEteFC4NjWPA38A&_nc_ss=7930f&oh=00_AQXcu3e88CuO-ga0NqgQxagDmi9OzPz-XJd9ZjDxI_VWBw&oe=6B30D74C",
+   "why": [
+    "AIF news",
+    "Regulator: SEBI or RBI",
+    "Rule or framework change"
+   ],
+   "tags": [
+    "AIF"
+   ],
+   "rank": 10,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 85,
+   "title": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO",
+   "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/",
+   "date": "2026-12-19",
+   "source": "Inc42",
+   "label": "India · Mobility & EV",
+   "snippet": "Tiger Global-backed EV infrastructure startup Battery Smart has filed its DRHP with SEBI for a ₹1,650 Cr IPO, joining a…",
+   "lead": "Battery Smart has filed draft papers for a ₹1,650 Cr IPO, comprising a ₹1,500 Cr fresh issue and a ₹150 Cr OFS The startup plans to deploy ₹772 Cr towards its subsidiary’s debt and ₹500 Cr towards batteries, reducing reliance on borrowing Cofounders Pulkit Khurana and Siddharth Sikka will sell shares worth ₹30 Cr each",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-13.png",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $174M)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "IPO & Listing",
+    "Mobility & EV"
+   ],
+   "rank": 11,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 85,
+   "title": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr",
+   "url": "https://yourstory.com/2026/12/oyo-parent-oravel-stays-shares-jump-over-13-in-market-debut-market-valuation-at-rs-25994-cr",
+   "date": "2026-12-18",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore.",
+   "lead": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore. Press Trust of India 11353 Stories Friday December 18, 2026 , 1 min Read Shares of Oravel Stays Ltd, the parent company of hospitality firm OYO, on Friday ended over 13% higher against the issue price of ...",
+   "image": "https://images.yourstory.com/cs/7/3fb20ae02dc911e9af58c17e6cc3d915/Imagedj6x-1610122030996.jpg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $2,736M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding"
+   ],
    "rank": 12,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 11,
-   "priority": 85,
+   "score": 10,
+   "priority": 83,
    "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
    "date": "2026-12-22",
@@ -734,121 +695,78 @@
    "must_read": false
   },
   {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 79,
-   "title": "Nazara’s Nitish Mittersain Sells Stake Worth ₹350 Cr After Board Exit",
-   "url": "https://inc42.com/buzz/nazaras-nitish-mittersain-sells-stake-worth-%e2%82%b9350-cr-after-board-exit/",
-   "date": "2026-12-22",
-   "source": "Inc42",
-   "label": "India · Media, Gaming & Creators",
-   "snippet": "Nazara’s founder and former CEO Nitish Mittersain sold a combined 2.42% stake in the gaming company for around ₹350 Cr via bulk deals on the BSE",
-   "lead": "Nazara’s founder and former CEO Nitish Mittersain sold a combined 2.42% stake in the gaming company for around ₹350 Cr via bulk deals on the BSE. The shares were offloaded through two routes — Nitish Mittersain directly and Mitter Infotech LLP. In total, 93.24 lakh shares worth ₹349.63 Cr were sold to buyers that are yet to be discerned. As per Nazara’s disclosure to the exchange, Mittersain sold 60 Lakh shares at ₹375 apiece, ...",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Nazara-social.jpg",
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 78,
+   "title": "Earned Settlement: What The Government’s Final Plans Mean For People Living In The UK",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM1JfTGQzbDlNNUl0OHJNVHNzNnV2cFFyNlZudnhNX2RRUEYyZGd5TFduV3NxQ2dfNjZvNGNDd0Q3N2xTMk1RMnFzdVdJVmxnNjFQaFdoYTIwWUUyTG96ekJweURJXzZrVm5XTUZmem1NeW9lcGtVeTctYjZ1cDk3eVo3YjllWTNQamFaMU1MU0ZmdFloc1ZOV1R1WnpDRUpLanp4aEoxN2pOb2R1dzZsOEVOLWphQ3RHUVFPZ0liRjVVZGdrV2tSbVFuNkplckF1WTN3OVlWRXVXWF9YUVVPWlJn?oc=5",
+   "date": "2026-12-21",
+   "source": "Legal 500",
+   "label": "United Kingdom",
+   "snippet": "On 2 November 2026 the government published its response to the earned settlement consultation, ‘A Fairer Pathway to Settlement’. It confirmed that the…",
+   "lead": "",
+   "image": "https://www.legal500.com/intelligence-og-16x9.png",
    "why": [
-    "Acquisition",
-    "Sizeable deal (about $37M)"
+    "Affects permanent residence",
+    "Announces a change"
    ],
    "tags": [
-    "Acquisition",
-    "Media, Gaming & Creators"
+    "PR / Settlement",
+    "United Kingdom"
    ],
    "rank": 14,
    "must_read": false
   },
   {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 79,
-   "title": "IPO-bound Battery Smart’s FY26 loss widens to Rs 280 cr, revenue jumps 33%",
-   "url": "https://www.medianama.com/2026/12/223-battery-smart-fy26-loss-revenue-growth/",
-   "date": "2026-12-22",
-   "source": "MediaNama",
-   "label": "India · Mobility & EV",
-   "snippet": "Battery Smart reported a net loss of Rs 280.1 crore in FY26, while revenue from operations rose 32.7% to Rs 314.7 crore.",
-   "lead": "Battery Smart, the Tiger Global-backed battery-swapping company for electric two-wheelers and three-wheelers, posted a consolidated net loss of Rs 280.1 crore in the financial year ended March 2026 (FY26), widening marginally by 1.6% from Rs 275.7 crore in the previous fiscal year, according to its draft red herring prospectus (DRHP) filed with market regulator SEBI. The Gurugram-based company’s revenue from operations rose 32.7% ...",
-   "image": "https://www.medianama.com/wp-content/uploads/2018/05/electric-vehicles-cmn.jpg.jpg",
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 78,
+   "title": "New Zealand investment and business routes to be suspended for permanent residence; effective 2027",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOM1Y1MEw5dmxqcGJ6c05OYUxUWGx5NU15M2pGUlFwMnd6dTB1a1dDMDg5WmhkT2FaelI0Q2NPeEpHOVc3aEJxejgzU1JkQlBzaU1yOUFhaEVIWl84MDVadE83QjN0ZHlGNE0zMk95ZnM5OG9KaFpuaEpsb2hGZzgxZzdqSnh6TW1jY1JaX3dST3VRSzZValBvXzIyTG9GQWFxUno3ZXlpSFZNMUxvQUlvMzNDM0c2QmtDZ0JvVWc0UFIxMlhwaWRqcExDQzNGcjlOQlJBZVZySjVQYlU5TWFlV21aWm1tWWJGcnNiNW5LN3MxV05NLW4yV0RVaGZhOFHSAYQCQVVfeXFMUElEOFBEcFFXS25qQ1MzWndTV0ZpVjZaMWNoeXZwN2RRdzF2Z1ZFNjVMYmllMUlSUGJUVk1IWHVOZXpQRDBsc0Z1Rk04RzdkRl9mUmxYMTBUS3RWcTdHcndsb2E3NXBzSC1NN21HSmpaNk1pcFRUSlhuTElYRWRLaldOcmlpbFlUR2FrbDBIZGhiVzI1U21aSWQyNlBqbGZVLWNXdUVsRG9Fb2poQXIxVVgzLVBmX2k5YkV1aENlSFRrcmpHSHl3UlRLMGZMaHN1VXFTQkx1TENVZ2xpb2FqOTZwTFhUUDdXSXloYTRJUjExYl9ZcTZLaWRsOFRYeHBzRW9sVGM?oc=5",
+   "date": "2026-12-17",
+   "source": "The Economic Times",
+   "label": "New Zealand",
+   "snippet": "New Zealand will suspend two pathways for demonstrating commitment to the country when applying for a Permanent Resident Visa from May 30, 2027. Applicants will no longer be able to use a NZD 1 million investment held for at least two years or ownership of a qualifying New Zealand business to meet the requirement. Immigration New Zealand ",
+   "lead": "",
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-922484,resizemode-75,msid-136812168/nri/latest-updates/new-zealand-investment-and-business-routes-to-be-suspended-for-permanent-residence-effective-2027.jpg",
    "why": [
-    "IPO & Listing",
-    "Sizeable deal (about $29M)"
+    "Affects permanent residence",
+    "Major story (8 headlines that day)"
    ],
    "tags": [
-    "IPO & Listing",
-    "Mobility & EV"
+    "PR / Settlement",
+    "New Zealand"
    ],
    "rank": 15,
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 78,
-   "title": "Denmark Ranks No. 1 in Globevisa’s Updated 2027 Passport Ranking",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeGhISjFucWYzUGpVRHQ5LTNpNVVCd1pYejV0QUF3ZHNLMlZIaHpEWUVtTVNOQzJHYlNmSEVnYmpqc0FfMmZHUUNSSm9vNGJsSHU2TlVuaHhySFBySWkyaWlkQUktX0RuTXhYYzRQd25EVGVkNEtKOUJ0eTAtTG1vMG5sTzlTVzJRR19wb3c5WndQLUpLMW5udDdkSEpGblVFQ1oxNFlYYzRKcWRLeFNuR19WQW4?oc=5",
+   "desk": "Advisory",
+   "score": 10,
+   "priority": 77,
+   "title": "Gold Prices Fall Nearly 2% After US Fed Rate Hike: What It Means for Gold Buyers in India",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rRXdJYUhVUm9XRDdaWUdqSlgwY3ZEeWhaSGFqZm1vNHRxTF9lazVNOUg4T3ZPQk93cC1weFJNNmNrV2xoblY1ZEh1dnNrWWdKRngxbFJ4Vk13Qk5yVUNfc0lfbWFRREVKdmVVMVVTVTF0UQ?oc=5",
    "date": "2026-12-22",
-   "source": "USA Today",
-   "label": "Denmark",
+   "source": "LiveChennai",
+   "label": "Gold & Silver",
    "snippet": "",
    "lead": "",
    "image": null,
    "why": [
-    "Affects citizenship"
+    "Interest-rate decision",
+    "Precious metals",
+    "Global macro driver"
    ],
    "tags": [
-    "Citizenship",
-    "Denmark"
+    "Gold & Silver"
    ],
    "rank": 16,
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 78,
-   "title": "Uzbek-Born Boxer Choe Si-ro Applies for South Korean Naturalization",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2hfSkFCQ0Z6MDJRYzJBZ2xkV2JTT3R5Mm9KMmI5aDZuekNMLTRONmhVYTR3aVB2OVhJMjlqcXJ6Rk1OOGgzQ0xXbkJsRW1sX1JJenpUTU9GZWxRdE03M0ZmdXVIakhDNVc0SVdlaUNHMmM2S1ZmalBSZURRemJnYUNsUERLNHhjclpZOHhB?oc=5",
-   "date": "2026-12-22",
-   "source": "조선일보",
-   "label": "South Korea",
-   "snippet": "Uzbek-Born Boxer Choe Si-ro Applies for South Korean Naturalization Undefeated boxer aims to compete for South Korea at the 2028 Los Angeles Olympics",
-   "lead": "",
-   "image": "https://www.chosun.com/resizer/v2/GI2DIMRYMNSGMMRWHE2DSNJVHE.jpg?auth=792b043e730d4c0c54330972e75a5e9da6e7dc394c562d0d3a5727e998e36536&width=700&height=367&smart=true",
-   "why": [
-    "Affects citizenship"
-   ],
-   "tags": [
-    "Citizenship",
-    "South Korea"
-   ],
-   "rank": 17,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 78,
-   "title": "Germany opens citizenship pathway to 4 groups of foreigners, sets deadline",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2RicXBRdVhwNmJLUzNDeEwwUVl5cDBubmtTWC00bDUwZzNlX1ZabjEtRUhnWlRvQWMzUzdWOHV4WXd5bUxXcTRRVzljNFJXcmhQRTdvN2Raa09GTG1ieFZyaUVtVjZhaG5GOEY1S0NBVFdNOWN0dHNvdEFQSXRVbTB5SWJ0VUxvTDJqOWs5V3oydFEwSUxNUg?oc=5",
-   "date": "2026-12-22",
-   "source": "Tuko News",
-   "label": "Germany",
-   "snippet": "Germany's Nationality Act lets four groups affected by past gender-based rules claim citizenship by declaration before the 19 August 2031 deadline.",
-   "lead": "World Germany Lists 4 Categories of People Who Can Claim Citizenship Before 2031 Published 22 Dec 2026 at 7:53 AM by Shillah Mwadosho 3 min read Germany allows four categories of people to acquire citizenship through a declaration process rather than the usual naturalisation route The pathway mainly benefits people who missed out on German citizenship at birth because older nationality laws treated German mothers and fathers ...",
-   "image": "https://cdn.tuko.co.ke/images/1200x675/000a138cfc7cb5b5.jpeg?v=1",
-   "why": [
-    "Affects citizenship"
-   ],
-   "tags": [
-    "Citizenship",
-    "Germany"
-   ],
-   "rank": 18,
-   "must_read": false
-  },
-  {
    "desk": "Policy",
-   "score": 10,
-   "priority": 77,
+   "score": 9,
+   "priority": 75,
    "title": "TRAI releases Telecommunication Tariff (73d Amendment) Order, 2026 regarding \"Tariffs for Domestic Leased Circuits (DLCs)”",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352971",
    "date": "2026-12-22",
@@ -864,13 +782,13 @@
    "tags": [
     "Tax, Duties & Trade"
    ],
-   "rank": 19,
+   "rank": 17,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 10,
-   "priority": 77,
+   "score": 9,
+   "priority": 75,
    "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239",
    "date": "2026-12-22",
@@ -886,13 +804,35 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 20,
+   "rank": 18,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 9,
-   "priority": 69,
+   "priority": 75,
+   "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+   "date": "2026-12-18",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "The sixty fourth meeting of the Monetary Policy Committee (MPC), constituted under Section 45ZB of the Reserve Bank of India Act, 1934, was held during December 2 to 4, 2026. 2. The meeting was chaired by Shri Sanjay Malhotra, Governor and was attended by all the members – Dr. Nagesh Kumar, Director and Chief Executive, Institute for Studies in Industrial Development, New Delhi; Shri Saugata Bhattacharya, Economist, Mumbai; Professor ...",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 19,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 8,
+   "priority": 67,
    "title": "PLI Scheme",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352959",
    "date": "2026-12-22",
@@ -907,13 +847,13 @@
    "tags": [
     "Industry & Manufacturing"
    ],
-   "rank": 21,
+   "rank": 20,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 9,
-   "priority": 69,
+   "score": 8,
+   "priority": 67,
    "title": "Seven-City CEO Roundtable Series Explores Indias Medical Device Manufacturing Potential under PLI-MD 2.0",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353432",
    "date": "2026-12-22",
@@ -928,26 +868,49 @@
    "tags": [
     "Agriculture & Food"
    ],
+   "rank": 21,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 6,
+   "priority": 67,
+   "title": "Uzbek-Born Boxer Choe Si-ro Applies for South Korean Naturalization",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2hfSkFCQ0Z6MDJRYzJBZ2xkV2JTT3R5Mm9KMmI5aDZuekNMLTRONmhVYTR3aVB2OVhJMjlqcXJ6Rk1OOGgzQ0xXbkJsRW1sX1JJenpUTU9GZWxRdE03M0ZmdXVIakhDNVc0SVdlaUNHMmM2S1ZmalBSZURRemJnYUNsUERLNHhjclpZOHhB?oc=5",
+   "date": "2026-12-22",
+   "source": "조선일보",
+   "label": "South Korea",
+   "snippet": "Uzbek-Born Boxer Choe Si-ro Applies for South Korean Naturalization Undefeated boxer aims to compete for South Korea at the 2028 Los Angeles Olympics",
+   "lead": "",
+   "image": "https://www.chosun.com/resizer/v2/GI2DIMRYMNSGMMRWHE2DSNJVHE.jpg?auth=792b043e730d4c0c54330972e75a5e9da6e7dc394c562d0d3a5727e998e36536&width=700&height=367&smart=true",
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "South Korea"
+   ],
    "rank": 22,
    "must_read": false
   },
   {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 69,
-   "title": "Government Boosts Pharmaceutical and Medical Devices Manufacturing Through PLI Schemes",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353040",
+   "desk": "Immigration",
+   "score": 6,
+   "priority": 67,
+   "title": "Germany opens citizenship pathway to 4 groups of foreigners, sets deadline",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2RicXBRdVhwNmJLUzNDeEwwUVl5cDBubmtTWC00bDUwZzNlX1ZabjEtRUhnWlRvQWMzUzdWOHV4WXd5bUxXcTRRVzljNFJXcmhQRTdvN2Raa09GTG1ieFZyaUVtVjZhaG5GOEY1S0NBVFdNOWN0dHNvdEFQSXRVbTB5SWJ0VUxvTDJqOWs5V3oydFEwSUxNUg?oc=5",
    "date": "2026-12-22",
-   "source": "PIB",
-   "label": "Agriculture & Food",
-   "snippet": "Government's PLI Push Strengthens India's Position as a Global Pharmaceutical and Medical Devices Manufacturing Hub. The details of projects/applicants approved and commissioned under the PLI schemes",
-   "lead": "Ministry of Chemicals and Fertilizers : Department of Pharmaceuticals Government Boosts Pharmaceutical and Medical Devices Manufacturing Through PLI Schemes Posted On: 22 DEC 2026 3:50PM by PIB Delhi Government's PLI Push Strengthens India's Position as a Global Pharmaceutical and Medical Devices Manufacturing Hub. The details of projects/applicants approved and commissioned under the PLI schemes for Pharmaceuticals, PLI Scheme for ...",
-   "image": null,
+   "source": "Tuko News",
+   "label": "Germany",
+   "snippet": "Germany's Nationality Act lets four groups affected by past gender-based rules claim citizenship by declaration before the 19 August 2031 deadline.",
+   "lead": "World Germany Lists 4 Categories of People Who Can Claim Citizenship Before 2031 Published 22 Dec 2026 at 7:53 AM by Shillah Mwadosho 3 min read Germany allows four categories of people to acquire citizenship through a declaration process rather than the usual naturalisation route The pathway mainly benefits people who missed out on German citizenship at birth because older nationality laws treated German mothers and fathers ...",
+   "image": "https://cdn.tuko.co.ke/images/1200x675/000a138cfc7cb5b5.jpeg?v=1",
    "why": [
-    "Subsidy or incentive"
+    "Affects citizenship"
    ],
    "tags": [
-    "Agriculture & Food"
+    "Citizenship",
+    "Germany"
    ],
    "rank": 23,
    "must_read": false
