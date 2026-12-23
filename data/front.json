@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-23",
- "built": "2026-12-23 09:12 IST",
+ "built": "2026-12-23 11:20 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25410.0,
-   "change_pct": -0.6,
-   "asof": "23 Dec 09:12 IST"
+   "value": 25366.0,
+   "change_pct": -0.77,
+   "asof": "23 Dec 11:20 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 83278.0,
-   "change_pct": -0.45,
-   "asof": "22 Dec 15:42 IST"
+   "value": 82498.0,
+   "change_pct": -0.94,
+   "asof": "23 Dec 11:05 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.96,
-   "change_pct": 0.63,
-   "asof": "23 Dec 09:12 IST"
+   "value": 92.83,
+   "change_pct": 0.5,
+   "asof": "23 Dec 11:20 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 90.83,
-   "change_pct": -3.27,
-   "asof": "23 Dec 09:02 IST"
+   "value": 90.54,
+   "change_pct": -3.58,
+   "asof": "23 Dec 11:08 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3613.0,
-   "change_pct": 0.17,
-   "asof": "23 Dec 09:02 IST"
+   "value": 3606.0,
+   "change_pct": -0.04,
+   "asof": "23 Dec 11:10 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,8 +79,8 @@
  },
  "desks": {
   "Policy": {
-   "total": 574,
-   "new_today": 0,
+   "total": 576,
+   "new_today": 1,
    "items": [
     {
      "desk": "Policy",
@@ -163,7 +163,7 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 3,
+   "new_today": 5,
    "items": [
     {
      "desk": "Startups",
@@ -252,7 +252,7 @@
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 1,
+   "new_today": 2,
    "items": [
     {
      "desk": "Immigration",
@@ -675,6 +675,28 @@
    "desk": "Policy",
    "score": 10,
    "priority": 83,
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242",
+   "date": "2026-12-23",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Wednesday, December 23, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 13,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 10,
+   "priority": 83,
    "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
    "date": "2026-12-22",
@@ -691,7 +713,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 13,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -714,7 +736,7 @@
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 14,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -737,7 +759,7 @@
     "PR / Settlement",
     "New Zealand"
    ],
-   "rank": 15,
+   "rank": 16,
    "must_read": false
   },
   {
@@ -760,7 +782,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 16,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -781,28 +803,6 @@
    ],
    "tags": [
     "Tax, Duties & Trade"
-   ],
-   "rank": 17,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 75,
-   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239",
-   "date": "2026-12-22",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 23, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank's Press Release 2021-2022/1572 dated January 20, 2022 .",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
    ],
    "rank": 18,
    "must_read": false
