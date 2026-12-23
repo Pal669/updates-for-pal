@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-23",
- "built": "2026-12-23 12:06 IST",
+ "built": "2026-12-23 23:04 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,44 +12,44 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25361.0,
-   "change_pct": -0.79,
-   "asof": "23 Dec 12:06 IST"
+   "value": 25526.0,
+   "change_pct": -0.14,
+   "asof": "23 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 82582.0,
-   "change_pct": -0.84,
-   "asof": "23 Dec 11:51 IST"
+   "value": 82815.0,
+   "change_pct": -0.56,
+   "asof": "23 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.89,
-   "change_pct": 0.56,
-   "asof": "23 Dec 12:06 IST"
+   "value": 92.83,
+   "change_pct": 0.5,
+   "asof": "23 Dec 22:19 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 90.45,
-   "change_pct": -3.67,
-   "asof": "23 Dec 11:55 IST"
+   "value": 88.66,
+   "change_pct": -5.58,
+   "asof": "23 Dec 22:54 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3605.0,
-   "change_pct": -0.07,
-   "asof": "23 Dec 11:56 IST"
+   "value": 3620.0,
+   "change_pct": 0.34,
+   "asof": "23 Dec 22:54 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 5.01,
-   "change_pct": 0.62,
-   "asof": "23 Dec 01:29 IST"
+   "value": 5.03,
+   "change_pct": 0.36,
+   "asof": "23 Dec 22:49 IST"
   }
  ],
  "features": {
@@ -79,9 +79,68 @@
  },
  "desks": {
   "Policy": {
-   "total": 580,
-   "new_today": 4,
+   "total": 590,
+   "new_today": 13,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 9,
+     "priority": 75,
+     "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+     "date": "2026-12-18",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "The sixty fourth meeting of the Monetary Policy Committee (MPC), constituted under Section 45ZB of the Reserve Bank of India Act, 1934, was held during December 2 to 4, 2026. 2. The meeting was chaired by Shri Sanjay Malhotra, Governor and was attended by all the members – Dr. Nagesh Kumar, Director and Chief Executive, Institute for Studies in Industrial Development, New Delhi; Shri Saugata Bhattacharya, Economist, Mumbai; Professor ...",
+     "image": null,
+     "why": [
+      "Rates and liquidity",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 67,
+     "title": "MULTI-STATE CO-OPERATIVE SOCIETIES (AUDITOR’S REPORT) ORDER, 2026",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353903",
+     "date": "2026-12-23",
+     "source": "PIB",
+     "label": "Banking & Rates",
+     "snippet": "The Multi-State Co-operative Societies (Auditor’s Report) Order, 2026 (MSCARO, 2026), issued by the Ministry of Cooperation under the Multi-State Co-operative Societies Act 2002 introduces a uniform s",
+     "lead": "Ministry of Cooperation MULTI-STATE CO-OPERATIVE SOCIETIES (AUDITOR’S REPORT) ORDER, 2026 Posted On: 23 DEC 2026 5:13PM by PIB Delhi The Multi-State Co-operative Societies (Auditor’s Report) Order, 2026 (MSCARO, 2026), issued by the Ministry of Cooperation under the Multi-State Co-operative Societies Act 2002 introduces a uniform statutory audit reporting framework. It was brought in to address inconsistencies in traditional ...",
+     "image": null,
+     "why": [
+      "Rates and liquidity"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 67,
+     "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 24, 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
+     "date": "2026-12-23",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 24, 2026 (Thursday) . As per the extant scheme of underwriting commitment notified on November 14, 2007, the amounts of Minimum Underwriting Commitment (MUC) and the minimum bidding commitment under Additional Competitive Underwriting (ACU) auction, applicable to each Primary Dealer (PD), are as ...",
+     "image": null,
+     "why": [
+      "Regulator: RBI",
+      "Large outlay (Rs 10,000 Cr or more)"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 8,
@@ -100,71 +159,78 @@
      "tags": [
       "Industry & Manufacturing"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 8,
-     "priority": 67,
-     "title": "Seven-City CEO Roundtable Series Explores Indias Medical Device Manufacturing Potential under PLI-MD 2.0",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353432",
-     "date": "2026-12-22",
-     "source": "PIB",
-     "label": "Agriculture & Food",
-     "snippet": "The Production Linked Incentive (PLI) Scheme for Promotion of Domestic Manufacturing of Medical Devices (PLI-MD 2.0) aims to strengthen India's medical device manufacturing ecosystem, promote domestic",
-     "lead": "Ministry of Chemicals and Fertilizers : Department of Pharmaceuticals Seven-City CEO Roundtable Series Explores India's Medical Device Manufacturing Potential under PLI-MD 2.0 Industry Leaders Deliberate on Investment Opportunities, Domestic Manufacturing and Strengthening India's Medical Device Ecosystem Posted On: 22 DEC 2026 8:35PM by PIB Delhi The Production Linked Incentive (PLI) Scheme for Promotion of Domestic Manufacturing of ...",
-     "image": null,
-     "why": [
-      "Subsidy or incentive"
-     ],
-     "tags": [
-      "Agriculture & Food"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 8,
-     "priority": 67,
-     "title": "Government Boosts Pharmaceutical and Medical Devices Manufacturing Through PLI Schemes",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353040",
-     "date": "2026-12-22",
-     "source": "PIB",
-     "label": "Agriculture & Food",
-     "snippet": "Government's PLI Push Strengthens India's Position as a Global Pharmaceutical and Medical Devices Manufacturing Hub. The details of projects/applicants approved and commissioned under the PLI schemes",
-     "lead": "Ministry of Chemicals and Fertilizers : Department of Pharmaceuticals Government Boosts Pharmaceutical and Medical Devices Manufacturing Through PLI Schemes Posted On: 22 DEC 2026 3:50PM by PIB Delhi Government's PLI Push Strengthens India's Position as a Global Pharmaceutical and Medical Devices Manufacturing Hub. The details of projects/applicants approved and commissioned under the PLI schemes for Pharmaceuticals, PLI Scheme for ...",
-     "image": null,
-     "why": [
-      "Subsidy or incentive"
-     ],
-     "tags": [
-      "Agriculture & Food"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 7,
-     "priority": 58,
-     "title": "RULES UNDER COASTAL SHIPPING ACT, 2025",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353133",
-     "date": "2026-12-22",
-     "source": "PIB",
-     "label": "Infrastructure & Transport",
-     "snippet": "Under the Coastal Shipping Act, 2025, two rules have been notified as detailed below:\r\n\r\nThe Coastal Shipping (Strategy Plan and National Database) Rules, 2026- Notified vide G.S.R. 361 (E) dated 13.0",
-     "lead": "Ministry of Ports, Shipping and Waterways RULES UNDER COASTAL SHIPPING ACT, 2025 Posted On: 22 DEC 2026 5:07PM by PIB Delhi Under the Coastal Shipping Act, 2025, two rules have been notified as detailed below: The Coastal Shipping (Strategy Plan and National Database) Rules, 2026- Notified vide G.S.R. 361 (E) dated 13.05.2026; The Coastal Shipping (Licencing of Foreign Vessels) Rules, 2026-Notified vide G.S.R. 884 (E) dated 14.10.2026.",
-     "image": null,
-     "why": [
-      "New law or act",
-      "Rule change"
-     ],
-     "tags": [
-      "Infrastructure & Transport"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 5,
+   "new_today": 22,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 12,
+     "priority": 92,
+     "title": "Quantum Systems hits $11bn valuation with fresh funding",
+     "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
+     "date": "2026-12-22",
+     "source": "Sifted",
+     "label": "Global · AI & Deeptech",
+     "snippet": "Startup’s valuation jumps nearly 40% since July as investors continue to pile into European defence tech.",
+     "lead": "German defence tech Quantum Systems has secured fresh investment at an $11bn valuation, cementing its position as one of Europe’s most valuable startups.",
+     "image": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2024/07/01170116/original-93EAEEDF-C7AA-44DC-B34A-5E8F85635F82-1-scaled-e1747141232347.jpeg",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $11,000M: round or valuation)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "Funding",
+      "AI & Deeptech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "Zerodha makes investment banking debut with Acko IPO",
+     "url": "https://yourstory.com/2026/12/zerodha-makes-investment-banking-debut-with-acko-ipo",
+     "date": "2026-12-22",
+     "source": "YourStory",
+     "label": "India · Fintech",
+     "snippet": "Zerodha Corporate Advisors is among the book-running lead managers for Acko’s proposed IPO, which includes a fresh issue of up to Rs 1,250 crore.",
+     "lead": "Zerodha makes investment banking debut with Acko IPO Zerodha Corporate Advisors is among the book-running lead managers for Acko’s proposed IPO, which includes a fresh issue of up to Rs 1,250 crore. Team YS 17866 Stories Tuesday December 22, 2026 , 2 min Read Zerodha has entered the investment banking business, with its merchant banking arm named among the lead managers for the proposed initial public offering (IPO) of Acko Technology ...",
+     "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/Zerodha-nikhil-1787127102613.png",
+     "why": [
+      "IPO & Listing",
+      "Large deal (about $132M)"
+     ],
+     "tags": [
+      "IPO & Listing",
+      "Fintech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 11,
+     "priority": 85,
+     "title": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO",
+     "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/",
+     "date": "2026-12-19",
+     "source": "Inc42",
+     "label": "India · Mobility & EV",
+     "snippet": "Tiger Global-backed EV infrastructure startup Battery Smart has filed its DRHP with SEBI for a ₹1,650 Cr IPO, joining a…",
+     "lead": "Battery Smart has filed draft papers for a ₹1,650 Cr IPO, comprising a ₹1,500 Cr fresh issue and a ₹150 Cr OFS The startup plans to deploy ₹772 Cr towards its subsidiary’s debt and ₹500 Cr towards batteries, reducing reliance on borrowing Cofounders Pulkit Khurana and Siddharth Sikka will sell shares worth ₹30 Cr each",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-13.png",
+     "why": [
+      "IPO & Listing",
+      "Large deal (about $174M)",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "IPO & Listing",
+      "Mobility & EV"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 11,
@@ -185,75 +251,33 @@
      "tags": [
       "Funding"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 77,
-     "title": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina",
-     "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina",
-     "date": "2026-12-23",
-     "source": "YourStory",
-     "label": "India · Other",
-     "snippet": "Hocco will use the capital to expand its presence across the country and augment its manufacturing capacity, distribution, and cold chain infrastructure.",
-     "lead": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina Hocco will use the capital to expand its presence across the country and augment its manufacturing capacity, distribution, and cold chain infrastructure. Team YS 17868 Stories Wednesday December 23, 2026 , 2 min Read Ahmedabad - based ice cream company Hocco has raised Rs 460 crore in funding from Sofina, a Belgian investment company. The investment comprises ...",
-     "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/Hocco-FINAL-1797943886491.png",
-     "why": [
-      "Funding",
-      "Sizeable deal (about $48M)"
-     ],
-     "tags": [
-      "Funding"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 77,
-     "title": "Nazara’s Nitish Mittersain Sells Stake Worth ₹350 Cr After Board Exit",
-     "url": "https://inc42.com/buzz/nazaras-nitish-mittersain-sells-stake-worth-%e2%82%b9350-cr-after-board-exit/",
-     "date": "2026-12-22",
-     "source": "Inc42",
-     "label": "India · Media, Gaming & Creators",
-     "snippet": "Nazara’s founder and former CEO Nitish Mittersain sold a combined 2.42% stake in the gaming company for around ₹350 Cr via bulk deals on the BSE",
-     "lead": "Nazara’s founder and former CEO Nitish Mittersain sold a combined 2.42% stake in the gaming company for around ₹350 Cr via bulk deals on the BSE. The shares were offloaded through two routes — Nitish Mittersain directly and Mitter Infotech LLP. In total, 93.24 lakh shares worth ₹349.63 Cr were sold to buyers that are yet to be discerned. As per Nazara’s disclosure to the exchange, Mittersain sold 60 Lakh shares at ₹375 apiece, ...",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Nazara-social.jpg",
-     "why": [
-      "Acquisition",
-      "Sizeable deal (about $37M)"
-     ],
-     "tags": [
-      "Acquisition",
-      "Media, Gaming & Creators"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 77,
-     "title": "IPO-bound Battery Smart’s FY26 loss widens to Rs 280 cr, revenue jumps 33%",
-     "url": "https://www.medianama.com/2026/12/223-battery-smart-fy26-loss-revenue-growth/",
-     "date": "2026-12-22",
-     "source": "MediaNama",
-     "label": "India · Mobility & EV",
-     "snippet": "Battery Smart reported a net loss of Rs 280.1 crore in FY26, while revenue from operations rose 32.7% to Rs 314.7 crore.",
-     "lead": "Battery Smart, the Tiger Global-backed battery-swapping company for electric two-wheelers and three-wheelers, posted a consolidated net loss of Rs 280.1 crore in the financial year ended March 2026 (FY26), widening marginally by 1.6% from Rs 275.7 crore in the previous fiscal year, according to its draft red herring prospectus (DRHP) filed with market regulator SEBI. The Gurugram-based company’s revenue from operations rose 32.7% ...",
-     "image": "https://www.medianama.com/wp-content/uploads/2018/05/electric-vehicles-cmn.jpg.jpg",
-     "why": [
-      "IPO & Listing",
-      "Sizeable deal (about $29M)"
-     ],
-     "tags": [
-      "IPO & Listing",
-      "Mobility & EV"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 2,
+   "new_today": 14,
    "items": [
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 67,
+     "title": "Uzbek-Born Boxer Choe Si-ro Applies for South Korean Naturalization",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2hfSkFCQ0Z6MDJRYzJBZ2xkV2JTT3R5Mm9KMmI5aDZuekNMLTRONmhVYTR3aVB2OVhJMjlqcXJ6Rk1OOGgzQ0xXbkJsRW1sX1JJenpUTU9GZWxRdE03M0ZmdXVIakhDNVc0SVdlaUNHMmM2S1ZmalBSZURRemJnYUNsUERLNHhjclpZOHhB?oc=5",
+     "date": "2026-12-22",
+     "source": "조선일보",
+     "label": "South Korea",
+     "snippet": "Uzbek-Born Boxer Choe Si-ro Applies for South Korean Naturalization Undefeated boxer aims to compete for South Korea at the 2028 Los Angeles Olympics",
+     "lead": "",
+     "image": "https://www.chosun.com/resizer/v2/GI2DIMRYMNSGMMRWHE2DSNJVHE.jpg?auth=792b043e730d4c0c54330972e75a5e9da6e7dc394c562d0d3a5727e998e36536&width=700&height=367&smart=true",
+     "why": [
+      "Affects citizenship"
+     ],
+     "tags": [
+      "Citizenship",
+      "South Korea"
+     ]
+    },
     {
      "desk": "Immigration",
      "score": 6,
@@ -278,21 +302,38 @@
      "desk": "Immigration",
      "score": 5,
      "priority": 56,
-     "title": "Austria Work Visa Reforms 2026: Red-White-Red Card and 45-Day Employer Switch",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4zektZOGJ6ZnRsNXlBdnowbFNoaDE4QUw4Rk5jaG8yeFRvTWVITGdVTkJTRmhsMUtfRVI0?oc=5",
-     "date": "2026-12-18",
-     "source": "Howl.link",
-     "label": "Austria",
-     "snippet": "Austria work visa reforms explained: Red-White-Red Card eligibility, employer changes, application timelines and family permits.",
-     "lead": "Facebook X Instagram WhatsApp YouTube Search BoldVoices Visa & Immigration Desk Austria Work Visa Reforms 2026: Red-White-Red Card and 45-Day Employer Switch December 18, 2026 · 2:53 pm IST By Hanna Gruber | Correspondent | Vienna, Austria | December 18, 2026 Austria’s immigration reforms, effective 7 August 2026, give eligible international professionals more flexibility when applying for residence and changing jobs. The changes ...",
-     "image": "https://i0.wp.com/boldvoices.in/wp-content/uploads/2026/12/austria-thumbnail.webp?fit=640%2C360&ssl=1",
+     "title": "Luxembourg Scraps a Golden Visa Almost Nobody Used",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41MzgtZHNBX0w2QkZRMkVyVjYxVlVDQnpueU5RenE3WFJxSXdFcGEtbmd4aWFMNWFNWDB3SFdLdEN2dFA4b3VhcTFobjNHUnd6dWstUzdKR2QyblcxcldaT1JWMHZ4cnZTMFNLSzRfRUNWYVE?oc=5",
+     "date": "2026-12-23",
+     "source": "IMI Daily",
+     "label": "Luxembourg",
+     "snippet": "Luxembourg's golden visa issued nine permits in nine years. A new immigration law abolished it on December 5. Existing permits remain valid.",
+     "lead": "Luxembourg's investor residence permit is gone. Parliament found it had issued nine permits since 2017, too few to justify it. Copy link Luxembourg has abolished its golden visa. A law of November 18, 2026 , which took effect on December 5, repealed the articles of the immigration law that created the residence permit for investors. Luxembourg issued nine investor permits after opening the program in 2017, according to the ...",
+     "image": "https://www.imidaily.com/wp-content/uploads/2026/12/grund-alzette-luxembourg-city.jpg",
      "why": [
-      "Affects work visas",
       "Announces a change"
      ],
      "tags": [
-      "Work visa",
-      "Austria"
+      "Luxembourg"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 5,
+     "priority": 56,
+     "title": "Iceland to Tighten Visa Rules for Russian Citizens in January",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT1BfcDBNRnpHLXVkRDQzVnk2RFc5cmU4aWlUU3ZfblJ4dVFDckRLRWlpS1NRSDBIdFdRMkV1b2dDX0RoOXV0Q0t5ekRkaG9Ia3pFMW43bTRhX2U2ai04MnJYU2RHVFNIVnFING5sbDdsTm16T3RwUlAwdkdBVUVieXNMVWRKT2h1NVV4SVVTaw?oc=5",
+     "date": "2026-12-23",
+     "source": "Iceland Review",
+     "label": "Iceland",
+     "snippet": "",
+     "lead": "",
+     "image": null,
+     "why": [
+      "Announces a change"
+     ],
+     "tags": [
+      "Iceland"
      ]
     }
    ]
@@ -511,6 +552,73 @@
    "desk": "Startups",
    "score": 12,
    "priority": 92,
+   "title": "PRISM Moves To Pare Debt After IPO",
+   "url": "https://inc42.com/buzz/prism-moves-to-pare-debt-after-ipo/",
+   "date": "2026-12-23",
+   "source": "Inc42",
+   "label": "India · Other",
+   "snippet": "The repayment would reduce the OYO parent’s consolidated gross borrowings and annual finance costs",
+   "lead": "PRISM has issued a notice to lenders to prepay ₹2,500–3,350 Cr of debt using IPO proceeds, subject to approvals. The repayment would reduce the OYO parent’s consolidated gross borrowings and annual finance costs. Lenders can decline their share of the prepayment. PRISM also plans to evaluate refinancing the remaining debt",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Oyo-soc-1-2-1.jpg",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $263M)"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 6,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 92,
+   "title": "India tech funding holds steady at $11.9B as deal activity contracts: Tracxn",
+   "url": "https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts",
+   "date": "2026-12-23",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "The average funding round size rose 62% to $7.3 million from $4.5 million. The ten largest transactions accounted for $3.4 billion, or about 29% of the total.",
+   "lead": "India tech funding holds steady at $11.9B as deal activity contracts: Tracxn The average funding round size rose 62% to $7.3 million from $4.5 million. The ten largest transactions accounted for $3.4 billion, or about 29% of the total. Team YS 17876 Stories Wednesday December 23, 2026 , 3 min Read India’s technology companies attracted $11.9 billion in equity funding between January 1 and December 22 2026, marginally above the $11.8 ...",
+   "image": "https://images.yourstory.com/cs/2/a09f22505c6411ea9c48a10bad99c62f/Image03w0-1640781482458.jpg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $11,900M: round or valuation)"
+   ],
+   "tags": [
+    "Funding"
+   ],
+   "rank": 7,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 92,
+   "title": "OYO-parent PRISM initiates Rs 2,500 Cr debt prepayment post stock market listing",
+   "url": "https://yourstory.com/2026/12/oyo-parent-prism-initiates-rs-2500-cr-debt-prepayment-post-stock-market-listing",
+   "date": "2026-12-23",
+   "source": "YourStory",
+   "label": "India · Fintech",
+   "snippet": "The company, which made its stock market debut on December 18, 2026, has issued a notice to lenders under its $830 million senior secured Term Loan B facility through Deutsche Bank.",
+   "lead": "OYO-parent PRISM initiates Rs 2,500 Cr debt prepayment post stock market listing The company, which made its stock market debut on December 18, 2026, has issued a notice to lenders under its $830 million senior secured Term Loan B facility through Deutsche Bank. Press Trust of India 11365 Stories Wednesday December 23, 2026 , 3 min Read Oravel Stays Limited (PRISM), the parent company of OYO, on Wednesday announced it has initiated the ...",
+   "image": "https://images.yourstory.com/cs/7/3fb20ae02dc911e9af58c17e6cc3d915/Imagedj6x-1610122030996.jpg",
+   "why": [
+    "IPO & Listing",
+    "Large deal (about $263M)"
+   ],
+   "tags": [
+    "IPO & Listing",
+    "Fintech"
+   ],
+   "rank": 8,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 92,
    "title": "Acko files IPO draft papers; Why women must be active agents of development",
    "url": "https://yourstory.com/2026/12/acko-files-ipo-draft-papers-women-must-be-active-agents-of-development",
    "date": "2026-12-23",
@@ -527,7 +635,7 @@
     "IPO & Listing",
     "Policy & Regulation"
    ],
-   "rank": 6,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -551,31 +659,7 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 7,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 12,
-   "priority": 92,
-   "title": "Quantum Systems hits $11bn valuation with fresh funding",
-   "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
-   "date": "2026-12-22",
-   "source": "Sifted",
-   "label": "Global · AI & Deeptech",
-   "snippet": "Startup’s valuation jumps nearly 40% since July as investors continue to pile into European defence tech.",
-   "lead": "German defence tech Quantum Systems has secured fresh investment at an $11bn valuation, cementing its position as one of Europe’s most valuable startups.",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2024/07/01170116/original-93EAEEDF-C7AA-44DC-B34A-5E8F85635F82-1-scaled-e1747141232347.jpeg",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $11,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding",
-    "AI & Deeptech"
-   ],
-   "rank": 8,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -598,7 +682,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 9,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -620,30 +704,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 10,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "Zerodha makes investment banking debut with Acko IPO",
-   "url": "https://yourstory.com/2026/12/zerodha-makes-investment-banking-debut-with-acko-ipo",
-   "date": "2026-12-22",
-   "source": "YourStory",
-   "label": "India · Fintech",
-   "snippet": "Zerodha Corporate Advisors is among the book-running lead managers for Acko’s proposed IPO, which includes a fresh issue of up to Rs 1,250 crore.",
-   "lead": "Zerodha makes investment banking debut with Acko IPO Zerodha Corporate Advisors is among the book-running lead managers for Acko’s proposed IPO, which includes a fresh issue of up to Rs 1,250 crore. Team YS 17866 Stories Tuesday December 22, 2026 , 2 min Read Zerodha has entered the investment banking business, with its merchant banking arm named among the lead managers for the proposed initial public offering (IPO) of Acko Technology ...",
-   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/Zerodha-nikhil-1787127102613.png",
-   "why": [
-    "IPO & Listing",
-    "Large deal (about $132M)"
-   ],
-   "tags": [
-    "IPO & Listing",
-    "Fintech"
-   ],
-   "rank": 11,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -666,31 +727,29 @@
    "tags": [
     "AIF"
    ],
-   "rank": 12,
+   "rank": 13,
    "must_read": false
   },
   {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO",
-   "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/",
-   "date": "2026-12-19",
-   "source": "Inc42",
-   "label": "India · Mobility & EV",
-   "snippet": "Tiger Global-backed EV infrastructure startup Battery Smart has filed its DRHP with SEBI for a ₹1,650 Cr IPO, joining a…",
-   "lead": "Battery Smart has filed draft papers for a ₹1,650 Cr IPO, comprising a ₹1,500 Cr fresh issue and a ₹150 Cr OFS The startup plans to deploy ₹772 Cr towards its subsidiary’s debt and ₹500 Cr towards batteries, reducing reliance on borrowing Cofounders Pulkit Khurana and Siddharth Sikka will sell shares worth ₹30 Cr each",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-13.png",
+   "desk": "Policy",
+   "score": 10,
+   "priority": 83,
+   "title": "NITI Aayog Releases Institutional Research Translation Score (IRTS) Report to Strengthen Research Translation and Innovation Ecosystem in India",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354050",
+   "date": "2026-12-23",
+   "source": "PIB",
+   "label": "Banking & Rates",
+   "snippet": "NITI Aayog released the Institutional Research Translation Score (IRTS) Report on 23rd December 2026 at NITI Aayog, New Delhi. The report was released byShri Ashok Kumar Lahiri, Vice Chairman, NITI Aayogin the august presence of Prof. Abhay Karandikar, Member, NITI Aayog; Shri Anurag Jain, CEO, NITI Aayog; Dr. Rajesh S. Gokhale, Secretary, Department of Biotechnology and senior officials from different departments & ministries.",
+   "lead": "",
+   "image": null,
    "why": [
-    "IPO & Listing",
-    "Large deal (about $174M)",
-    "Valuation, listing or profitability signal"
+    "Rates and liquidity",
+    "Rule change"
    ],
    "tags": [
-    "IPO & Listing",
-    "Mobility & EV"
+    "Banking & Rates"
    ],
-   "rank": 13,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -712,7 +771,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 14,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -735,7 +794,51 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 15,
+   "rank": 16,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 78,
+   "title": "Germany Lists Seven Reasons Kenyans Could Be Denied Citizenship",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnYyY21obUpDbzk5Z1ozQW1FS3RrWjNjQVNvNzNCOGx3M0F4UmtkeTdHYURwdFFNTlp6MjFEVDI0aGNJWmYzNW80Q2VNZlFzeG1WR1pwbmF5VG5YeHA0Rnk5dHFwQmtnOHZHLVRzOFA2Z1NxMzdQcEpQZm83YnBRNENBemFaWFFHU3BUSW8wYUxFb0oxTW9HSXBzNDlJV2h5S3hHeA?oc=5",
+   "date": "2026-12-23",
+   "source": "Mwakilishi.com",
+   "label": "Germany",
+   "snippet": "Kenyans and other foreign nationals hoping to become German citizens face seven categories of restrictions under the country's naturalisation rules. Germany has outlined the conditions applicants must meet to qualify…",
+   "lead": "Germany has outlined the conditions applicants must meet to qualify for citizenship. They assess financial independence, German-language ability, criminal history and commitment to the country's constitutional principles. The rules apply to foreign residents of all nationalities, including Kenyans, Ghanaians and other African communities living in Germany. Under the framework, applicants who rely on certain state benefits may be turned ...",
+   "image": null,
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "Germany"
+   ],
+   "rank": 17,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 78,
+   "title": "Denmark citizenship rules: 7 categories of foreigners barred from naturalization",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXlFU0lvUnVsR2cyU0x3S1FaTjFUSXNiMEcxSUg0LTR6cm9VVzY3QlRBODVhYmZwOHl0WVF1LURXcXVtc1BnZDhSeXVHckJWcnhrVkxRSjBBREJGS2xJRFMyWDFtTjE1N2d3ZEJoT19mTG56QjdxTEgtYjdSSFRQM01nM2w4ajM4RF9LVkZMVEU5eG85Rldvdw?oc=5",
+   "date": "2026-12-23",
+   "source": "Tuko News",
+   "label": "Denmark",
+   "snippet": "Denmark outlines seven categories of criminal offences that can block foreign nationals from gaining citizenship, while pending charges may delay applications.",
+   "lead": "World Denmark Names 7 Categories of Foreigners Who May Never Get Danish Citizenship Published 23 Dec 2026 at 4:45 PM by Shillah Mwadosho 3 min read Denmark has outlined seven categories of criminal offences that can disqualify foreign nationals from acquiring citizenship through naturalisation The restrictions cover prison sentences, terrorism, gang-related crimes, offences against children and other serious violations of Danish law ...",
+   "image": "https://cdn.tuko.co.ke/images/1200x675/e348b8cb5ac5bc98.jpeg?v=1",
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "Denmark"
+   ],
+   "rank": 18,
    "must_read": false
   },
   {
@@ -758,7 +861,7 @@
     "PR / Settlement",
     "United Kingdom"
    ],
-   "rank": 16,
+   "rank": 19,
    "must_read": false
   },
   {
@@ -781,7 +884,7 @@
     "PR / Settlement",
     "New Zealand"
    ],
-   "rank": 17,
+   "rank": 20,
    "must_read": false
   },
   {
@@ -804,7 +907,29 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 18,
+   "rank": 21,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 75,
+   "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
+   "date": "2026-12-23",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "",
+   "image": null,
+   "why": [
+    "New law or act",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 22,
    "must_read": false
   },
   {
@@ -825,94 +950,6 @@
    ],
    "tags": [
     "Tax, Duties & Trade"
-   ],
-   "rank": 19,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 75,
-   "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
-   "date": "2026-12-18",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The sixty fourth meeting of the Monetary Policy Committee (MPC), constituted under Section 45ZB of the Reserve Bank of India Act, 1934, was held during December 2 to 4, 2026. 2. The meeting was chaired by Shri Sanjay Malhotra, Governor and was attended by all the members – Dr. Nagesh Kumar, Director and Chief Executive, Institute for Studies in Industrial Development, New Delhi; Shri Saugata Bhattacharya, Economist, Mumbai; Professor ...",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 20,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 67,
-   "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 24, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
-   "date": "2026-12-23",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 24, 2026 (Thursday) . As per the extant scheme of underwriting commitment notified on November 14, 2007, the amounts of Minimum Underwriting Commitment (MUC) and the minimum bidding commitment under Additional Competitive Underwriting (ACU) auction, applicable to each Primary Dealer (PD), are as ...",
-   "image": null,
-   "why": [
-    "Regulator: RBI",
-    "Large outlay (Rs 10,000 Cr or more)"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 6,
-   "priority": 67,
-   "title": "Uzbek-Born Boxer Choe Si-ro Applies for South Korean Naturalization",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2hfSkFCQ0Z6MDJRYzJBZ2xkV2JTT3R5Mm9KMmI5aDZuekNMLTRONmhVYTR3aVB2OVhJMjlqcXJ6Rk1OOGgzQ0xXbkJsRW1sX1JJenpUTU9GZWxRdE03M0ZmdXVIakhDNVc0SVdlaUNHMmM2S1ZmalBSZURRemJnYUNsUERLNHhjclpZOHhB?oc=5",
-   "date": "2026-12-22",
-   "source": "조선일보",
-   "label": "South Korea",
-   "snippet": "Uzbek-Born Boxer Choe Si-ro Applies for South Korean Naturalization Undefeated boxer aims to compete for South Korea at the 2028 Los Angeles Olympics",
-   "lead": "",
-   "image": "https://www.chosun.com/resizer/v2/GI2DIMRYMNSGMMRWHE2DSNJVHE.jpg?auth=792b043e730d4c0c54330972e75a5e9da6e7dc394c562d0d3a5727e998e36536&width=700&height=367&smart=true",
-   "why": [
-    "Affects citizenship"
-   ],
-   "tags": [
-    "Citizenship",
-    "South Korea"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 6,
-   "priority": 67,
-   "title": "Germany opens citizenship pathway to 4 groups of foreigners, sets deadline",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2RicXBRdVhwNmJLUzNDeEwwUVl5cDBubmtTWC00bDUwZzNlX1ZabjEtRUhnWlRvQWMzUzdWOHV4WXd5bUxXcTRRVzljNFJXcmhQRTdvN2Raa09GTG1ieFZyaUVtVjZhaG5GOEY1S0NBVFdNOWN0dHNvdEFQSXRVbTB5SWJ0VUxvTDJqOWs5V3oydFEwSUxNUg?oc=5",
-   "date": "2026-12-22",
-   "source": "Tuko News",
-   "label": "Germany",
-   "snippet": "Germany's Nationality Act lets four groups affected by past gender-based rules claim citizenship by declaration before the 19 August 2031 deadline.",
-   "lead": "World Germany Lists 4 Categories of People Who Can Claim Citizenship Before 2031 Published 22 Dec 2026 at 7:53 AM by Shillah Mwadosho 3 min read Germany allows four categories of people to acquire citizenship through a declaration process rather than the usual naturalisation route The pathway mainly benefits people who missed out on German citizenship at birth because older nationality laws treated German mothers and fathers ...",
-   "image": "https://cdn.tuko.co.ke/images/1200x675/000a138cfc7cb5b5.jpeg?v=1",
-   "why": [
-    "Affects citizenship"
-   ],
-   "tags": [
-    "Citizenship",
-    "Germany"
    ],
    "rank": 23,
    "must_read": false
