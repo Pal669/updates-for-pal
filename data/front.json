@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-25",
- "built": "2026-12-25 08:56 IST",
+ "built": "2026-12-25 11:14 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -26,15 +26,15 @@
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 92.83,
-   "change_pct": -0.02,
-   "asof": "25 Dec 05:47 IST"
+   "value": 92.93,
+   "change_pct": 0.09,
+   "asof": "25 Dec 09:00 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 88.22,
-   "change_pct": -2.68,
+   "value": 90.8,
+   "change_pct": 0.17,
    "asof": "25 Dec 00:13 IST"
   },
   {
@@ -166,7 +166,7 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 3,
+   "new_today": 4,
    "items": [
     {
      "desk": "Startups",
@@ -256,25 +256,26 @@
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 2,
+   "new_today": 4,
    "items": [
     {
      "desk": "Immigration",
      "score": 5,
      "priority": 56,
-     "title": "Korea Professional Visa, North Korea Employment Blocking Bills Face Scrapping in US Congress",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51OFdnblU1QlZLd29GUFRjd3RTZDEtdkwxaUpvNWRXWWZhMVVhMG1TcUJCT3VwRDZSbFBibUhOWmdGYlV4S3FjT1RHMmExcWJuaXZyNERieWNRdktESmtVdGN3RThiU1NNeXZabm53?oc=5",
+     "title": "The Netherlands is hunting for South Africans, offering R53,000 per month and visa sponsorship",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUE84c1JSTmU2X0NrcWxnQmxmSm5DUnZENjN0TDVadGdlQ1V6WjVvLWNLUnphQnhPSzNOQmpYY0hOSjFuUnRuemNleTNZYlNXcHZ0bTZMWlZ1bG1jakVSOW1maDg5OEpIV0dnVVcyR0N2UHd4N3ZDUlJDcjdQcDhadWM2eWVsQ0lRb1JhdmRUMS1EUEdhN3ZaZXpwM0paazJYYWlwb2o2dWY5REk5SUFMbjhoNHJza3htbF9NaW1obElxUUZOb3ppTExDbkZyWlZia3huUTA5aDg?oc=5",
      "date": "2026-12-24",
-     "source": "news.sbs.co.kr",
-     "label": "South Korea",
+     "source": "BusinessTech",
+     "label": "Netherlands",
      "snippet": "",
      "lead": "",
      "image": null,
      "why": [
-      "Announces a change"
+      "Affects work visas"
      ],
      "tags": [
-      "South Korea"
+      "Work visa",
+      "Netherlands"
      ]
     },
     {
@@ -760,6 +761,28 @@
    "must_read": false
   },
   {
+   "desk": "Immigration",
+   "score": 6,
+   "priority": 67,
+   "title": "Switzerland Work Permit Quotas 2027: Third-Country, UK and EU Service Provider Numbers",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT3U5cEpWT3F1VGIyaTlicU9QR1BzZGlsdy12QUc3aExqd2s0ZVZuSjNJS2FmUm5IdzhodV9KUm9RVWNWNUV1QXo0NUNQS2oxak9fZ2ZORXZCVGJFMDZWMEpyX2JtUnA0dnFod2ZOWjFjVHgyUm1zZHY2ZlB6YTcxbXJXTFEyTzZyREctbTBfMDQzZVdXOWdkVUJEaXBEMXRmRllkTWh0M0Z4TzZQaWZ6dGZUTHI5TmhMNWg0?oc=5",
+   "date": "2026-12-25",
+   "source": "stupidDOPE",
+   "label": "Switzerland",
+   "snippet": "",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Quota or cap change"
+   ],
+   "tags": [
+    "Quota / Caps",
+    "Switzerland"
+   ],
+   "rank": 16,
+   "must_read": false
+  },
+  {
    "desk": "Policy",
    "score": 10,
    "priority": 67,
@@ -778,7 +801,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 16,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -802,7 +825,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 17,
+   "rank": 18,
    "must_read": false
   },
   {
@@ -824,7 +847,7 @@
     "Citizenship",
     "France"
    ],
-   "rank": 18,
+   "rank": 19,
    "must_read": false
   },
   {
@@ -846,7 +869,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 19,
+   "rank": 20,
    "must_read": false
   },
   {
@@ -867,28 +890,6 @@
    "tags": [
     "Salary threshold",
     "Denmark"
-   ],
-   "rank": 20,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 5,
-   "priority": 56,
-   "title": "The Netherlands is hunting for South Africans, offering R53,000 per month and visa sponsorship",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUE84c1JSTmU2X0NrcWxnQmxmSm5DUnZENjN0TDVadGdlQ1V6WjVvLWNLUnphQnhPSzNOQmpYY0hOSjFuUnRuemNleTNZYlNXcHZ0bTZMWlZ1bG1jakVSOW1maDg5OEpIV0dnVVcyR0N2UHd4N3ZDUlJDcjdQcDhadWM2eWVsQ0lRb1JhdmRUMS1EUEdhN3ZaZXpwM0paazJYYWlwb2o2dWY5REk5SUFMbjhoNHJza3htbF9NaW1obElxUUZOb3ppTExDbkZyWlZia3huUTA5aDg?oc=5",
-   "date": "2026-12-24",
-   "source": "BusinessTech",
-   "label": "Netherlands",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Affects work visas"
-   ],
-   "tags": [
-    "Work visa",
-    "Netherlands"
    ],
    "rank": 21,
    "must_read": false
