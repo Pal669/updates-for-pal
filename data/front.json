@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-25",
- "built": "2026-12-25 03:00 IST",
+ "built": "2026-12-25 08:56 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,23 +12,23 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25526.0,
-   "change_pct": 0.24,
+   "value": 25280.0,
+   "change_pct": -0.96,
    "asof": "24 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 82965.0,
-   "change_pct": 0.16,
+   "value": 82179.0,
+   "change_pct": -0.95,
    "asof": "24 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
    "value": 92.83,
-   "change_pct": 0.08,
-   "asof": "24 Dec 22:04 IST"
+   "change_pct": -0.02,
+   "asof": "25 Dec 05:47 IST"
   },
   {
    "name": "Brent (USD)",
@@ -166,8 +166,28 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 0,
+   "new_today": 3,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 91,
+     "title": "India tech funding holds steady at $11.9B as deal activity contracts: Tracxn",
+     "url": "https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts",
+     "date": "2026-12-23",
+     "source": "YourStory",
+     "label": "India · Other",
+     "snippet": "The average funding round size rose 62% to $7.3 million from $4.5 million. The ten largest transactions accounted for $3.4 billion, or about 29% of the total.",
+     "lead": "India tech funding holds steady at $11.9B as deal activity contracts: Tracxn The average funding round size rose 62% to $7.3 million from $4.5 million. The ten largest transactions accounted for $3.4 billion, or about 29% of the total. Team YS 17876 Stories Wednesday December 23, 2026 , 3 min Read India’s technology companies attracted $11.9 billion in equity funding between January 1 and December 22 2026, marginally above the $11.8 ...",
+     "image": "https://images.yourstory.com/cs/2/a09f22505c6411ea9c48a10bad99c62f/Image03w0-1640781482458.jpg",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $11,900M: round or valuation)"
+     ],
+     "tags": [
+      "Funding"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 10,
@@ -231,34 +251,12 @@
       "IPO & Listing",
       "Fintech"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 91,
-     "title": "Quantum Systems hits $11bn valuation with fresh funding",
-     "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
-     "date": "2026-12-22",
-     "source": "Sifted",
-     "label": "Global · AI & Deeptech",
-     "snippet": "Startup’s valuation jumps nearly 40% since July as investors continue to pile into European defence tech.",
-     "lead": "German defence tech Quantum Systems has secured fresh investment at an $11bn valuation, cementing its position as one of Europe’s most valuable startups.",
-     "image": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2024/07/01170116/original-93EAEEDF-C7AA-44DC-B34A-5E8F85635F82-1-scaled-e1747141232347.jpeg",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $11,000M: round or valuation)",
-      "Valuation, listing or profitability signal"
-     ],
-     "tags": [
-      "Funding",
-      "AI & Deeptech"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 1,
+   "new_today": 2,
    "items": [
     {
      "desk": "Immigration",
@@ -675,6 +673,29 @@
    "desk": "Startups",
    "score": 10,
    "priority": 91,
+   "title": "Instant Help’s 2027 Chores, Scripbox Files DRHP & More",
+   "url": "https://inc42.com/buzz/instant-helps-2027-chores-scripbox-files-drhp-more/",
+   "date": "2026-12-25",
+   "source": "Inc42",
+   "label": "India · Policy & Regulation",
+   "snippet": "As instant help players usher into the next year, how will they balance affordability, worker earnings and profit in 2027?",
+   "lead": "Cost Of Cheap Chores: Demand is no longer the hurdle for quick help platforms. However, pricing has emerged as the real headache for these players. Users have grown accustomed to paying heavily subsidised rates for services that cost far more to fulfil. Industry experts believe that bridging this gap will require platforms to gradually raise prices while trimming customer acquisition spend as organic repeat usage takes over. The ...",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Social-Daily-Brief-75.png",
+   "why": [
+    "IPO & Listing",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "IPO & Listing",
+    "Policy & Regulation"
+   ],
+   "rank": 12,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 10,
+   "priority": 91,
    "title": "PRISM Moves To Pare Debt After IPO",
    "url": "https://inc42.com/buzz/prism-moves-to-pare-debt-after-ipo/",
    "date": "2026-12-23",
@@ -689,28 +710,6 @@
    ],
    "tags": [
     "IPO & Listing"
-   ],
-   "rank": 12,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 91,
-   "title": "India tech funding holds steady at $11.9B as deal activity contracts: Tracxn",
-   "url": "https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts",
-   "date": "2026-12-23",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "The average funding round size rose 62% to $7.3 million from $4.5 million. The ten largest transactions accounted for $3.4 billion, or about 29% of the total.",
-   "lead": "India tech funding holds steady at $11.9B as deal activity contracts: Tracxn The average funding round size rose 62% to $7.3 million from $4.5 million. The ten largest transactions accounted for $3.4 billion, or about 29% of the total. Team YS 17876 Stories Wednesday December 23, 2026 , 3 min Read India’s technology companies attracted $11.9 billion in equity funding between January 1 and December 22 2026, marginally above the $11.8 ...",
-   "image": "https://images.yourstory.com/cs/2/a09f22505c6411ea9c48a10bad99c62f/Image03w0-1640781482458.jpg",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $11,900M: round or valuation)"
-   ],
-   "tags": [
-    "Funding"
    ],
    "rank": 13,
    "must_read": false
