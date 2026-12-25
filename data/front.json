@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-25",
- "built": "2026-12-25 22:54 IST",
+ "edition": "2026-12-26",
+ "built": "2026-12-26 03:05 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -54,27 +54,27 @@
  ],
  "features": {
   "startup_file": {
-   "company": "Curefoods and Rebel Foods",
-   "tagline": "Cloud-kitchen and restaurant-brand operators",
-   "what": "Curefoods runs brands such as EatFit, Nomad Pizza, Sharief Bhai Biryani, CakeZone, Frozen Bottle and Krispy Kreme (India rights acquired last year), with 500+ kitchens in 70 cities. Rebel Foods runs Faasos, Behrouz Biryani, Oven Story, Sweet Truth and 20+ other brands across 10 countries.",
+   "company": "Angle Health",
+   "tagline": "US health-insurance startup for small businesses (YC winter 2020)",
+   "what": "AI-powered platform that helps small businesses choose and manage 'level-funded' health plans, integrating with payroll and HR systems. Level-funded sits between fully insured (carrier bears all risk, higher and predictable cost) and self-funded (employer bears cost, unpredictable): the business makes predictable payments, is insured against unusually high costs, and may get a share of the surplus back if claims stay low.",
    "how": [
-    "Both report 'operating revenue' from operating cloud kitchens and restaurant chains, i.e. selling food under their own brands.",
-    "The article gives no split between delivery, dine-in or other channels."
+    "The article does not say how Angle itself earns its revenue.",
+    "It says the startup serves 5,000+ businesses and is profitable."
    ],
-   "watch": "Growth is above 20% but both still lose money. Rebel is narrowing losses; Curefoods' loss grew in absolute terms.",
-   "sector": "Commerce & D2C",
-   "region": "India",
-   "url": "https://economictimes.indiatimes.com/tech/technology/curefoods-revenue-grows-23-yoy-rebel-foods-revenue-up-20/articleshow/134338278.cms"
+   "watch": "A profitable, non-'AI agent' company raising a large Series C is unusual per TechCrunch. The tender offer is liquidity for staff, not money into the company.",
+   "sector": "Fintech",
+   "region": "Global",
+   "url": "https://techcrunch.com/2026/09/18/y-combinator-insurance-tech-alum-angle-health-hits-2-7b-valuation/"
   },
   "country": {
-   "id": "uk",
-   "name": "United Kingdom",
-   "trend": "Tightening",
-   "pr": "Indefinite leave to remain (ILR) is still 5 years for Skilled Workers today (B1 English, Life in the UK test, fee GBP 3,226). The government proposes an 'earned settlement' model with a 10-year baseline, reducible or extendable by contribution, integration and compliance. It is NOT yet in force; the government said it would legislate around autumn 2026. Consultation closed 12 February 2026.",
-   "citizenship": "Citizenship usually follows ILR by about a year (general knowledge). If the 10-year baseline arrives, the total clock could roughly double. The UK allows dual citizenship.",
-   "pro": "English-speaking, no language exam beyond visa English.",
-   "con": "Real chance the settlement clock moves from 5 to 10 years, and the government signalled it may apply to people already in the UK who are not yet settled.",
-   "watch": "Autumn 2026 legislation on earned settlement"
+   "id": "canada",
+   "name": "Canada",
+   "trend": "Tightening on temporary; PR volumes steady",
+   "pr": "PR is granted on arrival through Express Entry or a provincial nomination (general knowledge). Levels plan 2026-2028: 380,000 new permanent residents a year; economic share rising to 64% in 2027-2028. A one-time measure fast-tracks PR for up to 33,000 temporary workers in 2026-2027.",
+   "citizenship": "About 3 years of physical presence within 5 years (general knowledge, not re-verified). Dual citizenship allowed.",
+   "pro": "Only country on this list where you can apply for PR from outside without an employer.",
+   "con": "New temporary arrivals cut to 385,000 in 2026 (study permits about 49% lower, worker permits about 37% lower); goal is temporary residents under 5% of population by end-2027.",
+   "watch": "Express Entry draw scores and categories"
   }
  },
  "desks": {
@@ -84,49 +84,8 @@
    "items": [
     {
      "desk": "Policy",
-     "score": 8,
-     "priority": 53,
-     "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
-     "date": "2026-12-22",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "The Reserve Bank of India had issued the Draft Directions harmonising and consolidating instructions on Control Functions, applicable to all regulated entities, on June 10, 2026, inviting feedback from regulated entities, members of public and other stakeholders. 2. Feedback received on the above Draft Directions have been examined and the consequent modifications have been suitably incorporated in the final Amendment Directions. A ...",
-     "image": null,
-     "why": [
-      "Regulator rulebook change",
-      "Rule change",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
      "score": 7,
-     "priority": 47,
-     "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
-     "date": "2026-12-23",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "",
-     "image": null,
-     "why": [
-      "New law or act",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 7,
-     "priority": 47,
+     "priority": 50,
      "title": "TRAI releases Telecommunication Tariff (73d Amendment) Order, 2026 regarding \"Tariffs for Domestic Leased Circuits (DLCs)”",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352971",
      "date": "2026-12-22",
@@ -146,32 +105,112 @@
     {
      "desk": "Policy",
      "score": 6,
-     "priority": 40,
-     "title": "Government Strengthens India’s Data Centre Ecosystem Through Infrastructure Status, State Policies and Tax Incentives; National Cloud Infrastructure Ensures Secure Storage of Government Data Within India",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354362",
-     "date": "2026-12-24",
+     "priority": 43,
+     "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
+     "date": "2026-12-23",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "",
+     "image": null,
+     "why": [
+      "New law or act",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 6,
+     "priority": 43,
+     "title": "PLI Scheme",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352959",
+     "date": "2026-12-22",
      "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "In line with Hon'ble Prime Minister Shri Narendra Modi's vision, the Government is democratising the development and use of technology.\r\n\r\nData centres are a key part of India's digital infrastructure",
-     "lead": "Ministry of Electronics & IT Government Strengthens India’s Data Centre Ecosystem Through Infrastructure Status, State Policies and Tax Incentives; National Cloud Infrastructure Ensures Secure Storage of Government Data Within India Posted On: 24 DEC 2026 10:47AM by PIB Delhi In line with Hon'ble Prime Minister Shri Narendra Modi's vision, the Government is democratising the development and use of technology. Data centres are a key ...",
+     "label": "Industry & Manufacturing",
+     "snippet": "The Government of India has opened the application portal of the PLI Scheme for Textiles (Round 4) from 01.11.2026 till 31.12.2026. As on 17.12.2026, a total of 02 applications have been received on t",
+     "lead": "Ministry of Textiles PLI Scheme Posted On: 22 DEC 2026 2:12PM by PIB Delhi The Government of India has opened the application portal of the PLI Scheme for Textiles (Round 4) from 01.11.2026 till 31.12.2026. As on 17.12.2026, a total of 02 applications have been received on the application portal. Further, a total of 170 companies have been selected under the scheme in the previous 3 rounds. The 02 applicants who have applied under ...",
      "image": null,
      "why": [
       "Subsidy or incentive"
      ],
      "tags": [
-      "Tax, Duties & Trade"
+      "Industry & Manufacturing"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 6,
+     "priority": 43,
+     "title": "Seven-City CEO Roundtable Series Explores Indias Medical Device Manufacturing Potential under PLI-MD 2.0",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353432",
+     "date": "2026-12-22",
+     "source": "PIB",
+     "label": "Agriculture & Food",
+     "snippet": "The Production Linked Incentive (PLI) Scheme for Promotion of Domestic Manufacturing of Medical Devices (PLI-MD 2.0) aims to strengthen India's medical device manufacturing ecosystem, promote domestic",
+     "lead": "Ministry of Chemicals and Fertilizers : Department of Pharmaceuticals Seven-City CEO Roundtable Series Explores India's Medical Device Manufacturing Potential under PLI-MD 2.0 Industry Leaders Deliberate on Investment Opportunities, Domestic Manufacturing and Strengthening India's Medical Device Ecosystem Posted On: 22 DEC 2026 8:35PM by PIB Delhi The Production Linked Incentive (PLI) Scheme for Promotion of Domestic Manufacturing of ...",
+     "image": null,
+     "why": [
+      "Subsidy or incentive"
+     ],
+     "tags": [
+      "Agriculture & Food"
      ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 9,
+   "new_today": 0,
    "items": [
     {
      "desk": "Startups",
      "score": 10,
-     "priority": 77,
+     "priority": 83,
+     "title": "New-Age Tech Stocks Add $3.2 Bn In M-Cap This Week, Ather And Honasa Hit Fresh Highs",
+     "url": "https://inc42.com/buzz/new-age-tech-stocks-add-3-2-bn-in-m-cap-this-week-ather-and-honasa-hit-fresh-highs/",
+     "date": "2026-12-19",
+     "source": "Inc42",
+     "label": "India · Other",
+     "snippet": "Of the 70 new-age tech companies tracked by Inc42, 27 gained in a range of 0.72% to about 14% while 42 slipped in a range of 0.03% to over 13%",
+     "lead": "Four startups — InCred, Fibe, Atomberg and PRISM — made their stock market debuts in a record IPO week Ather Energy and Honasa Consumer touched fresh all-time highs, extending their rallies The 74-stock new-age tech basket remained divided, with 27 stocks gaining and 42 declining during the week",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Tech-Stocks_Dec-18-Soc-100.jpg",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $3,200M: round or valuation)"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 9,
+     "priority": 75,
+     "title": "Instant Help’s 2027 Chores, Scripbox Files DRHP & More",
+     "url": "https://inc42.com/buzz/instant-helps-2027-chores-scripbox-files-drhp-more/",
+     "date": "2026-12-25",
+     "source": "Inc42",
+     "label": "India · Policy & Regulation",
+     "snippet": "As instant help players usher into the next year, how will they balance affordability, worker earnings and profit in 2027?",
+     "lead": "Cost Of Cheap Chores: Demand is no longer the hurdle for quick help platforms. However, pricing has emerged as the real headache for these players. Users have grown accustomed to paying heavily subsidised rates for services that cost far more to fulfil. Industry experts believe that bridging this gap will require platforms to gradually raise prices while trimming customer acquisition spend as organic repeat usage takes over. The ...",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Social-Daily-Brief-75.png",
+     "why": [
+      "IPO & Listing",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "IPO & Listing",
+      "Policy & Regulation"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 9,
+     "priority": 75,
      "title": "PRISM Moves To Pare Debt After IPO",
      "url": "https://inc42.com/buzz/prism-moves-to-pare-debt-after-ipo/",
      "date": "2026-12-23",
@@ -190,8 +229,8 @@
     },
     {
      "desk": "Startups",
-     "score": 10,
-     "priority": 77,
+     "score": 9,
+     "priority": 75,
      "title": "India tech funding holds steady at $11.9B as deal activity contracts: Tracxn",
      "url": "https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts",
      "date": "2026-12-23",
@@ -207,79 +246,17 @@
      "tags": [
       "Funding"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 77,
-     "title": "OYO-parent PRISM initiates Rs 2,500 Cr debt prepayment post stock market listing",
-     "url": "https://yourstory.com/2026/12/oyo-parent-prism-initiates-rs-2500-cr-debt-prepayment-post-stock-market-listing",
-     "date": "2026-12-23",
-     "source": "YourStory",
-     "label": "India · Fintech",
-     "snippet": "The company, which made its stock market debut on December 18, 2026, has issued a notice to lenders under its $830 million senior secured Term Loan B facility through Deutsche Bank.",
-     "lead": "OYO-parent PRISM initiates Rs 2,500 Cr debt prepayment post stock market listing The company, which made its stock market debut on December 18, 2026, has issued a notice to lenders under its $830 million senior secured Term Loan B facility through Deutsche Bank. Press Trust of India 11365 Stories Wednesday December 23, 2026 , 3 min Read Oravel Stays Limited (PRISM), the parent company of OYO, on Wednesday announced it has initiated the ...",
-     "image": "https://images.yourstory.com/cs/7/3fb20ae02dc911e9af58c17e6cc3d915/Imagedj6x-1610122030996.jpg",
-     "why": [
-      "IPO & Listing",
-      "Large deal (about $263M)"
-     ],
-     "tags": [
-      "IPO & Listing",
-      "Fintech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 77,
-     "title": "Acko files IPO draft papers; Why women must be active agents of development",
-     "url": "https://yourstory.com/2026/12/acko-files-ipo-draft-papers-women-must-be-active-agents-of-development",
-     "date": "2026-12-23",
-     "source": "YourStory",
-     "label": "India · Policy & Regulation",
-     "snippet": "Acko Technology & Services, the parent company of digital insurer Acko, has filed its DRHP with SEBI for an IPO comprising a fresh issue of up to Rs 1,250 crore and an offer for sale OFS of  up to 1.9 crore equity shares.",
-     "lead": "Acko files IPO draft papers; Why women must be active agents of development Acko Technology & Services, the parent company of digital insurer Acko, has filed its DRHP with SEBI for an IPO comprising a fresh issue of up to Rs 1,250 crore and an offer for sale OFS of up to 1.9 crore equity shares. Team YS 17868 Stories Wednesday December 23, 2026 , 6 min Read India is one of the busiest IPO markets in the world. And there’s one more ...",
-     "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Picture1-1797946924282.png",
-     "why": [
-      "IPO & Listing",
-      "Large deal (about $132M)"
-     ],
-     "tags": [
-      "IPO & Listing",
-      "Policy & Regulation"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 5,
+   "new_today": 0,
    "items": [
     {
      "desk": "Immigration",
-     "score": 5,
-     "priority": 56,
-     "title": "Denmark Work Permit 2027: The New Collective Agreement Scheme, Salary Line and Eligible Countries",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRC1GUXdsaE5JZFJETS1vVW1UOW00Rm1xVGJldnVUY0hIRGY5SWtxc0QwdHlTVTlFaWJzN0hucVJrRk5RTVh2M1M3VnJuSWNOWEVVNkJadjV6UWJjZHRjT1ZJOE5aRlhYQk1SUE9MelN2Q0txempYTHFSWWhiN2tmZzh6WElyV1FiSkdvSUtNLVk4OVV4VG9nNGNVbFVPakdyMTM4ci1KZnRaWEtm?oc=5",
-     "date": "2026-12-24",
-     "source": "stupidDOPE",
-     "label": "Denmark",
-     "snippet": "",
-     "lead": "",
-     "image": null,
-     "why": [
-      "Salary threshold change"
-     ],
-     "tags": [
-      "Salary threshold",
-      "Denmark"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 5,
-     "priority": 56,
+     "score": 4,
+     "priority": 50,
      "title": "The Netherlands is hunting for South Africans, offering R53,000 per month and visa sponsorship",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUE84c1JSTmU2X0NrcWxnQmxmSm5DUnZENjN0TDVadGdlQ1V6WjVvLWNLUnphQnhPSzNOQmpYY0hOSjFuUnRuemNleTNZYlNXcHZ0bTZMWlZ1bG1jakVSOW1maDg5OEpIV0dnVVcyR0N2UHd4N3ZDUlJDcjdQcDhadWM2eWVsQ0lRb1JhdmRUMS1EUEdhN3ZaZXpwM0paazJYYWlwb2o2dWY5REk5SUFMbjhoNHJza3htbF9NaW1obElxUUZOb3ppTExDbkZyWlZia3huUTA5aDg?oc=5",
      "date": "2026-12-24",
@@ -298,81 +275,37 @@
     },
     {
      "desk": "Immigration",
-     "score": 5,
-     "priority": 56,
-     "title": "Austria Work Visa Reforms 2026: Red-White-Red Card and 45-Day Employer Switch",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4zektZOGJ6ZnRsNXlBdnowbFNoaDE4QUw4Rk5jaG8yeFRvTWVITGdVTkJTRmhsMUtfRVI0?oc=5",
-     "date": "2026-12-18",
-     "source": "Howl.link",
-     "label": "Austria",
-     "snippet": "Austria work visa reforms explained: Red-White-Red Card eligibility, employer changes, application timelines and family permits.",
-     "lead": "Facebook X Instagram WhatsApp YouTube Search BoldVoices Visa & Immigration Desk Austria Work Visa Reforms 2026: Red-White-Red Card and 45-Day Employer Switch December 18, 2026 · 2:53 pm IST By Hanna Gruber | Correspondent | Vienna, Austria | December 18, 2026 Austria’s immigration reforms, effective 7 August 2026, give eligible international professionals more flexibility when applying for residence and changing jobs. The changes ...",
-     "image": "https://i0.wp.com/boldvoices.in/wp-content/uploads/2026/12/austria-thumbnail.webp?fit=640%2C360&ssl=1",
+     "score": 4,
+     "priority": 50,
+     "title": "Sweden Democrats warn government against softening work permit rules",
+     "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOLXFGWkNQR2wtbElpVmJwdlpXQWhwUWRzQ1h6VHZ2OXFiOU81TkowMVNTTk15YzN4LWVJWDlGQUkyaXFQTVpuR1g4QW1aTnN3RjUxRmljbVU0U0I0ZmpQY2oyckFnOGVBQlIxbmZENlpnTEtleTJGdmtTd3VBajcyb3pwcElEOHdkRkdTa3Z6M181TndlVlZrZFhvME5MM2dqLV90d083NzJrODY0aTA3cEJtTW05eFRScTBIUzdwdlA1d1hRYllFQVFENWtrVU5Qem5tZ2pHZ2J1ellndlJISzhEZGpzRUJINlpZeS1mZTV2Qm1aSERuaDBfeklERWhzUWFSaC1jY3RZN2M2cDdvbmZQazFMUVZsazhfR0g5UlFQazZfOHFISHJ4RktKVmN4WHhJWWczRHZ1RWdDSlZDZUsxV0NDSmVkVGsydklQOWNpZjdlZF8zcnNZSk1LbDRJMmprZEltVDVvNGVuSnpKQ1JLa1Vqdk1IN2VKSUh5eUQwSTlNajFLekVvLW5oSEMyRk8ydWVzUzRlUS1YNWRMOVB3ZGJCenVD?oc=5",
+     "date": "2026-12-21",
+     "source": "The Local Sweden",
+     "label": "Sweden",
+     "snippet": "",
+     "lead": "",
+     "image": null,
      "why": [
-      "Affects work visas",
-      "Announces a change"
+      "Affects work visas"
      ],
      "tags": [
       "Work visa",
-      "Austria"
+      "Sweden"
      ]
     }
    ]
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 10,
+   "new_today": 2,
    "items": [
     {
      "desk": "Advisory",
      "score": 10,
-     "priority": 83,
-     "title": "Gold prices face fresh pressure as Fed rate hike bets rise: Should Indian investors buy, hold or wait?",
-     "url": "https://www.livemint.com/money/personal-finance/gold-prices-face-fresh-pressure-as-fed-rate-hike-bets-rise-should-indian-investors-buy-hold-or-wait-11798123336735.html",
-     "date": "2026-12-24",
-     "source": "Mint",
-     "label": "Gold & Silver",
-     "snippet": "Gold is heading for a third weekly decline as sticky US inflation strengthens Fed rate hike bets for 2027. Despite near-term pressure, Julius Baer expects bullion to reach $4,600 an ounce in 12 months.",
-     "lead": "Despite the possibility of further weakness, some analysts remain positive about gold's longer-term prospects. (AI-generated image used for representational purpose.) Gold prices edged higher on Thursday, December 24, but remained on course for a third consecutive weekly decline as persistent US inflation strengthened expectations of further interest rate hikes by the Federal Reserve in 2027. While a weaker US dollar offered some ...",
-     "image": null,
-     "why": [
-      "Interest-rate decision",
-      "Precious metals",
-      "Global macro driver"
-     ],
-     "tags": [
-      "Gold & Silver"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 10,
-     "priority": 83,
-     "title": "SBI raises Rs 10,000 crore through 10-year infra bonds at 7.86% coupon",
-     "url": "https://www.business-standard.com/industry/banking/sbi-raises-rs-10-000-crore-through-10-year-infra-bonds-at-7-86-coupon-126122401130_1.html",
-     "date": "2026-12-24",
-     "source": "Business Standard",
-     "label": "Debt & Bonds",
-     "snippet": "PFC raises Rs 1,915 crore through 20-year bonds at 8.13%; banks have mobilised Rs 22,000 crore through infrastructure bonds so far in FY27.",
-     "lead": "SBI raised ₹10,000 crore through 10-year infrastructure bonds at a coupon of 7.86%, with demand exceeding twice the base issue size. Image Credit: Don't miss the most important news and views of the day. Get them on our Telegram channel",
-     "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/25/thumb/fitandfill/1200X628/1798137212-3192.jpg",
-     "why": [
-      "New debt issue",
-      "Government bond yields",
-      "New product or fund",
-      "Also covered by 1 other outlet(s)"
-     ],
-     "tags": [
-      "Debt & Bonds"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 10,
-     "priority": 83,
-     "title": "Gold, silver prices gain on softer crude—Will Fed rate hike fears stall the move?",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTEZoOHRmdGlpczdzU29UMmYwcHNDbU41Z3FseFVXX2VCNUhpb0FKbmQ1THdJdWowNE1CTDlBZUptNlJhdFhKeTdoSkxNVmYyaEFqbE9FMVJjZjdhendVN1BMbzV2VkFQZkg5MWlncVIxLTl4TTlPdm0wUzdzbzlZNkFWVHpwUV9WbUJuQnN3anJrNmN4VEFGREV4c2t5MTN6bDBlTUN0X1hJVWs0TnRQS2hRZXR0OHlnVTZSd2FBbXVfbE5JZVBIRG1sVGlKV0w2NE9XSC1CNW9UakE0SjhYb9IB5wFBVV95cUxNanA4SDE5azJybjdvTVRTczAtNmVrMnNiZjVGNWt3S2FzRlJzeEZmY1ROYUJONm5sMUpFUmlncEZqT1lKa1hhTHRzaUFBeDBBbndPbXRod21nbmhJZmxCYUZsT1VBVzlvUFJ5UFYzMFFXVUQ1SUVjSU9TNC1uLVZKRGRTdnFycy1HU3VJVXpDdWxRZmlUU0VYaTdYRHJudHZMdmZ6T3dOd2tlY3BnenR0azJ3ZHkzZHBiMV8yZzNYazZZeldOV1dhZUswa0YtNkl1TXBMdlVHQ1JLUXFJSU1rTUxwWXU1ZEU?oc=5",
-     "date": "2026-12-24",
+     "priority": 91,
+     "title": "Silver and gold prices in India under pressure as markets brace for more Fed rate hikes",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOGpHRzhVS05QRnBaeGl2cGhYRVE4UVd6dk5mTFQwNnc2SlN0N3dNUC1MZGFZemIzMmlGejJiRHlDZV92YXBSMU5LYzRLMWZTTm9uTmdwYW1kMmlxN2lib0NPdUlmT20xMlZZbVdnVjE3T1JqTDNyMkduRWVvTXR5X0VXWXZWWUZLY2tEY2FuaEZYYWUzZlZ1NFdVRFpKTng2eHhKSzg5cmZBVXBRMzZVSmgtZl9FWlE4TlBJZ1dldUZhUkI1VGNDcmh4Qk1Zc3E1SjF5bDZpWGE2azZORmVz0gHmAUFVX3lxTFBSdnZwWkhlaWdXZXJoelRsQWk1eFJydk1HTDlTWG5vbFBZYUI5Y2E3Rng2eEFNenUtaTBGaTVYamx6cE1Cd2JnS1JNZnRMcmNvRFhYUVgwSXlrTW4ydktVMjA4MVd6aERYVWZpUTFRZjFRVUJYREFHWTlVUUNQUFpGWHhpeEt6WlhGc2FCbVBHUW1KdnZNc3NuTzN1TnAwYVhFaXN1MW4yRU1KZGg5UTBra1FVcm1ETllVeXJ4TTNidjRFVUFTUWZIOWZnSnhia3hjQXZld0JQN29EcTJUWU9mLVpRR2NB?oc=5",
+     "date": "2026-12-25",
      "source": "The Financial Express",
      "label": "Gold & Silver",
      "snippet": "",
@@ -390,22 +323,63 @@
     {
      "desk": "Advisory",
      "score": 10,
-     "priority": 83,
-     "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
-     "date": "2026-12-23",
-     "source": "Economic Times",
-     "label": "AIF",
-     "snippet": "The board of Sebi on Tuesday approved the removal of the additional disclosure framework for foreign portfolio investors (FPIs), easing compliance requirements for overseas funds. The Sebi board also approved a comprehensive revamp of the framework of public listings for small and medium enterprises (SMEs). Here are the key changes invest",
-     "lead": "The reforms introduced by the Sebi board seek alignment with global regulatory practices. The decision to scrap the additional disclosures framework (ADF), aims to make regulation investor-friendly, and promoters and acquirers will now have to give quarterly undertakings to ensure transparency and prevent violation of minimum public shareholding norms. These changes come amid concerns that ADFs were acting as an entry barrier for ...",
-     "image": "https://img.etimg.com/thumb/msid-136989090,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
+     "priority": 91,
+     "title": "RBI repo rate may rise to 6.5% in 2027: Axis MF shares how mutual fund investors should position their debt portfolios",
+     "url": "https://www.livemint.com/money/personal-finance/rbi-repo-rate-to-rise-to-6-5-in-2027-axis-mf-shares-how-mutual-fund-investors-should-position-their-debt-portfolios-11798105714672.html",
+     "date": "2026-12-24",
+     "source": "Mint",
+     "label": "Mutual Funds",
+     "snippet": "The RBI raised the repo rate by 75 basis points to 6% in 2026 and could hike it by another 25–50 bps in 2027, taking it to 6.25–6.5%, according to Axis MF. Investors can consider money market, short-duration and corporate bond funds, alongside selective G-Sec exposure.",
+     "lead": "RBI repo rate to rise to 6.5% in 2027: Axis MF shares how mutual fund investors should position their debt portfolios. (AI-generated image for representational purposes only) The Reserve Bank of India ( RBI ) raised the repo rate by a cumulative 75 basis points to 6% in 2026, tightening monetary conditions amid a sharp resurgence in inflation. As investors enter 2027, fixed-income markets could be at an important turning point. While ...",
+     "image": null,
      "why": [
-      "AIF news",
       "Regulator: SEBI or RBI",
-      "Rule or framework change"
+      "Interest-rate decision",
+      "Also covered by 1 other outlet(s)"
      ],
      "tags": [
-      "AIF"
+      "Mutual Funds"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 9,
+     "priority": 82,
+     "title": "SEBI allows clearing corporations to invest in state govt securities, PSU bonds and gilt funds",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNERPN1laZzRUNGtqNVNIRlRsOExDYTBHVDVNTkh5Rm5SaTNDMloxenFxVTFDUjBCNTY3M3BtSGlBNDJMTmJKbFlWOXhqamtCZ01mUFVYb0t1Wi1rR2w1U2dWUFdfZ1lQa2E3OXZtNnRjTlplbWRmMkNiNy1qU3hMdWVsdDBTdTJrM2hvaUxqVjlxeTZ4aEY0TkIxdzREUjRab2dqTHYyMENQUWRyZU1Tc053dGRKODN2OVhHWjgtbWJsWlVLNkdYOGlsY2pNb2NvdUd4Y0VmdV9BUERVdll6OG0wZ19fX1M2c2s5WTdFSE9GTHpqZmpXZGM5bDlEazMxTHQwN2xOTdIBjAJBVV95cUxOSDRfcnhXWlFwQ2hYWGF1ejBnR1lZMFhybEJIS0wzaWltZEZ6aVA4M09BeUQxRnRyQ1FvT3YydkZVY1hiRVRwNi05SjAxWUZSa3lTaThhT2VXanA3V2xyR2N6TjQ5NzREQm83OGNGUUp6S0xVOG0xN255NllNN2xDZWlTYkdBeGh5a185Q2VLMG5XT3JkRnJNQkpueDFrOGQ1V2ZDcUFodnlHbV9VbVh4eFVDTnlyRDFyV2ZOWjVlTnZkSWdfRXltRjViSW9nalZ0cllYXzkxYnZuVXFCTWU3QkRLU1JkSXVXTEZMRHQtVnZyNF92QjZER3M5ZHdJcmxJMUtTVTlXbG1mRVN3?oc=5",
+     "date": "2026-12-24",
+     "source": "cfo.economictimes.indiatimes.com",
+     "label": "Debt & Bonds",
+     "snippet": "The Securities and Exchange Board of India (SEBI) on Wednesday expanded the investment options available to clearing corporations, allowing them to invest in state government securities, AAA-rated public sector undertaking (PSU) bonds and select gilt mutual funds.",
+     "lead": "",
+     "image": "https://etimg.etb2bimg.com/thumb/msid-137004443,imgsize-49164,width-1200,height=627,overlay-etcfo,resizemode-75/governance-risk-compliance/sebi-allows-clearing-corporations-to-invest-in-state-govt-securities-psu-bonds-and-gilt-funds.jpg",
+     "why": [
+      "Regulator: SEBI or RBI",
+      "Also covered by 5 other outlet(s)"
+     ],
+     "tags": [
+      "Debt & Bonds"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 9,
+     "priority": 82,
+     "title": "Gold prices face fresh pressure as Fed rate hike bets rise: Should Indian investors buy, hold or wait?",
+     "url": "https://www.livemint.com/money/personal-finance/gold-prices-face-fresh-pressure-as-fed-rate-hike-bets-rise-should-indian-investors-buy-hold-or-wait-11798123336735.html",
+     "date": "2026-12-24",
+     "source": "Mint",
+     "label": "Gold & Silver",
+     "snippet": "Gold is heading for a third weekly decline as sticky US inflation strengthens Fed rate hike bets for 2027. Despite near-term pressure, Julius Baer expects bullion to reach $4,600 an ounce in 12 months.",
+     "lead": "Despite the possibility of further weakness, some analysts remain positive about gold's longer-term prospects. (AI-generated image used for representational purpose.) Gold prices edged higher on Thursday, December 24, but remained on course for a third consecutive weekly decline as persistent US inflation strengthened expectations of further interest rate hikes by the Federal Reserve in 2027. While a weaker US dollar offered some ...",
+     "image": null,
+     "why": [
+      "Interest-rate decision",
+      "Precious metals",
+      "Global macro driver"
+     ],
+     "tags": [
+      "Gold & Silver"
      ]
     }
    ]
@@ -414,7 +388,7 @@
  "items": [
   {
    "desk": "Startups",
-   "score": 13,
+   "score": 12,
    "priority": 100,
    "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
    "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
@@ -436,8 +410,77 @@
    "must_read": true
   },
   {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 100,
+   "title": "Vertis Infrastructure Trust files draft papers with Sebi for public InvIT IPO",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR1RUSU9lZWlKUGl4UHVjQm9FT2R3SnVRZzRPRGZmZENGWG51LTlSOWc0bGpSVm1JSkpkNUtQU3NLVTV3QmFsWEdLYkhBR2d0eVZBTkxURjVFRzFCMFdHd2JmQktsNVNCUGVwOGd0UWxSbk8xWWNBMEhTTHd2Sm1laWRXSHAtR005cHNNVzZHNlMtZVk5M05yaVJXVnZBTkxKT0lyZVRaU2phUS05N2RkZkFFQQ?oc=5",
+   "date": "2026-12-25",
+   "source": "IndiaIPO",
+   "label": "REITs & InvITs",
+   "snippet": "Vertis Infrastructure Trust, registered with SEBI in December 2021, initially had a portfolio of six road projects when its units were privately listed on the NSE in August 2022. Since then, it has expanded its portfolio to 27 projects, held through 25 project special purpose vehicles (SPVs), across nine states.",
+   "lead": "info@indiaipo.in | +91-96506-37280 IPO From Education to Execution Expert IPO Consultant | A A A | Check IPO Eligibility Home News Vertis Infrastructure Trust files draft papers with Sebi for public InvIT IPO Back to all updates Vertis Infrastructure Trust files draft papers with Sebi for public InvIT IPO December 25, 2026 Share Article Copy Link V ertis Infrastructure Trust has filed draft offer documents with markets regulator SEBI ...",
+   "image": "https://images.cnbctv18.com/uploads/2026/12/image-2026-12-35265c54ebd1b7b8ae0c8f13d659d4f1.jpg",
+   "why": [
+    "REIT / InvIT news",
+    "Regulator: SEBI or RBI",
+    "Also covered by 3 other outlet(s)"
+   ],
+   "tags": [
+    "REITs & InvITs"
+   ],
+   "rank": 2,
+   "must_read": true
+  },
+  {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 100,
+   "title": "SEBI Board Approves Major SME IPO, AIF and FPI Reforms",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVBxR1BNZ0x5b0l3WG5YTEdOWTFJaC1oUUFTdnpVeUtKNkxNYWo2NmhHdU9aRGJnTVZoSU1CY0JvdmZGZGhEcFl0UEVWVGs3TzZ5Z3Z6RlVkVGpUcGVNclhfaHpnekN5RXhvZnZMU2ExVU9HMlNOWDFCQS1lM2RBUWJYdDM?oc=5",
+   "date": "2026-12-25",
+   "source": "TaxGuru",
+   "label": "AIF",
+   "snippet": "SEBI’s 22 December 2026 Board decisions cover SME IPO eligibility, issue proceeds monitoring, AIF consent, FPI disclosures and MII governance.",
+   "lead": "Summary: The article reviews the key decisions approved at the SEBI Board meeting held in Mumbai on 22 December 2026, focusing on capital raising, investor protection, regulatory compliance and market governance. The proposed SME IPO framework replaces paid-up capital eligibility criteria with market capitalisation thresholds, revises profitability requirements and introduces an alternative institutional allotment route. Changes to ...",
+   "image": "https://taxguru.in/wp-content/uploads/tg-share/1066644-1786045603.jpg",
+   "why": [
+    "AIF news",
+    "Regulator: SEBI or RBI",
+    "Rule or framework change"
+   ],
+   "tags": [
+    "AIF"
+   ],
+   "rank": 3,
+   "must_read": true
+  },
+  {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 100,
+   "title": "Sensex falls, snaps 2-day rally as RBI policy stance, high crude prices dent sentiment",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRVVzOWRUTExHTmJOUFhzX0tmWDdhWm8ycVpaZ0FrR1FIMElpOHhua2gxWHdJWnpDRHRhVWowY0lUdk1BakVGMVlBZHpqR3BtamRiS1FXWUptWW5sdVp1MGFWQzFFanBhTUJVdWxicVRQN1ZZV3hKa2VLNHNvTExKMklwaTN3TWVjdWRHQ3hjRzVUSEhvSzk2UjI5LVRHX0JFOEs3d1Ewb2MwOWt2UHIw?oc=5",
+   "date": "2026-12-25",
+   "source": "DD News",
+   "label": "Regulatory",
+   "snippet": "",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Global macro driver",
+    "Sharp market move"
+   ],
+   "tags": [
+    "Regulatory"
+   ],
+   "rank": 4,
+   "must_read": true
+  },
+  {
    "desk": "Policy",
-   "score": 15,
+   "score": 14,
    "priority": 100,
    "title": "Cabinet approves 6-laning of Hyderabad-Vijayawada Section of NH-65 (total length 226.30 Km) in the States of Telangana & Andhra Pradesh on BOT (Toll) mode with total Capital Cost of Rs.10,287.08 crore",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354579",
@@ -455,12 +498,12 @@
    "tags": [
     "Other Policy"
    ],
-   "rank": 2,
+   "rank": 5,
    "must_read": true
   },
   {
    "desk": "Policy",
-   "score": 15,
+   "score": 14,
    "priority": 100,
    "title": "Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model), increasing the existing network of Indian Railways by about 163 km",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354574",
@@ -478,12 +521,12 @@
    "tags": [
     "Infrastructure & Transport"
    ],
-   "rank": 3,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 9,
+   "score": 8,
    "priority": 100,
    "title": "Ordering Quebec vital records for Canadian citizenship by descent? BAnQ now issues authenticated copies, not certified ones",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdHZFRnR4ckRqZTJBZHBfS1JVanUwVDJfLTdXMk5Sa2FuWWJCeU9lTFBZalJTOVotTUpoLWJoeTNBajd3YjFzWEE5X01adWVUdk16TmdnNHpiZGtONlQyaE5uQkU1NGhROUFQcnpteUdjQVRxOFF2NVBqU1F3Y1hXOTNqcmo4U2RpVmlWUHp5djI1YWtMQjhNQ2hDdmRScGxXdkVwVUNnN200RzRDWjFKbU04NllHUU9YZDI3YmtIMmJuMjNOZTViTGZnVGlTU3V4TmRhRk1NZ0lBbE9ldFhGY0ZSdXFjQ3RNMld3bUhZTHZmYTlOQTVrQzhn0gH_AUFVX3lxTFAzMkVfdnpEaE5ObGNRcE9MaEpMcHRyQlZUYkprOFA3OGhFVXRzS3pzdkRBaUVoR2Q1ZXRWT21abm54MDJfR1pYQm5idmZSVzhUUjd1VjZ3Y08tM1dnVW1seldnQ0JzaDBheUwyWGUzMjlkcXJ1eldaVGU0VHNPQUgtTE5QTTI5SU9EVWw1aFJudWVyNkVHUm9UMloxYW5xMjlnYXM5NnIzRkp3N1hHVlc4TkcxcmNNTnV1V1hwOHhKYUdoWDl6Y1lheHVSUVNqc1h5SC1XVXJvd1BoNjk2UDRLUGdYQnZ0elE3cnhFM213NEI2N3RKSUtlb19CSnlUQQ?oc=5",
@@ -501,12 +544,12 @@
     "Citizenship",
     "Canada"
    ],
-   "rank": 4,
-   "must_read": true
+   "rank": 7,
+   "must_read": false
   },
   {
    "desk": "Advisory",
-   "score": 12,
+   "score": 11,
    "priority": 100,
    "title": "India’s Inflation May Surge To 6.4% In FY27, Fitch Signals Another RBI Rate Hike To 6.25%",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVlVqb2ROMnExUGhYWnhoZHBpSE5zZUQ5dXpTUmd2Q21IVnBrVGtNYjM2elRjaENxU25QTkdSVW5LWmUtQUNUZld4XzVvUDlkQmJkRDBPNTNZQmZEMFA1YVN6emVxZFdSMEhoUU1teEZCaDBtd2tPYUJSQ2FjUlhiR2xBY3lGejdmQXBGRkNSU2xSaTczTmpCakZzeFlvTUZzQm40aW5sNXZCZzNVR2lzdEppV2VZaHJjMnNfTWNLT3FhUdIBxwFBVV95cUxPS0d2RUVYeUZaOUdNbjNBSjdBU3phaElmcGgwWS00blh3cmpuOEtlUmNOT2lwU2FVSFRzMkkwMTRLcm9XbzkwdzBnX1g0Wlc3eldnOXZDZHJWaThjWHlsWnpyeVNCWW1EREFyWDNycU1RRnNRMFcxUnBRWEwyTi1iN19PX0EzdmQxOThKVURUQkd6OGRsU0VlY2h1V3dGU1VZMU5tOUZIemFYLVV4WENEckFZTU5FVUZ2ck1YblJDa3dnZTJPM2Vv?oc=5",
@@ -524,59 +567,13 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 5,
-   "must_read": true
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 92,
-   "title": "RBI repo rate may rise to 6.5% in 2027: Axis MF shares how mutual fund investors should position their debt portfolios",
-   "url": "https://www.livemint.com/money/personal-finance/rbi-repo-rate-to-rise-to-6-5-in-2027-axis-mf-shares-how-mutual-fund-investors-should-position-their-debt-portfolios-11798105714672.html",
-   "date": "2026-12-24",
-   "source": "Mint",
-   "label": "Mutual Funds",
-   "snippet": "The RBI raised the repo rate by 75 basis points to 6% in 2026 and could hike it by another 25–50 bps in 2027, taking it to 6.25–6.5%, according to Axis MF. Investors can consider money market, short-duration and corporate bond funds, alongside selective G-Sec exposure.",
-   "lead": "RBI repo rate to rise to 6.5% in 2027: Axis MF shares how mutual fund investors should position their debt portfolios. (AI-generated image for representational purposes only) The Reserve Bank of India ( RBI ) raised the repo rate by a cumulative 75 basis points to 6% in 2026, tightening monetary conditions amid a sharp resurgence in inflation. As investors enter 2027, fixed-income markets could be at an important turning point. While ...",
-   "image": null,
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Also covered by 1 other outlet(s)"
-   ],
-   "tags": [
-    "Mutual Funds"
-   ],
-   "rank": 6,
+   "rank": 8,
    "must_read": false
   },
   {
    "desk": "Advisory",
    "score": 11,
-   "priority": 92,
-   "title": "Fitch Sharply Raises India's Inflation Forecast To 6.4%, Sees One More RBI Rate Hike",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU192WHdPZlVsc2cwZDk1aTV2Z1FZa21lOTVuMVA5WlBGWmFzVXBHcnc5NV9rWURsamFTT0tNb21WOUVCN1BUYnNYNVY1TEVlWnc0b0d4Z2RQSXJGZXc3YzAzampCOHhKcGZzaUZRYW53aFp6VVRJUGZkVmNvYi1UNTY4SzJLM3MxNWt6MzYwakhSemJlUGlCUzJna1ZlcTd3WGtXa3dFV1JmSU9oelQ1UTltbXdUUjU1NTdBNkpGTFBlUkHSAcsBQVVfeXFMT0VJdjlaQnFoaldxcnEteFZFVGx3X2VaSnQ2SjA0X2JYZGxkRFFJby1ES2JyNUt1Tk5IWDVDTldvQ1Q1UjROOEhobklic1ZwTkhEc0lOWGQ1M2ZoTklROU9UVHhFeVpGRFB2clVJY2FQUG5Ud2NhdElqWFoxMVlGZWxFXzhZMFB5WlFEVFdYZVJueE82UlVCckNVRVJ3N05PY2tJWHdZZGR1M1pSS2E2T3NqTEVCZEdoTENnMGtXZE5FTU5PU3hQam1XVWM?oc=5",
-   "date": "2026-12-24",
-   "source": "NDTV Profit",
-   "label": "Regulatory",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "New product or fund"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
-   "rank": 7,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 92,
+   "priority": 100,
    "title": "SEBI board meeting: Market regulator sets 75% investor consent rule for AIFs, mandates registered vault managers for gold and silver ETFs",
    "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOeGZUbWJYNzlYT3VwaTNwWldIclBnRnJpOHFXMlVCWVZYWXo4OWk5dW51ZUJzQndYSXcxVkUwY0xydXRUTjdlY2J3YUE3aDNwNzNQUmFaRlQtbmkzSFJYcmdRam43aDVWN2ZYUVdNRkExRldwX1RWV243X2NVUEZxYWNpNm5tMFR6dzhzNXZ6dTEyY1d6cGMxRTJJblpvRzZCQXdUVWtkcGktUlk3SVhvcnpxcnZSazhyUUxiSzh6OFZPYjNVdlp5QUxGWFN1WE5JMUdjejc0LUk0S1hJcExmMUcxLUszNHpNcVNya0t3TW5Lc1FEYWQ2RWZ2TUNldVBNbVRUMFFnMFZfMmFQOFdIc3lyRWdVcTRQWVN5dTRKajFJMFdfZXBhMkZkQVZrYjZTN3FiS0lSbmpUR1E?oc=5",
    "date": "2026-12-22",
@@ -594,59 +591,13 @@
    "tags": [
     "AIF"
    ],
-   "rank": 8,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 8,
-   "priority": 89,
-   "title": "Finland Announces Work Visa 2027 – Check Details",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45VjAzSmktM0UxMlk4UlUwUWdDblVlRVBXNjRxLS1iUWN3N2xTOGQ0c3l2WTB1Zjc4VHpDUHk1NFN6NXBXRmdDVURsb3hzc0RsdkN2TWhXYjBPblhvN3M3amc4cENEVURieHc?oc=5",
-   "date": "2026-12-25",
-   "source": "Bloom Pakistan",
-   "label": "Finland",
-   "snippet": "Pakistani applicants can explore Finland seasonal work opportunities for 2027. Check visa types, permit fees, salary requirements, documents and application steps.",
-   "lead": "",
-   "image": "https://bloompakistan.com/wp-content/uploads/2026/12/Finland-Announces-Work-Visa-2027-Check-Details.webp",
-   "why": [
-    "Affects work visas",
-    "Announces a change"
-   ],
-   "tags": [
-    "Work visa",
-    "Finland"
-   ],
    "rank": 9,
    "must_read": false
   },
   {
    "desk": "Startups",
    "score": 11,
-   "priority": 85,
-   "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
-   "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
-   "date": "2026-12-24",
-   "source": "Inc42",
-   "label": "India · AI & Deeptech",
-   "snippet": "India’s physical AI market could reach $8.8 Bn by 2030, but funding remains concentrated in drones and warehouse robotics, leaving models, simulation and chips underfunded despite wider opportunities.",
-   "lead": "India's physical AI market is projected to grow from $720 Mn in 2025 to $8.8 Bn by 2030. Funding remains concentrated in drones and warehouse robotics, leaving models, simulation, and chips underfunded. Startups see opportunities in robotic manipulation, defence and simulation, but data, hardware and commercialisation remain challenges.",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Physical-AI-social.jpg",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $8,800M: round or valuation)"
-   ],
-   "tags": [
-    "Funding",
-    "AI & Deeptech"
-   ],
-   "rank": 10,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
+   "priority": 92,
    "title": "Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue",
    "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/",
    "date": "2026-12-22",
@@ -664,13 +615,13 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 11,
+   "rank": 10,
    "must_read": false
   },
   {
    "desk": "Startups",
    "score": 11,
-   "priority": 85,
+   "priority": 92,
    "title": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO",
    "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/",
    "date": "2026-12-19",
@@ -688,96 +639,122 @@
     "IPO & Listing",
     "Mobility & EV"
    ],
-   "rank": 12,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 85,
-   "title": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr",
-   "url": "https://yourstory.com/2026/12/oyo-parent-oravel-stays-shares-jump-over-13-in-market-debut-market-valuation-at-rs-25994-cr",
-   "date": "2026-12-18",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore.",
-   "lead": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore. Press Trust of India 11353 Stories Friday December 18, 2026 , 1 min Read Shares of Oravel Stays Ltd, the parent company of hospitality firm OYO, on Friday ended over 13% higher against the issue price of ...",
-   "image": "https://images.yourstory.com/cs/7/3fb20ae02dc911e9af58c17e6cc3d915/Imagedj6x-1610122030996.jpg",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $2,736M: round or valuation)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "Funding"
-   ],
-   "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 10,
-   "priority": 83,
-   "title": "SEBI allows clearing corporations to invest in state govt securities, PSU bonds and gilt funds",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNERPN1laZzRUNGtqNVNIRlRsOExDYTBHVDVNTkh5Rm5SaTNDMloxenFxVTFDUjBCNTY3M3BtSGlBNDJMTmJKbFlWOXhqamtCZ01mUFVYb0t1Wi1rR2w1U2dWUFdfZ1lQa2E3OXZtNnRjTlplbWRmMkNiNy1qU3hMdWVsdDBTdTJrM2hvaUxqVjlxeTZ4aEY0TkIxdzREUjRab2dqTHYyMENQUWRyZU1Tc053dGRKODN2OVhHWjgtbWJsWlVLNkdYOGlsY2pNb2NvdUd4Y0VmdV9BUERVdll6OG0wZ19fX1M2c2s5WTdFSE9GTHpqZmpXZGM5bDlEazMxTHQwN2xOTdIBjAJBVV95cUxOSDRfcnhXWlFwQ2hYWGF1ejBnR1lZMFhybEJIS0wzaWltZEZ6aVA4M09BeUQxRnRyQ1FvT3YydkZVY1hiRVRwNi05SjAxWUZSa3lTaThhT2VXanA3V2xyR2N6TjQ5NzREQm83OGNGUUp6S0xVOG0xN255NllNN2xDZWlTYkdBeGh5a185Q2VLMG5XT3JkRnJNQkpueDFrOGQ1V2ZDcUFodnlHbV9VbVh4eFVDTnlyRDFyV2ZOWjVlTnZkSWdfRXltRjViSW9nalZ0cllYXzkxYnZuVXFCTWU3QkRLU1JkSXVXTEZMRHQtVnZyNF92QjZER3M5ZHdJcmxJMUtTVTlXbG1mRVN3?oc=5",
-   "date": "2026-12-24",
-   "source": "cfo.economictimes.indiatimes.com",
-   "label": "Debt & Bonds",
-   "snippet": "The Securities and Exchange Board of India (SEBI) on Wednesday expanded the investment options available to clearing corporations, allowing them to invest in state government securities, AAA-rated public sector undertaking (PSU) bonds and select gilt mutual funds.",
-   "lead": "",
-   "image": "https://etimg.etb2bimg.com/thumb/msid-137004443,imgsize-49164,width-1200,height=627,overlay-etcfo,resizemode-75/governance-risk-compliance/sebi-allows-clearing-corporations-to-invest-in-state-govt-securities-psu-bonds-and-gilt-funds.jpg",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Also covered by 5 other outlet(s)"
-   ],
-   "tags": [
-    "Debt & Bonds"
-   ],
-   "rank": 14,
+   "rank": 11,
    "must_read": false
   },
   {
    "desk": "Immigration",
    "score": 7,
-   "priority": 78,
-   "title": "Guidance: EU Settlement Scheme: caseworker guidance",
-   "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
-   "date": "2026-12-18",
-   "source": "GOV.UK (UK Visas and Immigration)",
-   "label": "United Kingdom",
-   "snippet": "Immigration staff guidance on applications under the EU Settlement Scheme.",
-   "lead": "Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and living abroad Visas and immigration Working, jobs and pensions ...",
-   "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+   "priority": 88,
+   "title": "Finland Announces Work Visa 2027 – Check Details",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45VjAzSmktM0UxMlk4UlUwUWdDblVlRVBXNjRxLS1iUWN3N2xTOGQ0c3l2WTB1Zjc4VHpDUHk1NFN6NXBXRmdDVURsb3hzc0RsdkN2TWhXYjBPblhvN3M3amc4cENEVURieHc?oc=5",
+   "date": "2026-12-25",
+   "source": "Bloom Pakistan",
+   "label": "Finland",
+   "snippet": "Pakistani applicants can explore Finland seasonal work opportunities for 2027. Check visa types, permit fees, salary requirements, documents and application steps.",
+   "lead": "",
+   "image": "https://bloompakistan.com/wp-content/uploads/2026/12/Finland-Announces-Work-Visa-2027-Check-Details.webp",
    "why": [
-    "Affects permanent residence",
-    "Official government notice"
+    "Affects work visas",
+    "Announces a change"
    ],
    "tags": [
-    "PR / Settlement",
-    "United Kingdom"
+    "Work visa",
+    "Finland"
    ],
-   "rank": 15,
+   "rank": 12,
    "must_read": false
   },
   {
    "desk": "Startups",
    "score": 10,
-   "priority": 77,
-   "title": "Instant Help’s 2027 Chores, Scripbox Files DRHP & More",
-   "url": "https://inc42.com/buzz/instant-helps-2027-chores-scripbox-files-drhp-more/",
-   "date": "2026-12-25",
+   "priority": 83,
+   "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
+   "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
+   "date": "2026-12-24",
    "source": "Inc42",
-   "label": "India · Policy & Regulation",
-   "snippet": "As instant help players usher into the next year, how will they balance affordability, worker earnings and profit in 2027?",
-   "lead": "Cost Of Cheap Chores: Demand is no longer the hurdle for quick help platforms. However, pricing has emerged as the real headache for these players. Users have grown accustomed to paying heavily subsidised rates for services that cost far more to fulfil. Industry experts believe that bridging this gap will require platforms to gradually raise prices while trimming customer acquisition spend as organic repeat usage takes over. The ...",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Social-Daily-Brief-75.png",
+   "label": "India · AI & Deeptech",
+   "snippet": "India’s physical AI market could reach $8.8 Bn by 2030, but funding remains concentrated in drones and warehouse robotics, leaving models, simulation and chips underfunded despite wider opportunities.",
+   "lead": "India's physical AI market is projected to grow from $720 Mn in 2025 to $8.8 Bn by 2030. Funding remains concentrated in drones and warehouse robotics, leaving models, simulation, and chips underfunded. Startups see opportunities in robotic manipulation, defence and simulation, but data, hardware and commercialisation remain challenges.",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Physical-AI-social.jpg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $8,800M: round or valuation)"
+   ],
+   "tags": [
+    "Funding",
+    "AI & Deeptech"
+   ],
+   "rank": 13,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 10,
+   "priority": 83,
+   "title": "Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr",
+   "url": "https://inc42.com/buzz/acko-raised-%e2%82%b9550-cr-ahead-of-drhp-filing-general-atlantic-invested-%e2%82%b9285-cr/",
+   "date": "2026-12-22",
+   "source": "Inc42",
+   "label": "India · Fintech",
+   "snippet": "Acko offered 88 Lakh equity shares to existing shareholders on June 5 at ₹625 apiece. It allotted nearly 88 Lakh shares in three tranches between July and August",
+   "lead": "Acko raised ₹550 Cr through a rights issue ahead of its IPO, with General Atlantic investing ₹285.1 Cr Acko plans ₹800 Cr in IPO-funded infusions into its insurers, with its general insurance arm’s solvency buffer narrowing ECH HoldCo invested ₹150 Cr, RPS Ventures contributed ₹50 Cr, and cofounder Varun Dua put in ₹15 Cr",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/04/Acko-social.png",
    "why": [
     "IPO & Listing",
+    "Sizeable deal (about $58M)",
     "Valuation, listing or profitability signal"
    ],
    "tags": [
     "IPO & Listing",
-    "Policy & Regulation"
+    "Fintech"
+   ],
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 10,
+   "priority": 83,
+   "title": "Quantum Systems hits $11bn valuation with fresh funding",
+   "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
+   "date": "2026-12-22",
+   "source": "Sifted",
+   "label": "Global · AI & Deeptech",
+   "snippet": "Startup’s valuation jumps nearly 40% since July as investors continue to pile into European defence tech.",
+   "lead": "German defence tech Quantum Systems has secured fresh investment at an $11bn valuation, cementing its position as one of Europe’s most valuable startups.",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2024/07/01170116/original-93EAEEDF-C7AA-44DC-B34A-5E8F85635F82-1-scaled-e1747141232347.jpeg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $11,000M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding",
+    "AI & Deeptech"
+   ],
+   "rank": 15,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 6,
+   "priority": 75,
+   "title": "Earned Settlement: What The Government’s Final Plans Mean For People Living In The UK",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM1JfTGQzbDlNNUl0OHJNVHNzNnV2cFFyNlZudnhNX2RRUEYyZGd5TFduV3NxQ2dfNjZvNGNDd0Q3N2xTMk1RMnFzdVdJVmxnNjFQaFdoYTIwWUUyTG96ekJweURJXzZrVm5XTUZmem1NeW9lcGtVeTctYjZ1cDk3eVo3YjllWTNQamFaMU1MU0ZmdFloc1ZOV1R1WnpDRUpLanp4aEoxN2pOb2R1dzZsOEVOLWphQ3RHUVFPZ0liRjVVZGdrV2tSbVFuNkplckF1WTN3OVlWRXVXWF9YUVVPWlJn?oc=5",
+   "date": "2026-12-21",
+   "source": "Legal 500",
+   "label": "United Kingdom",
+   "snippet": "On 2 November 2026 the government published its response to the earned settlement consultation, ‘A Fairer Pathway to Settlement’. It confirmed that the…",
+   "lead": "",
+   "image": "https://www.legal500.com/intelligence-og-16x9.png",
+   "why": [
+    "Affects permanent residence",
+    "Announces a change"
+   ],
+   "tags": [
+    "PR / Settlement",
+    "United Kingdom"
    ],
    "rank": 16,
    "must_read": false
@@ -785,21 +762,21 @@
   {
    "desk": "Immigration",
    "score": 6,
-   "priority": 67,
-   "title": "Switzerland Work Permit Quotas 2027: Third-Country, UK and EU Service Provider Numbers",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT3U5cEpWT3F1VGIyaTlicU9QR1BzZGlsdy12QUc3aExqd2s0ZVZuSjNJS2FmUm5IdzhodV9KUm9RVWNWNUV1QXo0NUNQS2oxak9fZ2ZORXZCVGJFMDZWMEpyX2JtUnA0dnFod2ZOWjFjVHgyUm1zZHY2ZlB6YTcxbXJXTFEyTzZyREctbTBfMDQzZVdXOWdkVUJEaXBEMXRmRllkTWh0M0Z4TzZQaWZ6dGZUTHI5TmhMNWg0?oc=5",
-   "date": "2026-12-25",
-   "source": "stupidDOPE",
-   "label": "Switzerland",
-   "snippet": "",
-   "lead": "",
+   "priority": 75,
+   "title": "Americans in France: Health fee costs and a new push to end citizenship-based taxation",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPam5PSWR4cmpaRG5jWHplNjRIa2pEUUlMVU50Yk5RMGJZb2FnTGdodTU0REdqbk1IeXhwS2t4di1fZjRXdUJ2SVhCQ1BtNEhpZkVIak85dDZFR1VNNHB1WTU4NE0wRE5xWmlvdE02M0JTR1M5WGZ4OU1RdENZM19WRW5uOGp0WGF2dzFFVDlfLThXYkp0SXktczdpVTJpMnNhWUNERVFNQTV2U0RUNUZJVVNRY2JuQnhlV2c?oc=5",
+   "date": "2026-12-21",
+   "source": "The Local France",
+   "label": "France",
+   "snippet": "From the latest on France’s proposed health fee for foreigners to a renewed push for residence-based taxation and what constitutes a 'good' salary in Paris, here’s our latest newsletter for Americans in France and those planning a move.",
+   "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden French lawmakers have spent the past several weeks debating the 2027 Budget, which, in keeping with the pattern established these past years, has been a long, circuitous journey. France's 2027 budget: What changes for your taxes, pensions and healthcare",
    "image": null,
    "why": [
-    "Quota or cap change"
+    "Affects citizenship"
    ],
    "tags": [
-    "Quota / Caps",
-    "Switzerland"
+    "Citizenship",
+    "France"
    ],
    "rank": 17,
    "must_read": false
@@ -807,29 +784,7 @@
   {
    "desk": "Policy",
    "score": 10,
-   "priority": 67,
-   "title": "PLI-Auto was approved by the Government with a budgetary outlay of Rs.25,938 crore for enhancing India’s manufacturing capabilities for Advanced Automotive Products (AAT)",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353604",
-   "date": "2026-12-23",
-   "source": "PIB",
-   "label": "Budget & Fiscal",
-   "snippet": "PLI Scheme for Automobile and Auto Component Industry in India (PLI-Auto) was approved by the Government with a budgetary outlay of Rs.25,938 crore for enhancing India’s manufacturing capabilities for",
-   "lead": "Ministry of Heavy Industries PLI-Auto was approved by the Government with a budgetary outlay of Rs.25,938 crore for enhancing India’s manufacturing capabilities for Advanced Automotive Products (AAT) Posted On: 23 DEC 2026 11:20AM by PIB Delhi PLI Scheme for Automobile and Auto Component Industry in India (PLI-Auto) was approved by the Government with a budgetary outlay of Rs.25,938 crore for enhancing India’s manufacturing ...",
-   "image": null,
-   "why": [
-    "Subsidy or incentive",
-    "Large outlay (Rs 10,000 Cr or more)"
-   ],
-   "tags": [
-    "Budget & Fiscal"
-   ],
-   "rank": 18,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 10,
-   "priority": 67,
+   "priority": 71,
    "title": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
    "date": "2026-12-22",
@@ -847,45 +802,68 @@
    "tags": [
     "Banking & Rates"
    ],
+   "rank": 18,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 64,
+   "title": "PLI-Auto was approved by the Government with a budgetary outlay of Rs.25,938 crore for enhancing India’s manufacturing capabilities for Advanced Automotive Products (AAT)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353604",
+   "date": "2026-12-23",
+   "source": "PIB",
+   "label": "Budget & Fiscal",
+   "snippet": "PLI Scheme for Automobile and Auto Component Industry in India (PLI-Auto) was approved by the Government with a budgetary outlay of Rs.25,938 crore for enhancing India’s manufacturing capabilities for",
+   "lead": "Ministry of Heavy Industries PLI-Auto was approved by the Government with a budgetary outlay of Rs.25,938 crore for enhancing India’s manufacturing capabilities for Advanced Automotive Products (AAT) Posted On: 23 DEC 2026 11:20AM by PIB Delhi PLI Scheme for Automobile and Auto Component Industry in India (PLI-Auto) was approved by the Government with a budgetary outlay of Rs.25,938 crore for enhancing India’s manufacturing ...",
+   "image": null,
+   "why": [
+    "Subsidy or incentive",
+    "Large outlay (Rs 10,000 Cr or more)"
+   ],
+   "tags": [
+    "Budget & Fiscal"
+   ],
    "rank": 19,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 6,
-   "priority": 67,
-   "title": "Americans in France: Health fee costs and a new push to end citizenship-based taxation",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPam5PSWR4cmpaRG5jWHplNjRIa2pEUUlMVU50Yk5RMGJZb2FnTGdodTU0REdqbk1IeXhwS2t4di1fZjRXdUJ2SVhCQ1BtNEhpZkVIak85dDZFR1VNNHB1WTU4NE0wRE5xWmlvdE02M0JTR1M5WGZ4OU1RdENZM19WRW5uOGp0WGF2dzFFVDlfLThXYkp0SXktczdpVTJpMnNhWUNERVFNQTV2U0RUNUZJVVNRY2JuQnhlV2c?oc=5",
-   "date": "2026-12-21",
-   "source": "The Local France",
-   "label": "France",
-   "snippet": "From the latest on France’s proposed health fee for foreigners to a renewed push for residence-based taxation and what constitutes a 'good' salary in Paris, here’s our latest newsletter for Americans in France and those planning a move.",
-   "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden French lawmakers have spent the past several weeks debating the 2027 Budget, which, in keeping with the pattern established these past years, has been a long, circuitous journey. France's 2027 budget: What changes for your taxes, pensions and healthcare",
+   "score": 5,
+   "priority": 62,
+   "title": "Switzerland Work Permit Quotas 2027: Third-Country, UK and EU Service Provider Numbers",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT3U5cEpWT3F1VGIyaTlicU9QR1BzZGlsdy12QUc3aExqd2s0ZVZuSjNJS2FmUm5IdzhodV9KUm9RVWNWNUV1QXo0NUNQS2oxak9fZ2ZORXZCVGJFMDZWMEpyX2JtUnA0dnFod2ZOWjFjVHgyUm1zZHY2ZlB6YTcxbXJXTFEyTzZyREctbTBfMDQzZVdXOWdkVUJEaXBEMXRmRllkTWh0M0Z4TzZQaWZ6dGZUTHI5TmhMNWg0?oc=5",
+   "date": "2026-12-25",
+   "source": "stupidDOPE",
+   "label": "Switzerland",
+   "snippet": "",
+   "lead": "",
    "image": null,
    "why": [
-    "Affects citizenship"
+    "Quota or cap change"
    ],
    "tags": [
-    "Citizenship",
-    "France"
+    "Quota / Caps",
+    "Switzerland"
    ],
    "rank": 20,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 9,
-   "priority": 60,
-   "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
-   "date": "2026-12-18",
+   "score": 8,
+   "priority": 57,
+   "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
+   "date": "2026-12-22",
    "source": "RBI",
    "label": "Banking & Rates",
    "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The sixty fourth meeting of the Monetary Policy Committee (MPC), constituted under Section 45ZB of the Reserve Bank of India Act, 1934, was held during December 2 to 4, 2026. 2. The meeting was chaired by Shri Sanjay Malhotra, Governor and was attended by all the members – Dr. Nagesh Kumar, Director and Chief Executive, Institute for Studies in Industrial Development, New Delhi; Shri Saugata Bhattacharya, Economist, Mumbai; Professor ...",
+   "lead": "The Reserve Bank of India had issued the Draft Directions harmonising and consolidating instructions on Control Functions, applicable to all regulated entities, on June 10, 2026, inviting feedback from regulated entities, members of public and other stakeholders. 2. Feedback received on the above Draft Directions have been examined and the consequent modifications have been suitably incorporated in the final Amendment Directions. A ...",
    "image": null,
    "why": [
-    "Rates and liquidity",
+    "Regulator rulebook change",
+    "Rule change",
     "Regulator: RBI"
    ],
    "tags": [
@@ -896,8 +874,8 @@
   },
   {
    "desk": "Policy",
-   "score": 8,
-   "priority": 53,
+   "score": 7,
+   "priority": 50,
    "title": "NITI Aayog Releases Institutional Research Translation Score (IRTS) Report to Strengthen Research Translation and Innovation Ecosystem in India",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354050",
    "date": "2026-12-23",
@@ -918,8 +896,8 @@
   },
   {
    "desk": "Policy",
-   "score": 8,
-   "priority": 53,
+   "score": 7,
+   "priority": 50,
    "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242",
    "date": "2026-12-23",
