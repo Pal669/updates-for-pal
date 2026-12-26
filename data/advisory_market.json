@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 01:22 IST",
+ "updated": "2026-12-26 23:24 IST",
  "notes": [],
  "nse_stamp": "24-Dec-2026 15:40",
  "indices": [
@@ -445,7 +445,7 @@
  "periods": {
   "previousDay": "24-Dec-2026",
   "oneWeekAgo": "18-Dec-2026",
-  "oneMonthAgo": "23-Nov-2026",
+  "oneMonthAgo": "25-Nov-2026",
   "oneYearAgo": "24-Dec-2025"
  },
  "flows": {
@@ -594,20 +594,20 @@
    "dp": 2,
    "d1": 0.09,
    "w1": 0.69,
-   "m1": 0.13,
-   "y1": null,
-   "asof": "25 Dec 2026 09:00 IST",
+   "m1": 0.75,
+   "y1": 3.13,
+   "asof": "26 Dec 2026 09:00 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "EUR/INR",
-   "value": 99.46,
+   "value": 99.42,
    "dp": 2,
-   "d1": 0.41,
-   "w1": 0.51,
-   "m1": -2.27,
-   "y1": null,
-   "asof": "25 Dec 2026 09:28 IST",
+   "d1": 0.37,
+   "w1": 0.47,
+   "m1": -1.66,
+   "y1": -5.93,
+   "asof": "26 Dec 2026 09:00 IST",
    "source": "Yahoo Finance"
   }
  ],
