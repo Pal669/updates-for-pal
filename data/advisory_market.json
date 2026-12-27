@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 00:23 IST",
+ "updated": "2026-12-27 23:49 IST",
  "notes": [],
  "nse_stamp": "24-Dec-2026 15:40",
  "indices": [
@@ -445,8 +445,8 @@
  "periods": {
   "previousDay": "24-Dec-2026",
   "oneWeekAgo": "18-Dec-2026",
-  "oneMonthAgo": "25-Nov-2026",
-  "oneYearAgo": "24-Dec-2025"
+  "oneMonthAgo": "26-Nov-2026",
+  "oneYearAgo": "26-Dec-2025"
  },
  "flows": {
   "date": "24-Dec-2026",
@@ -579,11 +579,11 @@
   },
   {
    "name": "US Dollar Index",
-   "value": 106.06,
+   "value": 106.12,
    "dp": 2,
-   "d1": -0.29,
-   "w1": 0.01,
-   "m1": 2.17,
+   "d1": -0.23,
+   "w1": 0.07,
+   "m1": 2.23,
    "y1": null,
    "asof": "25 Dec 2026 04:34 IST",
    "source": "Yahoo Finance"
@@ -594,9 +594,9 @@
    "dp": 2,
    "d1": 0.09,
    "w1": 0.69,
-   "m1": 0.75,
+   "m1": 0.52,
    "y1": 3.13,
-   "asof": "26 Dec 2026 09:00 IST",
+   "asof": "27 Dec 2026 09:00 IST",
    "source": "Yahoo Finance"
   },
   {
@@ -605,53 +605,53 @@
    "dp": 2,
    "d1": 0.37,
    "w1": 0.47,
-   "m1": -1.66,
+   "m1": -1.9,
    "y1": -5.93,
-   "asof": "26 Dec 2026 09:00 IST",
+   "asof": "27 Dec 2026 09:00 IST",
    "source": "Yahoo Finance"
   }
  ],
  "commodities": [
   {
    "name": "Gold (USD/oz)",
-   "value": 3646.7,
+   "value": 3651.5,
    "dp": 2,
-   "d1": 0.78,
-   "w1": -2.35,
-   "m1": 2.38,
+   "d1": 0.91,
+   "w1": -2.23,
+   "m1": 2.52,
    "y1": null,
    "asof": "25 Dec 2026 00:14 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "Silver (USD/oz)",
-   "value": 42.75,
+   "value": 42.81,
    "dp": 2,
-   "d1": 3.12,
-   "w1": -1.31,
-   "m1": 4.89,
+   "d1": 3.25,
+   "w1": -1.18,
+   "m1": 5.03,
    "y1": null,
    "asof": "25 Dec 2026 00:14 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "Brent crude (USD/bbl)",
-   "value": 88.22,
+   "value": 87.94,
    "dp": 2,
-   "d1": -2.68,
-   "w1": -1.61,
-   "m1": -3.48,
+   "d1": -2.99,
+   "w1": -1.92,
+   "m1": -3.79,
    "y1": null,
    "asof": "25 Dec 2026 00:13 IST",
    "source": "Yahoo Finance"
   },
   {
    "name": "WTI crude (USD/bbl)",
-   "value": 80.93,
+   "value": 80.63,
    "dp": 2,
-   "d1": -0.44,
-   "w1": -0.71,
-   "m1": -1.37,
+   "d1": -0.81,
+   "w1": -1.08,
+   "m1": -1.73,
    "y1": null,
    "asof": "25 Dec 2026 00:14 IST",
    "source": "Yahoo Finance"
@@ -660,9 +660,9 @@
    "name": "Copper (USD/lb)",
    "value": 5.513,
    "dp": 3,
-   "d1": 1.89,
-   "w1": 1.88,
-   "m1": 2.82,
+   "d1": 1.88,
+   "w1": 1.87,
+   "m1": 2.8,
    "y1": null,
    "asof": "25 Dec 2026 00:14 IST",
    "source": "Yahoo Finance"
