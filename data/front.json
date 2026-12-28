@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-28",
- "built": "2026-12-28 12:50 IST",
+ "edition": "2026-12-29",
+ "built": "2026-12-29 02:39 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,76 +12,96 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25300.0,
-   "change_pct": 0.08,
-   "asof": "28 Dec 12:50 IST"
+   "value": 25280.0,
+   "change_pct": -0.96,
+   "asof": "28 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 82285.0,
-   "change_pct": 0.13,
-   "asof": "28 Dec 12:35 IST"
+   "value": 82179.0,
+   "change_pct": -0.95,
+   "asof": "28 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 93.42,
-   "change_pct": 0.61,
-   "asof": "28 Dec 12:50 IST"
+   "value": 93.48,
+   "change_pct": 0.68,
+   "asof": "28 Dec 19:30 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 88.62,
-   "change_pct": -2.4,
-   "asof": "28 Dec 12:40 IST"
+   "value": 88.2,
+   "change_pct": -2.86,
+   "asof": "29 Dec 02:26 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3616.0,
-   "change_pct": -0.84,
-   "asof": "28 Dec 12:40 IST"
+   "value": 3606.0,
+   "change_pct": -1.1,
+   "asof": "29 Dec 02:29 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 5.03,
-   "change_pct": 0.0,
-   "asof": "25 Dec 01:29 IST"
+   "value": 5.04,
+   "change_pct": 0.16,
+   "asof": "29 Dec 01:29 IST"
   }
  ],
  "features": {
   "startup_file": {
-   "company": "Kissht",
-   "tagline": "Listed digital lender (NBFC)",
-   "what": "Lending-tech platform founded in 2015 by Ranvir Singh and Krishnan Vishwanathan. Offers digital personal and business loans up to Rs 5 lakh, health-related insurance products and secured loans against property. Got regulatory approval in July 2026 to distribute mutual funds through subsidiary Invincible Minds.",
+   "company": "Kuku Technologies (Kuku FM)",
+   "tagline": "Audio and microdrama OTT, IPO cleared by SEBI",
+   "what": "Founded in 2018 by Lal Chand Bisu, Vikas Goyal and Vinod Meena. Offers audiobooks, podcasts and original audio shows under Kuku FM, plus microdrama platform Kuku TV and microlearning platform Guru. Content library of 20,000+ titles in seven languages; it claims 1 Cr+ listeners and creators and 400 Mn app downloads across its portfolio.",
    "how": [
-    "The article does not give a revenue split.",
-    "Inferred, not from the article: as an NBFC, its core income is interest and fees on the loans it makes; insurance and mutual fund distribution would add commissions."
+    "The article does not explain the revenue model.",
+    "Not stated: whether income comes from subscriptions, pay-per-content or ads. Check the DRHP when it becomes public."
    ],
-   "watch": "The company did not say how it will use the money. Fresh capital for a lender usually funds loan growth, but that is inference.",
-   "sector": "Fintech",
+   "watch": "Fresh-issue money is planned for tech, AI infrastructure, content production and geographic expansion. Competitors named: Pocket FM, Flick TV, ReelSaga, Miniplix and OTT majors (Amazon, JioHotstar, Zee5).",
+   "sector": "Media, Gaming & Creators",
    "region": "India",
-   "url": "https://inc42.com/buzz/kissht-gets-board-nod-to-raise-%e2%82%b9832-cr-via-preferential-issue/"
+   "url": "https://inc42.com/buzz/sebi-greenlights-kuku-technologies-%e2%82%b93500-cr-ipo/"
   },
   "country": {
-   "id": "new-zealand",
-   "name": "New Zealand",
-   "trend": "Loosening (new pathways from 24 Aug 2026)",
-   "pr": "Skilled Work Experience Pathway: skill level 1-3 role, 5 years relevant experience including 2 years in New Zealand at 1.1x the median wage. Trades and Technician Pathway: relevant Level 4+ qualification, 4 years experience including 18 months in NZ at or above the median wage. Applicants generally meet only one wage threshold, the one in force when they started accruing experience.",
-   "citizenship": "About 5 years as a resident (general knowledge, not re-verified). Dual citizenship allowed.",
-   "pro": "Eligibility widened and wage rules simplified in the 2026 reform.",
-   "con": "Small economy and job market; fewer senior finance roles (general knowledge).",
-   "watch": "How INZ implements the August 2026 changes"
+   "id": "netherlands",
+   "name": "Netherlands",
+   "trend": "Tightening proposed (citizenship 5 to 10 years)",
+   "pr": "Permanent residence or EU long-term residence after 5 years of continuous lawful residence.",
+   "citizenship": "Today: 5 years and A2 Dutch. The cabinet sent a bill to extend this to 10 years for consultation on 26 September 2025; it was aimed at parliament in Q3 2026. As of 14 September 2026 it is not law. The Netherlands generally requires giving up other citizenship (general knowledge), which India requires anyway.",
+   "pro": "5-year PR clock.",
+   "con": "Real risk citizenship doubles to 10 years; timing and transition rules unknown.",
+   "watch": "Whether the 10-year naturalisation bill reaches parliament"
   }
  },
  "desks": {
   "Policy": {
-   "total": 599,
+   "total": 602,
    "new_today": 0,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 7,
+     "priority": 54,
+     "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242",
+     "date": "2026-12-23",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Wednesday, December 23, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+     "image": null,
+     "why": [
+      "Rates and liquidity",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 7,
@@ -106,6 +126,26 @@
      "desk": "Policy",
      "score": 6,
      "priority": 46,
+     "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+     "date": "2026-12-28",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "Today, the Reserve Bank of India released its annual web publication entitled ‘ Statistical Tables Relating to Banks in India: 2025-26 ’ covering the activities of the Indian banking sector. 2. The publication presents entity-wise information on major items of liabilities and assets along with their maturity profile; income and expenses; select financial ratios; capital to risk weighted asset ratios (CRARs); number of employees; ...",
+     "image": null,
+     "why": [
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 6,
+     "priority": 46,
      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
      "date": "2026-12-23",
@@ -121,75 +161,17 @@
      "tags": [
       "Banking & Rates"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 6,
-     "priority": 46,
-     "title": "PLI Scheme",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352959",
-     "date": "2026-12-22",
-     "source": "PIB",
-     "label": "Industry & Manufacturing",
-     "snippet": "The Government of India has opened the application portal of the PLI Scheme for Textiles (Round 4) from 01.11.2026 till 31.12.2026. As on 17.12.2026, a total of 02 applications have been received on t",
-     "lead": "Ministry of Textiles PLI Scheme Posted On: 22 DEC 2026 2:12PM by PIB Delhi The Government of India has opened the application portal of the PLI Scheme for Textiles (Round 4) from 01.11.2026 till 31.12.2026. As on 17.12.2026, a total of 02 applications have been received on the application portal. Further, a total of 170 companies have been selected under the scheme in the previous 3 rounds. The 02 applicants who have applied under ...",
-     "image": null,
-     "why": [
-      "Subsidy or incentive"
-     ],
-     "tags": [
-      "Industry & Manufacturing"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 6,
-     "priority": 46,
-     "title": "Seven-City CEO Roundtable Series Explores Indias Medical Device Manufacturing Potential under PLI-MD 2.0",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353432",
-     "date": "2026-12-22",
-     "source": "PIB",
-     "label": "Agriculture & Food",
-     "snippet": "The Production Linked Incentive (PLI) Scheme for Promotion of Domestic Manufacturing of Medical Devices (PLI-MD 2.0) aims to strengthen India's medical device manufacturing ecosystem, promote domestic",
-     "lead": "Ministry of Chemicals and Fertilizers : Department of Pharmaceuticals Seven-City CEO Roundtable Series Explores India's Medical Device Manufacturing Potential under PLI-MD 2.0 Industry Leaders Deliberate on Investment Opportunities, Domestic Manufacturing and Strengthening India's Medical Device Ecosystem Posted On: 22 DEC 2026 8:35PM by PIB Delhi The Production Linked Incentive (PLI) Scheme for Promotion of Domestic Manufacturing of ...",
-     "image": null,
-     "why": [
-      "Subsidy or incentive"
-     ],
-     "tags": [
-      "Agriculture & Food"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 6,
+   "new_today": 1,
    "items": [
     {
      "desk": "Startups",
      "score": 9,
-     "priority": 69,
-     "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
-     "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
-     "date": "2026-12-26",
-     "source": "Inc42",
-     "label": "India · Other",
-     "snippet": "Indian startups cumulatively raised $184.7 Mn this week, a decline of 27% from $253.1 Mn raised in the previous week.",
-     "lead": "Indian startups cumulatively raised $184.7 Mn this week, a decline of 27% from $253.1 Mn raised in the previous week Ecommerce dominated sectoral funding charts this week, drawing $130.1 Mn across seven deals. Cleantech ranked second and attracted $29.7 Mn across two deals Early-stage funding activity remained limited, with just two startups raising capital across pre-seed rounds during the week",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/IMG_8280.jpg",
-     "why": [
-      "Funding",
-      "Large deal (about $185M)"
-     ],
-     "tags": [
-      "Funding"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 9,
-     "priority": 69,
+     "priority": 75,
      "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
      "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
      "date": "2026-12-24",
@@ -210,7 +192,7 @@
     {
      "desk": "Startups",
      "score": 9,
-     "priority": 69,
+     "priority": 75,
      "title": "PRISM Moves To Pare Debt After IPO",
      "url": "https://inc42.com/buzz/prism-moves-to-pare-debt-after-ipo/",
      "date": "2026-12-23",
@@ -230,7 +212,7 @@
     {
      "desk": "Startups",
      "score": 9,
-     "priority": 69,
+     "priority": 75,
      "title": "India tech funding holds steady at $11.9B as deal activity contracts: Tracxn",
      "url": "https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts",
      "date": "2026-12-23",
@@ -246,17 +228,78 @@
      "tags": [
       "Funding"
      ]
+    },
+    {
+     "desk": "Startups",
+     "score": 9,
+     "priority": 75,
+     "title": "OYO-parent PRISM initiates Rs 2,500 Cr debt prepayment post stock market listing",
+     "url": "https://yourstory.com/2026/12/oyo-parent-prism-initiates-rs-2500-cr-debt-prepayment-post-stock-market-listing",
+     "date": "2026-12-23",
+     "source": "YourStory",
+     "label": "India · Fintech",
+     "snippet": "The company, which made its stock market debut on December 18, 2026, has issued a notice to lenders under its $830 million senior secured Term Loan B facility through Deutsche Bank.",
+     "lead": "OYO-parent PRISM initiates Rs 2,500 Cr debt prepayment post stock market listing The company, which made its stock market debut on December 18, 2026, has issued a notice to lenders under its $830 million senior secured Term Loan B facility through Deutsche Bank. Press Trust of India 11365 Stories Wednesday December 23, 2026 , 3 min Read Oravel Stays Limited (PRISM), the parent company of OYO, on Wednesday announced it has initiated the ...",
+     "image": "https://images.yourstory.com/cs/7/3fb20ae02dc911e9af58c17e6cc3d915/Imagedj6x-1610122030996.jpg",
+     "why": [
+      "IPO & Listing",
+      "Large deal (about $263M)"
+     ],
+     "tags": [
+      "IPO & Listing",
+      "Fintech"
+     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 6,
+   "new_today": 0,
    "items": [
     {
      "desk": "Immigration",
-     "score": 7,
-     "priority": 88,
+     "score": 6,
+     "priority": 86,
+     "title": "Japan panel proposes up to 620 hrs of language training for permanent residency seekers",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GWHNyMzZaeVRHU0lsTGRFOHl4UU1BTXVnQmpUSE5rNXBRU2VHT1V0aWhyZEo3LWlFc3Z4WVRJVy1TMlFXRGtUTHlqXzc5c0lnQmlUYng5N01wRVlGVmFUZHg4eExlRE5CWjQ5REZsOWVYOFE?oc=5",
+     "date": "2026-12-28",
+     "source": "毎日新聞",
+     "label": "Japan",
+     "snippet": "TOKYO -- A working group established by the Japanese government has proposed up to 620 hours of Japanese language and daily life education for foreign",
+     "lead": "TOKYO -- A working group established by the Japanese government has proposed up to 620 hours of Japanese language and daily life education for foreign nationals seeking permanent residency or citizenship, with a trial launch targeted for fiscal 2028. A report by the working group of experts outlining a proposed program for foreign nationals living in Japan was released on Dec. 25. Under the proposal, authorities would check foreign ...",
+     "image": "https://cdn.mainichi.jp/vol1/2026/12/28/20261228p2a00m0na014000p/9.jpg?1",
+     "why": [
+      "Affects permanent residence"
+     ],
+     "tags": [
+      "PR / Settlement",
+      "Japan"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 86,
+     "title": "Permanent residency at 100: One man's long journey to calling Australia home",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHZiVG5GRGVrMl8tSkdINnA0NFJ4NTVXQkMtZnVQSG9qZVczX05NUnFBSVBHSWJfcEVkT3oxMGtRajBNeW9PUkllY2xuMmtmQXZsaXQwVVhfNXRHakxOblZRZXlpTmlvT0VOZFVBTW9JNEdNdTVucHMyRW1yTEtybGZZaTJuOWpjcEQ3ZmN4NGdLc1FkMG9tN2QzMDhYbDh6ZmNj?oc=5",
+     "date": "2026-12-27",
+     "source": "SBS",
+     "label": "Australia",
+     "snippet": "A century of life, 14 years of waiting and one family's long journey through Australia's parent visa system.",
+     "lead": "Share This audio is voiced by AI and may occasionally mispronounce words. At 100, he has secured permanent residency after more than 14 years, ending a prolonged immigration process that kept his family in Sydney waiting for more than a decade. \"Thank you, Australia,\" was Nachhatar's response to receiving his permanent residency approval.",
+     "image": null,
+     "why": [
+      "Affects permanent residence"
+     ],
+     "tags": [
+      "PR / Settlement",
+      "Australia"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 86,
      "title": "Your Airline or Coach Company Is Fined €10,000 in France Over a Passenger Without a Valid Passport or Visa: Contest or Reduce the Fine",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRC1teEJSQkRoOXNzOVJ1a3VtZUppeHpNZnpGNXRfUWtlQmUtRHk2NjB6NW5pZkZZdjh6LUVuSDVjbXNiUWZnRmpYSGhGamFGUlpFRmMxTHlvYXhKV19aRm54eG9ZT0lveWNOQlRZNTJhOGlnT2lHN29lUlloeFpRQlRRSlJrTkducGk5a0FXa2VOQ1h3TWVHSllsbjBFZ3hfb0MtWnRWUzFLOEw2?oc=5",
      "date": "2026-12-26",
@@ -272,47 +315,6 @@
      "tags": [
       "Citizenship",
       "France"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 75,
-     "title": "Earned Settlement: What The Government’s Final Plans Mean For People Living In The UK",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM1JfTGQzbDlNNUl0OHJNVHNzNnV2cFFyNlZudnhNX2RRUEYyZGd5TFduV3NxQ2dfNjZvNGNDd0Q3N2xTMk1RMnFzdVdJVmxnNjFQaFdoYTIwWUUyTG96ekJweURJXzZrVm5XTUZmem1NeW9lcGtVeTctYjZ1cDk3eVo3YjllWTNQamFaMU1MU0ZmdFloc1ZOV1R1WnpDRUpLanp4aEoxN2pOb2R1dzZsOEVOLWphQ3RHUVFPZ0liRjVVZGdrV2tSbVFuNkplckF1WTN3OVlWRXVXWF9YUVVPWlJn?oc=5",
-     "date": "2026-12-21",
-     "source": "Legal 500",
-     "label": "United Kingdom",
-     "snippet": "On 2 November 2026 the government published its response to the earned settlement consultation, ‘A Fairer Pathway to Settlement’. It confirmed that the…",
-     "lead": "",
-     "image": "https://www.legal500.com/intelligence-og-16x9.png",
-     "why": [
-      "Affects permanent residence",
-      "Announces a change"
-     ],
-     "tags": [
-      "PR / Settlement",
-      "United Kingdom"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 5,
-     "priority": 62,
-     "title": "Sweden Work Permit Salary Requirement 2027: The 90 Percent Median Rule and Exemptions",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPemt2YnFQRnFRSUliY3ZtSl9vMmRrN2hPdk94YzViQ2dmUXE2dk80emhmcU1JT2FQVkRkemdEaVFxVTJTZmJXU2dReWNuV2FDdkRnby04a2kwTTN2QlpTSEpXcjRVU3Bjb2JaM3FuQmpQWWV4cVFOV1A2SUFONzBUeHZiZHQzWXhoNzJ3Z0EtalVTbnhLV1Q2UDhCeWRwY3M?oc=5",
-     "date": "2026-12-27",
-     "source": "stupidDOPE",
-     "label": "Sweden",
-     "snippet": "",
-     "lead": "",
-     "image": null,
-     "why": [
-      "Salary threshold change"
-     ],
-     "tags": [
-      "Salary threshold",
-      "Sweden"
      ]
     }
    ]
@@ -386,20 +388,19 @@
     },
     {
      "desk": "Advisory",
-     "score": 9,
-     "priority": 82,
-     "title": "Nigeria’s Eurobond yields rise 30 basis points after Fed’s December rate hike",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHRXTXd4SU1pUWhmSmhGejNYTFVlckNBRnBuYUtCVl95STA3SlgyMkVvMEZBbGRoRGVhOVhTTUxSaDFpYXktVzRmM2JtbWw5N213UnBmM2ZZemVIX1NLZzJEY0l6R1NMMXdPS1gteGkwMW40QXF0YnFuVVlvQ1hZNXdLOWZuRlQzU2VBM01TTjJ3Z2d1T1RBOHM3VXgtbkVRRmZ1ZWFYTFRlQWJDRkJub0hn?oc=5",
-     "date": "2026-12-21",
-     "source": "Nairametrics",
+     "score": 8,
+     "priority": 73,
+     "title": "SEBI allows clearing corporations to invest in state govt securities, PSU bonds and gilt funds",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNERPN1laZzRUNGtqNVNIRlRsOExDYTBHVDVNTkh5Rm5SaTNDMloxenFxVTFDUjBCNTY3M3BtSGlBNDJMTmJKbFlWOXhqamtCZ01mUFVYb0t1Wi1rR2w1U2dWUFdfZ1lQa2E3OXZtNnRjTlplbWRmMkNiNy1qU3hMdWVsdDBTdTJrM2hvaUxqVjlxeTZ4aEY0TkIxdzREUjRab2dqTHYyMENQUWRyZU1Tc053dGRKODN2OVhHWjgtbWJsWlVLNkdYOGlsY2pNb2NvdUd4Y0VmdV9BUERVdll6OG0wZ19fX1M2c2s5WTdFSE9GTHpqZmpXZGM5bDlEazMxTHQwN2xOTdIBjAJBVV95cUxOSDRfcnhXWlFwQ2hYWGF1ejBnR1lZMFhybEJIS0wzaWltZEZ6aVA4M09BeUQxRnRyQ1FvT3YydkZVY1hiRVRwNi05SjAxWUZSa3lTaThhT2VXanA3V2xyR2N6TjQ5NzREQm83OGNGUUp6S0xVOG0xN255NllNN2xDZWlTYkdBeGh5a185Q2VLMG5XT3JkRnJNQkpueDFrOGQ1V2ZDcUFodnlHbV9VbVh4eFVDTnlyRDFyV2ZOWjVlTnZkSWdfRXltRjViSW9nalZ0cllYXzkxYnZuVXFCTWU3QkRLU1JkSXVXTEZMRHQtVnZyNF92QjZER3M5ZHdJcmxJMUtTVTlXbG1mRVN3?oc=5",
+     "date": "2026-12-24",
+     "source": "cfo.economictimes.indiatimes.com",
      "label": "Debt & Bonds",
-     "snippet": "Nigeria's Eurobond yields increased by an average of 30 basis points between December 9 and December 16, 2026.",
+     "snippet": "The Securities and Exchange Board of India (SEBI) on Wednesday expanded the investment options available to clearing corporations, allowing them to invest in state government securities, AAA-rated public sector undertaking (PSU) bonds and select gilt mutual funds.",
      "lead": "",
-     "image": "https://cdn.nairametrics.com/wp-content/uploads/2023/08/Nigerias-Eurobonds.jpg",
+     "image": "https://etimg.etb2bimg.com/thumb/msid-137004443,imgsize-49164,width-1200,height=627,overlay-etcfo,resizemode-75/governance-risk-compliance/sebi-allows-clearing-corporations-to-invest-in-state-govt-securities-psu-bonds-and-gilt-funds.jpg",
      "why": [
-      "Interest-rate decision",
-      "Government bond yields",
-      "Global macro driver"
+      "Regulator: SEBI or RBI",
+      "Also covered by 5 other outlet(s)"
      ],
      "tags": [
       "Debt & Bonds"
@@ -411,7 +412,7 @@
  "items": [
   {
    "desk": "Startups",
-   "score": 13,
+   "score": 12,
    "priority": 100,
    "title": "Startup rally: India’s new-age firms top $200 billion in market value; IPOs widen investor exit routes",
    "url": "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms",
@@ -433,7 +434,98 @@
   },
   {
    "desk": "Immigration",
-   "score": 8,
+   "score": 7,
+   "priority": 100,
+   "title": "UK work visa rules change on 1 and 27 January 2027",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iNlVFdmQxaG95OFp2SFFiSnVKVzlTVFlidlVxLU92U3huN3RDSHJ1Zm55QWRNYktVOV9SOUtRVFNUQVNOZ0ZxcjhSMW8yZ1hEem92bl9mR3FGWnBVcHkxeWhIMDFsYk8zUWlSWA?oc=5",
+   "date": "2026-12-28",
+   "source": "DNE Africa",
+   "label": "United Kingdom",
+   "snippet": "",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Affects work visas",
+    "Announces a change"
+   ],
+   "tags": [
+    "Work visa",
+    "United Kingdom"
+   ],
+   "rank": 2,
+   "must_read": true
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 100,
+   "title": "Canada’s Immigration Overhaul Leads to Sharp Decline in Study Permits for Indian Students in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSG10RkQwRDctMWNlb3Q2b0tpelJlVzVVaTFQcnQxSUsxZDVzQlRGREVpOWNvemp5a1d6bWI5Vm1INFVOaGtmTDhvTEF4V2pYeW1KbjBLVnY2Ny1pOUlheHNKdHJQREdaamJCTkIyZXY5WmtjTXRLQnM2WXlRbGd5RXdDMlFMOTlQVWlabjRWai1kS3lWRHdfQ3BkVzB2YmhyMGF2TzBLRWdjTkYtTzRPZWplbEM2cHROWGxVZDF4SXBuMTQ?oc=5",
+   "date": "2026-12-28",
+   "source": "INDIA New England News",
+   "label": "Canada",
+   "snippet": "OTTAWA– Canada recorded a significant decline in study permits issued to Indian students in 2026 as the country tightened immigration policies, increased financial requirements and prioritized students and workers with …",
+   "lead": "OTTAWA– Canada recorded a significant decline in study permits issued to Indian students in 2026 as the country tightened immigration policies, increased financial requirements and prioritized students and workers with skills aligned with its economic needs. Despite the decline, India remained Canada’s largest source of international students, with 57,410 Indian citizens receiving study permits, including extensions, that became ...",
+   "image": "https://indianewengland.com/wp-content/uploads/2026/12/students.png",
+   "why": [
+    "Announces a change",
+    "Mentions India or Indians"
+   ],
+   "tags": [
+    "Student / Graduate",
+    "Canada"
+   ],
+   "rank": 3,
+   "must_read": true
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 100,
+   "title": "Netherlands Raises Visa Fees and Salary Thresholds for Kenyans from January 2027",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ3VuNjVCb29PdFhmVWtDZGQ3bEdSZl9vVkZaTGJITWJHdjhMdTdSQWd3VEhkWmpodGt2aTZzVkkxZWs2a2xESmN0eTlzWkMza1Y0YTQ3dnJ0Qmx3ZlNjOWl6TmNjV1NmelZTdm9RbnQwV3I5VG5YSkVjcnRkcHJRUHRYa2Nic3U4ZFRPVmVBeXdLZnFLUy1vdVNGcUJ2cXVmX0dZdGdrU2ZOb3MweXh3bEQ1eTNXWnJaS1Bn?oc=5",
+   "date": "2026-12-28",
+   "source": "Mwakilishi.com",
+   "label": "Netherlands",
+   "snippet": "Kenyans planning to live, work or study in the Netherlands will face higher salary thresholds and a 3.6 per cent increase in residence application fees starting January 1, 2027. The adjustments come as the Dutch gover…",
+   "lead": "The adjustments come as the Dutch government introduces the Provision of Personnel Accreditation Act (Wtta) on the same day. The law seeks to tighten oversight of temporary employment agencies and other businesses supplying workers to companies. Under the reforms, labour suppliers must meet standards on wages, tax compliance and worker protection before obtaining authorisation. According to the Netherlands Enterprise Agency, these ...",
+   "image": null,
+   "why": [
+    "Salary threshold change",
+    "Announces a change"
+   ],
+   "tags": [
+    "Salary threshold",
+    "Netherlands"
+   ],
+   "rank": 4,
+   "must_read": true
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 100,
+   "title": "What foreign workers in Korea need to know about year-end tax settlement",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUZ0NkxwclZScUNabXlxUm9QQ1RibGxNOHJmbGhHY2d3UkhUSVkzMmYyS1pqbzkza2NjYWhpX3BDVVNkVHVXZWxsUUw1OXhXblU2cjhUenBqanItN2hnZi14REJsNko1NXpOYTMwRVdMbmZFUmhrRE5FR3g5Z2xmSmFqN2d2dzdtcVlyRW1SZWQwQzlQckxNREVncFB2VEF0RXRuNHI3dmIxR19WSWNseEtETlRBS3ZOM1HSAb8BQVVfeXFMTWtaVWJpczFOVFN2cXpzVEgxZE4tRkJsb0lpMFd4bC1abHY1UEVFUExESTA0TkJTMmpXTFVWTWpqT2UyODBHOVhINTZNWmFUVFZURjJZQnFhdHladkFUaEU4ZU50dC1xMGJ3ek01R2hCWjF1SEhKRlN6Z2ItS1FhUWpQcW9FeW52UXgwVFBGYzFpLXhfZkNHbjYwSUxVZTVNMmFabVpwXzVDeUthS0NITmdGTjROdnlOdldiaS1IeHM?oc=5",
+   "date": "2026-12-28",
+   "source": "The Korea Times",
+   "label": "South Korea",
+   "snippet": "About 700,000 foreign workers are expected to complete their 2026 year-end tax settlement in February 2027, the National Tax Service (NTS) said Mon...",
+   "lead": "Listen Text Size Print Summary Close summary About 700,000 foreign workers in Korea are expected to complete their 2026 year-end tax settlement in February 2027, the National Tax Service said Monday. Workers who are Korean tax residents follow the same settlement process as Korean nationals. They can share records with employers from Dec. 1, 2026, to Jan. 19, 2027, or download records from Hometax starting Jan. 15 and submit them ...",
+   "image": "https://newsimg.koreatimes.co.kr/2026/12/28/92ead0d6-5c9a-4366-8490-f669ba5d3559.jpg",
+   "why": [
+    "Affects permanent residence"
+   ],
+   "tags": [
+    "PR / Settlement",
+    "South Korea"
+   ],
+   "rank": 5,
+   "must_read": true
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
    "priority": 100,
    "title": "Belgium Work Permit Salary Thresholds 2027: Flanders, Brussels and Wallonia",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbENiSmNFbUhfYWQ5Vm1pTlZWVHNMMjludHN3WmE2NGYxY0ZXV1ZlZ25hdDZuVTJfZ3d1ZFJMMHhoY3FpSEMzbXdwclBvQUhjWDd5VEExYmFDQ1dmN2ZSWFhrSGR1dEhLUk1BemtzMTQ3aGVRaFQ5OUZWcUlXUzJlYjlVZzVTVG5tOUNSTWpoc3g5ZU1EOFoyMkRlTEJjWFJBb0NSVVRUUV9Ic0RnUWVRYg?oc=5",
@@ -451,54 +543,8 @@
     "Salary threshold",
     "Belgium"
    ],
-   "rank": 2,
-   "must_read": true
-  },
-  {
-   "desk": "Immigration",
-   "score": 8,
-   "priority": 100,
-   "title": "IRCC will stop processing citizenship applications from foreigners who miss their test twice, treating them as abandoned",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGpuSldqbkZORXF3dDZWVTJGRVpGaG5wZERYSDJ0NU5saDJoZFVELXVoMVpZQ2k1YWozZFFta1d3aTM3QWtxM085ZlhhTV8yQmlfRG9UUlU0TVNHNGVFVDVoUXZwMEdkTnRmUkt2SWloRGhUWldWR1Vqd29MeDg0V045X1Bjc2pFMU81NS1TWDFTcS15WWM3bjh1S3F0TnlNWVlvVnpUNDdyaHlURjNraHFOeGRHeWZFcXI0R3B3TG5JRFRmemtBQUZWRUluX1B2b29mZ3lDNUNVcnJ6eVBZNXVwbGhxbS03SzRr?oc=5",
-   "date": "2026-12-27",
-   "source": "El Cronista",
-   "label": "Canada",
-   "snippet": "Permanent residents who skip two test invitations without contacting Immigration, Refugees and Citizenship Canada lose their application and must start the process over.",
-   "lead": "",
-   "image": "https://www.cronista.com/resizer/v2/ESQQNFVZOZC4DA7GSQSGMX7TNI.jpg?auth=e643d46de618ac3318f654d673e07aa7d39b95afd620f5d8b6342d1760ca94ff&height=630&width=1200&quality=70&smart=true",
-   "why": [
-    "Affects citizenship",
-    "Announces a change"
-   ],
-   "tags": [
-    "Citizenship",
-    "Canada"
-   ],
-   "rank": 3,
-   "must_read": true
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 100,
-   "title": "RBI raises repo rate by 50 basis points to 6% amid rising inflation",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzlaVVR4UTc1dE5qYmVVekZkZ1JPcGZDSkt1RzNKMzZzazMwOC1YQ0t0VU5MZ2Jvbl9BQ29YXzJ1b01fMEVPd3p5aHR4QU9ocHFzeWZaclZWN0FxSXdDVC1NcmQ0MkhVVkNfTzY4enVscFVEOTViMlBNUjI3U0IzNDVFcFFENFh0SXhhdWRGRXdmbGRmYV9r?oc=5",
-   "date": "2026-12-27",
-   "source": "DD News",
-   "label": "Regulatory",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "New product or fund"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
-   "rank": 4,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Policy",
@@ -520,8 +566,8 @@
    "tags": [
     "Other Policy"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 7,
+   "must_read": false
   },
   {
    "desk": "Policy",
@@ -543,7 +589,7 @@
    "tags": [
     "Infrastructure & Transport"
    ],
-   "rank": 6,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -567,7 +613,7 @@
    "tags": [
     "AIF"
    ],
-   "rank": 7,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -590,126 +636,13 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 8,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 10,
-   "priority": 91,
-   "title": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027?",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVRVck14amFjejBhV2JUdkswdTRMdUFqZ1R3VC1Zb2wwX2lrODU4WlVKZEZ2QzJUYUd3UmgwMFdYZkx0ZWVpTmthWHg2TTA0RE4tODVGWkFBVW5hYUwzVGpJcldUWHlnbWxjT25hVTJfT0l3SklBZXo2VFNJYnBlVjJMRERpZWNVYzRMcGR0TS1zR0JsTHRYRlN6dGcteHgzMHIxeWJkYTQxS0FjVThVUEN6MHJUWjlCOVhuTlo0NkprTl9u0gHMAUFVX3lxTFBpX1dwZjZsS2VqcHBpdW5fa052c3B1MU0xbnFkUFdjZGxvcGM5YTA5Q3FfX3lXZUM3cUkweTExSV9sTDl1cGRNdE9FSnRTTC1ES25oUTN6UVhxN0h5dlMtcjM2NlRsd3NTT3UtdFlBb3c0QW1Ybk1LRnRfbndqS2dnLVhCVnhrWUNSby1WSmh1RkxoVndMR0oxb2tURDR3UzNIUU54SGtQTmt4VzdZN1o5bzZVNnlhUGRZMVRfWVpzajYtZldJV1JDLW81Vg?oc=5",
-   "date": "2026-12-27",
-   "source": "NDTV Profit",
-   "label": "Gold & Silver",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Interest-rate decision",
-    "Precious metals",
-    "Sharp market move"
-   ],
-   "tags": [
-    "Gold & Silver"
-   ],
-   "rank": 9,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 10,
-   "priority": 91,
-   "title": "Gold & silver prices down on weekly basis amid Fed rate hike fears",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1BpSkdBaDl2cjNqTzlDd2dZU3Bnb255eTdoX2RWclo4T1IzVEZlVHJ3TlJfMFVNMy05Q3Z2OXhXb3hmT0xVR0NENkg4N3FnNFJkRTVVT2tvb1dmQUlXbW1XVE5RZndaT0M0SDZJMUJzZkduM1NELXpMTVJ0eExxVU9Ed3FUVzZIdHdkZUdjN0ZITllfZUw1dm5tdVdnMzNYcmxfeFpNdVo?oc=5",
-   "date": "2026-12-27",
-   "source": "The Shillong Times",
-   "label": "Gold & Silver",
-   "snippet": "",
-   "lead": "New Delhi, Dec 26: Gold prices declined for a third consecutive week, while silver also ended lower as stronger US inflation data reinforced expectations of further Federal Reserve tightening, strengthening the dollar and weighing on precious metals amid thin holiday trading. On Friday, MCX gold futures expiring in February added 0.04 per cent while MCX silver futures for December gained 1.7 per cent. Gold futures stood at Rs 1,25,400, ...",
-   "image": null,
-   "why": [
-    "Interest-rate decision",
-    "Precious metals",
-    "Global macro driver"
-   ],
-   "tags": [
-    "Gold & Silver"
-   ],
    "rank": 10,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 88,
-   "title": "What foreign workers in Korea need to know about year-end tax settlement",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUZ0NkxwclZScUNabXlxUm9QQ1RibGxNOHJmbGhHY2d3UkhUSVkzMmYyS1pqbzkza2NjYWhpX3BDVVNkVHVXZWxsUUw1OXhXblU2cjhUenBqanItN2hnZi14REJsNko1NXpOYTMwRVdMbmZFUmhrRE5FR3g5Z2xmSmFqN2d2dzdtcVlyRW1SZWQwQzlQckxNREVncFB2VEF0RXRuNHI3dmIxR19WSWNseEtETlRBS3ZOM1HSAb8BQVVfeXFMTWtaVWJpczFOVFN2cXpzVEgxZE4tRkJsb0lpMFd4bC1abHY1UEVFUExESTA0TkJTMmpXTFVWTWpqT2UyODBHOVhINTZNWmFUVFZURjJZQnFhdHladkFUaEU4ZU50dC1xMGJ3ek01R2hCWjF1SEhKRlN6Z2ItS1FhUWpQcW9FeW52UXgwVFBGYzFpLXhfZkNHbjYwSUxVZTVNMmFabVpwXzVDeUthS0NITmdGTjROdnlOdldiaS1IeHM?oc=5",
-   "date": "2026-12-28",
-   "source": "The Korea Times",
-   "label": "South Korea",
-   "snippet": "About 700,000 foreign workers are expected to complete their 2026 year-end tax settlement in February 2027, the National Tax Service (NTS) said Mon...",
-   "lead": "Listen Text Size Print Summary Close summary About 700,000 foreign workers in Korea are expected to complete their 2026 year-end tax settlement in February 2027, the National Tax Service said Monday. Workers who are Korean tax residents follow the same settlement process as Korean nationals. They can share records with employers from Dec. 1, 2026, to Jan. 19, 2027, or download records from Hometax starting Jan. 15 and submit them ...",
-   "image": "https://newsimg.koreatimes.co.kr/2026/12/28/92ead0d6-5c9a-4366-8490-f669ba5d3559.jpg",
-   "why": [
-    "Affects permanent residence"
-   ],
-   "tags": [
-    "PR / Settlement",
-    "South Korea"
-   ],
-   "rank": 11,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 88,
-   "title": "Permanent residency at 100: One man's long journey to calling Australia home",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHZiVG5GRGVrMl8tSkdINnA0NFJ4NTVXQkMtZnVQSG9qZVczX05NUnFBSVBHSWJfcEVkT3oxMGtRajBNeW9PUkllY2xuMmtmQXZsaXQwVVhfNXRHakxOblZRZXlpTmlvT0VOZFVBTW9JNEdNdTVucHMyRW1yTEtybGZZaTJuOWpjcEQ3ZmN4NGdLc1FkMG9tN2QzMDhYbDh6ZmNj?oc=5",
-   "date": "2026-12-27",
-   "source": "SBS",
-   "label": "Australia",
-   "snippet": "A century of life, 14 years of waiting and one family's long journey through Australia's parent visa system.",
-   "lead": "Share This audio is voiced by AI and may occasionally mispronounce words. At 100, he has secured permanent residency after more than 14 years, ending a prolonged immigration process that kept his family in Sydney waiting for more than a decade. \"Thank you, Australia,\" was Nachhatar's response to receiving his permanent residency approval.",
-   "image": null,
-   "why": [
-    "Affects permanent residence"
-   ],
-   "tags": [
-    "PR / Settlement",
-    "Australia"
-   ],
-   "rank": 12,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 88,
-   "title": "Netherlands 2027 work permits: Minimum salaries for foreign workers announced",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGhBLTNoUlpWdDljYnlWQ0FzYkhPbGxhak5TMTZ5bmIxNjNlVTdfQ2QxS3IxVURaUjdhQ3pvOW45MDl5NUd0WGsxd2pFdGFHWS1fSjVCQm14Y0pDWkt4REZhcTJfNVQ2T2RvMkhqeXVWOTM3OVB2RW40czgtSmc3WDUwanB3YlctMGFhNGRweDBMOHpEY0JqeHczSW1MNXJIQk9NdG95TDNtLVE?oc=5",
-   "date": "2026-12-27",
-   "source": "Tuko News",
-   "label": "Netherlands",
-   "snippet": "The Netherlands sets five gross monthly salary thresholds for skilled migrants from January 2027, with the highest minimum applying to workers aged 30 and above.",
-   "lead": "World Netherlands Sets New 2027 Salary Thresholds for Highly Skilled Foreign Workers Published 27 Dec 2026 at 7:54 AM by Shillah Mwadosho 3 min read The Netherlands will introduce new monthly salary thresholds for highly skilled migrants and European Blue Card applicants from January 1, 2027 The required amounts will vary according to a worker's age and whether they qualify for a reduced salary criterion For new applications and ...",
-   "image": "https://cdn.tuko.co.ke/images/1200x675/8f3e102735cdf600.jpeg?v=1",
-   "why": [
-    "Affects work visas",
-    "Announces a change"
-   ],
-   "tags": [
-    "Work visa",
-    "Netherlands"
-   ],
-   "rank": 13,
    "must_read": false
   },
   {
    "desk": "Startups",
    "score": 11,
-   "priority": 85,
+   "priority": 92,
    "title": "Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue",
    "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/",
    "date": "2026-12-22",
@@ -727,36 +660,36 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 14,
+   "rank": 11,
    "must_read": false
   },
   {
-   "desk": "Startups",
+   "desk": "Advisory",
    "score": 10,
-   "priority": 77,
-   "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
-   "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
-   "date": "2026-12-26",
-   "source": "ET Startups",
-   "label": "Global · Fintech",
-   "snippet": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President Donald Trump’s AI infrastructure agenda. A crucial credit backstop of as much as $105 billion from N",
+   "priority": 91,
+   "title": "RBI raises repo rate by 50 basis points to 6% amid rising inflation",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzlaVVR4UTc1dE5qYmVVekZkZ1JPcGZDSkt1RzNKMzZzazMwOC1YQ0t0VU5MZ2Jvbl9BQ29YXzJ1b01fMEVPd3p5aHR4QU9ocHFzeWZaclZWN0FxSXdDVC1NcmQ0MkhVVkNfTzY4enVscFVEOTViMlBNUjI3U0IzNDVFcFFENFh0SXhhdWRGRXdmbGRmYV9r?oc=5",
+   "date": "2026-12-27",
+   "source": "DD News",
+   "label": "Regulatory",
+   "snippet": "",
    "lead": "",
-   "image": "https://img.etimg.com/photo/42031747.cms",
+   "image": null,
    "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $500,000M: round or valuation)"
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "New product or fund"
    ],
    "tags": [
-    "IPO & Listing",
-    "Fintech"
+    "Regulatory"
    ],
-   "rank": 15,
+   "rank": 12,
    "must_read": false
   },
   {
    "desk": "Startups",
    "score": 10,
-   "priority": 77,
+   "priority": 83,
    "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
    "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
    "date": "2026-12-25",
@@ -773,7 +706,101 @@
     "IPO & Listing",
     "SaaS & Enterprise"
    ],
+   "rank": 13,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 10,
+   "priority": 83,
+   "title": "Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr",
+   "url": "https://inc42.com/buzz/acko-raised-%e2%82%b9550-cr-ahead-of-drhp-filing-general-atlantic-invested-%e2%82%b9285-cr/",
+   "date": "2026-12-22",
+   "source": "Inc42",
+   "label": "India · Fintech",
+   "snippet": "Acko offered 88 Lakh equity shares to existing shareholders on June 5 at ₹625 apiece. It allotted nearly 88 Lakh shares in three tranches between July and August",
+   "lead": "Acko raised ₹550 Cr through a rights issue ahead of its IPO, with General Atlantic investing ₹285.1 Cr Acko plans ₹800 Cr in IPO-funded infusions into its insurers, with its general insurance arm’s solvency buffer narrowing ECH HoldCo invested ₹150 Cr, RPS Ventures contributed ₹50 Cr, and cofounder Varun Dua put in ₹15 Cr",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/04/Acko-social.png",
+   "why": [
+    "IPO & Listing",
+    "Sizeable deal (about $58M)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "IPO & Listing",
+    "Fintech"
+   ],
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 10,
+   "priority": 83,
+   "title": "Quantum Systems hits $11bn valuation with fresh funding",
+   "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
+   "date": "2026-12-22",
+   "source": "Sifted",
+   "label": "Global · AI & Deeptech",
+   "snippet": "Startup’s valuation jumps nearly 40% since July as investors continue to pile into European defence tech.",
+   "lead": "German defence tech Quantum Systems has secured fresh investment at an $11bn valuation, cementing its position as one of Europe’s most valuable startups.",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2024/07/01170116/original-93EAEEDF-C7AA-44DC-B34A-5E8F85635F82-1-scaled-e1747141232347.jpeg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $11,000M: round or valuation)",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "Funding",
+    "AI & Deeptech"
+   ],
+   "rank": 15,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 9,
+   "priority": 82,
+   "title": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027?",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVRVck14amFjejBhV2JUdkswdTRMdUFqZ1R3VC1Zb2wwX2lrODU4WlVKZEZ2QzJUYUd3UmgwMFdYZkx0ZWVpTmthWHg2TTA0RE4tODVGWkFBVW5hYUwzVGpJcldUWHlnbWxjT25hVTJfT0l3SklBZXo2VFNJYnBlVjJMRERpZWNVYzRMcGR0TS1zR0JsTHRYRlN6dGcteHgzMHIxeWJkYTQxS0FjVThVUEN6MHJUWjlCOVhuTlo0NkprTl9u0gHMAUFVX3lxTFBpX1dwZjZsS2VqcHBpdW5fa052c3B1MU0xbnFkUFdjZGxvcGM5YTA5Q3FfX3lXZUM3cUkweTExSV9sTDl1cGRNdE9FSnRTTC1ES25oUTN6UVhxN0h5dlMtcjM2NlRsd3NTT3UtdFlBb3c0QW1Ybk1LRnRfbndqS2dnLVhCVnhrWUNSby1WSmh1RkxoVndMR0oxb2tURDR3UzNIUU54SGtQTmt4VzdZN1o5bzZVNnlhUGRZMVRfWVpzajYtZldJV1JDLW81Vg?oc=5",
+   "date": "2026-12-27",
+   "source": "NDTV Profit",
+   "label": "Gold & Silver",
+   "snippet": "",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Interest-rate decision",
+    "Precious metals",
+    "Sharp market move"
+   ],
+   "tags": [
+    "Gold & Silver"
+   ],
    "rank": 16,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 9,
+   "priority": 82,
+   "title": "Gold & silver prices down on weekly basis amid Fed rate hike fears",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1BpSkdBaDl2cjNqTzlDd2dZU3Bnb255eTdoX2RWclo4T1IzVEZlVHJ3TlJfMFVNMy05Q3Z2OXhXb3hmT0xVR0NENkg4N3FnNFJkRTVVT2tvb1dmQUlXbW1XVE5RZndaT0M0SDZJMUJzZkduM1NELXpMTVJ0eExxVU9Ed3FUVzZIdHdkZUdjN0ZITllfZUw1dm5tdVdnMzNYcmxfeFpNdVo?oc=5",
+   "date": "2026-12-27",
+   "source": "The Shillong Times",
+   "label": "Gold & Silver",
+   "snippet": "",
+   "lead": "New Delhi, Dec 26: Gold prices declined for a third consecutive week, while silver also ended lower as stronger US inflation data reinforced expectations of further Federal Reserve tightening, strengthening the dollar and weighing on precious metals amid thin holiday trading. On Friday, MCX gold futures expiring in February added 0.04 per cent while MCX silver futures for December gained 1.7 per cent. Gold futures stood at Rs 1,25,400, ...",
+   "image": null,
+   "why": [
+    "Interest-rate decision",
+    "Precious metals",
+    "Global macro driver"
+   ],
+   "tags": [
+    "Gold & Silver"
+   ],
+   "rank": 17,
    "must_read": false
   },
   {
@@ -797,55 +824,52 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 17,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 77,
-   "title": "Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr",
-   "url": "https://inc42.com/buzz/acko-raised-%e2%82%b9550-cr-ahead-of-drhp-filing-general-atlantic-invested-%e2%82%b9285-cr/",
-   "date": "2026-12-22",
-   "source": "Inc42",
-   "label": "India · Fintech",
-   "snippet": "Acko offered 88 Lakh equity shares to existing shareholders on June 5 at ₹625 apiece. It allotted nearly 88 Lakh shares in three tranches between July and August",
-   "lead": "Acko raised ₹550 Cr through a rights issue ahead of its IPO, with General Atlantic investing ₹285.1 Cr Acko plans ₹800 Cr in IPO-funded infusions into its insurers, with its general insurance arm’s solvency buffer narrowing ECH HoldCo invested ₹150 Cr, RPS Ventures contributed ₹50 Cr, and cofounder Varun Dua put in ₹15 Cr",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/04/Acko-social.png",
-   "why": [
-    "IPO & Listing",
-    "Sizeable deal (about $58M)",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "IPO & Listing",
-    "Fintech"
-   ],
    "rank": 18,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 10,
-   "priority": 77,
-   "title": "Quantum Systems hits $11bn valuation with fresh funding",
-   "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
-   "date": "2026-12-22",
-   "source": "Sifted",
-   "label": "Global · AI & Deeptech",
-   "snippet": "Startup’s valuation jumps nearly 40% since July as investors continue to pile into European defence tech.",
-   "lead": "German defence tech Quantum Systems has secured fresh investment at an $11bn valuation, cementing its position as one of Europe’s most valuable startups.",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2024/07/01170116/original-93EAEEDF-C7AA-44DC-B34A-5E8F85635F82-1-scaled-e1747141232347.jpeg",
+   "score": 9,
+   "priority": 75,
+   "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
+   "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
+   "date": "2026-12-26",
+   "source": "ET Startups",
+   "label": "Global · Fintech",
+   "snippet": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President Donald Trump’s AI infrastructure agenda. A crucial credit backstop of as much as $105 billion from N",
+   "lead": "",
+   "image": "https://img.etimg.com/photo/42031747.cms",
    "why": [
-    "Funding",
-    "Very large figure in headline (about $11,000M: round or valuation)",
-    "Valuation, listing or profitability signal"
+    "IPO & Listing",
+    "Very large figure in headline (about $500,000M: round or valuation)"
    ],
    "tags": [
-    "Funding",
-    "AI & Deeptech"
+    "IPO & Listing",
+    "Fintech"
    ],
    "rank": 19,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 69,
+   "title": "Report on Trend and Progress of Banking in India 2025-26",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+   "date": "2026-12-28",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "Today, in compliance with Section 36 (2) of the Banking Regulation Act, 1949, the Reserve Bank of India released the Report on Trend and Progress of Banking in India 2025-26 . This Report presents the performance of the banking sector, including commercial banks, co-operative banks and non-banking financial institutions, during 2025-26 and 2026-27 so far. The commercial banking sector in India remained resilient during 2025-26, ...",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 20,
    "must_read": false
   },
   {
@@ -867,7 +891,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 20,
+   "rank": 21,
    "must_read": false
   },
   {
@@ -890,7 +914,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 21,
+   "rank": 22,
    "must_read": false
   },
   {
@@ -908,28 +932,6 @@
    "why": [
     "Rates and liquidity",
     "Rule change"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 7,
-   "priority": 54,
-   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242",
-   "date": "2026-12-23",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Wednesday, December 23, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
    ],
    "tags": [
     "Banking & Rates"
