@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-29",
- "built": "2026-12-29 02:39 IST",
+ "built": "2026-12-29 06:19 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -26,23 +26,23 @@
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 93.48,
-   "change_pct": 0.68,
+   "value": 92.84,
+   "change_pct": -0.01,
    "asof": "28 Dec 19:30 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 88.2,
-   "change_pct": -2.86,
-   "asof": "29 Dec 02:26 IST"
+   "value": 87.99,
+   "change_pct": -3.09,
+   "asof": "29 Dec 06:04 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3606.0,
-   "change_pct": -1.1,
-   "asof": "29 Dec 02:29 IST"
+   "value": 3616.0,
+   "change_pct": -0.84,
+   "asof": "29 Dec 06:09 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -321,8 +321,69 @@
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 0,
+   "new_today": 28,
    "items": [
+    {
+     "desk": "Advisory",
+     "score": 10,
+     "priority": 91,
+     "title": "Gold Records Third Consecutive Weekly Decline Amid Fed Rate Hike Expectations; Indian Equities Remain Under ..",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQRTVyNkxpaVZ0QlpXQk9QTlBaLUpBOXR4TnNoVFhUSGFjOUljazFZTFNGS09STU8ySHVHanR2Zmx2a0k3aHlNS1lCUFBSU0RwQ2pkYjl3bGM0azQ5V0poQ1hHZE81dXZwUUlOcG13UENPU3BGOGlzX1pSTTllX2VkZjM0dkUydE82YmpxbzNoX0dpTVVRSWJfbUhmN25neVY5eDZWczJ6LWJNalhZNlF5MEc0VlZjc2xCZTNtNWxmRldqUnFTM0p3Z3FNcHpwczlTODFwQ0c1N3BMV3RDMTVXMHJ0dDdjamRYLUxrdnRRc0VEUmVmdGwyMFFqcmpJazRJVVhXbzZwN2dibE1tR01ZQzE2YkIzT3Bp0gGeAkFVX3lxTE45REF3WFJJc21zcUMzVlJRUFVVWEQxSU1Dckxra3kwbzI1QlR6dGRSR3B3ZlVKdXlMMmVfRHE0MHcyT3BzTGFGdUM4eGd0U05ZQ0toZ2d5SDB2U3Uya09RRGpLQ1A1U1pKNFpZWlF3QlQzd1YwTDcxTDJ3SDdaS3FrZFNQX2x2WHpwWnNVTlJ0T2RKSUJkMFpZZEl4ay01VmpwODI0M1J4a044c0dtZmhjTE5KVS1sWU9IOG1XN0lxV21qSXdDQnBSREw5OHNhV3pLOWlNY0J1NXZtbVA0M0pLTXFDVjZnSnlxOERseGJYOXV1eXI4allURUloNkhCMURMRXVTRmlBYzVHZndTMy10M290bUJuc28zYUlsbXc?oc=5",
+     "date": "2026-12-28",
+     "source": "bfsi.economictimes.indiatimes.com",
+     "label": "Gold & Silver",
+     "snippet": "Read gold records third consecutive weekly decline amid fed rate hike expectations indian equities remain under pressure aetram group on bfsi.",
+     "lead": "",
+     "image": "https://etimg.etb2bimg.com/thumb/msid-137110520,imgsize-108484,width-1200,height=627,overlay-etbfsi,resizemode-75/articles/gold-records-third-consecutive-weekly-decline-amid-fed-rate-hike-expectations-indian-equities-remain-under-pressure-aetram-group.jpg",
+     "why": [
+      "Interest-rate decision",
+      "Precious metals",
+      "Global macro driver"
+     ],
+     "tags": [
+      "Gold & Silver"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 9,
+     "priority": 82,
+     "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+     "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+     "date": "2026-12-29",
+     "source": "MarketWatch",
+     "label": "Global",
+     "snippet": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
+     "lead": "",
+     "image": null,
+     "why": [
+      "Interest-rate decision",
+      "Global macro driver"
+     ],
+     "tags": [
+      "Global"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 9,
+     "priority": 82,
+     "title": "RBI’s Single Access Route: ECB versus Rupee NCDs for Non-Resident Funding",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzVEcG1NQjBxM0pJampfZ0xYQzA5b2VsaVpfT2UzemdKQUROR0ROMzdpWVZlaU84YmFuTDlvRnBXSVAyTVQtTkZpcmlPVktDTkFOdkFxSFZJeTVQVzNmbEI2NkJpcW82V3lXTDVGVGZSZWw3cDhZa2JYRjlUN1NoU0djT1lMYUk5dzBBWDlUSjRtbFB3V3c3bkY1c3Q1Y2NiUGY0?oc=5",
+     "date": "2026-12-28",
+     "source": "TaxCorp AI",
+     "label": "Debt & Bonds",
+     "snippet": "",
+     "lead": "",
+     "image": null,
+     "why": [
+      "Regulator: SEBI or RBI",
+      "Global macro driver"
+     ],
+     "tags": [
+      "Debt & Bonds"
+     ]
+    },
     {
      "desk": "Advisory",
      "score": 9,
@@ -342,68 +403,6 @@
      ],
      "tags": [
       "REITs & InvITs"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 9,
-     "priority": 82,
-     "title": "SEBI Board Approves Major SME IPO, AIF and FPI Reforms",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVBxR1BNZ0x5b0l3WG5YTEdOWTFJaC1oUUFTdnpVeUtKNkxNYWo2NmhHdU9aRGJnTVZoSU1CY0JvdmZGZGhEcFl0UEVWVGs3TzZ5Z3Z6RlVkVGpUcGVNclhfaHpnekN5RXhvZnZMU2ExVU9HMlNOWDFCQS1lM2RBUWJYdDM?oc=5",
-     "date": "2026-12-25",
-     "source": "TaxGuru",
-     "label": "AIF",
-     "snippet": "SEBI’s 22 December 2026 Board decisions cover SME IPO eligibility, issue proceeds monitoring, AIF consent, FPI disclosures and MII governance.",
-     "lead": "Summary: The article reviews the key decisions approved at the SEBI Board meeting held in Mumbai on 22 December 2026, focusing on capital raising, investor protection, regulatory compliance and market governance. The proposed SME IPO framework replaces paid-up capital eligibility criteria with market capitalisation thresholds, revises profitability requirements and introduces an alternative institutional allotment route. Changes to ...",
-     "image": "https://taxguru.in/wp-content/uploads/tg-share/1066644-1786045603.jpg",
-     "why": [
-      "AIF news",
-      "Regulator: SEBI or RBI",
-      "Rule or framework change"
-     ],
-     "tags": [
-      "AIF"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 9,
-     "priority": 82,
-     "title": "RBI repo rate may rise to 6.5% in 2027: Axis MF shares how mutual fund investors should position their debt portfolios",
-     "url": "https://www.livemint.com/money/personal-finance/rbi-repo-rate-to-rise-to-6-5-in-2027-axis-mf-shares-how-mutual-fund-investors-should-position-their-debt-portfolios-11798105714672.html",
-     "date": "2026-12-24",
-     "source": "Mint",
-     "label": "Mutual Funds",
-     "snippet": "The RBI raised the repo rate by 75 basis points to 6% in 2026 and could hike it by another 25–50 bps in 2027, taking it to 6.25–6.5%, according to Axis MF. Investors can consider money market, short-duration and corporate bond funds, alongside selective G-Sec exposure.",
-     "lead": "RBI repo rate to rise to 6.5% in 2027: Axis MF shares how mutual fund investors should position their debt portfolios. (AI-generated image for representational purposes only) The Reserve Bank of India ( RBI ) raised the repo rate by a cumulative 75 basis points to 6% in 2026, tightening monetary conditions amid a sharp resurgence in inflation. As investors enter 2027, fixed-income markets could be at an important turning point. While ...",
-     "image": null,
-     "why": [
-      "Regulator: SEBI or RBI",
-      "Interest-rate decision",
-      "Also covered by 1 other outlet(s)"
-     ],
-     "tags": [
-      "Mutual Funds"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 8,
-     "priority": 73,
-     "title": "SEBI allows clearing corporations to invest in state govt securities, PSU bonds and gilt funds",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNERPN1laZzRUNGtqNVNIRlRsOExDYTBHVDVNTkh5Rm5SaTNDMloxenFxVTFDUjBCNTY3M3BtSGlBNDJMTmJKbFlWOXhqamtCZ01mUFVYb0t1Wi1rR2w1U2dWUFdfZ1lQa2E3OXZtNnRjTlplbWRmMkNiNy1qU3hMdWVsdDBTdTJrM2hvaUxqVjlxeTZ4aEY0TkIxdzREUjRab2dqTHYyMENQUWRyZU1Tc053dGRKODN2OVhHWjgtbWJsWlVLNkdYOGlsY2pNb2NvdUd4Y0VmdV9BUERVdll6OG0wZ19fX1M2c2s5WTdFSE9GTHpqZmpXZGM5bDlEazMxTHQwN2xOTdIBjAJBVV95cUxOSDRfcnhXWlFwQ2hYWGF1ejBnR1lZMFhybEJIS0wzaWltZEZ6aVA4M09BeUQxRnRyQ1FvT3YydkZVY1hiRVRwNi05SjAxWUZSa3lTaThhT2VXanA3V2xyR2N6TjQ5NzREQm83OGNGUUp6S0xVOG0xN255NllNN2xDZWlTYkdBeGh5a185Q2VLMG5XT3JkRnJNQkpueDFrOGQ1V2ZDcUFodnlHbV9VbVh4eFVDTnlyRDFyV2ZOWjVlTnZkSWdfRXltRjViSW9nalZ0cllYXzkxYnZuVXFCTWU3QkRLU1JkSXVXTEZMRHQtVnZyNF92QjZER3M5ZHdJcmxJMUtTVTlXbG1mRVN3?oc=5",
-     "date": "2026-12-24",
-     "source": "cfo.economictimes.indiatimes.com",
-     "label": "Debt & Bonds",
-     "snippet": "The Securities and Exchange Board of India (SEBI) on Wednesday expanded the investment options available to clearing corporations, allowing them to invest in state government securities, AAA-rated public sector undertaking (PSU) bonds and select gilt mutual funds.",
-     "lead": "",
-     "image": "https://etimg.etb2bimg.com/thumb/msid-137004443,imgsize-49164,width-1200,height=627,overlay-etcfo,resizemode-75/governance-risk-compliance/sebi-allows-clearing-corporations-to-invest-in-state-govt-securities-psu-bonds-and-gilt-funds.jpg",
-     "why": [
-      "Regulator: SEBI or RBI",
-      "Also covered by 5 other outlet(s)"
-     ],
-     "tags": [
-      "Debt & Bonds"
      ]
     }
    ]
@@ -547,6 +546,53 @@
    "must_read": false
   },
   {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 100,
+   "title": "Trump calls Federal Reserve U.S.’s ‘most dangerous enemy,’ seeks rate cuts",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVBBck1aOVEtWWkzV3BZMGFWOEtjOFJURUstNDRJTEJlTlRJa3BtNDBvcDdreUtiMTVXQU1YQlFCXzhlWUMwYjBrdkc4RmM1ZkpQVThleUE3dWxwalJuUUN3LTRiNGpmMDdzZUVJdjF2VEg3d1piVkh5SWNXQWhSMkNlTFJZQXV1bmNDMm1jakxHUEpjZnc?oc=5",
+   "date": "2026-12-28",
+   "source": "Rich Picks Daily",
+   "label": "Global",
+   "snippet": "President Donald Trump called the Federal Reserve the United States’ “biggest and most dangerous enemy” in a Sunday night social media post, renewing his d...",
+   "lead": "RichTV Newsroom December 28, 2026 at 9:00 AM ET , 2 min read Listen Share President Donald Trump called the Federal Reserve the United States’ “biggest and most dangerous enemy” in a Sunday night social media post, renewing his demand that the central bank lower interest rates. Trump said the Fed was damaging U.S. wealth and preventing economic growth from reaching its potential. He argued the United States should pay the world’s ...",
+   "image": "https://richtv.io/media/news/1633059050703-0f1b50828402-1200.jpg",
+   "why": [
+    "Interest-rate decision",
+    "Global macro driver",
+    "Also covered by 6 other outlet(s)"
+   ],
+   "tags": [
+    "Global"
+   ],
+   "rank": 7,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 100,
+   "title": "Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates",
+   "url": "https://www.livemint.com/market/gold-silver-prices-forecast-2027-dollar-strength-fed-rate-hike-bets-cloud-recovery-prospects-experts-shares-rates-11798457493852.html",
+   "date": "2026-12-28",
+   "source": "Mint",
+   "label": "Gold & Silver",
+   "snippet": "Gold, silver fell on Monday as a stronger US dollar and expectations of Fed rate hikes weighed on prices. Analysts see cautious near-term prospects, with key support levels in focus, but say easier monetary policy, central-bank buying and stronger industrial demand could support a recovery in 2027.",
+   "lead": "Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects ( Photo: AI generated ) Gold and silver prices came under renewed selling pressure on Monday, 28 December, as a stronger US dollar and expectations of further monetary policy tightening by the US Federal Reserve weighed on precious metals. The decline has raised questions about the near-term direction of bullion, even as experts remain ...",
+   "image": null,
+   "why": [
+    "Interest-rate decision",
+    "Precious metals",
+    "Global macro driver",
+    "Also covered by 1 other outlet(s)"
+   ],
+   "tags": [
+    "Gold & Silver"
+   ],
+   "rank": 8,
+   "must_read": false
+  },
+  {
    "desk": "Policy",
    "score": 13,
    "priority": 100,
@@ -566,7 +612,7 @@
    "tags": [
     "Other Policy"
    ],
-   "rank": 7,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -589,7 +635,7 @@
    "tags": [
     "Infrastructure & Transport"
    ],
-   "rank": 8,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -613,7 +659,7 @@
    "tags": [
     "AIF"
    ],
-   "rank": 9,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -636,7 +682,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 10,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -660,30 +706,29 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 11,
+   "rank": 13,
    "must_read": false
   },
   {
    "desk": "Advisory",
    "score": 10,
    "priority": 91,
-   "title": "RBI raises repo rate by 50 basis points to 6% amid rising inflation",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzlaVVR4UTc1dE5qYmVVekZkZ1JPcGZDSkt1RzNKMzZzazMwOC1YQ0t0VU5MZ2Jvbl9BQ29YXzJ1b01fMEVPd3p5aHR4QU9ocHFzeWZaclZWN0FxSXdDVC1NcmQ0MkhVVkNfTzY4enVscFVEOTViMlBNUjI3U0IzNDVFcFFENFh0SXhhdWRGRXdmbGRmYV9r?oc=5",
-   "date": "2026-12-27",
-   "source": "DD News",
+   "title": "SEBI Approves Removal Of The Additional Disclosure Framework For FPIs",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQjJuWUU3WlRSUmYwMW80aGNrNFpWakJGeEVBMldoQ1EzUVgwSnI0akhrV0o5dmJPeFVrakx1LTI3dUZxWEc0bUprMVdPSnp0dFNWRGI4N0dHanJ5MU14ZjhTUkNaaTF5X1VFbUx5LTJZX2YteVg3SHFDV0hZSGROU1hMQ1dlY2Nhd0xzcTdneGJCRTZEVlZCVlh2OEZPQjh6X1FwUXhmQ1c4T3kyY3I2d3lsNTZwd3IzVUZEUXVnWGtNSU15N3ZUb0RPUlJjdw?oc=5",
+   "date": "2026-12-29",
+   "source": "Legal 500",
    "label": "Regulatory",
-   "snippet": "",
-   "lead": "",
-   "image": null,
+   "snippet": "India's securities regulator has approved the elimination of the Additional Disclosure Framework that required Foreign Portfolio Investors to provide granular…",
+   "lead": "Lakshmikumaran & Sridharan (LKS) is a premier full-service Indian law firm specializing in areas...",
+   "image": "https://www.legal500.com/assets/dynamic/774042398822d5fe47167310d355ac9768456b202abcfbd19f6a27a633d8606e/preferred-version.jpg",
    "why": [
     "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "New product or fund"
+    "Rule or framework change"
    ],
    "tags": [
     "Regulatory"
    ],
-   "rank": 12,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -706,7 +751,7 @@
     "IPO & Listing",
     "SaaS & Enterprise"
    ],
-   "rank": 13,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -730,7 +775,7 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 14,
+   "rank": 16,
    "must_read": false
   },
   {
@@ -753,52 +798,6 @@
    "tags": [
     "Funding",
     "AI & Deeptech"
-   ],
-   "rank": 15,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 9,
-   "priority": 82,
-   "title": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027?",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVRVck14amFjejBhV2JUdkswdTRMdUFqZ1R3VC1Zb2wwX2lrODU4WlVKZEZ2QzJUYUd3UmgwMFdYZkx0ZWVpTmthWHg2TTA0RE4tODVGWkFBVW5hYUwzVGpJcldUWHlnbWxjT25hVTJfT0l3SklBZXo2VFNJYnBlVjJMRERpZWNVYzRMcGR0TS1zR0JsTHRYRlN6dGcteHgzMHIxeWJkYTQxS0FjVThVUEN6MHJUWjlCOVhuTlo0NkprTl9u0gHMAUFVX3lxTFBpX1dwZjZsS2VqcHBpdW5fa052c3B1MU0xbnFkUFdjZGxvcGM5YTA5Q3FfX3lXZUM3cUkweTExSV9sTDl1cGRNdE9FSnRTTC1ES25oUTN6UVhxN0h5dlMtcjM2NlRsd3NTT3UtdFlBb3c0QW1Ybk1LRnRfbndqS2dnLVhCVnhrWUNSby1WSmh1RkxoVndMR0oxb2tURDR3UzNIUU54SGtQTmt4VzdZN1o5bzZVNnlhUGRZMVRfWVpzajYtZldJV1JDLW81Vg?oc=5",
-   "date": "2026-12-27",
-   "source": "NDTV Profit",
-   "label": "Gold & Silver",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Interest-rate decision",
-    "Precious metals",
-    "Sharp market move"
-   ],
-   "tags": [
-    "Gold & Silver"
-   ],
-   "rank": 16,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 9,
-   "priority": 82,
-   "title": "Gold & silver prices down on weekly basis amid Fed rate hike fears",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1BpSkdBaDl2cjNqTzlDd2dZU3Bnb255eTdoX2RWclo4T1IzVEZlVHJ3TlJfMFVNMy05Q3Z2OXhXb3hmT0xVR0NENkg4N3FnNFJkRTVVT2tvb1dmQUlXbW1XVE5RZndaT0M0SDZJMUJzZkduM1NELXpMTVJ0eExxVU9Ed3FUVzZIdHdkZUdjN0ZITllfZUw1dm5tdVdnMzNYcmxfeFpNdVo?oc=5",
-   "date": "2026-12-27",
-   "source": "The Shillong Times",
-   "label": "Gold & Silver",
-   "snippet": "",
-   "lead": "New Delhi, Dec 26: Gold prices declined for a third consecutive week, while silver also ended lower as stronger US inflation data reinforced expectations of further Federal Reserve tightening, strengthening the dollar and weighing on precious metals amid thin holiday trading. On Friday, MCX gold futures expiring in February added 0.04 per cent while MCX silver futures for December gained 1.7 per cent. Gold futures stood at Rs 1,25,400, ...",
-   "image": null,
-   "why": [
-    "Interest-rate decision",
-    "Precious metals",
-    "Global macro driver"
-   ],
-   "tags": [
-    "Gold & Silver"
    ],
    "rank": 17,
    "must_read": false
