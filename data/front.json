@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-29",
- "built": "2026-12-29 13:09 IST",
+ "built": "2026-12-29 23:49 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,44 +12,44 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25198.0,
-   "change_pct": -0.76,
-   "asof": "29 Dec 13:09 IST"
+   "value": 25275.0,
+   "change_pct": -0.46,
+   "asof": "29 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 82027.0,
-   "change_pct": -0.6,
-   "asof": "29 Dec 12:54 IST"
+   "value": 81906.0,
+   "change_pct": -0.74,
+   "asof": "29 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 93.49,
-   "change_pct": 0.7,
-   "asof": "29 Dec 13:09 IST"
+   "value": 93.57,
+   "change_pct": 0.78,
+   "asof": "29 Dec 23:24 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 88.6,
-   "change_pct": -1.72,
-   "asof": "29 Dec 12:59 IST"
+   "value": 87.46,
+   "change_pct": -2.98,
+   "asof": "29 Dec 23:39 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3633.0,
-   "change_pct": 0.82,
-   "asof": "29 Dec 12:59 IST"
+   "value": 3564.0,
+   "change_pct": -1.09,
+   "asof": "29 Dec 23:39 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 5.04,
-   "change_pct": 0.16,
-   "asof": "29 Dec 01:29 IST"
+   "value": 5.07,
+   "change_pct": 0.64,
+   "asof": "29 Dec 23:34 IST"
   }
  ],
  "features": {
@@ -79,62 +79,23 @@
  },
  "desks": {
   "Policy": {
-   "total": 602,
-   "new_today": 0,
+   "total": 625,
+   "new_today": 23,
    "items": [
     {
      "desk": "Policy",
-     "score": 7,
-     "priority": 54,
-     "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242",
-     "date": "2026-12-23",
+     "score": 11,
+     "priority": 85,
+     "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
+     "date": "2026-12-29",
      "source": "RBI",
      "label": "Banking & Rates",
      "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Wednesday, December 23, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+     "lead": "The Reserve Bank had issued the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Directions, 2025 (hereafter referred as the ‘Master Directions’), on November 28, 2025 (updated as on April 15, 2026), which inter alia prescribes regulations on opening and closure of branches of Non-Banking Financial Companies (NBFCs). The Reserve Bank has today published the draft Reserve Bank of India (Non-Banking ...",
      "image": null,
      "why": [
-      "Rates and liquidity",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 7,
-     "priority": 54,
-     "title": "TRAI releases Telecommunication Tariff (73d Amendment) Order, 2026 regarding \"Tariffs for Domestic Leased Circuits (DLCs)”",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352971",
-     "date": "2026-12-22",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "The Telecom Regulatory Authority of India (TRAI) has today released the Telecommunication Tariff (73rd Amendment) Order, 2026, placing tariffs for all Domestic Leased Circuits (DLCs) under forbearance",
-     "lead": "Ministry of Communications TRAI releases Telecommunication Tariff (73d Amendment) Order, 2026 regarding \"Tariffs for Domestic Leased Circuits (DLCs)” Posted On: 22 DEC 2026 2:43PM by PIB Delhi The Telecom Regulatory Authority of India (TRAI) has today released the Telecommunication Tariff (73rd Amendment) Order, 2026, placing tariffs for all Domestic Leased Circuits (DLCs) under forbearance, irrespective of the underlying technology or ...",
-     "image": null,
-     "why": [
-      "Duty or tariff change",
-      "Rule change"
-     ],
-     "tags": [
-      "Tax, Duties & Trade"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 6,
-     "priority": 46,
-     "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
-     "date": "2026-12-28",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "Today, the Reserve Bank of India released its annual web publication entitled ‘ Statistical Tables Relating to Banks in India: 2025-26 ’ covering the activities of the Indian banking sector. 2. The publication presents entity-wise information on major items of liabilities and assets along with their maturity profile; income and expenses; select financial ratios; capital to risk weighted asset ratios (CRARs); number of employees; ...",
-     "image": null,
-     "why": [
+      "Regulator rulebook change",
       "Rule change",
       "Regulator: RBI"
      ],
@@ -144,18 +105,59 @@
     },
     {
      "desk": "Policy",
-     "score": 6,
-     "priority": 46,
-     "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
-     "date": "2026-12-23",
+     "score": 11,
+     "priority": 85,
+     "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
+     "date": "2026-12-29",
      "source": "RBI",
      "label": "Banking & Rates",
      "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "",
+     "lead": "The Reserve Bank has issued the entity-wise Digital Banking Channels Authorisation, Directions, 2025 by consolidating and updating the existing instructions on use of digital channels for providing banking services. 2. In view of the consolidated technological guidelines issued by Department of Supervision, the Chapter III, Para 8, of the instant instructions are being updated. 3. Accordingly, the Reserve Bank has today issued the ...",
      "image": null,
      "why": [
-      "New law or act",
+      "Regulator rulebook change",
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 10,
+     "priority": 77,
+     "title": "FTA Utilisation Manual Launched; to Help Indian Businesses Leverage Market Access Opportunities",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356612",
+     "date": "2026-12-29",
+     "source": "PIB",
+     "label": "Tax, Duties & Trade",
+     "snippet": "The Confederation of Indian Industry (CII), in collaboration with the Centre for Trade and Investment Law (CTIL) and the Centre for WTO Studies (CWS), Indian Institute of Foreign Trade (IIFT), today l",
+     "lead": "Ministry of Commerce & Industry FTA Utilisation Manual Launched; to Help Indian Businesses Leverage Market Access Opportunities Posted On: 29 DEC 2026 6:19PM by PIB Delhi The Confederation of Indian Industry (CII), in collaboration with the Centre for Trade and Investment Law (CTIL) and the Centre for WTO Studies (CWS), Indian Institute of Foreign Trade (IIFT), today launched the FTA Utilisation Manual for Indian Industry: A Practical ...",
+     "image": null,
+     "why": [
+      "Trade agreement",
+      "Commerce"
+     ],
+     "tags": [
+      "Tax, Duties & Trade"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 10,
+     "priority": 77,
+     "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
+     "date": "2026-12-29",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 30, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+     "image": null,
+     "why": [
+      "Rates and liquidity",
       "Regulator: RBI"
      ],
      "tags": [
@@ -166,7 +168,7 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 7,
+   "new_today": 19,
    "items": [
     {
      "desk": "Startups",
@@ -256,33 +258,32 @@
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 5,
+   "new_today": 19,
    "items": [
     {
      "desk": "Immigration",
-     "score": 7,
-     "priority": 88,
-     "title": "Belgium Work Permit Salary Thresholds 2027: Flanders, Brussels and Wallonia",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbENiSmNFbUhfYWQ5Vm1pTlZWVHNMMjludHN3WmE2NGYxY0ZXV1ZlZ25hdDZuVTJfZ3d1ZFJMMHhoY3FpSEMzbXdwclBvQUhjWDd5VEExYmFDQ1dmN2ZSWFhrSGR1dEhLUk1BemtzMTQ3aGVRaFQ5OUZWcUlXUzJlYjlVZzVTVG5tOUNSTWpoc3g5ZU1EOFoyMkRlTEJjWFJBb0NSVVRUUV9Ic0RnUWVRYg?oc=5",
-     "date": "2026-12-28",
-     "source": "stupidDOPE",
-     "label": "Belgium",
+     "score": 6,
+     "priority": 67,
+     "title": "US Employers With Remote Staff in Spain: Digital Nomad Visa, Social Security and Tax Exposure",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2JGZTlUdk40Rnd4QTZZNE15SV9iaVJlbk02WllXdXBUWXBrWFV2VThpYURYZFgzcGJnUHZ5alkxa0ZKZ19nVVFueGI0dGVxMmk5WE9IejZMUktFQkVhUHZsckpkY1ZNcE1QSzl4SDh6NEVpLWh6amVsajVvdXM4NFB3MW5Hc19kbDFmVUxuNGxxaHcyLXBJbjE5UzZNTkt0b2JsVFBNT2l1WUVXejdFOXNEUmg?oc=5",
+     "date": "2026-12-29",
+     "source": "The National Law Review",
+     "label": "Spain",
      "snippet": "",
-     "lead": "",
+     "lead": "A growing number of US companies are fielding the same request from valued employees: let me work from Spain. Since January 2023, Spain has offered a dedicated immigration route for exactly that arrangement. The Spain digital nomad visa gives the employee a lawful basis to live in Spain and keep working remotely. It does not resolve the employer's own obligations. Social security, permanent establishment, payroll and local employment ...",
      "image": null,
      "why": [
-      "Salary threshold change",
-      "Announces a change"
+      "Affects work visas"
      ],
      "tags": [
-      "Salary threshold",
-      "Belgium"
+      "Work visa",
+      "Spain"
      ]
     },
     {
      "desk": "Immigration",
      "score": 6,
-     "priority": 75,
+     "priority": 67,
      "title": "Japan panel proposes up to 620 hrs of language training for permanent residency seekers",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GWHNyMzZaeVRHU0lsTGRFOHl4UU1BTXVnQmpUSE5rNXBRU2VHT1V0aWhyZEo3LWlFc3Z4WVRJVy1TMlFXRGtUTHlqXzc5c0lnQmlUYng5N01wRVlGVmFUZHg4eExlRE5CWjQ5REZsOWVYOFE?oc=5",
      "date": "2026-12-28",
@@ -302,7 +303,7 @@
     {
      "desk": "Immigration",
      "score": 6,
-     "priority": 75,
+     "priority": 67,
      "title": "Permanent residency at 100: One man's long journey to calling Australia home",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHZiVG5GRGVrMl8tSkdINnA0NFJ4NTVXQkMtZnVQSG9qZVczX05NUnFBSVBHSWJfcEVkT3oxMGtRajBNeW9PUkllY2xuMmtmQXZsaXQwVVhfNXRHakxOblZRZXlpTmlvT0VOZFVBTW9JNEdNdTVucHMyRW1yTEtybGZZaTJuOWpjcEQ3ZmN4NGdLc1FkMG9tN2QzMDhYbDh6ZmNj?oc=5",
      "date": "2026-12-27",
@@ -317,6 +318,27 @@
      "tags": [
       "PR / Settlement",
       "Australia"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 67,
+     "title": "Your Airline or Coach Company Is Fined €10,000 in France Over a Passenger Without a Valid Passport or Visa: Contest or Reduce the Fine",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRC1teEJSQkRoOXNzOVJ1a3VtZUppeHpNZnpGNXRfUWtlQmUtRHk2NjB6NW5pZkZZdjh6LUVuSDVjbXNiUWZnRmpYSGhGamFGUlpFRmMxTHlvYXhKV19aRm54eG9ZT0lveWNOQlRZNTJhOGlnT2lHN29lUlloeFpRQlRRSlJrTkducGk5a0FXa2VOQ1h3TWVHSllsbjBFZ3hfb0MtWnRWUzFLOEw2?oc=5",
+     "date": "2026-12-26",
+     "source": "Hassan KOHEN",
+     "label": "France",
+     "snippet": "One month to answer the Ministry, then up to four months for the court: the proof French judges accept from a foreign carrier, and how fines fall to €5,000 or nothing.",
+     "lead": "2 months ago Very professional and responsive service. The lawyer quickly and carefully checked the validity of my wife’s residence permit in light of a specific legal regime. His work gave us clarity, whereas the usual administrative procedures were long and ambiguous. I appreciated his efficiency and professionalism, and I recommend his services.",
+     "image": "https://kohenavocats.com/wp-content/uploads/2024/08/xavier-s-7HJR2NQrBWw-unsplash-1024x768.webp",
+     "why": [
+      "Affects citizenship",
+      "Announces a change"
+     ],
+     "tags": [
+      "Citizenship",
+      "France"
      ]
     }
    ]
@@ -412,26 +434,48 @@
  },
  "items": [
   {
-   "desk": "Immigration",
-   "score": 8,
+   "desk": "Policy",
+   "score": 13,
    "priority": 100,
-   "title": "Denmark cuts work permit fees and raises two pay limits",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNXlIM1RDYUo0TGZuT05lTk0xV3Vob1V4QnFCNjhPLTBPZGRKLXpsQVExa05OUEdxYllCYUhsTUtmNkt2aFNJdW9COGNXaWdDeXJNclhYbFkxNVdTZVBtZ2dYSm1oSk9Ld2MyN2JnX0xYUTJsaU1lbmRlSTBud29jenZCRlA?oc=5",
+   "title": "Union Budget 2026–27 Announcement on Securitisation of TReDS Receivables Operationalised with First ABS Transaction",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356379",
    "date": "2026-12-29",
-   "source": "Scandasia",
-   "label": "Denmark",
-   "snippet": "Denmark cuts work permit fees and raises two pay limits is an Article written by Scandasia, the only website, magazine and online publication that serves all the expats from Denmark, Sweden, Norway and Finland living in Southeast Asia and China.",
-   "lead": "Filipino workers applying for a Danish work permit from 1 January 2027 will pay a lower application fee. At the same time, Denmark will raise the minimum salary for new applicants under two schemes that grant permits based on pay. The changes also apply to eligible applicants from other countries outside the EU. The standard fee for a work-related residence or work permit application will fall from DKK 6,810 to DKK 6,395. The fee for ...",
-   "image": "https://scandasia.com/wp-content/uploads/2026/12/Philippine_passports_2016_version.png",
+   "source": "PIB",
+   "label": "Budget & Fiscal",
+   "snippet": "In a significant step towards deepening liquidity for Micro, Small and Medium Enterprises (MSMEs), the first co-originated Asset-Backed Securities (ABS) transaction of receivables on the Trade Receiva",
+   "lead": "Ministry of Finance Union Budget 2026–27 Announcement on Securitisation of TReDS Receivables Operationalised with First ABS Transaction Landmark transaction operationalises Union Budget 2026–27 announcement to unlock institutional capital market liquidity for MSMEs Two RBI-authorised TReDS platforms, M1xchange and RXIL, now live for Asset-Backed Securities transactions Posted On: 29 DEC 2026 2:08PM by PIB Delhi In a significant step ...",
+   "image": null,
    "why": [
-    "Salary threshold change",
+    "Budget item",
+    "Ministry of Finance"
+   ],
+   "tags": [
+    "Budget & Fiscal"
+   ],
+   "rank": 1,
+   "must_read": true
+  },
+  {
+   "desk": "Immigration",
+   "score": 9,
+   "priority": 100,
+   "title": "New work permit rules and a royal procession: What changes in Denmark in January",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX21ibHhpNGo1Smw1SEItZ1JoQXplcXloMXo4a3paX1FrM1hqUWpWQV81UXdiTm9OdnliTkZ6U2J6YzBnT3VhOWJmZ3duUjJzUHlLajA2T3RFTHIxbGZVaW92akdvbkNvY01GOTJvRTVjVTZNcEVVSUdFY0Y1b1ZRbk5XU0lXX2YyaXJocVl4VTY2ZnRuRzd3YmFHcEM3dlB1Qk9nUmZtNUlZQ094ZGVzSEZ3?oc=5",
+   "date": "2026-12-29",
+   "source": "The Local Denmark",
+   "label": "Denmark",
+   "snippet": "A lower work permit salary threshold, stricter student grant rules, a royal procession, and a visit from K-pop superstars aespa. Here’s what changes in Denmark in January 2027.",
+   "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source A lower work permit salary threshold, stricter student grant rules, a royal procession, and a visit from K-pop superstars aespa. Here’s what changes in Denmark in January 2027. From January 1st, 2027, Danish companies ...",
+   "image": null,
+   "why": [
+    "Affects work visas",
     "Announces a change"
    ],
    "tags": [
-    "Salary threshold",
+    "Work visa",
     "Denmark"
    ],
-   "rank": 1,
+   "rank": 2,
    "must_read": true
   },
   {
@@ -453,7 +497,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 2,
+   "rank": 3,
    "must_read": true
   },
   {
@@ -476,7 +520,7 @@
    "tags": [
     "Global"
    ],
-   "rank": 3,
+   "rank": 4,
    "must_read": true
   },
   {
@@ -500,7 +544,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 4,
+   "rank": 5,
    "must_read": true
   },
   {
@@ -523,8 +567,8 @@
    "tags": [
     "Other Policy"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Policy",
@@ -546,7 +590,7 @@
    "tags": [
     "Infrastructure & Transport"
    ],
-   "rank": 6,
+   "rank": 7,
    "must_read": false
   },
   {
@@ -570,7 +614,7 @@
    "tags": [
     "AIF"
    ],
-   "rank": 7,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -593,7 +637,51 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 8,
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 12,
+   "priority": 92,
+   "title": "PLI-Auto and PM E-DRIVE Schemes Boost Tamil Nadus Electric Mobility and Advanced Automotive Manufacturing Ecosystem; 2.71 Lakh EVs Incentivised and 498 Public Charging Stations Approved",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356565",
+   "date": "2026-12-29",
+   "source": "PIB",
+   "label": "Energy & Power",
+   "snippet": "PLI Scheme for Automobile and Auto Component Industry in India (PLI-Auto scheme), notified on 23.09.2021 with a budgetary outlay of ₹25,938 crore to enhance India's manufacturing capabilities for Adva",
+   "lead": "Ministry of Heavy Industries PLI-Auto and PM E-DRIVE Schemes Boost Tamil Nadu's Electric Mobility and Advanced Automotive Manufacturing Ecosystem; 2.71 Lakh EVs Incentivised and 498 Public Charging Stations Approved Posted On: 29 DEC 2026 5:43PM by PIB Delhi PLI Scheme for Automobile and Auto Component Industry in India (PLI-Auto scheme), notified on 23.09.2021 with a budgetary outlay of ₹25,938 crore to enhance India's manufacturing ...",
+   "image": null,
+   "why": [
+    "Subsidy or incentive",
+    "Large outlay (Rs 10,000 Cr or more)"
+   ],
+   "tags": [
+    "Energy & Power"
+   ],
+   "rank": 10,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 12,
+   "priority": 92,
+   "title": "Governments ₹18,100 Crore PLI Scheme for ACC Battery Storage Strengthens Indias Domestic Battery Manufacturing Ecosystem, Generates 1,371 Direct Jobs and Attracts ₹5,491 Crore Investment",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356557",
+   "date": "2026-12-29",
+   "source": "PIB",
+   "label": "Industry & Manufacturing",
+   "snippet": "The Ministry of Heavy Industries administers the Production Linked Incentive (PLI) scheme on “National Programme on Advanced Chemistry Cell (ACC) Battery Storage”, approved in May 2021, with an outlay of ₹18,100 Crore for 50 GWhcapacity. Out of the total targeted capacity of 50 GWh, 40 GWhcapacity has been awarded in two rounds to four beneficiary firms.",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Subsidy or incentive",
+    "Large outlay (Rs 10,000 Cr or more)"
+   ],
+   "tags": [
+    "Industry & Manufacturing"
+   ],
+   "rank": 11,
    "must_read": false
   },
   {
@@ -615,7 +703,7 @@
    "tags": [
     "Financials"
    ],
-   "rank": 9,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -639,7 +727,7 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 10,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -661,36 +749,13 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 11,
+   "rank": 14,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 7,
-   "priority": 88,
-   "title": "UK work visa rules change on 1 and 27 January 2027",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iNlVFdmQxaG95OFp2SFFiSnVKVzlTVFlidlVxLU92U3huN3RDSHJ1Zm55QWRNYktVOV9SOUtRVFNUQVNOZ0ZxcjhSMW8yZ1hEem92bl9mR3FGWnBVcHkxeWhIMDFsYk8zUWlSWA?oc=5",
-   "date": "2026-12-28",
-   "source": "DNE Africa",
-   "label": "United Kingdom",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Affects work visas",
-    "Announces a change"
-   ],
-   "tags": [
-    "Work visa",
-    "United Kingdom"
-   ],
-   "rank": 12,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 88,
+   "score": 8,
+   "priority": 89,
    "title": "Canada’s Immigration Overhaul Leads to Sharp Decline in Study Permits for Indian Students in 2026",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSG10RkQwRDctMWNlb3Q2b0tpelJlVzVVaTFQcnQxSUsxZDVzQlRGREVpOWNvemp5a1d6bWI5Vm1INFVOaGtmTDhvTEF4V2pYeW1KbjBLVnY2Ny1pOUlheHNKdHJQREdaamJCTkIyZXY5WmtjTXRLQnM2WXlRbGd5RXdDMlFMOTlQVWlabjRWai1kS3lWRHdfQ3BkVzB2YmhyMGF2TzBLRWdjTkYtTzRPZWplbEM2cHROWGxVZDF4SXBuMTQ?oc=5",
    "date": "2026-12-28",
@@ -707,52 +772,53 @@
     "Student / Graduate",
     "Canada"
    ],
-   "rank": 13,
+   "rank": 15,
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 88,
-   "title": "Netherlands Raises Visa Fees and Salary Thresholds for Kenyans from January 2027",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ3VuNjVCb29PdFhmVWtDZGQ3bEdSZl9vVkZaTGJITWJHdjhMdTdSQWd3VEhkWmpodGt2aTZzVkkxZWs2a2xESmN0eTlzWkMza1Y0YTQ3dnJ0Qmx3ZlNjOWl6TmNjV1NmelZTdm9RbnQwV3I5VG5YSkVjcnRkcHJRUHRYa2Nic3U4ZFRPVmVBeXdLZnFLUy1vdVNGcUJ2cXVmX0dZdGdrU2ZOb3MweXh3bEQ1eTNXWnJaS1Bn?oc=5",
-   "date": "2026-12-28",
-   "source": "Mwakilishi.com",
-   "label": "Netherlands",
-   "snippet": "Kenyans planning to live, work or study in the Netherlands will face higher salary thresholds and a 3.6 per cent increase in residence application fees starting January 1, 2027. The adjustments come as the Dutch gover…",
-   "lead": "The adjustments come as the Dutch government introduces the Provision of Personnel Accreditation Act (Wtta) on the same day. The law seeks to tighten oversight of temporary employment agencies and other businesses supplying workers to companies. Under the reforms, labour suppliers must meet standards on wages, tax compliance and worker protection before obtaining authorisation. According to the Netherlands Enterprise Agency, these ...",
+   "desk": "Policy",
+   "score": 11,
+   "priority": 85,
+   "title": "Reserve Bank of India (Digital Banking Channels Authorisation) Amendment Directions, 2026: issued for 7 bank categories",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
+   "date": "2026-12-29",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological ...",
    "image": null,
    "why": [
-    "Salary threshold change",
-    "Announces a change"
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
    ],
    "tags": [
-    "Salary threshold",
-    "Netherlands"
+    "Banking & Rates"
    ],
-   "rank": 14,
+   "rank": 16,
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 88,
-   "title": "What foreign workers in Korea need to know about year-end tax settlement",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUZ0NkxwclZScUNabXlxUm9QQ1RibGxNOHJmbGhHY2d3UkhUSVkzMmYyS1pqbzkza2NjYWhpX3BDVVNkVHVXZWxsUUw1OXhXblU2cjhUenBqanItN2hnZi14REJsNko1NXpOYTMwRVdMbmZFUmhrRE5FR3g5Z2xmSmFqN2d2dzdtcVlyRW1SZWQwQzlQckxNREVncFB2VEF0RXRuNHI3dmIxR19WSWNseEtETlRBS3ZOM1HSAb8BQVVfeXFMTWtaVWJpczFOVFN2cXpzVEgxZE4tRkJsb0lpMFd4bC1abHY1UEVFUExESTA0TkJTMmpXTFVWTWpqT2UyODBHOVhINTZNWmFUVFZURjJZQnFhdHladkFUaEU4ZU50dC1xMGJ3ek01R2hCWjF1SEhKRlN6Z2ItS1FhUWpQcW9FeW52UXgwVFBGYzFpLXhfZkNHbjYwSUxVZTVNMmFabVpwXzVDeUthS0NITmdGTjROdnlOdldiaS1IeHM?oc=5",
-   "date": "2026-12-28",
-   "source": "The Korea Times",
-   "label": "South Korea",
-   "snippet": "About 700,000 foreign workers are expected to complete their 2026 year-end tax settlement in February 2027, the National Tax Service (NTS) said Mon...",
-   "lead": "Listen Text Size Print Summary Close summary About 700,000 foreign workers in Korea are expected to complete their 2026 year-end tax settlement in February 2027, the National Tax Service said Monday. Workers who are Korean tax residents follow the same settlement process as Korean nationals. They can share records with employers from Dec. 1, 2026, to Jan. 19, 2027, or download records from Hometax starting Jan. 15 and submit them ...",
-   "image": "https://newsimg.koreatimes.co.kr/2026/12/28/92ead0d6-5c9a-4366-8490-f669ba5d3559.jpg",
+   "desk": "Policy",
+   "score": 11,
+   "priority": 85,
+   "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
+   "date": "2026-12-29",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 Reserve Bank has issued Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Directions, 2025 (hereinafter referred to as the ‘Directions’ which allows banks to operate as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX). Pursuant to circular IFSCA-PMTS/10/2023-Precious ...",
+   "image": null,
    "why": [
-    "Affects permanent residence"
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: RBI"
    ],
    "tags": [
-    "PR / Settlement",
-    "South Korea"
+    "Banking & Rates"
    ],
-   "rank": 15,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -775,7 +841,7 @@
     "IPO & Listing",
     "SaaS & Enterprise"
    ],
-   "rank": 16,
+   "rank": 18,
    "must_read": false
   },
   {
@@ -798,7 +864,7 @@
     "IPO & Listing",
     "SaaS & Enterprise"
    ],
-   "rank": 17,
+   "rank": 19,
    "must_read": false
   },
   {
@@ -822,118 +888,73 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 18,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 10,
-   "priority": 77,
-   "title": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
-   "date": "2026-12-22",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Credit Information Companies) Directions, 2025 on November 28, 2025 . 2. In line with the Reserve Bank’s ongoing efforts to strengthen governance framework of regulated entities and align it with the evolving best practices, it has been decided to issue directions related to Compliance Function and ...",
-   "image": null,
-   "why": [
-    "Regulator rulebook change",
-    "Rule change",
-    "Touches financial markets",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 19,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 69,
-   "title": "Report on Trend and Progress of Banking in India 2025-26",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
-   "date": "2026-12-28",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "Today, in compliance with Section 36 (2) of the Banking Regulation Act, 1949, the Reserve Bank of India released the Report on Trend and Progress of Banking in India 2025-26 . This Report presents the performance of the banking sector, including commercial banks, co-operative banks and non-banking financial institutions, during 2025-26 and 2026-27 so far. The commercial banking sector in India remained resilient during 2025-26, ...",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
    "rank": 20,
    "must_read": false
   },
   {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 69,
-   "title": "PLI-Auto was approved by the Government with a budgetary outlay of Rs.25,938 crore for enhancing India’s manufacturing capabilities for Advanced Automotive Products (AAT)",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353604",
-   "date": "2026-12-23",
-   "source": "PIB",
-   "label": "Budget & Fiscal",
-   "snippet": "PLI Scheme for Automobile and Auto Component Industry in India (PLI-Auto) was approved by the Government with a budgetary outlay of Rs.25,938 crore for enhancing India’s manufacturing capabilities for",
-   "lead": "Ministry of Heavy Industries PLI-Auto was approved by the Government with a budgetary outlay of Rs.25,938 crore for enhancing India’s manufacturing capabilities for Advanced Automotive Products (AAT) Posted On: 23 DEC 2026 11:20AM by PIB Delhi PLI Scheme for Automobile and Auto Component Industry in India (PLI-Auto) was approved by the Government with a budgetary outlay of Rs.25,938 crore for enhancing India’s manufacturing ...",
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 78,
+   "title": "Netherlands Raises Visa Fees and Salary Thresholds for Kenyans from January 2027",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ3VuNjVCb29PdFhmVWtDZGQ3bEdSZl9vVkZaTGJITWJHdjhMdTdSQWd3VEhkWmpodGt2aTZzVkkxZWs2a2xESmN0eTlzWkMza1Y0YTQ3dnJ0Qmx3ZlNjOWl6TmNjV1NmelZTdm9RbnQwV3I5VG5YSkVjcnRkcHJRUHRYa2Nic3U4ZFRPVmVBeXdLZnFLUy1vdVNGcUJ2cXVmX0dZdGdrU2ZOb3MweXh3bEQ1eTNXWnJaS1Bn?oc=5",
+   "date": "2026-12-28",
+   "source": "Mwakilishi.com",
+   "label": "Netherlands",
+   "snippet": "Kenyans planning to live, work or study in the Netherlands will face higher salary thresholds and a 3.6 per cent increase in residence application fees starting January 1, 2027. The adjustments come as the Dutch gover…",
+   "lead": "The adjustments come as the Dutch government introduces the Provision of Personnel Accreditation Act (Wtta) on the same day. The law seeks to tighten oversight of temporary employment agencies and other businesses supplying workers to companies. Under the reforms, labour suppliers must meet standards on wages, tax compliance and worker protection before obtaining authorisation. According to the Netherlands Enterprise Agency, these ...",
    "image": null,
    "why": [
-    "Subsidy or incentive",
-    "Large outlay (Rs 10,000 Cr or more)"
+    "Salary threshold change",
+    "Announces a change"
    ],
    "tags": [
-    "Budget & Fiscal"
+    "Salary threshold",
+    "Netherlands"
    ],
    "rank": 21,
    "must_read": false
   },
   {
-   "desk": "Policy",
-   "score": 8,
-   "priority": 62,
-   "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
-   "date": "2026-12-22",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "The Reserve Bank of India had issued the Draft Directions harmonising and consolidating instructions on Control Functions, applicable to all regulated entities, on June 10, 2026, inviting feedback from regulated entities, members of public and other stakeholders. 2. Feedback received on the above Draft Directions have been examined and the consequent modifications have been suitably incorporated in the final Amendment Directions. A ...",
-   "image": null,
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 78,
+   "title": "What foreign workers in Korea need to know about year-end tax settlement",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUZ0NkxwclZScUNabXlxUm9QQ1RibGxNOHJmbGhHY2d3UkhUSVkzMmYyS1pqbzkza2NjYWhpX3BDVVNkVHVXZWxsUUw1OXhXblU2cjhUenBqanItN2hnZi14REJsNko1NXpOYTMwRVdMbmZFUmhrRE5FR3g5Z2xmSmFqN2d2dzdtcVlyRW1SZWQwQzlQckxNREVncFB2VEF0RXRuNHI3dmIxR19WSWNseEtETlRBS3ZOM1HSAb8BQVVfeXFMTWtaVWJpczFOVFN2cXpzVEgxZE4tRkJsb0lpMFd4bC1abHY1UEVFUExESTA0TkJTMmpXTFVWTWpqT2UyODBHOVhINTZNWmFUVFZURjJZQnFhdHladkFUaEU4ZU50dC1xMGJ3ek01R2hCWjF1SEhKRlN6Z2ItS1FhUWpQcW9FeW52UXgwVFBGYzFpLXhfZkNHbjYwSUxVZTVNMmFabVpwXzVDeUthS0NITmdGTjROdnlOdldiaS1IeHM?oc=5",
+   "date": "2026-12-28",
+   "source": "The Korea Times",
+   "label": "South Korea",
+   "snippet": "About 700,000 foreign workers are expected to complete their 2026 year-end tax settlement in February 2027, the National Tax Service (NTS) said Mon...",
+   "lead": "Listen Text Size Print Summary Close summary About 700,000 foreign workers in Korea are expected to complete their 2026 year-end tax settlement in February 2027, the National Tax Service said Monday. Workers who are Korean tax residents follow the same settlement process as Korean nationals. They can share records with employers from Dec. 1, 2026, to Jan. 19, 2027, or download records from Hometax starting Jan. 15 and submit them ...",
+   "image": "https://newsimg.koreatimes.co.kr/2026/12/28/92ead0d6-5c9a-4366-8490-f669ba5d3559.jpg",
    "why": [
-    "Regulator rulebook change",
-    "Rule change",
-    "Regulator: RBI"
+    "Affects permanent residence"
    ],
    "tags": [
-    "Banking & Rates"
+    "PR / Settlement",
+    "South Korea"
    ],
    "rank": 22,
    "must_read": false
   },
   {
-   "desk": "Policy",
+   "desk": "Immigration",
    "score": 7,
-   "priority": 54,
-   "title": "NITI Aayog Releases Institutional Research Translation Score (IRTS) Report to Strengthen Research Translation and Innovation Ecosystem in India",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354050",
-   "date": "2026-12-23",
-   "source": "PIB",
-   "label": "Banking & Rates",
-   "snippet": "NITI Aayog released the Institutional Research Translation Score (IRTS) Report on 23rd December 2026 at NITI Aayog, New Delhi. The report was released byShri Ashok Kumar Lahiri, Vice Chairman, NITI Aa",
-   "lead": "NITI Aayog NITI Aayog Releases Institutional Research Translation Score (IRTS) Report to Strengthen Research Translation and Innovation Ecosystem in India Posted On: 23 DEC 2026 6:33PM by PIB Delhi NITI Aayog released the Institutional Research Translation Score (IRTS) Report on 23rd December 2026 at NITI Aayog, New Delhi. The report was released byShri Ashok Kumar Lahiri, Vice Chairman, NITI Aayogin the august presence of Prof. Abhay ...",
+   "priority": 78,
+   "title": "Belgium Work Permit Salary Thresholds 2027: Flanders, Brussels and Wallonia",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbENiSmNFbUhfYWQ5Vm1pTlZWVHNMMjludHN3WmE2NGYxY0ZXV1ZlZ25hdDZuVTJfZ3d1ZFJMMHhoY3FpSEMzbXdwclBvQUhjWDd5VEExYmFDQ1dmN2ZSWFhrSGR1dEhLUk1BemtzMTQ3aGVRaFQ5OUZWcUlXUzJlYjlVZzVTVG5tOUNSTWpoc3g5ZU1EOFoyMkRlTEJjWFJBb0NSVVRUUV9Ic0RnUWVRYg?oc=5",
+   "date": "2026-12-28",
+   "source": "stupidDOPE",
+   "label": "Belgium",
+   "snippet": "",
+   "lead": "",
    "image": null,
    "why": [
-    "Rates and liquidity",
-    "Rule change"
+    "Salary threshold change",
+    "Announces a change"
    ],
    "tags": [
-    "Banking & Rates"
+    "Salary threshold",
+    "Belgium"
    ],
    "rank": 23,
    "must_read": false
