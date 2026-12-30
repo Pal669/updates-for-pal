@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-30",
- "built": "2026-12-30 11:31 IST",
+ "built": "2026-12-30 12:40 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25260.0,
-   "change_pct": -0.06,
-   "asof": "30 Dec 11:31 IST"
+   "value": 25179.0,
+   "change_pct": -0.38,
+   "asof": "30 Dec 12:40 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 82210.0,
-   "change_pct": 0.03,
-   "asof": "30 Dec 11:16 IST"
+   "value": 82016.0,
+   "change_pct": -0.2,
+   "asof": "30 Dec 12:25 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 93.63,
-   "change_pct": 0.14,
-   "asof": "30 Dec 11:31 IST"
+   "value": 93.64,
+   "change_pct": 0.15,
+   "asof": "30 Dec 12:40 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 86.31,
-   "change_pct": -3.42,
-   "asof": "30 Dec 11:18 IST"
+   "value": 86.17,
+   "change_pct": -3.58,
+   "asof": "30 Dec 12:30 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3573.0,
-   "change_pct": 0.24,
-   "asof": "30 Dec 11:21 IST"
+   "value": 3578.0,
+   "change_pct": 0.39,
+   "asof": "30 Dec 12:30 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,8 +79,8 @@
  },
  "desks": {
   "Policy": {
-   "total": 628,
-   "new_today": 0,
+   "total": 630,
+   "new_today": 1,
    "items": [
     {
      "desk": "Policy",
@@ -168,12 +168,33 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 3,
+   "new_today": 5,
    "items": [
     {
      "desk": "Startups",
      "score": 9,
-     "priority": 82,
+     "priority": 64,
+     "title": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
+     "url": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/",
+     "date": "2026-12-29",
+     "source": "Inc42",
+     "label": "India · SaaS & Enterprise",
+     "snippet": "Microsoft, Elevation Capital, TCV, and DHL Group’s investment entity 23i are among the selling shareholders",
+     "lead": "FarEye has filed draft IPO papers for an OFS of 4.82 Cr shares, with Microsoft, Elevation Capital, and its cofounders among sellers FarEye’s listing bid will test investor appetite for a global SaaS business that has turned a quarterly profit but still consumes cash FarEye narrowed its FY26 net loss to ₹9.4 Cr and posted a ₹2.8 Cr profit in Q1 FY27, though operating cash flow remained negative",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2023/03/fareye-FY22-social-.png",
+     "why": [
+      "IPO & Listing",
+      "Valuation, listing or profitability signal"
+     ],
+     "tags": [
+      "IPO & Listing",
+      "SaaS & Enterprise"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 9,
+     "priority": 64,
      "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
      "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
      "date": "2026-12-26",
@@ -194,7 +215,7 @@
     {
      "desk": "Startups",
      "score": 9,
-     "priority": 82,
+     "priority": 64,
      "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
      "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
      "date": "2026-12-24",
@@ -215,7 +236,7 @@
     {
      "desk": "Startups",
      "score": 9,
-     "priority": 82,
+     "priority": 64,
      "title": "PRISM Moves To Pare Debt After IPO",
      "url": "https://inc42.com/buzz/prism-moves-to-pare-debt-after-ipo/",
      "date": "2026-12-23",
@@ -231,37 +252,17 @@
      "tags": [
       "IPO & Listing"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 9,
-     "priority": 82,
-     "title": "India tech funding holds steady at $11.9B as deal activity contracts: Tracxn",
-     "url": "https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts",
-     "date": "2026-12-23",
-     "source": "YourStory",
-     "label": "India · Other",
-     "snippet": "The average funding round size rose 62% to $7.3 million from $4.5 million. The ten largest transactions accounted for $3.4 billion, or about 29% of the total.",
-     "lead": "India tech funding holds steady at $11.9B as deal activity contracts: Tracxn The average funding round size rose 62% to $7.3 million from $4.5 million. The ten largest transactions accounted for $3.4 billion, or about 29% of the total. Team YS 17876 Stories Wednesday December 23, 2026 , 3 min Read India’s technology companies attracted $11.9 billion in equity funding between January 1 and December 22 2026, marginally above the $11.8 ...",
-     "image": "https://images.yourstory.com/cs/2/a09f22505c6411ea9c48a10bad99c62f/Image03w0-1640781482458.jpg",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $11,900M: round or valuation)"
-     ],
-     "tags": [
-      "Funding"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 1,
+   "new_today": 4,
    "items": [
     {
      "desk": "Immigration",
      "score": 6,
-     "priority": 67,
+     "priority": 60,
      "title": "Your Airline or Coach Company Is Fined €10,000 in France Over a Passenger Without a Valid Passport or Visa: Contest or Reduce the Fine",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRC1teEJSQkRoOXNzOVJ1a3VtZUppeHpNZnpGNXRfUWtlQmUtRHk2NjB6NW5pZkZZdjh6LUVuSDVjbXNiUWZnRmpYSGhGamFGUlpFRmMxTHlvYXhKV19aRm54eG9ZT0lveWNOQlRZNTJhOGlnT2lHN29lUlloeFpRQlRRSlJrTkducGk5a0FXa2VOQ1h3TWVHSllsbjBFZ3hfb0MtWnRWUzFLOEw2?oc=5",
      "date": "2026-12-26",
@@ -282,7 +283,7 @@
     {
      "desk": "Immigration",
      "score": 5,
-     "priority": 56,
+     "priority": 50,
      "title": "Japan panel proposes up to 620 hrs of language training for permanent residency seekers",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GWHNyMzZaeVRHU0lsTGRFOHl4UU1BTXVnQmpUSE5rNXBRU2VHT1V0aWhyZEo3LWlFc3Z4WVRJVy1TMlFXRGtUTHlqXzc5c0lnQmlUYng5N01wRVlGVmFUZHg4eExlRE5CWjQ5REZsOWVYOFE?oc=5",
      "date": "2026-12-28",
@@ -302,7 +303,7 @@
     {
      "desk": "Immigration",
      "score": 5,
-     "priority": 56,
+     "priority": 50,
      "title": "Permanent residency at 100: One man's long journey to calling Australia home",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHZiVG5GRGVrMl8tSkdINnA0NFJ4NTVXQkMtZnVQSG9qZVczX05NUnFBSVBHSWJfcEVkT3oxMGtRajBNeW9PUkllY2xuMmtmQXZsaXQwVVhfNXRHakxOblZRZXlpTmlvT0VOZFVBTW9JNEdNdTVucHMyRW1yTEtybGZZaTJuOWpjcEQ3ZmN4NGdLc1FkMG9tN2QzMDhYbDh6ZmNj?oc=5",
      "date": "2026-12-27",
@@ -317,6 +318,27 @@
      "tags": [
       "PR / Settlement",
       "Australia"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 5,
+     "priority": 50,
+     "title": "Finland Announces Work Visa 2027 – Check Details",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45VjAzSmktM0UxMlk4UlUwUWdDblVlRVBXNjRxLS1iUWN3N2xTOGQ0c3l2WTB1Zjc4VHpDUHk1NFN6NXBXRmdDVURsb3hzc0RsdkN2TWhXYjBPblhvN3M3amc4cENEVURieHc?oc=5",
+     "date": "2026-12-25",
+     "source": "Bloom Pakistan",
+     "label": "Finland",
+     "snippet": "Pakistani applicants can explore Finland seasonal work opportunities for 2027. Check visa types, permit fees, salary requirements, documents and application steps.",
+     "lead": "",
+     "image": "https://bloompakistan.com/wp-content/uploads/2026/12/Finland-Announces-Work-Visa-2027-Check-Details.webp",
+     "why": [
+      "Affects work visas",
+      "Announces a change"
+     ],
+     "tags": [
+      "Work visa",
+      "Finland"
      ]
     }
    ]
@@ -413,22 +435,24 @@
  "items": [
   {
    "desk": "Startups",
-   "score": 11,
+   "score": 14,
    "priority": 100,
-   "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
-   "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
+   "title": "Can Battery Smart’s ₹1,650 Cr IPO Clear The Path To Profits?",
+   "url": "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/",
    "date": "2026-12-30",
    "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "The company plans to use ₹200.7 Cr from the fresh issue to repay or prepay borrowings",
-   "lead": "MoveInSync has filed IPO papers for a ₹320 Cr fresh issue and an OFS of 2.86 Cr shares Debt repayment will absorb nearly 63% of the fresh issue, leaving a smaller share for acquisitions and other corporate needs Nexus, Inventus, Bessemer, Saama, and Qualcomm are among the investors selling shares through the IPO",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-15.png",
+   "label": "India · Mobility & EV",
+   "snippet": "The Tiger Global-backed startup recently filed a DRHP for ₹1,650 Cr IPO, comprising a fresh issue of shares worth up to ₹1,500 Cr and an OFS component of up to ₹150 Cr by its cofounders and investors",
+   "lead": "Battery Smart’s DRHP shows positive per-battery contribution, but depreciation and financing costs continue to weigh on profits The IPO could reduce borrowing costs, but battery earnings must also cover asset costs and central expenses Battery Smart plans ₹772 Cr for subsidiary debt and ₹500 Cr for batteries, while piloting electric two-wheeler access",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Battery-Smart-Shareholding-Pattern-social.jpg",
    "why": [
     "IPO & Listing",
-    "Sizeable deal (about $34M)"
+    "Large deal (about $174M)",
+    "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "IPO & Listing"
+    "IPO & Listing",
+    "Mobility & EV"
    ],
    "rank": 1,
    "must_read": true
@@ -457,28 +481,6 @@
    "must_read": true
   },
   {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 100,
-   "title": "Startup rally: India’s new-age firms top $200 billion in market value; IPOs widen investor exit routes",
-   "url": "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms",
-   "date": "2026-12-28",
-   "source": "ET Startups",
-   "label": "India · Other",
-   "snippet": "India’s 50 largest listed new-age companies had a combined market capitalisation of $202.1 billion on December 23, with Eternal leading the group. The six biggest firms accounted for nearly 54% of the total. Since 2021, the index has gained 177%; Ather climbed, while Swiggy and Ola remained below their IPO prices. Share sales recycle capi",
-   "lead": "",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-146788,resizemode-75,msid-137087690/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation.jpg",
-   "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $200,000M: round or valuation)"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 3,
-   "must_read": true
-  },
-  {
    "desk": "Policy",
    "score": 13,
    "priority": 100,
@@ -498,7 +500,7 @@
    "tags": [
     "Other Policy"
    ],
-   "rank": 4,
+   "rank": 3,
    "must_read": true
   },
   {
@@ -521,32 +523,8 @@
    "tags": [
     "Infrastructure & Transport"
    ],
-   "rank": 5,
+   "rank": 4,
    "must_read": true
-  },
-  {
-   "desk": "Immigration",
-   "score": 9,
-   "priority": 100,
-   "title": "Ordering Quebec vital records for Canadian citizenship by descent? BAnQ now issues authenticated copies, not certified ones",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdHZFRnR4ckRqZTJBZHBfS1JVanUwVDJfLTdXMk5Sa2FuWWJCeU9lTFBZalJTOVotTUpoLWJoeTNBajd3YjFzWEE5X01adWVUdk16TmdnNHpiZGtONlQyaE5uQkU1NGhROUFQcnpteUdjQVRxOFF2NVBqU1F3Y1hXOTNqcmo4U2RpVmlWUHp5djI1YWtMQjhNQ2hDdmRScGxXdkVwVUNnN200RzRDWjFKbU04NllHUU9YZDI3YmtIMmJuMjNOZTViTGZnVGlTU3V4TmRhRk1NZ0lBbE9ldFhGY0ZSdXFjQ3RNMld3bUhZTHZmYTlOQTVrQzhn0gH_AUFVX3lxTFAzMkVfdnpEaE5ObGNRcE9MaEpMcHRyQlZUYkprOFA3OGhFVXRzS3pzdkRBaUVoR2Q1ZXRWT21abm54MDJfR1pYQm5idmZSVzhUUjd1VjZ3Y08tM1dnVW1seldnQ0JzaDBheUwyWGUzMjlkcXJ1eldaVGU0VHNPQUgtTE5QTTI5SU9EVWw1aFJudWVyNkVHUm9UMloxYW5xMjlnYXM5NnIzRkp3N1hHVlc4TkcxcmNNTnV1V1hwOHhKYUdoWDl6Y1lheHVSUVNqc1h5SC1XVXJvd1BoNjk2UDRLUGdYQnZ0elE3cnhFM213NEI2N3RKSUtlb19CSnlUQQ?oc=5",
-   "date": "2026-12-24",
-   "source": "CIC News",
-   "label": "Canada",
-   "snippet": "Quebec’s provincial archives, Bibliothèque et Archives nationales du Québec (BAnQ), no longer issue certified copies of baptism, marriage, and burial records for immigration and citizenship purposes. BAnQ now provides “authenticated copies” instead, using a method adopted in November 2026. It says these copies meet the requirements of Imm",
-   "lead": "Quebec’s provincial archives, Bibliothèque et Archives nationales du Québec (BAnQ), no longer issue certified copies of baptism, marriage, and burial records for immigration and citizenship purposes. BAnQ now provides “authenticated copies” instead, using a method adopted in November 2026. It says these copies meet the requirements of Immigration, Refugees and Citizenship Canada (IRCC). If you’re claiming Canadian citizenship by ...",
-   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/BAnQ_Authenticated_Documents.jpg",
-   "why": [
-    "Affects citizenship",
-    "Announces a change",
-    "Major story (8 headlines that day)"
-   ],
-   "tags": [
-    "Citizenship",
-    "Canada"
-   ],
-   "rank": 6,
-   "must_read": false
   },
   {
    "desk": "Policy",
@@ -567,52 +545,8 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 7,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 91,
-   "title": "End Of The Road For Minus Zero, FarEye Files DRHP & More",
-   "url": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/",
-   "date": "2026-12-30",
-   "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "Five years after setting out to build an indigenous self-driving stack, Minus Zero is now pulling the plug on its operations.",
-   "lead": "The Viability Question: The startup attributed its demise to the expensive nature of full-stack Level 4 autonomy. The founders also admitted that they left commercial math undefined until runway evaporated. So, by the time a global pivot felt necessary, its models and datasets were so tightly tuned to Indian roads that adapting them for overseas markets was no longer realistic. The final blow came when acquisition talks with a buyer ...",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Social-Daily-Brief-79.png",
-   "why": [
-    "IPO & Listing",
-    "Valuation, listing or profitability signal"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 8,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 91,
-   "title": "Policies put electronics sector in top gear in 2026, exports to cross $60B by end of FY27",
-   "url": "https://yourstory.com/2026/12/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60b-by-end-of-fy27",
-   "date": "2026-12-29",
-   "source": "YourStory",
-   "label": "India · Other",
-   "snippet": "While smartphones continue to be the poster boy of electronics production in India, the rest of the segment is also catching up fast.",
-   "lead": "Policies put electronics sector in top gear in 2026, exports to cross $60B by end of FY27 While smartphones continue to be the poster boy of electronics production in India, the rest of the segment is also catching up fast. Press Trust of India 11383 Stories Tuesday December 29, 2026 , 6 min Read The Indian electronics sector shifted gears in 2026 from assembly to value-driven manufacturing, with stronger government support, and is ...",
-   "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Imagebvlx-1798525920662.jpg",
-   "why": [
-    "Financials",
-    "Very large figure in headline (about $60,000M: round or valuation)"
-   ],
-   "tags": [
-    "Financials"
-   ],
-   "rank": 9,
-   "must_read": false
+   "rank": 5,
+   "must_read": true
   },
   {
    "desk": "Advisory",
@@ -634,7 +568,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 10,
+   "rank": 6,
    "must_read": false
   },
   {
@@ -657,7 +591,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 11,
+   "rank": 7,
    "must_read": false
   },
   {
@@ -680,7 +614,7 @@
    "tags": [
     "REITs & InvITs"
    ],
-   "rank": 12,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -702,53 +636,31 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 91,
-   "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
-   "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
-   "date": "2026-12-25",
-   "source": "Inc42",
-   "label": "India · SaaS & Enterprise",
-   "snippet": "Twenty-two new-age tech companies entered public markets in 2026 through IPOs totalling about ₹32,860 Cr with Fresh issues accounted for about ₹17,350 Cr",
-   "lead": "Twenty-two new-age tech companies entered public markets in 2026 through IPOs totalling about ₹32,860 Cr. By December 22, SEDEMAC was 180% above its IPO price, while Turtlemint was 64% below, revealing a sharp divide in investor returns. Sixteen companies reported pre-listing net profits, but exceptional income and tax credits supported some earnings.",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/IPO-in-2026-YIR-Soc0.jpg",
-   "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $3,459M: round or valuation)"
-   ],
-   "tags": [
-    "IPO & Listing",
-    "SaaS & Enterprise"
-   ],
-   "rank": 14,
+   "rank": 9,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 8,
-   "priority": 89,
-   "title": "New work permit rules and a royal procession: What changes in Denmark in January",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX21ibHhpNGo1Smw1SEItZ1JoQXplcXloMXo4a3paX1FrM1hqUWpWQV81UXdiTm9OdnliTkZ6U2J6YzBnT3VhOWJmZ3duUjJzUHlLajA2T3RFTHIxbGZVaW92akdvbkNvY01GOTJvRTVjVTZNcEVVSUdFY0Y1b1ZRbk5XU0lXX2YyaXJocVl4VTY2ZnRuRzd3YmFHcEM3dlB1Qk9nUmZtNUlZQ094ZGVzSEZ3?oc=5",
-   "date": "2026-12-29",
-   "source": "The Local Denmark",
-   "label": "Denmark",
-   "snippet": "A lower work permit salary threshold, stricter student grant rules, a royal procession, and a visit from K-pop superstars aespa. Here’s what changes in Denmark in January 2027.",
-   "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source A lower work permit salary threshold, stricter student grant rules, a royal procession, and a visit from K-pop superstars aespa. Here’s what changes in Denmark in January 2027. From January 1st, 2027, Danish companies ...",
-   "image": null,
+   "score": 9,
+   "priority": 90,
+   "title": "Ordering Quebec vital records for Canadian citizenship by descent? BAnQ now issues authenticated copies, not certified ones",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdHZFRnR4ckRqZTJBZHBfS1JVanUwVDJfLTdXMk5Sa2FuWWJCeU9lTFBZalJTOVotTUpoLWJoeTNBajd3YjFzWEE5X01adWVUdk16TmdnNHpiZGtONlQyaE5uQkU1NGhROUFQcnpteUdjQVRxOFF2NVBqU1F3Y1hXOTNqcmo4U2RpVmlWUHp5djI1YWtMQjhNQ2hDdmRScGxXdkVwVUNnN200RzRDWjFKbU04NllHUU9YZDI3YmtIMmJuMjNOZTViTGZnVGlTU3V4TmRhRk1NZ0lBbE9ldFhGY0ZSdXFjQ3RNMld3bUhZTHZmYTlOQTVrQzhn0gH_AUFVX3lxTFAzMkVfdnpEaE5ObGNRcE9MaEpMcHRyQlZUYkprOFA3OGhFVXRzS3pzdkRBaUVoR2Q1ZXRWT21abm54MDJfR1pYQm5idmZSVzhUUjd1VjZ3Y08tM1dnVW1seldnQ0JzaDBheUwyWGUzMjlkcXJ1eldaVGU0VHNPQUgtTE5QTTI5SU9EVWw1aFJudWVyNkVHUm9UMloxYW5xMjlnYXM5NnIzRkp3N1hHVlc4TkcxcmNNTnV1V1hwOHhKYUdoWDl6Y1lheHVSUVNqc1h5SC1XVXJvd1BoNjk2UDRLUGdYQnZ0elE3cnhFM213NEI2N3RKSUtlb19CSnlUQQ?oc=5",
+   "date": "2026-12-24",
+   "source": "CIC News",
+   "label": "Canada",
+   "snippet": "Quebec’s provincial archives, Bibliothèque et Archives nationales du Québec (BAnQ), no longer issue certified copies of baptism, marriage, and burial records for immigration and citizenship purposes. BAnQ now provides “authenticated copies” instead, using a method adopted in November 2026. It says these copies meet the requirements of Imm",
+   "lead": "Quebec’s provincial archives, Bibliothèque et Archives nationales du Québec (BAnQ), no longer issue certified copies of baptism, marriage, and burial records for immigration and citizenship purposes. BAnQ now provides “authenticated copies” instead, using a method adopted in November 2026. It says these copies meet the requirements of Immigration, Refugees and Citizenship Canada (IRCC). If you’re claiming Canadian citizenship by ...",
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/BAnQ_Authenticated_Documents.jpg",
    "why": [
-    "Affects work visas",
-    "Announces a change"
+    "Affects citizenship",
+    "Announces a change",
+    "Major story (8 headlines that day)"
    ],
    "tags": [
-    "Work visa",
-    "Denmark"
+    "Citizenship",
+    "Canada"
    ],
-   "rank": 15,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -770,7 +682,7 @@
    "tags": [
     "Energy & Power"
    ],
-   "rank": 16,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -792,43 +704,87 @@
    "tags": [
     "Industry & Manufacturing"
    ],
-   "rank": 17,
+   "rank": 12,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 8,
+   "priority": 80,
+   "title": "New work permit rules and a royal procession: What changes in Denmark in January",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX21ibHhpNGo1Smw1SEItZ1JoQXplcXloMXo4a3paX1FrM1hqUWpWQV81UXdiTm9OdnliTkZ6U2J6YzBnT3VhOWJmZ3duUjJzUHlLajA2T3RFTHIxbGZVaW92akdvbkNvY01GOTJvRTVjVTZNcEVVSUdFY0Y1b1ZRbk5XU0lXX2YyaXJocVl4VTY2ZnRuRzd3YmFHcEM3dlB1Qk9nUmZtNUlZQ094ZGVzSEZ3?oc=5",
+   "date": "2026-12-29",
+   "source": "The Local Denmark",
+   "label": "Denmark",
+   "snippet": "A lower work permit salary threshold, stricter student grant rules, a royal procession, and a visit from K-pop superstars aespa. Here’s what changes in Denmark in January 2027.",
+   "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source A lower work permit salary threshold, stricter student grant rules, a royal procession, and a visit from K-pop superstars aespa. Here’s what changes in Denmark in January 2027. From January 1st, 2027, Danish companies ...",
+   "image": null,
+   "why": [
+    "Affects work visas",
+    "Announces a change"
+   ],
+   "tags": [
+    "Work visa",
+    "Denmark"
+   ],
+   "rank": 13,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 9,
-   "priority": 82,
-   "title": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
-   "url": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/",
-   "date": "2026-12-29",
+   "score": 11,
+   "priority": 79,
+   "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
+   "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
+   "date": "2026-12-30",
    "source": "Inc42",
-   "label": "India · SaaS & Enterprise",
-   "snippet": "Microsoft, Elevation Capital, TCV, and DHL Group’s investment entity 23i are among the selling shareholders",
-   "lead": "FarEye has filed draft IPO papers for an OFS of 4.82 Cr shares, with Microsoft, Elevation Capital, and its cofounders among sellers FarEye’s listing bid will test investor appetite for a global SaaS business that has turned a quarterly profit but still consumes cash FarEye narrowed its FY26 net loss to ₹9.4 Cr and posted a ₹2.8 Cr profit in Q1 FY27, though operating cash flow remained negative",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2023/03/fareye-FY22-social-.png",
+   "label": "India · Other",
+   "snippet": "The company plans to use ₹200.7 Cr from the fresh issue to repay or prepay borrowings",
+   "lead": "MoveInSync has filed IPO papers for a ₹320 Cr fresh issue and an OFS of 2.86 Cr shares Debt repayment will absorb nearly 63% of the fresh issue, leaving a smaller share for acquisitions and other corporate needs Nexus, Inventus, Bessemer, Saama, and Qualcomm are among the investors selling shares through the IPO",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-15.png",
    "why": [
     "IPO & Listing",
-    "Valuation, listing or profitability signal"
+    "Sizeable deal (about $34M)"
    ],
    "tags": [
-    "IPO & Listing",
-    "SaaS & Enterprise"
+    "IPO & Listing"
    ],
-   "rank": 18,
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 79,
+   "title": "Startup rally: India’s new-age firms top $200 billion in market value; IPOs widen investor exit routes",
+   "url": "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms",
+   "date": "2026-12-28",
+   "source": "ET Startups",
+   "label": "India · Other",
+   "snippet": "India’s 50 largest listed new-age companies had a combined market capitalisation of $202.1 billion on December 23, with Eternal leading the group. The six biggest firms accounted for nearly 54% of the total. Since 2021, the index has gained 177%; Ather climbed, while Swiggy and Ola remained below their IPO prices. Share sales recycle capi",
+   "lead": "",
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-146788,resizemode-75,msid-137087690/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation.jpg",
+   "why": [
+    "IPO & Listing",
+    "Very large figure in headline (about $200,000M: round or valuation)"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 15,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 10,
    "priority": 77,
-   "title": "Reserve Bank of India (Digital Banking Channels Authorisation) Amendment Directions, 2026: issued for 4 bank categories",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
+   "title": "Reserve Bank of India (Digital Banking Channels Authorisation) Amendment Directions, 2026: issued for 3 bank categories",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
    "date": "2026-12-29",
    "source": "RBI",
    "label": "Banking & Rates",
    "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued ...",
+   "lead": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by ...",
    "image": null,
    "why": [
     "Regulator rulebook change",
@@ -838,7 +794,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 19,
+   "rank": 16,
    "must_read": false
   },
   {
@@ -861,13 +817,80 @@
    "tags": [
     "Banking & Rates"
    ],
+   "rank": 17,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 10,
+   "priority": 71,
+   "title": "End Of The Road For Minus Zero, FarEye Files DRHP & More",
+   "url": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/",
+   "date": "2026-12-30",
+   "source": "Inc42",
+   "label": "India · Other",
+   "snippet": "Five years after setting out to build an indigenous self-driving stack, Minus Zero is now pulling the plug on its operations.",
+   "lead": "The Viability Question: The startup attributed its demise to the expensive nature of full-stack Level 4 autonomy. The founders also admitted that they left commercial math undefined until runway evaporated. So, by the time a global pivot felt necessary, its models and datasets were so tightly tuned to Indian roads that adapting them for overseas markets was no longer realistic. The final blow came when acquisition talks with a buyer ...",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Social-Daily-Brief-79.png",
+   "why": [
+    "IPO & Listing",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 18,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 10,
+   "priority": 71,
+   "title": "Policies put electronics sector in top gear in 2026, exports to cross $60B by end of FY27",
+   "url": "https://yourstory.com/2026/12/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60b-by-end-of-fy27",
+   "date": "2026-12-29",
+   "source": "YourStory",
+   "label": "India · Other",
+   "snippet": "While smartphones continue to be the poster boy of electronics production in India, the rest of the segment is also catching up fast.",
+   "lead": "Policies put electronics sector in top gear in 2026, exports to cross $60B by end of FY27 While smartphones continue to be the poster boy of electronics production in India, the rest of the segment is also catching up fast. Press Trust of India 11383 Stories Tuesday December 29, 2026 , 6 min Read The Indian electronics sector shifted gears in 2026 from assembly to value-driven manufacturing, with stronger government support, and is ...",
+   "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Imagebvlx-1798525920662.jpg",
+   "why": [
+    "Financials",
+    "Very large figure in headline (about $60,000M: round or valuation)"
+   ],
+   "tags": [
+    "Financials"
+   ],
+   "rank": 19,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 10,
+   "priority": 71,
+   "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
+   "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
+   "date": "2026-12-25",
+   "source": "Inc42",
+   "label": "India · SaaS & Enterprise",
+   "snippet": "Twenty-two new-age tech companies entered public markets in 2026 through IPOs totalling about ₹32,860 Cr with Fresh issues accounted for about ₹17,350 Cr",
+   "lead": "Twenty-two new-age tech companies entered public markets in 2026 through IPOs totalling about ₹32,860 Cr. By December 22, SEDEMAC was 180% above its IPO price, while Turtlemint was 64% below, revealing a sharp divide in investor returns. Sixteen companies reported pre-listing net profits, but exceptional income and tax credits supported some earnings.",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/IPO-in-2026-YIR-Soc0.jpg",
+   "why": [
+    "IPO & Listing",
+    "Very large figure in headline (about $3,459M: round or valuation)"
+   ],
+   "tags": [
+    "IPO & Listing",
+    "SaaS & Enterprise"
+   ],
    "rank": 20,
    "must_read": false
   },
   {
    "desk": "Immigration",
    "score": 6,
-   "priority": 67,
+   "priority": 60,
    "title": "Netherlands Raises Visa Fees and Salary Thresholds for Kenyans from January 2027",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ3VuNjVCb29PdFhmVWtDZGQ3bEdSZl9vVkZaTGJITWJHdjhMdTdSQWd3VEhkWmpodGt2aTZzVkkxZWs2a2xESmN0eTlzWkMza1Y0YTQ3dnJ0Qmx3ZlNjOWl6TmNjV1NmelZTdm9RbnQwV3I5VG5YSkVjcnRkcHJRUHRYa2Nic3U4ZFRPVmVBeXdLZnFLUy1vdVNGcUJ2cXVmX0dZdGdrU2ZOb3MweXh3bEQ1eTNXWnJaS1Bn?oc=5",
    "date": "2026-12-28",
@@ -890,7 +913,7 @@
   {
    "desk": "Immigration",
    "score": 6,
-   "priority": 67,
+   "priority": 60,
    "title": "What foreign workers in Korea need to know about year-end tax settlement",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUZ0NkxwclZScUNabXlxUm9QQ1RibGxNOHJmbGhHY2d3UkhUSVkzMmYyS1pqbzkza2NjYWhpX3BDVVNkVHVXZWxsUUw1OXhXblU2cjhUenBqanItN2hnZi14REJsNko1NXpOYTMwRVdMbmZFUmhrRE5FR3g5Z2xmSmFqN2d2dzdtcVlyRW1SZWQwQzlQckxNREVncFB2VEF0RXRuNHI3dmIxR19WSWNseEtETlRBS3ZOM1HSAb8BQVVfeXFMTWtaVWJpczFOVFN2cXpzVEgxZE4tRkJsb0lpMFd4bC1abHY1UEVFUExESTA0TkJTMmpXTFVWTWpqT2UyODBHOVhINTZNWmFUVFZURjJZQnFhdHladkFUaEU4ZU50dC1xMGJ3ek01R2hCWjF1SEhKRlN6Z2ItS1FhUWpQcW9FeW52UXgwVFBGYzFpLXhfZkNHbjYwSUxVZTVNMmFabVpwXzVDeUthS0NITmdGTjROdnlOdldiaS1IeHM?oc=5",
    "date": "2026-12-28",
@@ -912,7 +935,7 @@
   {
    "desk": "Immigration",
    "score": 6,
-   "priority": 67,
+   "priority": 60,
    "title": "Belgium Work Permit Salary Thresholds 2027: Flanders, Brussels and Wallonia",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbENiSmNFbUhfYWQ5Vm1pTlZWVHNMMjludHN3WmE2NGYxY0ZXV1ZlZ25hdDZuVTJfZ3d1ZFJMMHhoY3FpSEMzbXdwclBvQUhjWDd5VEExYmFDQ1dmN2ZSWFhrSGR1dEhLUk1BemtzMTQ3aGVRaFQ5OUZWcUlXUzJlYjlVZzVTVG5tOUNSTWpoc3g5ZU1EOFoyMkRlTEJjWFJBb0NSVVRUUV9Ic0RnUWVRYg?oc=5",
    "date": "2026-12-28",
