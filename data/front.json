@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-30",
- "built": "2026-12-30 03:55 IST",
+ "built": "2026-12-30 09:18 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25391.0,
-   "change_pct": 0.44,
-   "asof": "29 Dec 15:41 IST"
+   "value": 25396.0,
+   "change_pct": 0.48,
+   "asof": "30 Dec 09:18 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 82519.0,
-   "change_pct": 0.41,
+   "value": 82182.0,
+   "change_pct": -0.41,
    "asof": "29 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 93.57,
-   "change_pct": 0.78,
-   "asof": "30 Dec 03:18 IST"
+   "value": 93.63,
+   "change_pct": 0.14,
+   "asof": "30 Dec 09:18 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 86.92,
-   "change_pct": -3.58,
-   "asof": "30 Dec 03:29 IST"
+   "value": 86.48,
+   "change_pct": -3.23,
+   "asof": "30 Dec 09:05 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3556.0,
-   "change_pct": -1.3,
-   "asof": "30 Dec 03:29 IST"
+   "value": 3561.0,
+   "change_pct": -0.1,
+   "asof": "30 Dec 09:08 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,7 +79,7 @@
  },
  "desks": {
   "Policy": {
-   "total": 626,
+   "total": 627,
    "new_today": 0,
    "items": [
     {
@@ -168,8 +168,29 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 0,
+   "new_today": 2,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 9,
+     "priority": 82,
+     "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
+     "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
+     "date": "2026-12-24",
+     "source": "Inc42",
+     "label": "India · AI & Deeptech",
+     "snippet": "India’s physical AI market could reach $8.8 Bn by 2030, but funding remains concentrated in drones and warehouse robotics, leaving models, simulation and chips underfunded despite wider opportunities.",
+     "lead": "India's physical AI market is projected to grow from $720 Mn in 2025 to $8.8 Bn by 2030. Funding remains concentrated in drones and warehouse robotics, leaving models, simulation, and chips underfunded. Startups see opportunities in robotic manipulation, defence and simulation, but data, hardware and commercialisation remain challenges.",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Physical-AI-social.jpg",
+     "why": [
+      "Funding",
+      "Very large figure in headline (about $8,800M: round or valuation)"
+     ],
+     "tags": [
+      "Funding",
+      "AI & Deeptech"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 9,
@@ -229,27 +250,6 @@
      "tags": [
       "IPO & Listing",
       "Fintech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 9,
-     "priority": 82,
-     "title": "Acko files IPO draft papers; Why women must be active agents of development",
-     "url": "https://yourstory.com/2026/12/acko-files-ipo-draft-papers-women-must-be-active-agents-of-development",
-     "date": "2026-12-23",
-     "source": "YourStory",
-     "label": "India · Policy & Regulation",
-     "snippet": "Acko Technology & Services, the parent company of digital insurer Acko, has filed its DRHP with SEBI for an IPO comprising a fresh issue of up to Rs 1,250 crore and an offer for sale OFS of  up to 1.9 crore equity shares.",
-     "lead": "Acko files IPO draft papers; Why women must be active agents of development Acko Technology & Services, the parent company of digital insurer Acko, has filed its DRHP with SEBI for an IPO comprising a fresh issue of up to Rs 1,250 crore and an offer for sale OFS of up to 1.9 crore equity shares. Team YS 17868 Stories Wednesday December 23, 2026 , 6 min Read India is one of the busiest IPO markets in the world. And there’s one more ...",
-     "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Picture1-1797946924282.png",
-     "why": [
-      "IPO & Listing",
-      "Large deal (about $132M)"
-     ],
-     "tags": [
-      "IPO & Listing",
-      "Policy & Regulation"
      ]
     }
    ]
@@ -552,6 +552,28 @@
    "desk": "Startups",
    "score": 10,
    "priority": 91,
+   "title": "End Of The Road For Minus Zero, FarEye Files DRHP & More",
+   "url": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/",
+   "date": "2026-12-30",
+   "source": "Inc42",
+   "label": "India · Other",
+   "snippet": "Five years after setting out to build an indigenous self-driving stack, Minus Zero is now pulling the plug on its operations.",
+   "lead": "The Viability Question: The startup attributed its demise to the expensive nature of full-stack Level 4 autonomy. The founders also admitted that they left commercial math undefined until runway evaporated. So, by the time a global pivot felt necessary, its models and datasets were so tightly tuned to Indian roads that adapting them for overseas markets was no longer realistic. The final blow came when acquisition talks with a buyer ...",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Social-Daily-Brief-79.png",
+   "why": [
+    "IPO & Listing",
+    "Valuation, listing or profitability signal"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 7,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 10,
+   "priority": 91,
    "title": "Policies put electronics sector in top gear in 2026, exports to cross $60B by end of FY27",
    "url": "https://yourstory.com/2026/12/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60b-by-end-of-fy27",
    "date": "2026-12-29",
@@ -567,7 +589,7 @@
    "tags": [
     "Financials"
    ],
-   "rank": 7,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -590,7 +612,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 8,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -613,7 +635,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 9,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -636,7 +658,7 @@
    "tags": [
     "REITs & InvITs"
    ],
-   "rank": 10,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -658,7 +680,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 11,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -681,7 +703,7 @@
     "IPO & Listing",
     "SaaS & Enterprise"
    ],
-   "rank": 12,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -704,7 +726,7 @@
     "Work visa",
     "Denmark"
    ],
-   "rank": 13,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -726,7 +748,7 @@
    "tags": [
     "Energy & Power"
    ],
-   "rank": 14,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -738,8 +760,8 @@
    "date": "2026-12-29",
    "source": "PIB",
    "label": "Industry & Manufacturing",
-   "snippet": "The Ministry of Heavy Industries administers the Production Linked Incentive (PLI) scheme on “National Programme on Advanced Chemistry Cell (ACC) Battery Storage”, approved in May 2021, with an outlay of ₹18,100 Crore for 50 GWhcapacity. Out of the total targeted capacity of 50 GWh, 40 GWhcapacity has been awarded in two rounds to four beneficiary firms.",
-   "lead": "",
+   "snippet": "The Ministry of Heavy Industries administers the Production Linked Incentive (PLI) scheme on “National Programme on Advanced Chemistry Cell (ACC) Battery Storage”, approved in May 2021, with an outlay",
+   "lead": "Ministry of Heavy Industries Government's ₹18,100 Crore PLI Scheme for ACC Battery Storage Strengthens India's Domestic Battery Manufacturing Ecosystem, Generates 1,371 Direct Jobs and Attracts ₹5,491 Crore Investment Posted On: 29 DEC 2026 5:40PM by PIB Delhi The Ministry of Heavy Industries administers the Production Linked Incentive (PLI) scheme on “National Programme on Advanced Chemistry Cell (ACC) Battery Storage”, approved in ...",
    "image": null,
    "why": [
     "Subsidy or incentive",
@@ -748,7 +770,7 @@
    "tags": [
     "Industry & Manufacturing"
    ],
-   "rank": 15,
+   "rank": 16,
    "must_read": false
   },
   {
@@ -771,7 +793,7 @@
     "IPO & Listing",
     "SaaS & Enterprise"
    ],
-   "rank": 16,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -794,29 +816,6 @@
     "IPO & Listing",
     "Fintech"
    ],
-   "rank": 17,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 9,
-   "priority": 82,
-   "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
-   "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
-   "date": "2026-12-24",
-   "source": "Inc42",
-   "label": "India · AI & Deeptech",
-   "snippet": "India’s physical AI market could reach $8.8 Bn by 2030, but funding remains concentrated in drones and warehouse robotics, leaving models, simulation and chips underfunded despite wider opportunities.",
-   "lead": "India's physical AI market is projected to grow from $720 Mn in 2025 to $8.8 Bn by 2030. Funding remains concentrated in drones and warehouse robotics, leaving models, simulation, and chips underfunded. Startups see opportunities in robotic manipulation, defence and simulation, but data, hardware and commercialisation remain challenges.",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Physical-AI-social.jpg",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $8,800M: round or valuation)"
-   ],
-   "tags": [
-    "Funding",
-    "AI & Deeptech"
-   ],
    "rank": 18,
    "must_read": false
   },
@@ -824,13 +823,13 @@
    "desk": "Policy",
    "score": 10,
    "priority": 77,
-   "title": "Reserve Bank of India (Digital Banking Channels Authorisation) Amendment Directions, 2026: issued for 6 bank categories",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
+   "title": "Reserve Bank of India (Digital Banking Channels Authorisation) Amendment Directions, 2026: issued for 5 bank categories",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
    "date": "2026-12-29",
    "source": "RBI",
    "label": "Banking & Rates",
    "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological ...",
+   "lead": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines ...",
    "image": null,
    "why": [
     "Regulator rulebook change",
