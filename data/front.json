@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-30",
- "built": "2026-12-30 09:18 IST",
+ "built": "2026-12-30 11:31 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,37 +12,37 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25396.0,
-   "change_pct": 0.48,
-   "asof": "30 Dec 09:18 IST"
+   "value": 25260.0,
+   "change_pct": -0.06,
+   "asof": "30 Dec 11:31 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 82182.0,
-   "change_pct": -0.41,
-   "asof": "29 Dec 15:42 IST"
+   "value": 82210.0,
+   "change_pct": 0.03,
+   "asof": "30 Dec 11:16 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
    "value": 93.63,
    "change_pct": 0.14,
-   "asof": "30 Dec 09:18 IST"
+   "asof": "30 Dec 11:31 IST"
   },
   {
    "name": "Brent (USD)",
    "dp": 2,
-   "value": 86.48,
-   "change_pct": -3.23,
-   "asof": "30 Dec 09:05 IST"
+   "value": 86.31,
+   "change_pct": -3.42,
+   "asof": "30 Dec 11:18 IST"
   },
   {
    "name": "Gold (USD/oz)",
    "dp": 0,
-   "value": 3561.0,
-   "change_pct": -0.1,
-   "asof": "30 Dec 09:08 IST"
+   "value": 3573.0,
+   "change_pct": 0.24,
+   "asof": "30 Dec 11:21 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -79,7 +79,7 @@
  },
  "desks": {
   "Policy": {
-   "total": 627,
+   "total": 628,
    "new_today": 0,
    "items": [
     {
@@ -168,8 +168,29 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 2,
+   "new_today": 3,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 9,
+     "priority": 82,
+     "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
+     "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
+     "date": "2026-12-26",
+     "source": "ET Startups",
+     "label": "Global · Fintech",
+     "snippet": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President Donald Trump’s AI infrastructure agenda. A crucial credit backstop of as much as $105 billion from N",
+     "lead": "",
+     "image": "https://img.etimg.com/photo/42031747.cms",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $500,000M: round or valuation)"
+     ],
+     "tags": [
+      "IPO & Listing",
+      "Fintech"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 9,
@@ -229,27 +250,6 @@
      ],
      "tags": [
       "Funding"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 9,
-     "priority": 82,
-     "title": "OYO-parent PRISM initiates Rs 2,500 Cr debt prepayment post stock market listing",
-     "url": "https://yourstory.com/2026/12/oyo-parent-prism-initiates-rs-2500-cr-debt-prepayment-post-stock-market-listing",
-     "date": "2026-12-23",
-     "source": "YourStory",
-     "label": "India · Fintech",
-     "snippet": "The company, which made its stock market debut on December 18, 2026, has issued a notice to lenders under its $830 million senior secured Term Loan B facility through Deutsche Bank.",
-     "lead": "OYO-parent PRISM initiates Rs 2,500 Cr debt prepayment post stock market listing The company, which made its stock market debut on December 18, 2026, has issued a notice to lenders under its $830 million senior secured Term Loan B facility through Deutsche Bank. Press Trust of India 11365 Stories Wednesday December 23, 2026 , 3 min Read Oravel Stays Limited (PRISM), the parent company of OYO, on Wednesday announced it has initiated the ...",
-     "image": "https://images.yourstory.com/cs/7/3fb20ae02dc911e9af58c17e6cc3d915/Imagedj6x-1610122030996.jpg",
-     "why": [
-      "IPO & Listing",
-      "Large deal (about $263M)"
-     ],
-     "tags": [
-      "IPO & Listing",
-      "Fintech"
      ]
     }
    ]
@@ -412,6 +412,28 @@
  },
  "items": [
   {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 100,
+   "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
+   "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
+   "date": "2026-12-30",
+   "source": "Inc42",
+   "label": "India · Other",
+   "snippet": "The company plans to use ₹200.7 Cr from the fresh issue to repay or prepay borrowings",
+   "lead": "MoveInSync has filed IPO papers for a ₹320 Cr fresh issue and an OFS of 2.86 Cr shares Debt repayment will absorb nearly 63% of the fresh issue, leaving a smaller share for acquisitions and other corporate needs Nexus, Inventus, Bessemer, Saama, and Qualcomm are among the investors selling shares through the IPO",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-15.png",
+   "why": [
+    "IPO & Listing",
+    "Sizeable deal (about $34M)"
+   ],
+   "tags": [
+    "IPO & Listing"
+   ],
+   "rank": 1,
+   "must_read": true
+  },
+  {
    "desk": "Advisory",
    "score": 11,
    "priority": 100,
@@ -431,7 +453,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 1,
+   "rank": 2,
    "must_read": true
   },
   {
@@ -453,7 +475,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 2,
+   "rank": 3,
    "must_read": true
   },
   {
@@ -476,7 +498,7 @@
    "tags": [
     "Other Policy"
    ],
-   "rank": 3,
+   "rank": 4,
    "must_read": true
   },
   {
@@ -499,7 +521,7 @@
    "tags": [
     "Infrastructure & Transport"
    ],
-   "rank": 4,
+   "rank": 5,
    "must_read": true
   },
   {
@@ -523,8 +545,8 @@
     "Citizenship",
     "Canada"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Policy",
@@ -545,7 +567,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 6,
+   "rank": 7,
    "must_read": false
   },
   {
@@ -567,7 +589,7 @@
    "tags": [
     "IPO & Listing"
    ],
-   "rank": 7,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -589,7 +611,7 @@
    "tags": [
     "Financials"
    ],
-   "rank": 8,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -612,7 +634,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 9,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -635,7 +657,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 10,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -658,7 +680,7 @@
    "tags": [
     "REITs & InvITs"
    ],
-   "rank": 11,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -680,7 +702,7 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 12,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -703,7 +725,7 @@
     "IPO & Listing",
     "SaaS & Enterprise"
    ],
-   "rank": 13,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -726,7 +748,7 @@
     "Work visa",
     "Denmark"
    ],
-   "rank": 14,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -748,7 +770,7 @@
    "tags": [
     "Energy & Power"
    ],
-   "rank": 15,
+   "rank": 16,
    "must_read": false
   },
   {
@@ -770,7 +792,7 @@
    "tags": [
     "Industry & Manufacturing"
    ],
-   "rank": 16,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -793,29 +815,6 @@
     "IPO & Listing",
     "SaaS & Enterprise"
    ],
-   "rank": 17,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 9,
-   "priority": 82,
-   "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
-   "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
-   "date": "2026-12-26",
-   "source": "ET Startups",
-   "label": "Global · Fintech",
-   "snippet": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President Donald Trump’s AI infrastructure agenda. A crucial credit backstop of as much as $105 billion from N",
-   "lead": "",
-   "image": "https://img.etimg.com/photo/42031747.cms",
-   "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $500,000M: round or valuation)"
-   ],
-   "tags": [
-    "IPO & Listing",
-    "Fintech"
-   ],
    "rank": 18,
    "must_read": false
   },
@@ -823,13 +822,13 @@
    "desk": "Policy",
    "score": 10,
    "priority": 77,
-   "title": "Reserve Bank of India (Digital Banking Channels Authorisation) Amendment Directions, 2026: issued for 5 bank categories",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
+   "title": "Reserve Bank of India (Digital Banking Channels Authorisation) Amendment Directions, 2026: issued for 4 bank categories",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
    "date": "2026-12-29",
    "source": "RBI",
    "label": "Banking & Rates",
    "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines ...",
+   "lead": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued ...",
    "image": null,
    "why": [
     "Regulator rulebook change",
