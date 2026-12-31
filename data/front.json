@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-31",
- "built": "2026-12-31 09:27 IST",
+ "built": "2026-12-31 11:33 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,23 +12,23 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25070.0,
-   "change_pct": -0.03,
-   "asof": "31 Dec 09:27 IST"
+   "value": 25086.0,
+   "change_pct": 0.03,
+   "asof": "31 Dec 11:33 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 81546.0,
-   "change_pct": -0.77,
-   "asof": "31 Dec 09:12 IST"
+   "value": 81659.0,
+   "change_pct": 0.14,
+   "asof": "31 Dec 11:18 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 93.82,
-   "change_pct": 0.26,
-   "asof": "31 Dec 09:26 IST"
+   "value": 93.75,
+   "change_pct": 0.19,
+   "asof": "31 Dec 11:33 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -65,9 +65,29 @@
  },
  "desks": {
   "Policy": {
-   "total": 644,
-   "new_today": 0,
+   "total": 646,
+   "new_today": 2,
    "items": [
+    {
+     "desk": "Policy",
+     "score": 10,
+     "priority": 77,
+     "title": "Government extends deadline for submission of fresh applications under PLI Scheme for Textiles till 28th February, 2027",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356904",
+     "date": "2026-12-30",
+     "source": "PIB",
+     "label": "Industry & Manufacturing",
+     "snippet": "The deadline for submission of fresh applications and migration of applicants from previous rounds to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles has been extended up to 28",
+     "lead": "Ministry of Textiles Government extends deadline for submission of fresh applications under PLI Scheme for Textiles till 28th February, 2027 Posted On: 30 DEC 2026 1:19PM by PIB Delhi The deadline for submission of fresh applications and migration of applicants from previous rounds to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles has been extended up to 28th February, 2027. The extension aims to facilitate ...",
+     "image": null,
+     "why": [
+      "Subsidy or incentive",
+      "Rule change"
+     ],
+     "tags": [
+      "Industry & Manufacturing"
+     ]
+    },
     {
      "desk": "Policy",
      "score": 10,
@@ -128,33 +148,12 @@
      "tags": [
       "Banking & Rates"
      ]
-    },
-    {
-     "desk": "Policy",
-     "score": 9,
-     "priority": 69,
-     "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
-     "date": "2026-12-29",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "The Reserve Bank had issued the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Directions, 2025 (hereafter referred as the ‘Master Directions’), on November 28, 2025 (updated as on April 15, 2026), which inter alia prescribes regulations on opening and closure of branches of Non-Banking Financial Companies (NBFCs). The Reserve Bank has today published the draft Reserve Bank of India (Non-Banking ...",
-     "image": null,
-     "why": [
-      "Regulator rulebook change",
-      "Rule change",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 1,
+   "new_today": 4,
    "items": [
     {
      "desk": "Startups",
@@ -242,7 +241,7 @@
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 5,
+   "new_today": 7,
    "items": [
     {
      "desk": "Immigration",
@@ -309,14 +308,14 @@
      "desk": "Immigration",
      "score": 5,
      "priority": 56,
-     "title": "Japan Spouse Visa Delays Keep Binational Couples Apart for Months",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTm5UVkh4MjlfV3dzd044TDdyeUFKQWlieFBQQnRac0duWmNoOUdwOFNaMjNVTFRjLWgzTUxERXc4UTBHR2VEUTNOcnNWbVlPbzFNTTB2U0dEdGwzVjJBeXduY1dBU2hyUlhPOG5hNFdrVHViZXk2bTBRbUl5eWF5dEpfc002SEhiZGN1NUQwbEpiTTE4M1dENmJvb1NrR28?oc=5",
+     "title": "For foreign residents, 2026 was marked by Japan’s sweeping immigration changes",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDJLU19ZdkEyOF9IeHZ6cm9CblU0eTBhS1dETW02ZnJ0Y1NvVENKV0c3YWpxN195UXRSV095R2l2SmFmWC1NcHd2Z1NrWEJhNGVlWjJfZzVySFZUcmphdjRWaHREYzRZa3dkLTNYTU5IdnBySVZjRjRMZGxGZDdUX1BTV2xjV015M0pEM2pNczJVVW9RWW1QMThXQWpYWUhELVE?oc=5",
      "date": "2026-12-31",
-     "source": "Seoul Economic Daily",
+     "source": "The Japan Times",
      "label": "Japan",
-     "snippet": "Spouse visas approved in Japan in October took an average of 121.7 days, 1.7 times the pre-pandemic level, leaving binational couples apart for months.",
-     "lead": "Published 2026.12.31. 11:25:44 | By Hyun Su-a sunshine@sedaily.com | Summary | Save A A A Binational couples in Japan are facing growing hardship as spouse visa screening drags on, forcing many to live apart. Applications have surged ahead of tighter permanent residency requirements, backing up spouse visa reviews handled by the same authority. Spouse visas approved in October took an average of 121.7 days to process, according to ...",
-     "image": "https://wimg.sedaily.com/news/cms/2026/12/31/news-p.v1.20261231.b45788d6a3174a48831ed37540680746_P1.jpg",
+     "snippet": "A barrage of amendments to immigration rules left some foreign residents feeling weary. More change is on the way in 2027.",
+     "lead": "",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581913.jpg?v=3.1",
      "why": [
       "Announces a change"
      ],
@@ -808,20 +807,20 @@
    "desk": "Policy",
    "score": 10,
    "priority": 77,
-   "title": "Government extends deadline for submission of fresh applications under PLI Scheme for Textiles till 28th February, 2027",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356904",
-   "date": "2026-12-30",
-   "source": "PIB",
-   "label": "Industry & Manufacturing",
-   "snippet": "The deadline for submission of fresh applications and migration of applicants from previous rounds to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles has been extended up to 28",
-   "lead": "Ministry of Textiles Government extends deadline for submission of fresh applications under PLI Scheme for Textiles till 28th February, 2027 Posted On: 30 DEC 2026 1:19PM by PIB Delhi The deadline for submission of fresh applications and migration of applicants from previous rounds to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles has been extended up to 28th February, 2027. The extension aims to facilitate ...",
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 31, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290",
+   "date": "2026-12-31",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Thursday, December 31, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
    "image": null,
    "why": [
-    "Subsidy or incentive",
-    "Rule change"
+    "Rates and liquidity",
+    "Regulator: RBI"
    ],
    "tags": [
-    "Industry & Manufacturing"
+    "Banking & Rates"
    ],
    "rank": 18,
    "must_read": false
