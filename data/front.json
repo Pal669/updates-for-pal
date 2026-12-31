@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-31",
- "built": "2026-12-31 23:39 IST",
+ "edition": "2027-01-01",
+ "built": "2027-01-01 03:48 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,15 +12,15 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25310.0,
-   "change_pct": 0.92,
+   "value": 25079.0,
+   "change_pct": -0.78,
    "asof": "31 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 82115.0,
-   "change_pct": 0.7,
+   "value": 81546.0,
+   "change_pct": -0.77,
    "asof": "31 Dec 15:42 IST"
   },
   {
@@ -33,85 +33,45 @@
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 5.19,
-   "change_pct": 2.63,
-   "asof": "31 Dec 23:24 IST"
+   "value": 5.2,
+   "change_pct": 2.85,
+   "asof": "01 Jan 01:29 IST"
   }
  ],
  "features": {
   "startup_file": {
-   "company": "Aakash Educational Services",
-   "tagline": "Test-prep coaching chain owned by BYJU'S parent",
-   "what": "Gurugram-based test-prep brand for engineering and medical entrance exams, owned by BYJU'S parent Think & Learn since its 2021 acquisition.",
+   "company": "Curefoods and Rebel Foods",
+   "tagline": "Cloud-kitchen and restaurant-brand operators",
+   "what": "Curefoods runs brands such as EatFit, Nomad Pizza, Sharief Bhai Biryani, CakeZone, Frozen Bottle and Krispy Kreme (India rights acquired last year), with 500+ kitchens in 70 cities. Rebel Foods runs Faasos, Behrouz Biryani, Oven Story, Sweet Truth and 20+ other brands across 10 countries.",
    "how": [
-    "Coaching fees: Rs 1,956.2 Cr of Rs 2,040.5 Cr operating revenue in FY26 (about 96%, computed).",
-    "Franchisee revenue: Rs 84.4 Cr, up 4% (about 4%, computed)."
+    "Both report 'operating revenue' from operating cloud kitchens and restaurant chains, i.e. selling food under their own brands.",
+    "The article gives no split between delivery, dine-in or other channels."
    ],
-   "watch": "The smaller loss came from one-off accounting gains, not from the business growing: revenue is flat. Ownership is entangled in the BYJU'S group's disputes: Byju Raveendran proposed relinquishing his claimed interest in 17.89 Mn Aakash shares to settle Qatar Holding's arbitration claim of over $235 Mn; lenders (Global TLB lenders via GLAS Trust) are reportedly in advanced talks for a 30% stake valuing Aakash at about $2 Bn.",
-   "sector": "Edtech & Skills",
+   "watch": "Growth is above 20% but both still lose money. Rebel is narrowing losses; Curefoods' loss grew in absolute terms.",
+   "sector": "Commerce & D2C",
    "region": "India",
-   "url": "https://inc42.com/buzz/aakash-trims-fy26-loss-by-16-to-%e2%82%b9186-5-cr-top-line-flat-at-%e2%82%b92040-cr/"
+   "url": "https://economictimes.indiatimes.com/tech/technology/curefoods-revenue-grows-23-yoy-rebel-foods-revenue-up-20/articleshow/134338278.cms"
   },
   "country": {
-   "id": "sweden",
-   "name": "Sweden",
+   "id": "denmark",
+   "name": "Denmark",
    "trend": "Tightening",
-   "pr": "Work-based PR after 4 years (44 months), with net income of at least SEK 29,680 a month for the previous 12 months.",
-   "citizenship": "Since 6 June 2026: 8 years of residence, higher income test, and mandatory Swedish language and civics tests (first sitting August 2026). Adult fee rose from SEK 1,500 to SEK 2,900.",
-   "pro": "PR in 4 years.",
-   "con": "Citizenship clock stretched to 8 years with a language test.",
-   "watch": "Further income thresholds"
+   "pr": "8 years of legal residence in general; reducible to 4 years if you pass the Danish PD3 test, work full-time, are self-sufficient and meet active-citizenship conditions.",
+   "citizenship": "Granted by an Act of the Danish Parliament after conditions are met; the exact timeline was not verified this session. Denmark allows dual citizenship (general knowledge).",
+   "pro": "High pay and strong work-life balance (general knowledge).",
+   "con": "One of the strictest immigration regimes in Europe (general knowledge).",
+   "watch": "Annual indexation of pay limits"
   }
  },
  "desks": {
   "Policy": {
    "total": 656,
-   "new_today": 12,
+   "new_today": 0,
    "items": [
     {
      "desk": "Policy",
-     "score": 10,
-     "priority": 77,
-     "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 31, 2026",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290",
-     "date": "2026-12-31",
-     "source": "RBI",
-     "label": "Banking & Rates",
-     "snippet": "Press Releases - Reserve Bank of India",
-     "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Thursday, December 31, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
-     "image": null,
-     "why": [
-      "Rates and liquidity",
-      "Regulator: RBI"
-     ],
-     "tags": [
-      "Banking & Rates"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 10,
-     "priority": 77,
-     "title": "Government extends deadline for submission of fresh applications under PLI Scheme for Textiles till 28th February, 2027",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356904",
-     "date": "2026-12-30",
-     "source": "PIB",
-     "label": "Industry & Manufacturing",
-     "snippet": "The deadline for submission of fresh applications and migration of applicants from previous rounds to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles has been extended up to 28",
-     "lead": "Ministry of Textiles Government extends deadline for submission of fresh applications under PLI Scheme for Textiles till 28th February, 2027 Posted On: 30 DEC 2026 1:19PM by PIB Delhi The deadline for submission of fresh applications and migration of applicants from previous rounds to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles has been extended up to 28th February, 2027. The extension aims to facilitate ...",
-     "image": null,
-     "why": [
-      "Subsidy or incentive",
-      "Rule change"
-     ],
-     "tags": [
-      "Industry & Manufacturing"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 10,
-     "priority": 77,
+     "score": 9,
+     "priority": 75,
      "title": "PLI-Auto and PM E-DRIVE Schemes Boost Tamil Nadus Electric Mobility and Advanced Automotive Manufacturing Ecosystem; 2.71 Lakh EVs Incentivised and 498 Public Charging Stations Approved",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356565",
      "date": "2026-12-29",
@@ -130,8 +90,8 @@
     },
     {
      "desk": "Policy",
-     "score": 10,
-     "priority": 77,
+     "score": 9,
+     "priority": 75,
      "title": "Governments ₹18,100 Crore PLI Scheme for ACC Battery Storage Strengthens Indias Domestic Battery Manufacturing Ecosystem, Generates 1,371 Direct Jobs and Attracts ₹5,491 Crore Investment",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356557",
      "date": "2026-12-29",
@@ -147,37 +107,57 @@
      "tags": [
       "Industry & Manufacturing"
      ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 67,
+     "title": "PLI Schemes Drive Seven-Fold Growth in Electronics Production and 11-Fold Rise in Exports Over the Last Decade",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357695",
+     "date": "2026-12-31",
+     "source": "PIB",
+     "label": "Tax, Duties & Trade",
+     "snippet": "Driven by the Hon’ble Prime Minister’s vision of Make in India and Atmanirbhar Bharat, Government of India has taken several policy initiatives to promote domestic manufacturing, attract investments a",
+     "lead": "Ministry of Electronics & IT PLI Schemes Drive Seven-Fold Growth in Electronics Production and 11-Fold Rise in Exports Over the Last Decade India’s Electronics Manufacturing Sector Supports 25 Lakh Jobs; Government Strengthens Domestic Production Through PLI and ECMS Initiatives Posted On: 31 DEC 2026 4:02PM by PIB Delhi Driven by the Hon’ble Prime Minister’s vision of Make in India and Atmanirbhar Bharat, Government of India has taken ...",
+     "image": null,
+     "why": [
+      "Subsidy or incentive"
+     ],
+     "tags": [
+      "Tax, Duties & Trade"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 67,
+     "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
+     "date": "2026-12-29",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Notifications - Reserve Bank of India",
+     "lead": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued ...",
+     "image": null,
+     "why": [
+      "Regulator rulebook change",
+      "Rule change",
+      "Regulator: RBI"
+     ],
+     "tags": [
+      "Banking & Rates"
+     ]
     }
    ]
   },
   "Startups": {
    "total": 1500,
-   "new_today": 17,
+   "new_today": 0,
    "items": [
     {
      "desk": "Startups",
      "score": 10,
-     "priority": 77,
-     "title": "Startup rally: India’s new-age firms top $200 billion in market value; IPOs widen investor exit routes",
-     "url": "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms",
-     "date": "2026-12-28",
-     "source": "ET Startups",
-     "label": "India · Other",
-     "snippet": "India’s 50 largest listed new-age companies had a combined market capitalisation of $202.1 billion on December 23, with Eternal leading the group. The six biggest firms accounted for nearly 54% of the total. Since 2021, the index has gained 177%; Ather climbed, while Swiggy and Ola remained below their IPO prices. Share sales recycle capi",
-     "lead": "",
-     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-146788,resizemode-75,msid-137087690/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation.jpg",
-     "why": [
-      "IPO & Listing",
-      "Very large figure in headline (about $200,000M: round or valuation)"
-     ],
-     "tags": [
-      "IPO & Listing"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 10,
-     "priority": 77,
+     "priority": 83,
      "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
      "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
      "date": "2026-12-25",
@@ -198,7 +178,48 @@
     {
      "desk": "Startups",
      "score": 9,
-     "priority": 69,
+     "priority": 75,
+     "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
+     "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
+     "date": "2026-12-30",
+     "source": "Inc42",
+     "label": "India · Other",
+     "snippet": "The company plans to use ₹200.7 Cr from the fresh issue to repay or prepay borrowings",
+     "lead": "MoveInSync has filed IPO papers for a ₹320 Cr fresh issue and an OFS of 2.86 Cr shares Debt repayment will absorb nearly 63% of the fresh issue, leaving a smaller share for acquisitions and other corporate needs Nexus, Inventus, Bessemer, Saama, and Qualcomm are among the investors selling shares through the IPO",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-15.png",
+     "why": [
+      "IPO & Listing",
+      "Sizeable deal (about $34M)"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 9,
+     "priority": 75,
+     "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
+     "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
+     "date": "2026-12-26",
+     "source": "ET Startups",
+     "label": "Global · Fintech",
+     "snippet": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President Donald Trump’s AI infrastructure agenda. A crucial credit backstop of as much as $105 billion from N",
+     "lead": "",
+     "image": "https://img.etimg.com/photo/42031747.cms",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $500,000M: round or valuation)"
+     ],
+     "tags": [
+      "IPO & Listing",
+      "Fintech"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 8,
+     "priority": 67,
      "title": "End Of The Road For Minus Zero, FarEye Files DRHP & More",
      "url": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/",
      "date": "2026-12-30",
@@ -214,37 +235,17 @@
      "tags": [
       "IPO & Listing"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 9,
-     "priority": 69,
-     "title": "Policies put electronics sector in top gear in 2026, exports to cross $60B by end of FY27",
-     "url": "https://yourstory.com/2026/12/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60b-by-end-of-fy27",
-     "date": "2026-12-29",
-     "source": "YourStory",
-     "label": "India · Other",
-     "snippet": "While smartphones continue to be the poster boy of electronics production in India, the rest of the segment is also catching up fast.",
-     "lead": "Policies put electronics sector in top gear in 2026, exports to cross $60B by end of FY27 While smartphones continue to be the poster boy of electronics production in India, the rest of the segment is also catching up fast. Press Trust of India 11383 Stories Tuesday December 29, 2026 , 6 min Read The Indian electronics sector shifted gears in 2026 from assembly to value-driven manufacturing, with stronger government support, and is ...",
-     "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Imagebvlx-1798525920662.jpg",
-     "why": [
-      "Financials",
-      "Very large figure in headline (about $60,000M: round or valuation)"
-     ],
-     "tags": [
-      "Financials"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 16,
+   "new_today": 2,
    "items": [
     {
      "desk": "Immigration",
-     "score": 6,
-     "priority": 67,
+     "score": 5,
+     "priority": 56,
      "title": "2025 quota winner faces NZ Immigration rejection",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vT05zTHNFTl9sMU8tOXc1Z2ZEZWJGa0lQVHBieVIzWWhTMEl5cDE4YW5oak1MQVRzb3JKZFZ4UlZyX2RGOU5PLUFXcUlRN3ZGbjlsYkFGdGx0OHBYZkFv?oc=5",
      "date": "2026-12-31",
@@ -263,8 +264,8 @@
     },
     {
      "desk": "Immigration",
-     "score": 6,
-     "priority": 67,
+     "score": 5,
+     "priority": 56,
      "title": "Financial evidence for Student and Child Student visa applicants",
      "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
      "date": "2026-12-30",
@@ -283,8 +284,8 @@
     },
     {
      "desk": "Immigration",
-     "score": 6,
-     "priority": 67,
+     "score": 5,
+     "priority": 56,
      "title": "Passport checks and visa rules top Norwegian outlet’s Thailand coverage",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeDk5R2Z4TDd1cURESnFtM0ZEeWZudGZBb20yWFR1Z3Q2c3ExZWN0T3M3SmpXVHczZnRCNmFNbVptaGlFTVdnWG1oYjdkNzU1MlU1b0xEY2pFOXpHdWZ0VnRXcHA2aS1YVnRqZldWX0JKWm1DSGhDQXB5NTJuT3J5bUstLUtTTXRMTjJaY296dXpoLWNUQlFGOA?oc=5",
      "date": "2026-12-30",
@@ -303,8 +304,8 @@
     },
     {
      "desk": "Immigration",
-     "score": 6,
-     "priority": 67,
+     "score": 5,
+     "priority": 56,
      "title": "South Korea plans to cut foreign graduates’ job-search visa to two years if their Korean falls short",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQldKR3dQOHlLYWFMZlVmcTFkaW1GUUQyMF9HbDJ2U18xTldfajdLb3Yxekx0a0l1bTdxcmFLR3V6Y0lrZGQ4Vy11TVp1YWZ6LXRXazRjbXVHQjEwMWNrXzZrT0lBakxYdG1IUFNXNzRBZ3BOMUM4dDdiaVJhbVhBR2FxclU?oc=5",
      "date": "2026-12-30",
@@ -325,86 +326,88 @@
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 23,
+   "new_today": 12,
    "items": [
     {
      "desk": "Advisory",
-     "score": 9,
-     "priority": 75,
-     "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-     "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-     "date": "2026-12-31",
-     "source": "CNBC",
-     "label": "Global",
-     "snippet": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-     "lead": "Livestream Menu Make It select USA INTL Livestream Search quotes, news & videos Livestream Watchlist SIGN IN Create free account Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Federal Reserve officials at their last meeting voiced concern over the persistence of inflation and indicated additional interest rate hikes will be needed, with some suggesting more aggressive action could ...",
-     "image": "https://image.cnbcfm.com/api/v1/image/108567671-1796847003198-gettyimages-2308477161-AFP_E2239B4.jpeg?v=1796847026&w=1920&h=1080",
-     "why": [
-      "Interest-rate decision",
-      "Global macro driver"
-     ],
-     "tags": [
-      "Global"
-     ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 9,
-     "priority": 75,
-     "title": "RBI flags AI debt, cyber threats, gold loan stress as ‘financial stability risks’",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaVhCRlBwaDVrdUFiTVpLa2wyTDg0TW9JU3NZMndPYmZSWG1MQmszNElHOGl5VnViazN3djVhZmJVOHBINXJfZGpXUUdVSzgtWmw5WldyMnF6Z3Aybm01STZsZGxUczk4ZXA2QTZNYmtwWHpQMHNrY05wUUw0eUZnWVF3VmJlX1BwcFlZOTJtYjhoZzVoUFJHQl9COXR2WGd4Yk1DOU5HVGd2TGR3cy1QR0pSWWlscG0ybWl1QVNZZknSAcYBQVVfeXFMTjBOcTFqOVI1YUhUVWd6TE1xbXZmLU5pZlA1c2NmZ2VmaVdPRHJTRHYtYk5uRm1qYVdGSWNMSmdwMzRIS3lLN0hMSXNkYVcwX3NGQ1VjMndDTDFHLUVrTkpSTndNUVJwS1lvUG1ZOWZrQmhIWlJBQ3preHBkWEJFV0ZKN2dwaHhBa3hiMmdSQzhxc2cyZWw3elNNRlRwbUdzX3lYcWRlVE5pU2pjVjczaGU4ODAzRlp5NWhuZ1RDVUhoZVdqMm13?oc=5",
-     "date": "2026-12-31",
-     "source": "MillenniumPost",
-     "label": "Gold & Silver",
-     "snippet": "Mumbai: The Reserve Bank of India (RBI) has flagged growing financial stability risks arising from debt-funded investments in artificial intelligence (AI) infrastructure, rising cyber threats and...",
-     "lead": "Mumbai: The Reserve Bank of India (RBI) has flagged growing financial stability risks arising from debt-funded investments in artificial intelligence (AI) infrastructure, rising cyber threats and emerging stress in gold loan portfolios of non-banking financial companies (NBFCs), while maintaining that the Indian financial system remains resilient to external shocks. In its half-yearly Financial Stability Report (FSR) released on ...",
-     "image": "https://www.millenniumpost.in/h-upload/2026/12/30/1075187-rbi.jpg",
+     "score": 11,
+     "priority": 92,
+     "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
+     "date": "2026-12-29",
+     "source": "RBI",
+     "label": "Regulatory",
+     "snippet": "Notifications - Reserve Bank of India",
+     "lead": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued ...",
+     "image": null,
      "why": [
       "Regulator: SEBI or RBI",
-      "Precious metals"
+      "Official notice",
+      "Also covered by 3 other outlet(s)"
      ],
      "tags": [
-      "Gold & Silver"
+      "Regulatory"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 10,
+     "priority": 83,
+     "title": "SEBI's big mutual fund changes in 2026: New rules on costs, schemes and investor protection; what could change in 2027?",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZy1KbHNkR0FIMG9DazBTWGJ0YWNFSDE0Y1pQNGx3SHNKUFVhdVotYWJrQTZFc2U4SGxVTnliSk4wWUEtSXRRQ0hCZV9pYTFiSWQ5YlpIZ0kybG9TTENEOEhZT3VCV242TDZkSnlocXFKZ1VWNG1GLVprOFdiMHlnbWJJTUtiVTgzTzg4VTJJYnViRnotOXhrbDRUZVdlUXFxR0xkQ3pMU3VhM3FEQ1l1ZjJHNTVaWm4xUVNUWi1lMG5FOXlDenpMeV9hR0ZYdzRrTFdNY1RBZ3JoTVlualJLLVRXMW5jOEZQVzZzT1lvQlM?oc=5",
+     "date": "2026-12-30",
+     "source": "Cafemutual",
+     "label": "Mutual Funds",
+     "snippet": "Mutual Funds - Cafemutual is a complete guide on mutual fund business giving you all the mutual fund news, mutual fund analysis in India. At Cafemutual you will get mutual fund news with a focus on mutual fund advisors, mutual fund distributors and IFAs.",
+     "lead": "While several changes have already taken effect, others are scheduled for implementation in 2027. Here are ten major mutual fund regulatory changes announced this year.",
+     "image": "https://cafemutual.com/img/og-image.JPG",
+     "why": [
+      "Regulator: SEBI or RBI",
+      "Rule or framework change",
+      "Also covered by 2 other outlet(s)"
+     ],
+     "tags": [
+      "Mutual Funds"
      ]
     },
     {
      "desk": "Advisory",
      "score": 9,
      "priority": 75,
-     "title": "Sebi issues additional advertisement norms for online bond platforms; mandates risk disclosures",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTGMxQno1RGc4NjJWaVIzNEZNQTM5ZVpJbG8wMXNWbHNZSlZnRXp0d2RrZW0wNkE5QUpBLTJsVF9xSUZhSE12VnRhSHRTMExBYktBM0tXd0tOX3RmQXlzTGZ4NTVlVE8wOEdNRnBEWlFiZ2hBMmpWT0txMGVLSlludXM0VnZwaTEzcjNDUzlSSVg3c3Y0TTN5akdhSXlWZ0U4TjJnVUpkMWoyZU94S2lReDBBa3dneExSRTJVMklEX2FEZGVxZ3IybFhIZldRUGRndkp5dVZEMjBwTFZoM0pKVW5SdFBIVmtvVWE0OWVsUUhmMV9RLWfSAfsBQVVfeXFMTUJnQVpnWXBuVzhhVWxzSzl1S0d2b1pJRS1GeTZsYUlNVVhCOXVnYVAxYkZuWHhpUzZJR3ZWYW5zOHRiVktFM00xTk5FSm5YS1RJSDk3N1l3dGNGejlsa2pjdk5kQmkzYVRpLWlZQ1I4bDBWTE1pVFVXYktkMWJDaTRxMU54RlJZelRJZWhYMnpvUzh2bEJZV0lQTEJIbUV0SFVYZmc2UUYtb0lyOEpjY0VBek1UNlFyWHZ1S25jRWNDNWhDX3I0ME5KNndyakZWU2I3bElYeEljTXFtcjJnZUFPOVpsOWM4QVQ1MmNJS0Z3Yjd6VG9LNnB1Qjg?oc=5",
-     "date": "2026-12-30",
-     "source": "ETLegalWorld",
-     "label": "Debt & Bonds",
-     "snippet": "The additional requirements will be applicable from April 8, 2027, Sebi said in its circular.",
+     "title": "SEBI Tightens AIF Rules: What changes for investors and fund managers?",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUxSUGFLd09ucTBqQTVFMHRNRlZsS1M0a0dMNWtubnpXYVBZejVRTXg0c0VCaGNJdjBac0VfeGxoLWluZEtSWVBtYVozZUFjVmpIQ1djbzBqWkpwMGJDZGVicDl1QlZVLU5XYnZMaXBDdHVpajdxLUx2clBXeDVFX3dGNF9GM0R1OGJLXy1rZ00xaEU0R1VSVnZOM01keFhjckVaeElWZjB0V0pIeEgtOQ?oc=5",
+     "date": "2026-12-31",
+     "source": "Zee Business",
+     "label": "AIF",
+     "snippet": "",
      "lead": "",
-     "image": "https://etimg.etb2bimg.com/thumb/msid-137150931,imgsize-49164,width-1200,height=627,overlay-etlegal,resizemode-75/regulators/sebi-issues-additional-advertisement-norms-for-online-bond-platforms-mandates-risk-disclosures.jpg",
+     "image": null,
      "why": [
-      "Regulator: SEBI or RBI",
-      "Rule or framework change"
+      "AIF news",
+      "Regulator: SEBI or RBI"
      ],
      "tags": [
-      "Debt & Bonds"
+      "AIF"
      ]
     },
     {
      "desk": "Advisory",
      "score": 9,
      "priority": 75,
-     "title": "SEBI Circular No. HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 - Advertisement code for online bond platforms",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNWZ5T3FfazNOcHpiUEtqcVJWeWpvWVZwMTliUnNmcjdFLThWSXdSUnA2dnlrTVFEZkxPMUo5QThLUUQyMy12STVES2NuSlRrQUZvZmJOQmVYQkxuY2FjeTVwTmNMcUVoWmZCdDY3QXZoX19yQWROZFVNeDNuWXluYUprSnBCY0lNWTF6Wk9lLWdVbktUWjBOajZiZ3d0d2czYVNDX19Kek9vbGdOVEVDWWJ2MmduYjJSVVNjOE5OdnZtM2hCQ2YtMDdBRUhvZ1lEbHgwSk9UVEE0eFdaNG5mX29WaGFVYWJVNVZr?oc=5",
-     "date": "2026-12-30",
-     "source": "CAclubindia",
-     "label": "Debt & Bonds",
-     "snippet": "SEBI introduces a new Advertisement Code for Online Bond Platform Providers (OBPPs) from April 8, 2027. Enhance transparency and investor protection. Learn more!",
-     "lead": "To All Entities operating as Online Bond Platform Providers (OBPPs) All recognised Stock Exchanges All Stock Brokers Finance news reporter covering taxation, GST, income tax, business compliance, and economy updates. I simplify complex financial topics into easy-to-understand articles for professionals, taxpayers, and business owners on leading finance and tax platforms. Global customers rely Bloomberg Sources to deliver accurate, ...",
-     "image": "https://www.caclubindia.com/img/preview/notice_circulars/7.jpg?imgver=11873",
+     "title": "SEBI Portfolio Managers Regulations, 2026: Investor protection for high-net-worth clients versus the cost of compliance for smaller managers.",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbVdITHFIY3BfUnpTd0ZNWGhwZG5wUmJzOXZPWjNCS3ZIQ1RwanlVLWZySlpJVlRTTnhtSDg2QXVwTEEzdVN4QVE0a2RKcFdYakQ2d0JCZkRvZHo2dXA5UVMzX3Jub1Y4UXM1enZjazh3TVp6ZlNVU0ViQUl3ZUc3bUoxN2pCWDBZTzUxcXpqd2stcDA?oc=5",
+     "date": "2026-12-31",
+     "source": "IMPRI Impact and Policy Research Institute",
+     "label": "PMS",
+     "snippet": "",
+     "lead": "",
+     "image": null,
      "why": [
-      "Regulator: SEBI or RBI",
-      "Rule or framework change"
+      "PMS news",
+      "Regulator: SEBI or RBI"
      ],
      "tags": [
-      "Debt & Bonds"
+      "PMS"
      ]
     }
    ]
@@ -413,7 +416,7 @@
  "items": [
   {
    "desk": "Policy",
-   "score": 13,
+   "score": 12,
    "priority": 100,
    "title": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
    "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
@@ -436,7 +439,7 @@
   },
   {
    "desk": "Policy",
-   "score": 13,
+   "score": 12,
    "priority": 100,
    "title": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
    "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
@@ -458,8 +461,79 @@
    "must_read": true
   },
   {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 100,
+   "title": "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNay1SOENQQUI4NmVtSTAzY1QySEtpdzN1VUhhME1STnF4QU4tOE1kYU0tSnQxN2RUVlJveURkR28xalF4WUFXVXpzWkwzY3BiNDk2SVBpTWRGRmJ4cHo1ZVlxVEloWjVtZ1FDY0pDdjh1SkVNaWpialQzbGxIQzhaUmwwbVpRcUN2SDRoM3doX0lRTEhBMzBVYkJhQ3VDVmNocGRIR09SQjZDcDFacVNKQ29lOGZQQkZ6NEVmLTRNSjRubHhSZEJxSjhwS3lhMDI3dW1xaEZNRlRsT1pLWGZsN19rT0dONjhIWHFkdlR1cEg3UnktN0ZnQ9IB_gFBVV95cUxQMkl4MW85NEJFMG1VTklGTllTUlpmRFU3NEhNeGVGd0RReHkwaTlGbGtHekFGSDhqOXpZVktWbFBFcTBseXh2YnpXeVBTNE9ac0RJWW0zTzk4RzRrMWUyLWlYcXc3WDR1UW5hajc4WmZMM0QyOW5VZDhSTVBOd3RBenI0OWhvcWNqbnNvNHBwcHRXM3ZLUTZtWmw4VFhKR2pnMFhwNWVVTUk0T051SnhGdl82eGJfaEJ0RFFheWc3Wmh6TFZqZGRXSXZOdnY0ZkxuWDh4R0M5cllnNE1YWG1NNWNkWlZ4MkZrbTEwQ01SdktHNjVUd0l2VW9VZ3FSZw?oc=5",
+   "date": "2026-12-31",
+   "source": "ETLegalWorld",
+   "label": "Gold & Silver",
+   "snippet": "The Securities and Exchange Board of India (SEBI) has notified revised governance norms for depositories, capping the tenure of managing directors at eight years in a single institution, along with stricter rules for the physical storage of gold and silver held by mutual fund exchange-traded funds (ETFs).",
+   "lead": "\";inherits:false;initial-value:100%}@property --tw-inset-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000}@property --tw-inset-shadow-color{syntax:\"*\";inherits:false}@property --tw-inset-shadow-alpha{syntax:\" \";inherits:false;initial-value:100%}@property --tw-ring-color{syntax:\"*\";inherits:false}@property --tw-ring-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000}@property ...",
+   "image": "https://etimg.etb2bimg.com/thumb/msid-137207672,imgsize-49164,width-1200,height=627,overlay-etlegal,resizemode-75/regulators/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms.jpg",
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Rule or framework change",
+    "Precious metals",
+    "Also covered by 2 other outlet(s)"
+   ],
+   "tags": [
+    "Gold & Silver"
+   ],
+   "rank": 3,
+   "must_read": true
+  },
+  {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 100,
+   "title": "Indian Bond Market Outlook 2027: Will RBI Rate Hikes Push 10-Year Yield Beyond 7.5%?",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWk2UU1NbGVUX29nVFBPNmVkM3g1SGZxTE9XWTg3eXFGTmFyYjRCU3pFSFlCelplTndQXzVOaWMybjUzZFNLYTFIZEJHLTllam1DbEtBM0sxVHZCWE0xbC04S0pPcXpvakZPb2tIcTF2ZFk1Nnp3Q2FnM2hZVkZuSXFsRzVXVjhZZVFGOWhYUWxfWkJLSVhLODRRLXRvRmctY2pxUVJGOUxMTmMyZDNPZFZuY3VlbFJSMmgzRlJHTnRrWUHSAcsBQVVfeXFMUEZraDBZU0hEbUpjV3MzcmF4QzdSckdSMHVBWEp1aEJ4QkcwWGVUVzJmUDlHRHJtRWVsbHZWRDdMaE1RN0ljUk5iUlA1YjRTNkZjVDY5TUl6RVd3WUs1eFkydmd1c3lkSmFtSkpYSDFDS0IzMmFlRW9WYzNrUmFQQzBObUQ3STR5b1dEb2MxUEd2cVpvckpma2Z5aS1Sd2RaNFFIU0ZULUlwSHo1dGhWaWlRSDA3WUdxNkgxQ2p0WGs3WXNub0RsYjh1ZFE?oc=5",
+   "date": "2026-12-31",
+   "source": "NDTV Profit",
+   "label": "Debt & Bonds",
+   "snippet": "",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Interest-rate decision",
+    "Government bond yields"
+   ],
+   "tags": [
+    "Debt & Bonds"
+   ],
+   "rank": 4,
+   "must_read": true
+  },
+  {
+   "desk": "Advisory",
+   "score": 12,
+   "priority": 100,
+   "title": "SEBI tightens governance rules for AIFs, stock exchanges; raises investor approval threshold to 75%",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTVd6OGlKOFl1aXBRaXgyZENRT1FaUEVCQ0U0SzNMQ2pqY2RqS1hpT2h1OHZpYXp4Y3ZwemxwYWttVnJfVjdBUlpaR292MTRFTUNiVFRvVDIxbkRhTl9CaldYZjJVMlBxcmx2dnhuX0M1RDNnZFhaMVp1OTB5SFZHbnVVaC1WaTRMLTZQNnR0ekpZUnNQeGoyOW9pWHlaS25fYTRnWkhucV9ZdFFkSlV3R1htdGd3U0lrMktSTEtCUVplVDIzNEphVlRHV2ZwdURqWm1fZk1WUWhvQUd6RTN0SG9EMXNHQjlGQ2l1S1dFQnJnMlV0SzlRWWMtOVJlT0V6eEQwTWE2YkloMVnSAZACQVVfeXFMTUNaUDNpdmNqVHJ6djBNOHFfWlhoakZOWEMzOEtMd0Z5b0t6eEJUX0dFMGxPLWdWWHF2NXhlTWtEVy1MOGZiOHQ2ZkgxbWlWbVRkR2luaFlaZE5razlxYkFSLU9Vb1dMNW5UQ1hXTEs0OFpYenZjZ014S2dKbXRVbDN0djZsZmtLMFFFRmJ5aE8xczFwMGZOM29wekdBOTFodGc2UjFleGZ3b09OUmNkcEFaazdzcUFwWGk3R0RGLUgwSjZ4aEVEb1FuVG9PdUdZa3lBWmFSOUlhOU1xTjU1allUS2l4WGNsT2wycEdqUDk2RnNsWnJ6MFZWMEhua3hhYXBlWDlVZjB0OE80RXZ5aFc?oc=5",
+   "date": "2026-12-31",
+   "source": "cfo.economictimes.indiatimes.com",
+   "label": "AIF",
+   "snippet": "The Securities and Exchange Board of India (SEBI) has tightened governance requirements for alternative investment funds (AIFs), stock exchanges and clearing corporations, raising the investor approval threshold for key fund decisions to 75 per cent and setting clearer limits on the tenure of senior officials at market institutions.",
+   "lead": "",
+   "image": "https://etimg.etb2bimg.com/thumb/msid-137195781,imgsize-49164,width-1200,height=627,overlay-etcfo,resizemode-75/governance-risk-compliance/sebi-tightens-governance-rules-for-aifs-stock-exchanges-raises-investor-approval-threshold-to-75.jpg",
+   "why": [
+    "AIF news",
+    "Regulator: SEBI or RBI",
+    "New product or fund",
+    "Also covered by 2 other outlet(s)"
+   ],
+   "tags": [
+    "AIF"
+   ],
+   "rank": 5,
+   "must_read": true
+  },
+  {
    "desk": "Startups",
-   "score": 13,
+   "score": 12,
    "priority": 100,
    "title": "Can Battery Smart’s ₹1,650 Cr IPO Clear The Path To Profits?",
    "url": "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/",
@@ -478,105 +552,35 @@
     "IPO & Listing",
     "Mobility & EV"
    ],
-   "rank": 3,
-   "must_read": true
-  },
-  {
-   "desk": "Advisory",
-   "score": 12,
-   "priority": 100,
-   "title": "Reserve Bank of India (Digital Banking Channels Authorisation) Amendment Directions, 2026: issued for 3 bank categories",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
-   "date": "2026-12-29",
-   "source": "RBI",
-   "label": "Regulatory",
-   "snippet": "Notifications - Reserve Bank of India",
-   "lead": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by ...",
-   "image": null,
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Official notice",
-    "Also covered by 3 other outlet(s)"
-   ],
-   "tags": [
-    "Regulatory"
-   ],
-   "rank": 4,
-   "must_read": true
-  },
-  {
-   "desk": "Policy",
-   "score": 13,
-   "priority": 100,
-   "title": "Cabinet approves 6-laning of Hyderabad-Vijayawada Section of NH-65 (total length 226.30 Km) in the States of Telangana & Andhra Pradesh on BOT (Toll) mode with total Capital Cost of Rs.10,287.08 crore",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354579",
-   "date": "2026-12-24",
-   "source": "PIB",
-   "label": "Other Policy",
-   "snippet": "The Cabinet Committee on Economic Affairs (CCEA), chaired by the Prime Minister Shri Narendra Modi, today has approved the 6-laning of the Hyderabad–Vijayawada Section of NH-65 (total length 226.30 Km",
-   "lead": "Cabinet Committee on Economic Affairs (CCEA) Cabinet approves 6-laning of Hyderabad-Vijayawada Section of NH-65 (total length 226.30 Km) in the States of Telangana & Andhra Pradesh on BOT (Toll) mode with total Capital Cost of Rs.10,287.08 crore Posted On: 24 DEC 2026 3:20PM by PIB Delhi The Cabinet Committee on Economic Affairs (CCEA), chaired by the Prime Minister Shri Narendra Modi, today has approved the 6-laning of the ...",
-   "image": null,
-   "why": [
-    "Cabinet decision",
-    "Cabinet",
-    "Large outlay (Rs 10,000 Cr or more)"
-   ],
-   "tags": [
-    "Other Policy"
-   ],
-   "rank": 5,
-   "must_read": true
-  },
-  {
-   "desk": "Policy",
-   "score": 13,
-   "priority": 100,
-   "title": "Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model), increasing the existing network of Indian Railways by about 163 km",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354574",
-   "date": "2026-12-24",
-   "source": "PIB",
-   "label": "Infrastructure & Transport",
-   "snippet": "The Cabinet Committee on Economic Affairs (CCEA), chaired by the Prime Minister Shri Narendra Modi, today has approved 02 (two) new projects of the Ministry of Railways in Odisha with total capital co",
-   "lead": "Cabinet Committee on Economic Affairs (CCEA) Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model), increasing the existing network of Indian Railways by about 163 km The total estimated capital cost of the two projects is Rs. 11,220 crore (approx.) The projects will also generate direct employment for about 55 lakh human-days during construction New lines to ...",
-   "image": null,
-   "why": [
-    "Cabinet decision",
-    "Cabinet",
-    "Large outlay (Rs 10,000 Cr or more)"
-   ],
-   "tags": [
-    "Infrastructure & Transport"
-   ],
    "rank": 6,
    "must_read": false
   },
   {
-   "desk": "Immigration",
-   "score": 9,
-   "priority": 100,
-   "title": "Ordering Quebec vital records for Canadian citizenship by descent? BAnQ now issues authenticated copies, not certified ones",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdHZFRnR4ckRqZTJBZHBfS1JVanUwVDJfLTdXMk5Sa2FuWWJCeU9lTFBZalJTOVotTUpoLWJoeTNBajd3YjFzWEE5X01adWVUdk16TmdnNHpiZGtONlQyaE5uQkU1NGhROUFQcnpteUdjQVRxOFF2NVBqU1F3Y1hXOTNqcmo4U2RpVmlWUHp5djI1YWtMQjhNQ2hDdmRScGxXdkVwVUNnN200RzRDWjFKbU04NllHUU9YZDI3YmtIMmJuMjNOZTViTGZnVGlTU3V4TmRhRk1NZ0lBbE9ldFhGY0ZSdXFjQ3RNMld3bUhZTHZmYTlOQTVrQzhn0gH_AUFVX3lxTFAzMkVfdnpEaE5ObGNRcE9MaEpMcHRyQlZUYkprOFA3OGhFVXRzS3pzdkRBaUVoR2Q1ZXRWT21abm54MDJfR1pYQm5idmZSVzhUUjd1VjZ3Y08tM1dnVW1seldnQ0JzaDBheUwyWGUzMjlkcXJ1eldaVGU0VHNPQUgtTE5QTTI5SU9EVWw1aFJudWVyNkVHUm9UMloxYW5xMjlnYXM5NnIzRkp3N1hHVlc4TkcxcmNNTnV1V1hwOHhKYUdoWDl6Y1lheHVSUVNqc1h5SC1XVXJvd1BoNjk2UDRLUGdYQnZ0elE3cnhFM213NEI2N3RKSUtlb19CSnlUQQ?oc=5",
-   "date": "2026-12-24",
-   "source": "CIC News",
-   "label": "Canada",
-   "snippet": "Quebec’s provincial archives, Bibliothèque et Archives nationales du Québec (BAnQ), no longer issue certified copies of baptism, marriage, and burial records for immigration and citizenship purposes. BAnQ now provides “authenticated copies” instead, using a method adopted in November 2026. It says these copies meet the requirements of Imm",
-   "lead": "Quebec’s provincial archives, Bibliothèque et Archives nationales du Québec (BAnQ), no longer issue certified copies of baptism, marriage, and burial records for immigration and citizenship purposes. BAnQ now provides “authenticated copies” instead, using a method adopted in November 2026. It says these copies meet the requirements of Immigration, Refugees and Citizenship Canada (IRCC). If you’re claiming Canadian citizenship by ...",
-   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/BAnQ_Authenticated_Documents.jpg",
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 92,
+   "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
+   "url": "https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html",
+   "date": "2027-01-01",
+   "source": "Mint",
+   "label": "Gold & Silver",
+   "snippet": "GLOBAL-PRECIOUS:Fed rate hike fears drag gold towards worst annual loss since 2013",
+   "lead": "Fed rate hike fears drag gold towards worst annual loss since 2013 By Anushree Mukherjee Dec 31 (Reuters) - Gold was on track to post its worst annual loss in more than a decade despite gaining on Thursday, as persistent inflation stemming from the Middle East war fuelled expectations of tighter monetary policy, weighing on prospects for a recovery in bullion prices in 2027. Spot gold rose 1.6% to $3,579.68 per ounce by 1:42 p.m. ET ...",
+   "image": null,
    "why": [
-    "Affects citizenship",
-    "Announces a change",
-    "Major story (8 headlines that day)"
+    "Interest-rate decision",
+    "Precious metals",
+    "Global macro driver"
    ],
    "tags": [
-    "Citizenship",
-    "Canada"
+    "Gold & Silver"
    ],
    "rank": 7,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 12,
+   "score": 11,
    "priority": 92,
    "title": "Ecommerce Tops Startup Deal Count But Funding Drops 18% YoY In 2026",
    "url": "https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/",
@@ -599,7 +603,7 @@
   },
   {
    "desk": "Startups",
-   "score": 12,
+   "score": 11,
    "priority": 92,
    "title": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks",
    "url": "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/",
@@ -624,75 +628,30 @@
    "desk": "Advisory",
    "score": 11,
    "priority": 92,
-   "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
-   "url": "https://www.livemint.com/market/gold-dips-as-fed-minutes-signal-more-interest-rate-hikes-in-2027-11798663102077.html",
+   "title": "India’s financial sector in 2026: Record IPOs, RBI rate hikes and rise of AI-driven finance",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0xKOXFtaXM1Q0pCNC1BcDh1dno0N0FNbFJuQmhoMUl6SDNVeFJxT252YVJtbTg5aTRhTktUSlh0SHMzcTZicGdxeHBockhpamFkalpxTzB0VDdUQVVUZzNSQ3JCMkdTalF2WXhsaVJDMW9XQURReGVrSUswRUlVd1FIU0dNWGlqbG9yZFhNSGVxMzJkcXhrTFVjN0hPOHV3Y21fTndtOWhnQkRfSURSRi13?oc=5",
    "date": "2026-12-31",
-   "source": "Mint",
-   "label": "Gold & Silver",
-   "snippet": "Gold posted modest losses after minutes from the Federal Reserve’s December meeting showed nearly all officials anticipated further interest-rate hikes.",
-   "lead": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027 (Bloomberg) -- Gold posted modest losses after minutes from the Federal Reserve’s December meeting showed nearly all officials anticipated further interest-rate hikes. Bullion had swung between gains and losses in thin year-end trading before coming under pressure from a stronger dollar. All Fed officials supported raising rates at the Dec. 8-9 meeting, and almost all saw ...",
+   "source": "SME Futures",
+   "label": "Regulatory",
+   "snippet": "",
+   "lead": "",
    "image": null,
    "why": [
+    "Regulator: SEBI or RBI",
     "Interest-rate decision",
-    "Precious metals",
-    "Global macro driver"
+    "Sector or flows signal"
    ],
    "tags": [
-    "Gold & Silver"
+    "Regulatory",
+    "IT & Tech"
    ],
    "rank": 10,
    "must_read": false
   },
   {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 92,
-   "title": "SEBI's big mutual fund changes in 2026: New rules on costs, schemes and investor protection; what could change in 2027?",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZy1KbHNkR0FIMG9DazBTWGJ0YWNFSDE0Y1pQNGx3SHNKUFVhdVotYWJrQTZFc2U4SGxVTnliSk4wWUEtSXRRQ0hCZV9pYTFiSWQ5YlpIZ0kybG9TTENEOEhZT3VCV242TDZkSnlocXFKZ1VWNG1GLVprOFdiMHlnbWJJTUtiVTgzTzg4VTJJYnViRnotOXhrbDRUZVdlUXFxR0xkQ3pMU3VhM3FEQ1l1ZjJHNTVaWm4xUVNUWi1lMG5FOXlDenpMeV9hR0ZYdzRrTFdNY1RBZ3JoTVlualJLLVRXMW5jOEZQVzZzT1lvQlM?oc=5",
-   "date": "2026-12-30",
-   "source": "Cafemutual",
-   "label": "Mutual Funds",
-   "snippet": "Mutual Funds - Cafemutual is a complete guide on mutual fund business giving you all the mutual fund news, mutual fund analysis in India. At Cafemutual you will get mutual fund news with a focus on mutual fund advisors, mutual fund distributors and IFAs.",
-   "lead": "While several changes have already taken effect, others are scheduled for implementation in 2027. Here are ten major mutual fund regulatory changes announced this year.",
-   "image": "https://cafemutual.com/img/og-image.JPG",
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Rule or framework change",
-    "Also covered by 2 other outlet(s)"
-   ],
-   "tags": [
-    "Mutual Funds"
-   ],
-   "rank": 11,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 8,
-   "priority": 89,
-   "title": "Australia tightened student and family visa routes in 2026; what Indians need to know for 2027",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTkIwaUtlekphU3R1SXB6YVZueXVkRWRSNXVaeGVFb1pNV3lYbTBackVpRGtUVWZhWHNRRnRVRUM5N2lMVGVmQWExQUI4anJjWjB0YUhBb1gwRGJoeEpCOTJ2TDB5LURXajZfZEFhMGllOHJrSk5lZkVGdzZ0YmtjZkZLdjFwWngxcDUxVmM1bkdfbFhrUXdGcnBxTkI0bjFiZ3I5d3c1UWxZN0F5TTRLN2VhN3FLUVpnbExoelNESVU2QlNDbnN0dUtLb29leDlyNmJqOXotTkIzQUZzelNRWm1OeVFDYWtoTmRyM1pB0gHzAUFVX3lxTE9BRmota0xweHFCU2tUd0NtZW10QUp3SUVha1ZkdGVDVV9DU0t0Y0FkN2k1RW5EWUxvZks5VnAwTVhTNTZaMmdFSlhNNUd4VjJhVWw0Uzdqbm1kS0dmRHBBeFh2b0k3U3RXdHprLXdyM3FFRkM3bHB1dXlfdUZMb3VEQzBXcWRUaWM2YzdRbUhYeVJzb2xQVWU4ckJfVFR2U1pranVfbGxTU3VaVVdsT3R5aGJES1AxeGctVEVZYXd5Y3hnVWRodkZNeTJxcEUzMi1TNHNmOXh3VUwxMFdPQXp3RF94TUNiMjM2Uzk5TEFlNUpJcw?oc=5",
-   "date": "2026-12-30",
-   "source": "The Economic Times",
-   "label": "Australia",
-   "snippet": "Higher student visa costs, restrictions on bringing dependants, tighter rules for switching to a Student visa from within Australia and higher salary thresholds for sponsored workers were among the major changes introduced in 2026. More restrictions are due in 2027, including a tougher skilled migration points test and a new invitation sy",
-   "lead": "",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-144876,resizemode-75,msid-137163915/nri/study/australia-tightened-student-and-family-visa-routes-in-2026-what-indians-need-to-know-for-2027.jpg",
-   "why": [
-    "Announces a change",
-    "Mentions India or Indians"
-   ],
-   "tags": [
-    "Student / Graduate",
-    "Australia"
-   ],
-   "rank": 12,
-   "must_read": false
-  },
-  {
    "desk": "Startups",
-   "score": 11,
-   "priority": 85,
+   "score": 10,
+   "priority": 83,
    "title": "Spinny’s Revenue Jumps 25% YoY To ₹5,820 Cr In FY26",
    "url": "https://inc42.com/buzz/spinnys-revenue-jumps-25-yoy-to-%e2%82%b95820-cr-in-fy26/",
    "date": "2026-12-31",
@@ -709,13 +668,13 @@
     "Financials",
     "Commerce & D2C"
    ],
-   "rank": 13,
+   "rank": 11,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 11,
-   "priority": 85,
+   "score": 10,
+   "priority": 83,
    "title": "RBI releases the Financial Stability Report, December 2026",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
    "date": "2026-12-30",
@@ -732,13 +691,13 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 14,
+   "rank": 12,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 11,
-   "priority": 85,
+   "score": 10,
+   "priority": 83,
    "title": "Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026",
    "url": "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/",
    "date": "2026-12-30",
@@ -754,13 +713,13 @@
    "tags": [
     "Funding"
    ],
-   "rank": 15,
+   "rank": 13,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 11,
-   "priority": 85,
+   "score": 10,
+   "priority": 83,
    "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2019 [Last amended on December 29, 2026]",
    "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-regulations-2019-last-amended-on-december-29-2026-_106543.html",
    "date": "2026-12-29",
@@ -777,13 +736,13 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 16,
+   "rank": 14,
    "must_read": false
   },
   {
    "desk": "Policy",
-   "score": 11,
-   "priority": 85,
+   "score": 10,
+   "priority": 83,
    "title": "Union Budget 2026–27 Announcement on Securitisation of TReDS Receivables Operationalised with First ABS Transaction",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356379",
    "date": "2026-12-29",
@@ -799,58 +758,125 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 17,
+   "rank": 15,
    "must_read": false
   },
   {
-   "desk": "Advisory",
+   "desk": "Startups",
    "score": 10,
    "priority": 83,
-   "title": "US 10-year Treasury yield tops 5.07% as investors await Fed minutes for clues on January rate hike | Hindustan Times",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOM3N4OGFzX3FGWUQ4MTBuaUFvR2dXREVrcG0xOTdnTE5IMWs3QWhmTFpjeXlETnp3bFZ3Y2MwMUo4Q19FUmNXZU9EY1o2eVJ0bDJzVjUwUmhJdWZ5a0ZGTnliT2daN0x6RDFhQ1BoRFoyY0lqcU5WdEdXVFpZMWdQMW1JdTFFVWZNYXV0XzhhVW1ueHZra1E1T2tYMEJkT05tNlY4Q0NrYWRWdW1WMDU0YXlkSVROVzMtbHI5U0tiMm9TdFRQN2JiN3JwdE9uT0Uyc0Yxa0l0ZzM0V3ZPdXY3MXdXczNxRDVCSE1TVXYyZW9WMGswUGtYQU5DWjLSAYICQVVfeXFMUFBUVjlwSllGYjYyck8zZ3lZd3pfZ2VqWHRQZlB4SVJWT3Q3TjdLSGZrNjdGZ0lTVWUtS21uTVFlcHVneHN2VkpWSWVoTHFYLXJ4TWdOMExQb253cVYxdGM4NGlicW82N1IxMjdHSUdXb2RYYXh4R3JsTkJaMGQ1Ymwzc1lYc1BEbUFmUlNobnN0MWFsZ2ZHRkNEalRTaGVBUFVHT3IxNFFZRTd0bDVVZFlPcVdldGFwSDJkWDRuZmhORlpFdUhYMFZtYk9ueDhISEtsb3RxN0JUdXZNdlZYWUFjZXpsNEhFZ0NZTVYyUVNjWnJJTmM1NmJSZ3hZVHNGT3pB?oc=5",
-   "date": "2026-12-30",
-   "source": "Hindustan Times",
-   "label": "Global",
-   "snippet": "US 10-year Treasury yield tops 5.07% as investors await Fed meeting minutes for clues on January rate hikes, mortgage costs and the US interest rate outlook.",
-   "lead": "Durva More is a Senior Content Producer at Hindustan Times, where she covers finance, and global news. She brings experience across digital and television journalism, with a strong focus on breaking news, business reporting, and international affairs. Before joining Hindustan Times, Durva worked as an International News Writer at The Economic Times, covering a diverse range of subjects including global politics, business, sports, ...",
-   "image": null,
-   "why": [
-    "Interest-rate decision",
-    "Government bond yields",
-    "Global macro driver"
-   ],
-   "tags": [
-    "Global"
-   ],
-   "rank": 18,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 10,
-   "priority": 83,
-   "title": "RBI’s Rate Hikes Raise Loan Burdens, Improve Deposit Returns as 2027 Nears",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ3dVTnlwRVJHVFVmUnVtWmtDalJjRjJpM0hyT241RmFqbGpEbnlpdmRyQ2FScUZmTzFHNDcwelpXSEg0Y2hkT01OUmoyd3BtZzRUdzV2Rll5VHBlelkzWGxHT2VJTmNnLUVTVnFCSlpxQ1VnOVZCY2ItSEMwckI0cVVsWnI0M09qeng0ZHc0WjFCR0FKdTZFRkwtUzJ1Z05ObjVYUE05U19YUnZxWEVOSU45VnN0a3ZtMzN6WmhBb2FyUQ?oc=5",
-   "date": "2026-12-30",
-   "source": "Realty Plus Magazine",
-   "label": "Regulatory",
-   "snippet": "",
+   "title": "Startup rally: India’s new-age firms top $200 billion in market value; IPOs widen investor exit routes",
+   "url": "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms",
+   "date": "2026-12-28",
+   "source": "ET Startups",
+   "label": "India · Other",
+   "snippet": "India’s 50 largest listed new-age companies had a combined market capitalisation of $202.1 billion on December 23, with Eternal leading the group. The six biggest firms accounted for nearly 54% of the total. Since 2021, the index has gained 177%; Ather climbed, while Swiggy and Ola remained below their IPO prices. Share sales recycle capi",
    "lead": "",
-   "image": null,
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-146788,resizemode-75,msid-137087690/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation.jpg",
    "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision"
+    "IPO & Listing",
+    "Very large figure in headline (about $200,000M: round or valuation)"
    ],
    "tags": [
-    "Regulatory"
+    "IPO & Listing"
    ],
-   "rank": 19,
+   "rank": 16,
    "must_read": false
   },
   {
    "desk": "Immigration",
    "score": 7,
    "priority": 78,
+   "title": "Canada extends work permit measure for PSTQ applicants through 2027",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ21ZT281NHVnWXB0cE1UaUtFbFM0LTFVNnU1V3FzWlgwMFpLNXB1OUotWm1RcGVhVUUwTDhfU0h4VkdrZnpWb2xDcXRmRHluZVQzczFfRXVXX0JZdmRDcGhBNHhGNVdtd05ZOWdKRl9TN0I0SEdzRkNoczNlalVlZ3BxV2RPVnVRUzJoNThHNUg0R2NLRkFIUzFnVW1wdWpHWkkzZkk2bG90WFp5RUxpM3h30gG3AUFVX3lxTE1UV2J0V3A4YjhMekprOHgxbDdlM01OUXYyb3VIUGtidFVwNUN1TmNYdWtnWm9xR1MtN2lEbGFNQkpLdFg4YkxudWtFOXJaVkVENlRKYWFFX2FiLXNhRXBrYTh4RUZPZ3VkSXIzMkc3RHRBY29heGJIZTBuYVFZdzRVdU50THEtRDVSdEV1SWFnMnpmSWE1akdBbjBiOWhNYTUwenh3dEpmMkZtMHBKUG9QWHZmdXpVVQ?oc=5",
+   "date": "2026-12-31",
+   "source": "CIC News",
+   "label": "Canada",
+   "snippet": "Canada has extended a temporary measure that allows eligible foreign workers in Quebec to obtain work permits while the province assesses their applications for permanent selection under its Skilled Worker Selection Program (PSTQ). The measure, which had been set to expire on Dec. 31, 2026, will now remain in place until Dec. 31, 2027, ac",
+   "lead": "Canada has extended a temporary measure that allows eligible foreign workers in Quebec to obtain work permits while the province assesses their applications for permanent selection under its Skilled Worker Selection Program (PSTQ). The measure, which had been set to expire on Dec. 31, 2026, will now remain in place until Dec. 31, 2027, according to a notice published by Immigration, Refugees and Citizenship Canada (IRCC) on Dec. 23. ...",
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/Quebec-PSTQ-extension-work-permits.jpg",
+   "why": [
+    "Affects work visas",
+    "Announces a change"
+   ],
+   "tags": [
+    "Work visa",
+    "Canada"
+   ],
+   "rank": 17,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 78,
+   "title": "Australia tightened student and family visa routes in 2026; what Indians need to know for 2027",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTkIwaUtlekphU3R1SXB6YVZueXVkRWRSNXVaeGVFb1pNV3lYbTBackVpRGtUVWZhWHNRRnRVRUM5N2lMVGVmQWExQUI4anJjWjB0YUhBb1gwRGJoeEpCOTJ2TDB5LURXajZfZEFhMGllOHJrSk5lZkVGdzZ0YmtjZkZLdjFwWngxcDUxVmM1bkdfbFhrUXdGcnBxTkI0bjFiZ3I5d3c1UWxZN0F5TTRLN2VhN3FLUVpnbExoelNESVU2QlNDbnN0dUtLb29leDlyNmJqOXotTkIzQUZzelNRWm1OeVFDYWtoTmRyM1pB0gHzAUFVX3lxTE9BRmota0xweHFCU2tUd0NtZW10QUp3SUVha1ZkdGVDVV9DU0t0Y0FkN2k1RW5EWUxvZks5VnAwTVhTNTZaMmdFSlhNNUd4VjJhVWw0Uzdqbm1kS0dmRHBBeFh2b0k3U3RXdHprLXdyM3FFRkM3bHB1dXlfdUZMb3VEQzBXcWRUaWM2YzdRbUhYeVJzb2xQVWU4ckJfVFR2U1pranVfbGxTU3VaVVdsT3R5aGJES1AxeGctVEVZYXd5Y3hnVWRodkZNeTJxcEUzMi1TNHNmOXh3VUwxMFdPQXp3RF94TUNiMjM2Uzk5TEFlNUpJcw?oc=5",
+   "date": "2026-12-30",
+   "source": "The Economic Times",
+   "label": "Australia",
+   "snippet": "Higher student visa costs, restrictions on bringing dependants, tighter rules for switching to a Student visa from within Australia and higher salary thresholds for sponsored workers were among the major changes introduced in 2026. More restrictions are due in 2027, including a tougher skilled migration points test and a new invitation sy",
+   "lead": "",
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-144876,resizemode-75,msid-137163915/nri/study/australia-tightened-student-and-family-visa-routes-in-2026-what-indians-need-to-know-for-2027.jpg",
+   "why": [
+    "Announces a change",
+    "Mentions India or Indians"
+   ],
+   "tags": [
+    "Student / Graduate",
+    "Australia"
+   ],
+   "rank": 18,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 75,
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 31, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290",
+   "date": "2026-12-31",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Thursday, December 31, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 19,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 75,
+   "title": "Government extends deadline for submission of fresh applications under PLI Scheme for Textiles till 28th February, 2027",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356904",
+   "date": "2026-12-30",
+   "source": "PIB",
+   "label": "Industry & Manufacturing",
+   "snippet": "The deadline for submission of fresh applications and migration of applicants from previous rounds to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles has been extended up to 28",
+   "lead": "Ministry of Textiles Government extends deadline for submission of fresh applications under PLI Scheme for Textiles till 28th February, 2027 Posted On: 30 DEC 2026 1:19PM by PIB Delhi The deadline for submission of fresh applications and migration of applicants from previous rounds to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles has been extended up to 28th February, 2027. The extension aims to facilitate ...",
+   "image": null,
+   "why": [
+    "Subsidy or incentive",
+    "Rule change"
+   ],
+   "tags": [
+    "Industry & Manufacturing"
+   ],
+   "rank": 20,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 6,
+   "priority": 67,
    "title": "French citizenship in 2027: The rules, the tests and the cost",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNREZydzJFUTdFeHQ1RnItak9TanlrSlBLaDFYRVdjTFM3SmxKUHI4TUpkSl9oY3hJOHdmSTNlWHJYZEdQZmQ5ODktV2tsZ0FacEFoWExjQklTN2VGSmt6dU1YaFl2b0tEeElNTDVRS1oyMEJMdEE?oc=5",
    "date": "2026-12-31",
@@ -866,13 +892,13 @@
     "Citizenship",
     "France"
    ],
-   "rank": 20,
+   "rank": 21,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 7,
-   "priority": 78,
+   "score": 6,
+   "priority": 67,
    "title": "Netherlands | New minimum salary thresholds effective Jan. 1, 2027",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaEZhaUpkdUxSc2prZFRrUFBDRmRNYzhRY1Q0UUx1MmxwMTlGZEItcWxSWF9PSnBJVTRLZG85YXNUOW16emstZkRfaDRfdjRRVWhFYUtoMzNhdVVERkpVUG1SQ2FPdmlkRzhYWlA1bTU0VHgtM185UnppMlA0Y25hUEROM09JdGdkbngzUnhWQi1IZU5pUkl3M2d4RUpJY2dnQ1E?oc=5",
    "date": "2026-12-30",
@@ -889,13 +915,13 @@
     "Salary threshold",
     "Netherlands"
    ],
-   "rank": 21,
+   "rank": 22,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 7,
-   "priority": 78,
+   "score": 6,
+   "priority": 67,
    "title": "New work permit rules and a royal procession: What changes in Denmark in January",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX21ibHhpNGo1Smw1SEItZ1JoQXplcXloMXo4a3paX1FrM1hqUWpWQV81UXdiTm9OdnliTkZ6U2J6YzBnT3VhOWJmZ3duUjJzUHlLajA2T3RFTHIxbGZVaW92akdvbkNvY01GOTJvRTVjVTZNcEVVSUdFY0Y1b1ZRbk5XU0lXX2YyaXJocVl4VTY2ZnRuRzd3YmFHcEM3dlB1Qk9nUmZtNUlZQ094ZGVzSEZ3?oc=5",
    "date": "2026-12-29",
@@ -911,28 +937,6 @@
    "tags": [
     "Work visa",
     "Denmark"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 77,
-   "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
-   "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
-   "date": "2026-12-30",
-   "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "The company plans to use ₹200.7 Cr from the fresh issue to repay or prepay borrowings",
-   "lead": "MoveInSync has filed IPO papers for a ₹320 Cr fresh issue and an OFS of 2.86 Cr shares Debt repayment will absorb nearly 63% of the fresh issue, leaving a smaller share for acquisitions and other corporate needs Nexus, Inventus, Bessemer, Saama, and Qualcomm are among the investors selling shares through the IPO",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-15.png",
-   "why": [
-    "IPO & Listing",
-    "Sizeable deal (about $34M)"
-   ],
-   "tags": [
-    "IPO & Listing"
    ],
    "rank": 23,
    "must_read": false
