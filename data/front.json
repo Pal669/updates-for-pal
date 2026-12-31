@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-31",
- "built": "2026-12-31 13:23 IST",
+ "built": "2026-12-31 23:39 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,30 +12,30 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25232.0,
-   "change_pct": 0.61,
-   "asof": "31 Dec 13:23 IST"
+   "value": 25310.0,
+   "change_pct": 0.92,
+   "asof": "31 Dec 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 82043.0,
-   "change_pct": 0.61,
-   "asof": "31 Dec 13:08 IST"
+   "value": 82115.0,
+   "change_pct": 0.7,
+   "asof": "31 Dec 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 93.73,
-   "change_pct": 0.17,
-   "asof": "31 Dec 13:22 IST"
+   "value": 93.58,
+   "change_pct": 0.01,
+   "asof": "31 Dec 20:45 IST"
   },
   {
    "name": "US 10Y yield %",
    "dp": 2,
-   "value": 5.06,
-   "change_pct": -0.16,
-   "asof": "31 Dec 01:29 IST"
+   "value": 5.19,
+   "change_pct": 2.63,
+   "asof": "31 Dec 23:24 IST"
   }
  ],
  "features": {
@@ -65,8 +65,8 @@
  },
  "desks": {
   "Policy": {
-   "total": 652,
-   "new_today": 8,
+   "total": 656,
+   "new_today": 12,
    "items": [
     {
      "desk": "Policy",
@@ -152,8 +152,49 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 6,
+   "new_today": 17,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 77,
+     "title": "Startup rally: India’s new-age firms top $200 billion in market value; IPOs widen investor exit routes",
+     "url": "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms",
+     "date": "2026-12-28",
+     "source": "ET Startups",
+     "label": "India · Other",
+     "snippet": "India’s 50 largest listed new-age companies had a combined market capitalisation of $202.1 billion on December 23, with Eternal leading the group. The six biggest firms accounted for nearly 54% of the total. Since 2021, the index has gained 177%; Ather climbed, while Swiggy and Ola remained below their IPO prices. Share sales recycle capi",
+     "lead": "",
+     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-146788,resizemode-75,msid-137087690/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation.jpg",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $200,000M: round or valuation)"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 77,
+     "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
+     "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
+     "date": "2026-12-25",
+     "source": "Inc42",
+     "label": "India · SaaS & Enterprise",
+     "snippet": "Twenty-two new-age tech companies entered public markets in 2026 through IPOs totalling about ₹32,860 Cr with Fresh issues accounted for about ₹17,350 Cr",
+     "lead": "Twenty-two new-age tech companies entered public markets in 2026 through IPOs totalling about ₹32,860 Cr. By December 22, SEDEMAC was 180% above its IPO price, while Turtlemint was 64% below, revealing a sharp divide in investor returns. Sixteen companies reported pre-listing net profits, but exceptional income and tax credits supported some earnings.",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/IPO-in-2026-YIR-Soc0.jpg",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $3,459M: round or valuation)"
+     ],
+     "tags": [
+      "IPO & Listing",
+      "SaaS & Enterprise"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 9,
@@ -193,55 +234,53 @@
      "tags": [
       "Financials"
      ]
-    },
-    {
-     "desk": "Startups",
-     "score": 9,
-     "priority": 69,
-     "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
-     "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
-     "date": "2026-12-26",
-     "source": "ET Startups",
-     "label": "Global · Fintech",
-     "snippet": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President Donald Trump’s AI infrastructure agenda. A crucial credit backstop of as much as $105 billion from N",
-     "lead": "",
-     "image": "https://img.etimg.com/photo/42031747.cms",
-     "why": [
-      "IPO & Listing",
-      "Very large figure in headline (about $500,000M: round or valuation)"
-     ],
-     "tags": [
-      "IPO & Listing",
-      "Fintech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 9,
-     "priority": 69,
-     "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
-     "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
-     "date": "2026-12-24",
-     "source": "Inc42",
-     "label": "India · AI & Deeptech",
-     "snippet": "India’s physical AI market could reach $8.8 Bn by 2030, but funding remains concentrated in drones and warehouse robotics, leaving models, simulation and chips underfunded despite wider opportunities.",
-     "lead": "India's physical AI market is projected to grow from $720 Mn in 2025 to $8.8 Bn by 2030. Funding remains concentrated in drones and warehouse robotics, leaving models, simulation, and chips underfunded. Startups see opportunities in robotic manipulation, defence and simulation, but data, hardware and commercialisation remain challenges.",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Physical-AI-social.jpg",
-     "why": [
-      "Funding",
-      "Very large figure in headline (about $8,800M: round or valuation)"
-     ],
-     "tags": [
-      "Funding",
-      "AI & Deeptech"
-     ]
     }
    ]
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 7,
+   "new_today": 16,
    "items": [
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 67,
+     "title": "2025 quota winner faces NZ Immigration rejection",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vT05zTHNFTl9sMU8tOXc1Z2ZEZWJGa0lQVHBieVIzWWhTMEl5cDE4YW5oak1MQVRzb3JKZFZ4UlZyX2RGOU5PLUFXcUlRN3ZGbjlsYkFGdGx0OHBYZkFv?oc=5",
+     "date": "2026-12-31",
+     "source": "Samoa Observer",
+     "label": "New Zealand",
+     "snippet": "After winning the 2025 Samoan Quota draw and sacrificing more than $10,000 including selling their family car, Viiga Silipa and his family have had their hopes of a new life in New Zealand shattered by a rejected residence application, leaving him questioning whether his disability has stood in t...",
+     "lead": "Viiga Silipa with his wife and four children. (Photo: Junior S. Ami) By Grace Ah Ching • 30 December 2026, 10:00AM After winning the 2025 Samoan Quota draw and sacrificing more than $10,000 including selling their family car, Viiga Silipa and his family have had their hopes of a new life in New Zealand shattered by a rejected residence application, leaving him questioning whether his disability has stood in the way of their future. ...",
+     "image": "https://samoa-observer-prd.s3.ap-southeast-2.amazonaws.com/store/dab088667c0d0a121039b75e860b5094.jpg",
+     "why": [
+      "Quota or cap change"
+     ],
+     "tags": [
+      "Quota / Caps",
+      "New Zealand"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 6,
+     "priority": 67,
+     "title": "Financial evidence for Student and Child Student visa applicants",
+     "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
+     "date": "2026-12-30",
+     "source": "GOV.UK (UK Visas and Immigration)",
+     "label": "United Kingdom",
+     "snippet": "Find out how much money you need to get a Student or Child Student visa, and how to prove you have the money.",
+     "lead": "Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and living abroad Visas and immigration Working, jobs and pensions ...",
+     "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+     "why": [
+      "Official government notice"
+     ],
+     "tags": [
+      "Student / Graduate",
+      "United Kingdom"
+     ]
+    },
     {
      "desk": "Immigration",
      "score": 6,
@@ -280,46 +319,6 @@
      "tags": [
       "Student / Graduate",
       "South Korea"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 6,
-     "priority": 67,
-     "title": "Your Airline or Coach Company Is Fined €10,000 in France Over a Passenger Without a Valid Passport or Visa: Contest or Reduce the Fine",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRC1teEJSQkRoOXNzOVJ1a3VtZUppeHpNZnpGNXRfUWtlQmUtRHk2NjB6NW5pZkZZdjh6LUVuSDVjbXNiUWZnRmpYSGhGamFGUlpFRmMxTHlvYXhKV19aRm54eG9ZT0lveWNOQlRZNTJhOGlnT2lHN29lUlloeFpRQlRRSlJrTkducGk5a0FXa2VOQ1h3TWVHSllsbjBFZ3hfb0MtWnRWUzFLOEw2?oc=5",
-     "date": "2026-12-26",
-     "source": "Hassan KOHEN",
-     "label": "France",
-     "snippet": "One month to answer the Ministry, then up to four months for the court: the proof French judges accept from a foreign carrier, and how fines fall to €5,000 or nothing.",
-     "lead": "2 months ago Very professional and responsive service. The lawyer quickly and carefully checked the validity of my wife’s residence permit in light of a specific legal regime. His work gave us clarity, whereas the usual administrative procedures were long and ambiguous. I appreciated his efficiency and professionalism, and I recommend his services.",
-     "image": "https://kohenavocats.com/wp-content/uploads/2024/08/xavier-s-7HJR2NQrBWw-unsplash-1024x768.webp",
-     "why": [
-      "Affects citizenship",
-      "Announces a change"
-     ],
-     "tags": [
-      "Citizenship",
-      "France"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 5,
-     "priority": 56,
-     "title": "For foreign residents, 2026 was marked by Japan’s sweeping immigration changes",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDJLU19ZdkEyOF9IeHZ6cm9CblU0eTBhS1dETW02ZnJ0Y1NvVENKV0c3YWpxN195UXRSV095R2l2SmFmWC1NcHd2Z1NrWEJhNGVlWjJfZzVySFZUcmphdjRWaHREYzRZa3dkLTNYTU5IdnBySVZjRjRMZGxGZDdUX1BTV2xjV015M0pEM2pNczJVVW9RWW1QMThXQWpYWUhELVE?oc=5",
-     "date": "2026-12-31",
-     "source": "The Japan Times",
-     "label": "Japan",
-     "snippet": "A barrage of amendments to immigration rules left some foreign residents feeling weary. More change is on the way in 2027.",
-     "lead": "",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581913.jpg?v=3.1",
-     "why": [
-      "Announces a change"
-     ],
-     "tags": [
-      "Japan"
      ]
     }
    ]
@@ -579,6 +578,29 @@
    "desk": "Startups",
    "score": 12,
    "priority": 92,
+   "title": "Ecommerce Tops Startup Deal Count But Funding Drops 18% YoY In 2026",
+   "url": "https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/",
+   "date": "2026-12-31",
+   "source": "Inc42",
+   "label": "India · Commerce & D2C",
+   "snippet": "Ecommerce funding fell 18% to $1.53 Bn in 2026, even as deal count rose 16% to 238, the highest of any sector",
+   "lead": "Ecommerce funding fell 18% to $1.53 Bn in 2026, even as deal count rose 16% to 238, the highest of any sector. More deals did not bring more money into ecommerce, with the median round shrinking 26.7% to $2.2 Mn. D2C brands secured 84% of ecommerce funding across 212 deals, while the sector’s median round fell to $2.2 Mn from $3 Mn.",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AFR-FUNDING_YIR-SOC-100-1.jpg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $1,530M: round or valuation)"
+   ],
+   "tags": [
+    "Funding",
+    "Commerce & D2C"
+   ],
+   "rank": 8,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 92,
    "title": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks",
    "url": "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/",
    "date": "2026-12-31",
@@ -595,7 +617,7 @@
     "Funding",
     "Fintech"
    ],
-   "rank": 8,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -618,7 +640,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 9,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -641,7 +663,7 @@
    "tags": [
     "Mutual Funds"
    ],
-   "rank": 10,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -664,7 +686,30 @@
     "Student / Graduate",
     "Australia"
    ],
-   "rank": 11,
+   "rank": 12,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 85,
+   "title": "Spinny’s Revenue Jumps 25% YoY To ₹5,820 Cr In FY26",
+   "url": "https://inc42.com/buzz/spinnys-revenue-jumps-25-yoy-to-%e2%82%b95820-cr-in-fy26/",
+   "date": "2026-12-31",
+   "source": "Inc42",
+   "label": "India · Commerce & D2C",
+   "snippet": "Spinny’s FY26 operating revenue rose 24.9% to ₹5,820.5 Cr, while its consolidated net loss widened 10.7% to ₹469 Cr",
+   "lead": "Spinny’s FY26 operating revenue rose 24.9% to ₹5,820.5 Cr, while its consolidated net loss widened 10.7% to ₹469 Cr. Higher employee and marketing costs weighed on earnings ahead of its proposed IPO, although its net loss margin narrowed to 8.1%. Cost of goods sold accounted for 82.6% of total expenses, while advertising, marketing, and sales promotion spending rose 66.4%.",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/SPINNY-WTF-SOC.jpg",
+   "why": [
+    "Financials",
+    "Very large figure in headline (about $613M: round or valuation)"
+   ],
+   "tags": [
+    "Financials",
+    "Commerce & D2C"
+   ],
+   "rank": 13,
    "must_read": false
   },
   {
@@ -687,7 +732,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 12,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -709,7 +754,7 @@
    "tags": [
     "Funding"
    ],
-   "rank": 13,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -732,7 +777,7 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 14,
+   "rank": 16,
    "must_read": false
   },
   {
@@ -754,7 +799,7 @@
    "tags": [
     "Budget & Fiscal"
    ],
-   "rank": 15,
+   "rank": 17,
    "must_read": false
   },
   {
@@ -777,7 +822,7 @@
    "tags": [
     "Global"
    ],
-   "rank": 16,
+   "rank": 18,
    "must_read": false
   },
   {
@@ -799,7 +844,29 @@
    "tags": [
     "Regulatory"
    ],
-   "rank": 17,
+   "rank": 19,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 7,
+   "priority": 78,
+   "title": "French citizenship in 2027: The rules, the tests and the cost",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNREZydzJFUTdFeHQ1RnItak9TanlrSlBLaDFYRVdjTFM3SmxKUHI4TUpkSl9oY3hJOHdmSTNlWHJYZEdQZmQ5ODktV2tsZ0FacEFoWExjQklTN2VGSmt6dU1YaFl2b0tEeElNTDVRS1oyMEJMdEE?oc=5",
+   "date": "2026-12-31",
+   "source": "Monaco Life",
+   "label": "France",
+   "snippet": "A tougher language test, a new civic exam and a fee that narrowly avoided a steep rise: what to know before you apply to become French in 2027.",
+   "lead": "Follow Follow Follow Like Foreign residents applying for French citizenship in 2027 will face a tougher language test, a compulsory civic exam and a €255 fee, after a plan to raise the charge to €1,000 was dropped from the French budget this month. The rules changed at the start of 2026 , and fewer people are now getting through. France granted citizenship to 98,139 people in 2025, down 5.3 per cent on the previous year, according to ...",
+   "image": "https://monacolife.net/wp-content/uploads/2026/12/anthony-choren-lyzap0eubdy-unsplash-6b33792b54faf.webp",
+   "why": [
+    "Affects citizenship"
+   ],
+   "tags": [
+    "Citizenship",
+    "France"
+   ],
+   "rank": 20,
    "must_read": false
   },
   {
@@ -822,7 +889,7 @@
     "Salary threshold",
     "Netherlands"
    ],
-   "rank": 18,
+   "rank": 21,
    "must_read": false
   },
   {
@@ -845,7 +912,7 @@
     "Work visa",
     "Denmark"
    ],
-   "rank": 19,
+   "rank": 22,
    "must_read": false
   },
   {
@@ -866,73 +933,6 @@
    ],
    "tags": [
     "IPO & Listing"
-   ],
-   "rank": 20,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 77,
-   "title": "Startup rally: India’s new-age firms top $200 billion in market value; IPOs widen investor exit routes",
-   "url": "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms",
-   "date": "2026-12-28",
-   "source": "ET Startups",
-   "label": "India · Other",
-   "snippet": "India’s 50 largest listed new-age companies had a combined market capitalisation of $202.1 billion on December 23, with Eternal leading the group. The six biggest firms accounted for nearly 54% of the total. Since 2021, the index has gained 177%; Ather climbed, while Swiggy and Ola remained below their IPO prices. Share sales recycle capi",
-   "lead": "",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-146788,resizemode-75,msid-137087690/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation.jpg",
-   "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $200,000M: round or valuation)"
-   ],
-   "tags": [
-    "IPO & Listing"
-   ],
-   "rank": 21,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 77,
-   "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
-   "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
-   "date": "2026-12-25",
-   "source": "Inc42",
-   "label": "India · SaaS & Enterprise",
-   "snippet": "Twenty-two new-age tech companies entered public markets in 2026 through IPOs totalling about ₹32,860 Cr with Fresh issues accounted for about ₹17,350 Cr",
-   "lead": "Twenty-two new-age tech companies entered public markets in 2026 through IPOs totalling about ₹32,860 Cr. By December 22, SEDEMAC was 180% above its IPO price, while Turtlemint was 64% below, revealing a sharp divide in investor returns. Sixteen companies reported pre-listing net profits, but exceptional income and tax credits supported some earnings.",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/IPO-in-2026-YIR-Soc0.jpg",
-   "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $3,459M: round or valuation)"
-   ],
-   "tags": [
-    "IPO & Listing",
-    "SaaS & Enterprise"
-   ],
-   "rank": 22,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 6,
-   "priority": 67,
-   "title": "Financial evidence for Student and Child Student visa applicants",
-   "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
-   "date": "2026-12-30",
-   "source": "GOV.UK (UK Visas and Immigration)",
-   "label": "United Kingdom",
-   "snippet": "Find out how much money you need to get a Student or Child Student visa, and how to prove you have the money.",
-   "lead": "Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and living abroad Visas and immigration Working, jobs and pensions ...",
-   "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-   "why": [
-    "Official government notice"
-   ],
-   "tags": [
-    "Student / Graduate",
-    "United Kingdom"
    ],
    "rank": 23,
    "must_read": false
