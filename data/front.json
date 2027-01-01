@@ -1,6 +1,6 @@
 {
  "edition": "2027-01-01",
- "built": "2027-01-01 09:36 IST",
+ "built": "2027-01-01 12:03 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,23 +12,23 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25176.0,
-   "change_pct": -0.53,
-   "asof": "01 Jan 09:36 IST"
+   "value": 25276.0,
+   "change_pct": -0.13,
+   "asof": "01 Jan 12:03 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 81956.0,
-   "change_pct": -0.36,
-   "asof": "01 Jan 09:21 IST"
+   "value": 82225.0,
+   "change_pct": -0.03,
+   "asof": "01 Jan 11:48 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 93.49,
-   "change_pct": -0.21,
-   "asof": "01 Jan 09:36 IST"
+   "value": 93.63,
+   "change_pct": -0.05,
+   "asof": "01 Jan 12:03 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -65,8 +65,8 @@
  },
  "desks": {
   "Policy": {
-   "total": 656,
-   "new_today": 0,
+   "total": 657,
+   "new_today": 1,
    "items": [
     {
      "desk": "Policy",
@@ -152,8 +152,28 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 2,
+   "new_today": 3,
    "items": [
+    {
+     "desk": "Startups",
+     "score": 10,
+     "priority": 83,
+     "title": "Startup rally: India’s new-age firms top $200 billion in market value; IPOs widen investor exit routes",
+     "url": "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms",
+     "date": "2026-12-28",
+     "source": "ET Startups",
+     "label": "India · Other",
+     "snippet": "India’s 50 largest listed new-age companies had a combined market capitalisation of $202.1 billion on December 23, with Eternal leading the group. The six biggest firms accounted for nearly 54% of the total. Since 2021, the index has gained 177%; Ather climbed, while Swiggy and Ola remained below their IPO prices. Share sales recycle capi",
+     "lead": "",
+     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-146788,resizemode-75,msid-137087690/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation.jpg",
+     "why": [
+      "IPO & Listing",
+      "Very large figure in headline (about $200,000M: round or valuation)"
+     ],
+     "tags": [
+      "IPO & Listing"
+     ]
+    },
     {
      "desk": "Startups",
      "score": 10,
@@ -214,26 +234,6 @@
      "tags": [
       "IPO & Listing",
       "Fintech"
-     ]
-    },
-    {
-     "desk": "Startups",
-     "score": 8,
-     "priority": 67,
-     "title": "MoveInSync: A Look At Shareholding Pattern & Key Personnel",
-     "url": "https://inc42.com/buzz/moveinsync-a-look-at-shareholding-pattern-key-personnel/",
-     "date": "2027-01-01",
-     "source": "Inc42",
-     "label": "India · Policy & Regulation",
-     "snippet": "MoveInSync has a total of 46 shareholders on its captable. Nexus Venture Partners is the company’s largest shareholder, with a 19.2% stake.",
-     "lead": "Nexus Venture Partners is the company’s largest shareholder, with a 19.2% stake. The VC firm plans to sell 75.6 Cr shares via the OFS Earlier this week, MoveInSync filed its DRHP with SEBI for an IPO, which will comprise a fresh issue worth up to ₹320 Cr and an OFS of up to 2.8 Cr shares Cofounders Deepesh Agarwal and Akash Maheshwari own 12.5% and 12.1% in the company, respectively. The duo will sell 14.3 Lakh shares each via the IPO",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-39.jpg",
-     "why": [
-      "IPO & Listing"
-     ],
-     "tags": [
-      "IPO & Listing",
-      "Policy & Regulation"
      ]
     }
    ]
@@ -415,6 +415,28 @@
  },
  "items": [
   {
+   "desk": "Startups",
+   "score": 12,
+   "priority": 100,
+   "title": "From 3one4 To Antler: Who Backed The Most Startups In 2026",
+   "url": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/",
+   "date": "2027-01-01",
+   "source": "Inc42",
+   "label": "India · Other",
+   "snippet": "3one4 Capital topped Inc42’s list of India’s most active startup investors in 2026, with 50 deals, ahead of Accel and Peak XV Partners",
+   "lead": "3one4 Capital topped Inc42’s list of India’s most active startup investors in 2026, with 50 deals, ahead of Accel and Peak XV Partners Startup funding rose 8% to $11.1 Bn in 2026, while deal volumes grew 15%, making investor activity an important measure of where capital is flowing The analysis tracks investor activity across sectors and funding stages in 2026",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AFR-FUNDING_YIR-SOC-100-2.jpg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $11,100M: round or valuation)"
+   ],
+   "tags": [
+    "Funding"
+   ],
+   "rank": 1,
+   "must_read": true
+  },
+  {
    "desk": "Policy",
    "score": 12,
    "priority": 100,
@@ -434,7 +456,7 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 1,
+   "rank": 2,
    "must_read": true
   },
   {
@@ -457,7 +479,7 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 2,
+   "rank": 3,
    "must_read": true
   },
   {
@@ -481,7 +503,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 3,
+   "rank": 4,
    "must_read": true
   },
   {
@@ -504,7 +526,7 @@
    "tags": [
     "Debt & Bonds"
    ],
-   "rank": 4,
+   "rank": 5,
    "must_read": true
   },
   {
@@ -528,8 +550,8 @@
    "tags": [
     "AIF"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Startups",
@@ -552,7 +574,7 @@
     "IPO & Listing",
     "Mobility & EV"
    ],
-   "rank": 6,
+   "rank": 7,
    "must_read": false
   },
   {
@@ -575,7 +597,7 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 7,
+   "rank": 8,
    "must_read": false
   },
   {
@@ -598,7 +620,7 @@
     "Funding",
     "Commerce & D2C"
    ],
-   "rank": 8,
+   "rank": 9,
    "must_read": false
   },
   {
@@ -621,7 +643,7 @@
     "Funding",
     "Fintech"
    ],
-   "rank": 9,
+   "rank": 10,
    "must_read": false
   },
   {
@@ -645,7 +667,7 @@
     "Regulatory",
     "IT & Tech"
    ],
-   "rank": 10,
+   "rank": 11,
    "must_read": false
   },
   {
@@ -668,7 +690,7 @@
     "Financials",
     "Commerce & D2C"
    ],
-   "rank": 11,
+   "rank": 12,
    "must_read": false
   },
   {
@@ -691,7 +713,7 @@
    "tags": [
     "Banking & Rates"
    ],
-   "rank": 12,
+   "rank": 13,
    "must_read": false
   },
   {
@@ -713,7 +735,7 @@
    "tags": [
     "Funding"
    ],
-   "rank": 13,
+   "rank": 14,
    "must_read": false
   },
   {
@@ -736,7 +758,7 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 14,
+   "rank": 15,
    "must_read": false
   },
   {
@@ -757,28 +779,6 @@
    ],
    "tags": [
     "Budget & Fiscal"
-   ],
-   "rank": 15,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 83,
-   "title": "Startup rally: India’s new-age firms top $200 billion in market value; IPOs widen investor exit routes",
-   "url": "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms",
-   "date": "2026-12-28",
-   "source": "ET Startups",
-   "label": "India · Other",
-   "snippet": "India’s 50 largest listed new-age companies had a combined market capitalisation of $202.1 billion on December 23, with Eternal leading the group. The six biggest firms accounted for nearly 54% of the total. Since 2021, the index has gained 177%; Ather climbed, while Swiggy and Ola remained below their IPO prices. Share sales recycle capi",
-   "lead": "",
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-146788,resizemode-75,msid-137087690/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation.jpg",
-   "why": [
-    "IPO & Listing",
-    "Very large figure in headline (about $200,000M: round or valuation)"
-   ],
-   "tags": [
-    "IPO & Listing"
    ],
    "rank": 16,
    "must_read": false
