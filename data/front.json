@@ -1,6 +1,6 @@
 {
- "edition": "2027-01-01",
- "built": "2027-01-01 13:04 IST",
+ "edition": "2027-01-02",
+ "built": "2027-01-02 00:02 IST",
  "count": 23,
  "by_desk": {
   "Policy": 7,
@@ -12,23 +12,23 @@
   {
    "name": "Nifty 50",
    "dp": 0,
-   "value": 25305.0,
-   "change_pct": -0.02,
-   "asof": "01 Jan 13:04 IST"
+   "value": 25310.0,
+   "change_pct": 0.92,
+   "asof": "01 Jan 15:41 IST"
   },
   {
    "name": "Sensex",
    "dp": 0,
-   "value": 82332.0,
-   "change_pct": 0.1,
-   "asof": "01 Jan 12:49 IST"
+   "value": 82249.0,
+   "change_pct": 0.86,
+   "asof": "01 Jan 15:42 IST"
   },
   {
    "name": "USD/INR",
    "dp": 2,
-   "value": 93.67,
-   "change_pct": -0.01,
-   "asof": "01 Jan 13:04 IST"
+   "value": 93.56,
+   "change_pct": -0.13,
+   "asof": "01 Jan 15:32 IST"
   },
   {
    "name": "US 10Y yield %",
@@ -40,58 +40,38 @@
  ],
  "features": {
   "startup_file": {
-   "company": "Curefoods and Rebel Foods",
-   "tagline": "Cloud-kitchen and restaurant-brand operators",
-   "what": "Curefoods runs brands such as EatFit, Nomad Pizza, Sharief Bhai Biryani, CakeZone, Frozen Bottle and Krispy Kreme (India rights acquired last year), with 500+ kitchens in 70 cities. Rebel Foods runs Faasos, Behrouz Biryani, Oven Story, Sweet Truth and 20+ other brands across 10 countries.",
+   "company": "Angle Health",
+   "tagline": "US health-insurance startup for small businesses (YC winter 2020)",
+   "what": "AI-powered platform that helps small businesses choose and manage 'level-funded' health plans, integrating with payroll and HR systems. Level-funded sits between fully insured (carrier bears all risk, higher and predictable cost) and self-funded (employer bears cost, unpredictable): the business makes predictable payments, is insured against unusually high costs, and may get a share of the surplus back if claims stay low.",
    "how": [
-    "Both report 'operating revenue' from operating cloud kitchens and restaurant chains, i.e. selling food under their own brands.",
-    "The article gives no split between delivery, dine-in or other channels."
+    "The article does not say how Angle itself earns its revenue.",
+    "It says the startup serves 5,000+ businesses and is profitable."
    ],
-   "watch": "Growth is above 20% but both still lose money. Rebel is narrowing losses; Curefoods' loss grew in absolute terms.",
-   "sector": "Commerce & D2C",
-   "region": "India",
-   "url": "https://economictimes.indiatimes.com/tech/technology/curefoods-revenue-grows-23-yoy-rebel-foods-revenue-up-20/articleshow/134338278.cms"
+   "watch": "A profitable, non-'AI agent' company raising a large Series C is unusual per TechCrunch. The tender offer is liquidity for staff, not money into the company.",
+   "sector": "Fintech",
+   "region": "Global",
+   "url": "https://techcrunch.com/2026/09/18/y-combinator-insurance-tech-alum-angle-health-hits-2-7b-valuation/"
   },
   "country": {
-   "id": "denmark",
-   "name": "Denmark",
-   "trend": "Tightening",
-   "pr": "8 years of legal residence in general; reducible to 4 years if you pass the Danish PD3 test, work full-time, are self-sufficient and meet active-citizenship conditions.",
-   "citizenship": "Granted by an Act of the Danish Parliament after conditions are met; the exact timeline was not verified this session. Denmark allows dual citizenship (general knowledge).",
-   "pro": "High pay and strong work-life balance (general knowledge).",
-   "con": "One of the strictest immigration regimes in Europe (general knowledge).",
-   "watch": "Annual indexation of pay limits"
+   "id": "belgium",
+   "name": "Belgium",
+   "trend": "Tightening (citizenship conditions and fee)",
+   "pr": "Long-term residence after 5 years (general knowledge, not re-verified).",
+   "citizenship": "5 years of legal residence if you also show integration, including at least 468 days of work while under 10 years' residence; without strong integration ties the period extends to 10 years. A July 2025 law raised the fee from EUR 150 to EUR 1,000 (EUR 1,030 in 2026).",
+   "pro": "5-year citizenship route.",
+   "con": "Three regions with different thresholds and procedures.",
+   "watch": "2026 indexation in Flanders"
   }
  },
  "desks": {
   "Policy": {
-   "total": 657,
-   "new_today": 1,
+   "total": 660,
+   "new_today": 0,
    "items": [
     {
      "desk": "Policy",
      "score": 9,
-     "priority": 75,
-     "title": "PLI-Auto and PM E-DRIVE Schemes Boost Tamil Nadus Electric Mobility and Advanced Automotive Manufacturing Ecosystem; 2.71 Lakh EVs Incentivised and 498 Public Charging Stations Approved",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356565",
-     "date": "2026-12-29",
-     "source": "PIB",
-     "label": "Energy & Power",
-     "snippet": "PLI Scheme for Automobile and Auto Component Industry in India (PLI-Auto scheme), notified on 23.09.2021 with a budgetary outlay of ₹25,938 crore to enhance India's manufacturing capabilities for Adva",
-     "lead": "Ministry of Heavy Industries PLI-Auto and PM E-DRIVE Schemes Boost Tamil Nadu's Electric Mobility and Advanced Automotive Manufacturing Ecosystem; 2.71 Lakh EVs Incentivised and 498 Public Charging Stations Approved Posted On: 29 DEC 2026 5:43PM by PIB Delhi PLI Scheme for Automobile and Auto Component Industry in India (PLI-Auto scheme), notified on 23.09.2021 with a budgetary outlay of ₹25,938 crore to enhance India's manufacturing ...",
-     "image": null,
-     "why": [
-      "Subsidy or incentive",
-      "Large outlay (Rs 10,000 Cr or more)"
-     ],
-     "tags": [
-      "Energy & Power"
-     ]
-    },
-    {
-     "desk": "Policy",
-     "score": 9,
-     "priority": 75,
+     "priority": 82,
      "title": "Governments ₹18,100 Crore PLI Scheme for ACC Battery Storage Strengthens Indias Domestic Battery Manufacturing Ecosystem, Generates 1,371 Direct Jobs and Attracts ₹5,491 Crore Investment",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356557",
      "date": "2026-12-29",
@@ -111,26 +91,47 @@
     {
      "desk": "Policy",
      "score": 8,
-     "priority": 67,
-     "title": "PLI Schemes Drive Seven-Fold Growth in Electronics Production and 11-Fold Rise in Exports Over the Last Decade",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357695",
+     "priority": 73,
+     "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 31, 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290",
      "date": "2026-12-31",
-     "source": "PIB",
-     "label": "Tax, Duties & Trade",
-     "snippet": "Driven by the Hon’ble Prime Minister’s vision of Make in India and Atmanirbhar Bharat, Government of India has taken several policy initiatives to promote domestic manufacturing, attract investments a",
-     "lead": "Ministry of Electronics & IT PLI Schemes Drive Seven-Fold Growth in Electronics Production and 11-Fold Rise in Exports Over the Last Decade India’s Electronics Manufacturing Sector Supports 25 Lakh Jobs; Government Strengthens Domestic Production Through PLI and ECMS Initiatives Posted On: 31 DEC 2026 4:02PM by PIB Delhi Driven by the Hon’ble Prime Minister’s vision of Make in India and Atmanirbhar Bharat, Government of India has taken ...",
+     "source": "RBI",
+     "label": "Banking & Rates",
+     "snippet": "Press Releases - Reserve Bank of India",
+     "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Thursday, December 31, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
      "image": null,
      "why": [
-      "Subsidy or incentive"
+      "Rates and liquidity",
+      "Regulator: RBI"
      ],
      "tags": [
-      "Tax, Duties & Trade"
+      "Banking & Rates"
      ]
     },
     {
      "desk": "Policy",
      "score": 8,
-     "priority": 67,
+     "priority": 73,
+     "title": "Government extends deadline for submission of fresh applications under PLI Scheme for Textiles till 28th February, 2027",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356904",
+     "date": "2026-12-30",
+     "source": "PIB",
+     "label": "Industry & Manufacturing",
+     "snippet": "The deadline for submission of fresh applications and migration of applicants from previous rounds to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles has been extended up to 28",
+     "lead": "Ministry of Textiles Government extends deadline for submission of fresh applications under PLI Scheme for Textiles till 28th February, 2027 Posted On: 30 DEC 2026 1:19PM by PIB Delhi The deadline for submission of fresh applications and migration of applicants from previous rounds to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles has been extended up to 28th February, 2027. The extension aims to facilitate ...",
+     "image": null,
+     "why": [
+      "Subsidy or incentive",
+      "Rule change"
+     ],
+     "tags": [
+      "Industry & Manufacturing"
+     ]
+    },
+    {
+     "desk": "Policy",
+     "score": 8,
+     "priority": 73,
      "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
      "date": "2026-12-29",
@@ -152,7 +153,7 @@
   },
   "Startups": {
    "total": 1500,
-   "new_today": 4,
+   "new_today": 0,
    "items": [
     {
      "desk": "Startups",
@@ -176,43 +177,43 @@
     },
     {
      "desk": "Startups",
-     "score": 10,
-     "priority": 83,
-     "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
-     "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
-     "date": "2026-12-25",
+     "score": 9,
+     "priority": 75,
+     "title": "Spinny’s Revenue Jumps 25% YoY To ₹5,820 Cr In FY26",
+     "url": "https://inc42.com/buzz/spinnys-revenue-jumps-25-yoy-to-%e2%82%b95820-cr-in-fy26/",
+     "date": "2026-12-31",
      "source": "Inc42",
-     "label": "India · SaaS & Enterprise",
-     "snippet": "Twenty-two new-age tech companies entered public markets in 2026 through IPOs totalling about ₹32,860 Cr with Fresh issues accounted for about ₹17,350 Cr",
-     "lead": "Twenty-two new-age tech companies entered public markets in 2026 through IPOs totalling about ₹32,860 Cr. By December 22, SEDEMAC was 180% above its IPO price, while Turtlemint was 64% below, revealing a sharp divide in investor returns. Sixteen companies reported pre-listing net profits, but exceptional income and tax credits supported some earnings.",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/IPO-in-2026-YIR-Soc0.jpg",
+     "label": "India · Commerce & D2C",
+     "snippet": "Spinny’s FY26 operating revenue rose 24.9% to ₹5,820.5 Cr, while its consolidated net loss widened 10.7% to ₹469 Cr",
+     "lead": "Spinny’s FY26 operating revenue rose 24.9% to ₹5,820.5 Cr, while its consolidated net loss widened 10.7% to ₹469 Cr. Higher employee and marketing costs weighed on earnings ahead of its proposed IPO, although its net loss margin narrowed to 8.1%. Cost of goods sold accounted for 82.6% of total expenses, while advertising, marketing, and sales promotion spending rose 66.4%.",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/SPINNY-WTF-SOC.jpg",
      "why": [
-      "IPO & Listing",
-      "Very large figure in headline (about $3,459M: round or valuation)"
+      "Financials",
+      "Very large figure in headline (about $613M: round or valuation)"
      ],
      "tags": [
-      "IPO & Listing",
-      "SaaS & Enterprise"
+      "Financials",
+      "Commerce & D2C"
      ]
     },
     {
      "desk": "Startups",
      "score": 9,
      "priority": 75,
-     "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
-     "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
+     "title": "Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026",
+     "url": "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/",
      "date": "2026-12-30",
      "source": "Inc42",
      "label": "India · Other",
-     "snippet": "The company plans to use ₹200.7 Cr from the fresh issue to repay or prepay borrowings",
-     "lead": "MoveInSync has filed IPO papers for a ₹320 Cr fresh issue and an OFS of 2.86 Cr shares Debt repayment will absorb nearly 63% of the fresh issue, leaving a smaller share for acquisitions and other corporate needs Nexus, Inventus, Bessemer, Saama, and Qualcomm are among the investors selling shares through the IPO",
-     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-15.png",
+     "snippet": "Indian startups raised $11.1 Bn in 2026 as growth stage funding took the lead and more startups secured their first cheques.",
+     "lead": "Indian startup funding rose 8% to a four-year high of $11.1 Bn in 2026, while deal count increased 15% to 1,058. More startups secured capital, but falling late stage funding shows the recovery has yet to extend across the funding cycle. First-time fundraisers rose 22% to 607, while 22 new-age tech companies went public and M&As increased to 106.",
+     "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AFR-FUNDING_YIR-SOC-100.jpg",
      "why": [
-      "IPO & Listing",
-      "Sizeable deal (about $34M)"
+      "Funding",
+      "Very large figure in headline (about $11,100M: round or valuation)"
      ],
      "tags": [
-      "IPO & Listing"
+      "Funding"
      ]
     },
     {
@@ -240,119 +241,99 @@
   },
   "Immigration": {
    "total": 1500,
-   "new_today": 5,
+   "new_today": 0,
    "items": [
     {
      "desk": "Immigration",
      "score": 5,
-     "priority": 56,
-     "title": "2025 quota winner faces NZ Immigration rejection",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vT05zTHNFTl9sMU8tOXc1Z2ZEZWJGa0lQVHBieVIzWWhTMEl5cDE4YW5oak1MQVRzb3JKZFZ4UlZyX2RGOU5PLUFXcUlRN3ZGbjlsYkFGdGx0OHBYZkFv?oc=5",
-     "date": "2026-12-31",
-     "source": "Samoa Observer",
-     "label": "New Zealand",
-     "snippet": "After winning the 2025 Samoan Quota draw and sacrificing more than $10,000 including selling their family car, Viiga Silipa and his family have had their hopes of a new life in New Zealand shattered by a rejected residence application, leaving him questioning whether his disability has stood in t...",
-     "lead": "Viiga Silipa with his wife and four children. (Photo: Junior S. Ami) By Grace Ah Ching • 30 December 2026, 10:00AM After winning the 2025 Samoan Quota draw and sacrificing more than $10,000 including selling their family car, Viiga Silipa and his family have had their hopes of a new life in New Zealand shattered by a rejected residence application, leaving him questioning whether his disability has stood in the way of their future. ...",
-     "image": "https://samoa-observer-prd.s3.ap-southeast-2.amazonaws.com/store/dab088667c0d0a121039b75e860b5094.jpg",
+     "priority": 50,
+     "title": "Belgium Work Permit Salary Thresholds 2027: Flanders, Brussels and Wallonia",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbENiSmNFbUhfYWQ5Vm1pTlZWVHNMMjludHN3WmE2NGYxY0ZXV1ZlZ25hdDZuVTJfZ3d1ZFJMMHhoY3FpSEMzbXdwclBvQUhjWDd5VEExYmFDQ1dmN2ZSWFhrSGR1dEhLUk1BemtzMTQ3aGVRaFQ5OUZWcUlXUzJlYjlVZzVTVG5tOUNSTWpoc3g5ZU1EOFoyMkRlTEJjWFJBb0NSVVRUUV9Ic0RnUWVRYg?oc=5",
+     "date": "2026-12-28",
+     "source": "stupidDOPE",
+     "label": "Belgium",
+     "snippet": "",
+     "lead": "",
+     "image": null,
      "why": [
-      "Quota or cap change"
+      "Salary threshold change",
+      "Announces a change"
      ],
      "tags": [
-      "Quota / Caps",
-      "New Zealand"
+      "Salary threshold",
+      "Belgium"
      ]
     },
     {
      "desk": "Immigration",
-     "score": 5,
-     "priority": 56,
-     "title": "Financial evidence for Student and Child Student visa applicants",
-     "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
-     "date": "2026-12-30",
-     "source": "GOV.UK (UK Visas and Immigration)",
-     "label": "United Kingdom",
-     "snippet": "Find out how much money you need to get a Student or Child Student visa, and how to prove you have the money.",
-     "lead": "Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and living abroad Visas and immigration Working, jobs and pensions ...",
-     "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-     "why": [
-      "Official government notice"
-     ],
-     "tags": [
-      "Student / Graduate",
-      "United Kingdom"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 5,
-     "priority": 56,
-     "title": "Passport checks and visa rules top Norwegian outlet’s Thailand coverage",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeDk5R2Z4TDd1cURESnFtM0ZEeWZudGZBb20yWFR1Z3Q2c3ExZWN0T3M3SmpXVHczZnRCNmFNbVptaGlFTVdnWG1oYjdkNzU1MlU1b0xEY2pFOXpHdWZ0VnRXcHA2aS1YVnRqZldWX0JKWm1DSGhDQXB5NTJuT3J5bUstLUtTTXRMTjJaY296dXpoLWNUQlFGOA?oc=5",
-     "date": "2026-12-30",
-     "source": "Scandasia",
-     "label": "Norway",
-     "snippet": "Passport checks and visa rules top Norwegian outlet’s Thailand coverage is an Article written by Scandasia, the only website, magazine and online publication that serves all the expats from Denmark, Sweden, Norway and Finland living in Southeast Asia and China.",
-     "lead": "An article on automated passport checks for travellers arriving in Thailand was the most-read story of 2026 on Thailands Tidende, a Norwegian-language news outlet covering Thailand. The August report drew nearly 10,000 reads. The second most-read story covered the Thai government’s review of whether to return to a 30-day visa exemption. Visa questions appeared several times in the top 20, including in reports on confusion over Thai ...",
-     "image": "https://scandasia.com/wp-content/uploads/2026/12/VTBS-aerial_level.jpg",
-     "why": [
-      "Affects citizenship"
-     ],
-     "tags": [
-      "Citizenship",
-      "Norway"
-     ]
-    },
-    {
-     "desk": "Immigration",
-     "score": 5,
-     "priority": 56,
-     "title": "South Korea plans to cut foreign graduates’ job-search visa to two years if their Korean falls short",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQldKR3dQOHlLYWFMZlVmcTFkaW1GUUQyMF9HbDJ2U18xTldfajdLb3Yxekx0a0l1bTdxcmFLR3V6Y0lrZGQ4Vy11TVp1YWZ6LXRXazRjbXVHQjEwMWNrXzZrT0lBakxYdG1IUFNXNzRBZ3BOMUM4dDdiaVJhbVhBR2FxclU?oc=5",
-     "date": "2026-12-30",
-     "source": "CASRAI",
-     "label": "South Korea",
-     "snippet": "Foreign graduates below TOPIK level 4 would get two years to find work in South Korea, not three. A fast-track visa for scientists has doubled to 678 holders.",
-     "lead": "South Korea plans to cut the job-search visa for foreign graduates to a maximum of two years if they do not reach level 4 of the state Korean language test. The justice ministry presented its student visa plan on 30 December 2026 . The change is planned for the first half of 2027. The same plan would let science and engineering graduates take skilled jobs in factories. The limit is three years today. Graduates who reach level 4 of the ...",
-     "image": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/south-korea-job-search-visa-two-years-korean-test-2027-81eb.jpg",
+     "score": 4,
+     "priority": 40,
+     "title": "Finland Raises Residence Permit Application Fees for Work and Study",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbEV0SzFod0VKRG5DaHFoT3lTV1pKQ19LUGhSUXB0cGpFTXNjRVY0bV9PZmJkUUE4SEVkWW5BSERRM2tQNkZiWXVURjJka2pwbU9ieUdvQ0gzTzFyZXpCeGM0V19pSl9aQ1g5cmlYXzlWbHBDS1JweGxqR2t6eVhaZjZ0NDYxZlg4LU55VUdrdXVnSU1rNWUxQlVn?oc=5",
+     "date": "2027-01-01",
+     "source": "UrduPoint",
+     "label": "Finland",
+     "snippet": "Finland raised residence permit application fees on January 1, including online fees for first work-based permits and student permits. The new fee decree runs through 2027.",
+     "lead": "WhatsApp Facebook X Copy link The new fees took effect on January 1, with online applications for a first work-based permit rising by €250 and student applications by €70. HELSINKI, (UrduPoint/Pakistan Point News - 1st Jan, 2027) Fees for online applications for a first residence permit on the basis of employment have risen by €250, while those for study-based applications have increased by €70. The changes took effect today. According ...",
+     "image": "https://photo-cdn.urdupoint.com/media-up/2027/_1/1200x675/national-flag-of-finland-flying-against-a-blue-sky-1798798147.jpg",
      "why": [
       "Announces a change"
      ],
      "tags": [
-      "Student / Graduate",
-      "South Korea"
+      "Finland"
+     ]
+    },
+    {
+     "desk": "Immigration",
+     "score": 4,
+     "priority": 40,
+     "title": "Japan's spousal visa delays unnerve growing number of Korean-Japanese couples",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNm0wcTRfS21ILUhWMnU1YmN4X19lVk9XQ2xZN1RNakJ6V2JHeDk5UjlPd1hrOVVMc20xMjlZSlBycmFnNDBaU1d0WlE4RmhnZVlGVjZ5N3BxcDlrMFZITlh1QzM2WEhiYXJjbUotcG5ac1BDRWR4TzNmR0VBQ0Q1NHBwQmowajJRLWY3NzVkYnRCTG9FQkdxbHh6Z3AzV0ktb3hGS1NobzhMZ3FLVjMxaHhzd19jaExITk5NZmtIbTduLXc?oc=5",
+     "date": "2027-01-01",
+     "source": "Korea JoongAng Daily",
+     "label": "Japan",
+     "snippet": "Longer immigration processing times are separating international couples and could affect the rising number of Korean-Japanese marriages.",
+     "lead": "Longer immigration processing times are separating international couples and could affect the rising number of Korean-Japanese marriages. A promotional image for “Eye Love You” (2024), a romance series featuring a Korean-Japanese couple that aired on Japanese broadcaster TBS TBS TOKYO, Japan — Lengthening processing times for spouse visas in Japan are leaving international couples separated for months, raising concerns that the delays ...",
+     "image": "https://image.koreajoongangdaily.com/13050597.jpg?imageId=13050597&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+     "why": [
+      "Announces a change"
+     ],
+     "tags": [
+      "Japan"
      ]
     }
    ]
   },
   "Advisory": {
    "total": 3000,
-   "new_today": 12,
+   "new_today": 0,
    "items": [
     {
      "desk": "Advisory",
-     "score": 11,
-     "priority": 92,
-     "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
-     "date": "2026-12-29",
-     "source": "RBI",
+     "score": 10,
+     "priority": 91,
+     "title": "India’s financial sector in 2026: Record IPOs, RBI rate hikes and rise of AI-driven finance",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0xKOXFtaXM1Q0pCNC1BcDh1dno0N0FNbFJuQmhoMUl6SDNVeFJxT252YVJtbTg5aTRhTktUSlh0SHMzcTZicGdxeHBockhpamFkalpxTzB0VDdUQVVUZzNSQ3JCMkdTalF2WXhsaVJDMW9XQURReGVrSUswRUlVd1FIU0dNWGlqbG9yZFhNSGVxMzJkcXhrTFVjN0hPOHV3Y21fTndtOWhnQkRfSURSRi13?oc=5",
+     "date": "2026-12-31",
+     "source": "SME Futures",
      "label": "Regulatory",
-     "snippet": "Notifications - Reserve Bank of India",
-     "lead": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued ...",
+     "snippet": "",
+     "lead": "",
      "image": null,
      "why": [
       "Regulator: SEBI or RBI",
-      "Official notice",
-      "Also covered by 3 other outlet(s)"
+      "Interest-rate decision",
+      "Sector or flows signal"
      ],
      "tags": [
-      "Regulatory"
+      "Regulatory",
+      "IT & Tech"
      ]
     },
     {
      "desk": "Advisory",
-     "score": 10,
-     "priority": 83,
+     "score": 9,
+     "priority": 82,
      "title": "SEBI's big mutual fund changes in 2026: New rules on costs, schemes and investor protection; what could change in 2027?",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZy1KbHNkR0FIMG9DazBTWGJ0YWNFSDE0Y1pQNGx3SHNKUFVhdVotYWJrQTZFc2U4SGxVTnliSk4wWUEtSXRRQ0hCZV9pYTFiSWQ5YlpIZ0kybG9TTENEOEhZT3VCV242TDZkSnlocXFKZ1VWNG1GLVprOFdiMHlnbWJJTUtiVTgzTzg4VTJJYnViRnotOXhrbDRUZVdlUXFxR0xkQ3pMU3VhM3FEQ1l1ZjJHNTVaWm4xUVNUWi1lMG5FOXlDenpMeV9hR0ZYdzRrTFdNY1RBZ3JoTVlualJLLVRXMW5jOEZQVzZzT1lvQlM?oc=5",
      "date": "2026-12-30",
@@ -373,7 +354,28 @@
     {
      "desk": "Advisory",
      "score": 9,
-     "priority": 75,
+     "priority": 82,
+     "title": "Trump calls Federal Reserve U.S.’s ‘most dangerous enemy,’ seeks rate cuts",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVBBck1aOVEtWWkzV3BZMGFWOEtjOFJURUstNDRJTEJlTlRJa3BtNDBvcDdreUtiMTVXQU1YQlFCXzhlWUMwYjBrdkc4RmM1ZkpQVThleUE3dWxwalJuUUN3LTRiNGpmMDdzZUVJdjF2VEg3d1piVkh5SWNXQWhSMkNlTFJZQXV1bmNDMm1jakxHUEpjZnc?oc=5",
+     "date": "2026-12-28",
+     "source": "Rich Picks Daily",
+     "label": "Global",
+     "snippet": "President Donald Trump called the Federal Reserve the United States’ “biggest and most dangerous enemy” in a Sunday night social media post, renewing his d...",
+     "lead": "RichTV Newsroom December 28, 2026 at 9:00 AM ET , 2 min read Listen Share President Donald Trump called the Federal Reserve the United States’ “biggest and most dangerous enemy” in a Sunday night social media post, renewing his demand that the central bank lower interest rates. Trump said the Fed was damaging U.S. wealth and preventing economic growth from reaching its potential. He argued the United States should pay the world’s ...",
+     "image": "https://richtv.io/media/news/1633059050703-0f1b50828402-1200.jpg",
+     "why": [
+      "Interest-rate decision",
+      "Global macro driver",
+      "Also covered by 6 other outlet(s)"
+     ],
+     "tags": [
+      "Global"
+     ]
+    },
+    {
+     "desk": "Advisory",
+     "score": 8,
+     "priority": 73,
      "title": "SEBI Tightens AIF Rules: What changes for investors and fund managers?",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUxSUGFLd09ucTBqQTVFMHRNRlZsS1M0a0dMNWtubnpXYVBZejVRTXg0c0VCaGNJdjBac0VfeGxoLWluZEtSWVBtYVozZUFjVmpIQ1djbzBqWkpwMGJDZGVicDl1QlZVLU5XYnZMaXBDdHVpajdxLUx2clBXeDVFX3dGNF9GM0R1OGJLXy1rZ00xaEU0R1VSVnZOM01keFhjckVaeElWZjB0V0pIeEgtOQ?oc=5",
      "date": "2026-12-31",
@@ -389,82 +391,63 @@
      "tags": [
       "AIF"
      ]
-    },
-    {
-     "desk": "Advisory",
-     "score": 9,
-     "priority": 75,
-     "title": "SEBI Portfolio Managers Regulations, 2026: Investor protection for high-net-worth clients versus the cost of compliance for smaller managers.",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbVdITHFIY3BfUnpTd0ZNWGhwZG5wUmJzOXZPWjNCS3ZIQ1RwanlVLWZySlpJVlRTTnhtSDg2QXVwTEEzdVN4QVE0a2RKcFdYakQ2d0JCZkRvZHo2dXA5UVMzX3Jub1Y4UXM1enZjazh3TVp6ZlNVU0ViQUl3ZUc3bUoxN2pCWDBZTzUxcXpqd2stcDA?oc=5",
-     "date": "2026-12-31",
-     "source": "IMPRI Impact and Policy Research Institute",
-     "label": "PMS",
-     "snippet": "The Portfolio management services (PMS) sell customised investment management to wealthy clients, who take on concentrated positions and rely heavily on the manager’s judgement. On 7 October 2026 the Securities and Exchange Board of India (SEBI) replaced the 2020 rulebook with the SEBI (Portfolio Managers) Regulations, 2026, gazetted on 8",
-     "lead": "The Portfolio management services (PMS) sell customised investment management to wealthy clients, who take on concentrated positions and rely heavily on the manager’s judgement. On 7 October 2026 the Securities and Exchange Board of India (SEBI) replaced the 2020 rulebook with the SEBI (Portfolio Managers) Regulations, 2026, gazetted on 8 October and effective from 1 April 2027 (SEBI Portfolio Managers Regulation, 2026). The main aims ...",
-     "image": "https://i0.wp.com/www.impriindia.com/wp-content/uploads/2026/12/P1-1.jpeg",
-     "why": [
-      "PMS news",
-      "Regulator: SEBI or RBI"
-     ],
-     "tags": [
-      "PMS"
-     ]
     }
    ]
   }
  },
  "items": [
   {
-   "desk": "Startups",
-   "score": 12,
+   "desk": "Policy",
+   "score": 11,
    "priority": 100,
-   "title": "From 3one4 To Antler: Who Backed The Most Startups In 2026",
-   "url": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/",
+   "title": "Government of India extends Customs Duty Exemption on Cotton imports up to 30th June 2027",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358166",
    "date": "2027-01-01",
-   "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "3one4 Capital topped Inc42’s list of India’s most active startup investors in 2026, with 50 deals, ahead of Accel and Peak XV Partners",
-   "lead": "3one4 Capital topped Inc42’s list of India’s most active startup investors in 2026, with 50 deals, ahead of Accel and Peak XV Partners Startup funding rose 8% to $11.1 Bn in 2026, while deal volumes grew 15%, making investor activity an important measure of where capital is flowing The analysis tracks investor activity across sectors and funding stages in 2026",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AFR-FUNDING_YIR-SOC-100-2.jpg",
+   "source": "PIB",
+   "label": "Tax, Duties & Trade",
+   "snippet": "Keeping in view the raw material requirements of domestic textile industry, Government of India has extended the existing customs duty exemption on cotton imports until 30th  June 2027.\r\n\r\nThe extensi",
+   "lead": "Ministry of Textiles Government of India extends Customs Duty Exemption on Cotton imports up to 30th June 2027 Posted On: 01 JAN 2027 4:07PM by PIB Delhi Keeping in view the raw material requirements of domestic textile industry, Government of India has extended the existing customs duty exemption on cotton imports until 30 th June 2027. The extension has been notified by the Department of Revenue, Ministry of Finance, vide ...",
+   "image": null,
    "why": [
-    "Funding",
-    "Very large figure in headline (about $11,100M: round or valuation)"
+    "Duty or tariff change",
+    "Rule change"
    ],
    "tags": [
-    "Funding"
+    "Tax, Duties & Trade"
    ],
    "rank": 1,
    "must_read": true
   },
   {
-   "desk": "Policy",
+   "desk": "Startups",
    "score": 12,
    "priority": 100,
-   "title": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
-   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
-   "date": "2026-12-31",
-   "source": "SEBI",
-   "label": "Markets & Regulation",
-   "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
-   "lead": "",
-   "image": null,
+   "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
+   "url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
+   "date": "2027-01-01",
+   "source": "Inc42",
+   "label": "India · Commerce & D2C",
+   "snippet": "Quick commerce major Zepto has raised ₹444.4 Cr from 10 investors in the first tranche of its pre-IPO placement.",
+   "lead": "Zepto raised ₹444.4 Cr from 10 investors, led by Glade Brook, through a pre-IPO placement The capital raised will reduce Zepto’s proposed IPO fresh issue from ₹8,010 Cr to ₹7,565.6 Cr Zepto issued CCPS at ₹30.63 apiece, 18.84% below its October–November 2025 preference-share issue price",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2027/01/SOC-41.jpg",
    "why": [
-    "Regulator rulebook change",
-    "Rule change",
-    "Regulator: SEBI"
+    "IPO & Listing",
+    "Sizeable deal (about $47M)",
+    "Valuation, listing or profitability signal"
    ],
    "tags": [
-    "Markets & Regulation"
+    "IPO & Listing",
+    "Commerce & D2C"
    ],
    "rank": 2,
    "must_read": true
   },
   {
    "desk": "Policy",
-   "score": 12,
+   "score": 11,
    "priority": 100,
-   "title": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
-   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
+   "title": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
    "date": "2026-12-31",
    "source": "SEBI",
    "label": "Markets & Regulation",
@@ -483,8 +466,31 @@
    "must_read": true
   },
   {
+   "desk": "Policy",
+   "score": 11,
+   "priority": 100,
+   "title": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
+   "date": "2026-12-31",
+   "source": "SEBI",
+   "label": "Markets & Regulation",
+   "snippet": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
+   "lead": "",
+   "image": null,
+   "why": [
+    "Regulator rulebook change",
+    "Rule change",
+    "Regulator: SEBI"
+   ],
+   "tags": [
+    "Markets & Regulation"
+   ],
+   "rank": 4,
+   "must_read": true
+  },
+  {
    "desk": "Advisory",
-   "score": 12,
+   "score": 11,
    "priority": 100,
    "title": "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNay1SOENQQUI4NmVtSTAzY1QySEtpdzN1VUhhME1STnF4QU4tOE1kYU0tSnQxN2RUVlJveURkR28xalF4WUFXVXpzWkwzY3BiNDk2SVBpTWRGRmJ4cHo1ZVlxVEloWjVtZ1FDY0pDdjh1SkVNaWpialQzbGxIQzhaUmwwbVpRcUN2SDRoM3doX0lRTEhBMzBVYkJhQ3VDVmNocGRIR09SQjZDcDFacVNKQ29lOGZQQkZ6NEVmLTRNSjRubHhSZEJxSjhwS3lhMDI3dW1xaEZNRlRsT1pLWGZsN19rT0dONjhIWHFkdlR1cEg3UnktN0ZnQ9IB_gFBVV95cUxQMkl4MW85NEJFMG1VTklGTllTUlpmRFU3NEhNeGVGd0RReHkwaTlGbGtHekFGSDhqOXpZVktWbFBFcTBseXh2YnpXeVBTNE9ac0RJWW0zTzk4RzRrMWUyLWlYcXc3WDR1UW5hajc4WmZMM0QyOW5VZDhSTVBOd3RBenI0OWhvcWNqbnNvNHBwcHRXM3ZLUTZtWmw4VFhKR2pnMFhwNWVVTUk0T051SnhGdl82eGJfaEJ0RFFheWc3Wmh6TFZqZGRXSXZOdnY0ZkxuWDh4R0M5cllnNE1YWG1NNWNkWlZ4MkZrbTEwQ01SdktHNjVUd0l2VW9VZ3FSZw?oc=5",
@@ -503,12 +509,12 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 4,
+   "rank": 5,
    "must_read": true
   },
   {
    "desk": "Advisory",
-   "score": 12,
+   "score": 11,
    "priority": 100,
    "title": "Indian Bond Market Outlook 2027: Will RBI Rate Hikes Push 10-Year Yield Beyond 7.5%?",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWk2UU1NbGVUX29nVFBPNmVkM3g1SGZxTE9XWTg3eXFGTmFyYjRCU3pFSFlCelplTndQXzVOaWMybjUzZFNLYTFIZEJHLTllam1DbEtBM0sxVHZCWE0xbC04S0pPcXpvakZPb2tIcTF2ZFk1Nnp3Q2FnM2hZVkZuSXFsRzVXVjhZZVFGOWhYUWxfWkJLSVhLODRRLXRvRmctY2pxUVJGOUxMTmMyZDNPZFZuY3VlbFJSMmgzRlJHTnRrWUHSAcsBQVVfeXFMUEZraDBZU0hEbUpjV3MzcmF4QzdSckdSMHVBWEp1aEJ4QkcwWGVUVzJmUDlHRHJtRWVsbHZWRDdMaE1RN0ljUk5iUlA1YjRTNkZjVDY5TUl6RVd3WUs1eFkydmd1c3lkSmFtSkpYSDFDS0IzMmFlRW9WYzNrUmFQQzBObUQ3STR5b1dEb2MxUEd2cVpvckpma2Z5aS1Sd2RaNFFIU0ZULUlwSHo1dGhWaWlRSDA3WUdxNkgxQ2p0WGs3WXNub0RsYjh1ZFE?oc=5",
@@ -526,12 +532,12 @@
    "tags": [
     "Debt & Bonds"
    ],
-   "rank": 5,
-   "must_read": true
+   "rank": 6,
+   "must_read": false
   },
   {
    "desk": "Advisory",
-   "score": 12,
+   "score": 11,
    "priority": 100,
    "title": "SEBI tightens governance rules for AIFs, stock exchanges; raises investor approval threshold to 75%",
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTVd6OGlKOFl1aXBRaXgyZENRT1FaUEVCQ0U0SzNMQ2pqY2RqS1hpT2h1OHZpYXp4Y3ZwemxwYWttVnJfVjdBUlpaR292MTRFTUNiVFRvVDIxbkRhTl9CaldYZjJVMlBxcmx2dnhuX0M1RDNnZFhaMVp1OTB5SFZHbnVVaC1WaTRMLTZQNnR0ekpZUnNQeGoyOW9pWHlaS25fYTRnWkhucV9ZdFFkSlV3R1htdGd3U0lrMktSTEtCUVplVDIzNEphVlRHV2ZwdURqWm1fZk1WUWhvQUd6RTN0SG9EMXNHQjlGQ2l1S1dFQnJnMlV0SzlRWWMtOVJlT0V6eEQwTWE2YkloMVnSAZACQVVfeXFMTUNaUDNpdmNqVHJ6djBNOHFfWlhoakZOWEMzOEtMd0Z5b0t6eEJUX0dFMGxPLWdWWHF2NXhlTWtEVy1MOGZiOHQ2ZkgxbWlWbVRkR2luaFlaZE5razlxYkFSLU9Vb1dMNW5UQ1hXTEs0OFpYenZjZ014S2dKbXRVbDN0djZsZmtLMFFFRmJ5aE8xczFwMGZOM29wekdBOTFodGc2UjFleGZ3b09OUmNkcEFaazdzcUFwWGk3R0RGLUgwSjZ4aEVEb1FuVG9PdUdZa3lBWmFSOUlhOU1xTjU1allUS2l4WGNsT2wycEdqUDk2RnNsWnJ6MFZWMEhua3hhYXBlWDlVZjB0OE80RXZ5aFc?oc=5",
@@ -550,13 +556,81 @@
    "tags": [
     "AIF"
    ],
-   "rank": 6,
+   "rank": 7,
+   "must_read": false
+  },
+  {
+   "desk": "Advisory",
+   "score": 11,
+   "priority": 100,
+   "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
+   "date": "2026-12-29",
+   "source": "RBI",
+   "label": "Regulatory",
+   "snippet": "Notifications - Reserve Bank of India",
+   "lead": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued ...",
+   "image": null,
+   "why": [
+    "Regulator: SEBI or RBI",
+    "Official notice",
+    "Also covered by 3 other outlet(s)"
+   ],
+   "tags": [
+    "Regulatory"
+   ],
+   "rank": 8,
    "must_read": false
   },
   {
    "desk": "Startups",
-   "score": 12,
-   "priority": 100,
+   "score": 11,
+   "priority": 92,
+   "title": "SaaS Funding Slumps 60% YoY To $520 Mn In 2026",
+   "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+   "date": "2027-01-01",
+   "source": "Inc42",
+   "label": "India · SaaS & Enterprise",
+   "snippet": "Indian enterprise tech startups managed to raise just $520 Mn in 2026, down 60% from nearly $1.3 Bn in the previous year.",
+   "lead": "The downward spiral was not just limited to funding numbers. Deal count also tanked nearly 40% to 49 in 2026 as against 82 in the year ago period This is a sharp retreat for a sector, which is home to over 1,312 enterprise tech startups that raised $17.6 Bn across 2,026 deals between 2014 and 2026 The SaaS sector accounted for a mere 5% of total Indian startup funding in 2026, a far cry from the 15% share it commanded just four years ...",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/yir26-saas-funding-fall-SOC-100.jpg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $520M: round or valuation)"
+   ],
+   "tags": [
+    "Funding",
+    "SaaS & Enterprise"
+   ],
+   "rank": 9,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 92,
+   "title": "From 3one4 To Antler: Who Backed The Most Startups In 2026",
+   "url": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/",
+   "date": "2027-01-01",
+   "source": "Inc42",
+   "label": "India · Other",
+   "snippet": "3one4 Capital topped Inc42’s list of India’s most active startup investors in 2026, with 50 deals, ahead of Accel and Peak XV Partners",
+   "lead": "3one4 Capital topped Inc42’s list of India’s most active startup investors in 2026, with 50 deals, ahead of Accel and Peak XV Partners Startup funding rose 8% to $11.1 Bn in 2026, while deal volumes grew 15%, making investor activity an important measure of where capital is flowing The analysis tracks investor activity across sectors and funding stages in 2026",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AFR-FUNDING_YIR-SOC-100-2.jpg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $11,100M: round or valuation)"
+   ],
+   "tags": [
+    "Funding"
+   ],
+   "rank": 10,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 11,
+   "priority": 92,
    "title": "Can Battery Smart’s ₹1,650 Cr IPO Clear The Path To Profits?",
    "url": "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/",
    "date": "2026-12-30",
@@ -574,13 +648,13 @@
     "IPO & Listing",
     "Mobility & EV"
    ],
-   "rank": 7,
+   "rank": 11,
    "must_read": false
   },
   {
    "desk": "Advisory",
-   "score": 11,
-   "priority": 92,
+   "score": 10,
+   "priority": 91,
    "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
    "url": "https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html",
    "date": "2027-01-01",
@@ -597,151 +671,13 @@
    "tags": [
     "Gold & Silver"
    ],
-   "rank": 8,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 92,
-   "title": "Ecommerce Tops Startup Deal Count But Funding Drops 18% YoY In 2026",
-   "url": "https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/",
-   "date": "2026-12-31",
-   "source": "Inc42",
-   "label": "India · Commerce & D2C",
-   "snippet": "Ecommerce funding fell 18% to $1.53 Bn in 2026, even as deal count rose 16% to 238, the highest of any sector",
-   "lead": "Ecommerce funding fell 18% to $1.53 Bn in 2026, even as deal count rose 16% to 238, the highest of any sector. More deals did not bring more money into ecommerce, with the median round shrinking 26.7% to $2.2 Mn. D2C brands secured 84% of ecommerce funding across 212 deals, while the sector’s median round fell to $2.2 Mn from $3 Mn.",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AFR-FUNDING_YIR-SOC-100-1.jpg",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $1,530M: round or valuation)"
-   ],
-   "tags": [
-    "Funding",
-    "Commerce & D2C"
-   ],
-   "rank": 9,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 11,
-   "priority": 92,
-   "title": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks",
-   "url": "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/",
-   "date": "2026-12-31",
-   "source": "Inc42",
-   "label": "India · Fintech",
-   "snippet": "The fintech sector continued to dominate India’s startup funding charts in 2026, even as investor interest tilted towards lending platforms.",
-   "lead": "The average disclosed fintech round rose 19% YoY to $25.1 Mn in 2026, while the median cheque sizes edged up to $8.8 Mn from $8.6 Mn in 2025 Investors primarily gravitated toward lending tech in 2026 as credit sits closest to durable monetisation in Indian fintech Lending tech drew $919 Mn across 30 deals in 2026, while banking attracted $683 Mn across eight transactions",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/fintech-AFR-FUNDING_YIR-soc-100.jpg",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $2,200M: round or valuation)"
-   ],
-   "tags": [
-    "Funding",
-    "Fintech"
-   ],
-   "rank": 10,
-   "must_read": false
-  },
-  {
-   "desk": "Advisory",
-   "score": 11,
-   "priority": 92,
-   "title": "India’s financial sector in 2026: Record IPOs, RBI rate hikes and rise of AI-driven finance",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0xKOXFtaXM1Q0pCNC1BcDh1dno0N0FNbFJuQmhoMUl6SDNVeFJxT252YVJtbTg5aTRhTktUSlh0SHMzcTZicGdxeHBockhpamFkalpxTzB0VDdUQVVUZzNSQ3JCMkdTalF2WXhsaVJDMW9XQURReGVrSUswRUlVd1FIU0dNWGlqbG9yZFhNSGVxMzJkcXhrTFVjN0hPOHV3Y21fTndtOWhnQkRfSURSRi13?oc=5",
-   "date": "2026-12-31",
-   "source": "SME Futures",
-   "label": "Regulatory",
-   "snippet": "",
-   "lead": "",
-   "image": null,
-   "why": [
-    "Regulator: SEBI or RBI",
-    "Interest-rate decision",
-    "Sector or flows signal"
-   ],
-   "tags": [
-    "Regulatory",
-    "IT & Tech"
-   ],
-   "rank": 11,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 83,
-   "title": "Spinny’s Revenue Jumps 25% YoY To ₹5,820 Cr In FY26",
-   "url": "https://inc42.com/buzz/spinnys-revenue-jumps-25-yoy-to-%e2%82%b95820-cr-in-fy26/",
-   "date": "2026-12-31",
-   "source": "Inc42",
-   "label": "India · Commerce & D2C",
-   "snippet": "Spinny’s FY26 operating revenue rose 24.9% to ₹5,820.5 Cr, while its consolidated net loss widened 10.7% to ₹469 Cr",
-   "lead": "Spinny’s FY26 operating revenue rose 24.9% to ₹5,820.5 Cr, while its consolidated net loss widened 10.7% to ₹469 Cr. Higher employee and marketing costs weighed on earnings ahead of its proposed IPO, although its net loss margin narrowed to 8.1%. Cost of goods sold accounted for 82.6% of total expenses, while advertising, marketing, and sales promotion spending rose 66.4%.",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/SPINNY-WTF-SOC.jpg",
-   "why": [
-    "Financials",
-    "Very large figure in headline (about $613M: round or valuation)"
-   ],
-   "tags": [
-    "Financials",
-    "Commerce & D2C"
-   ],
    "rank": 12,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 10,
-   "priority": 83,
-   "title": "RBI releases the Financial Stability Report, December 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
-   "date": "2026-12-30",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "Today, the Reserve Bank released the December 2026 edition of the Financial Stability Report (FSR) . The FSR reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on the resilience of the Indian financial system and risks to financial stability. The global financial system remained resilient amid heightened geopolitical uncertainty and a reassessment of artificial intelligence ...",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Rule change",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 13,
-   "must_read": false
-  },
-  {
-   "desk": "Startups",
-   "score": 10,
-   "priority": 83,
-   "title": "Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026",
-   "url": "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/",
-   "date": "2026-12-30",
-   "source": "Inc42",
-   "label": "India · Other",
-   "snippet": "Indian startups raised $11.1 Bn in 2026 as growth stage funding took the lead and more startups secured their first cheques.",
-   "lead": "Indian startup funding rose 8% to a four-year high of $11.1 Bn in 2026, while deal count increased 15% to 1,058. More startups secured capital, but falling late stage funding shows the recovery has yet to extend across the funding cycle. First-time fundraisers rose 22% to 607, while 22 new-age tech companies went public and M&As increased to 106.",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AFR-FUNDING_YIR-SOC-100.jpg",
-   "why": [
-    "Funding",
-    "Very large figure in headline (about $11,100M: round or valuation)"
-   ],
-   "tags": [
-    "Funding"
-   ],
-   "rank": 14,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 10,
-   "priority": 83,
+   "priority": 91,
    "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2019 [Last amended on December 29, 2026]",
    "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-regulations-2019-last-amended-on-december-29-2026-_106543.html",
    "date": "2026-12-29",
@@ -758,13 +694,13 @@
    "tags": [
     "Markets & Regulation"
    ],
-   "rank": 15,
+   "rank": 13,
    "must_read": false
   },
   {
    "desk": "Policy",
    "score": 10,
-   "priority": 83,
+   "priority": 91,
    "title": "Union Budget 2026–27 Announcement on Securitisation of TReDS Receivables Operationalised with First ABS Transaction",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356379",
    "date": "2026-12-29",
@@ -780,13 +716,127 @@
    "tags": [
     "Budget & Fiscal"
    ],
+   "rank": 14,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 10,
+   "priority": 83,
+   "title": "Ecommerce Tops Startup Deal Count But Funding Drops 18% YoY In 2026",
+   "url": "https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/",
+   "date": "2026-12-31",
+   "source": "Inc42",
+   "label": "India · Commerce & D2C",
+   "snippet": "Ecommerce funding fell 18% to $1.53 Bn in 2026, even as deal count rose 16% to 238, the highest of any sector",
+   "lead": "Ecommerce funding fell 18% to $1.53 Bn in 2026, even as deal count rose 16% to 238, the highest of any sector. More deals did not bring more money into ecommerce, with the median round shrinking 26.7% to $2.2 Mn. D2C brands secured 84% of ecommerce funding across 212 deals, while the sector’s median round fell to $2.2 Mn from $3 Mn.",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AFR-FUNDING_YIR-SOC-100-1.jpg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $1,530M: round or valuation)"
+   ],
+   "tags": [
+    "Funding",
+    "Commerce & D2C"
+   ],
+   "rank": 15,
+   "must_read": false
+  },
+  {
+   "desk": "Startups",
+   "score": 10,
+   "priority": 83,
+   "title": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks",
+   "url": "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/",
+   "date": "2026-12-31",
+   "source": "Inc42",
+   "label": "India · Fintech",
+   "snippet": "The fintech sector continued to dominate India’s startup funding charts in 2026, even as investor interest tilted towards lending platforms.",
+   "lead": "The average disclosed fintech round rose 19% YoY to $25.1 Mn in 2026, while the median cheque sizes edged up to $8.8 Mn from $8.6 Mn in 2025 Investors primarily gravitated toward lending tech in 2026 as credit sits closest to durable monetisation in Indian fintech Lending tech drew $919 Mn across 30 deals in 2026, while banking attracted $683 Mn across eight transactions",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/fintech-AFR-FUNDING_YIR-soc-100.jpg",
+   "why": [
+    "Funding",
+    "Very large figure in headline (about $2,200M: round or valuation)"
+   ],
+   "tags": [
+    "Funding",
+    "Fintech"
+   ],
    "rank": 16,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 82,
+   "title": "RBI releases the Financial Stability Report, December 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+   "date": "2026-12-30",
+   "source": "RBI",
+   "label": "Banking & Rates",
+   "snippet": "Press Releases - Reserve Bank of India",
+   "lead": "Today, the Reserve Bank released the December 2026 edition of the Financial Stability Report (FSR) . The FSR reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on the resilience of the Indian financial system and risks to financial stability. The global financial system remained resilient amid heightened geopolitical uncertainty and a reassessment of artificial intelligence ...",
+   "image": null,
+   "why": [
+    "Rates and liquidity",
+    "Rule change",
+    "Regulator: RBI"
+   ],
+   "tags": [
+    "Banking & Rates"
+   ],
+   "rank": 17,
+   "must_read": false
+  },
+  {
+   "desk": "Policy",
+   "score": 9,
+   "priority": 82,
+   "title": "PLI-Auto and PM E-DRIVE Schemes Boost Tamil Nadus Electric Mobility and Advanced Automotive Manufacturing Ecosystem; 2.71 Lakh EVs Incentivised and 498 Public Charging Stations Approved",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356565",
+   "date": "2026-12-29",
+   "source": "PIB",
+   "label": "Energy & Power",
+   "snippet": "PLI Scheme for Automobile and Auto Component Industry in India (PLI-Auto scheme), notified on 23.09.2021 with a budgetary outlay of ₹25,938 crore to enhance India's manufacturing capabilities for Adva",
+   "lead": "Ministry of Heavy Industries PLI-Auto and PM E-DRIVE Schemes Boost Tamil Nadu's Electric Mobility and Advanced Automotive Manufacturing Ecosystem; 2.71 Lakh EVs Incentivised and 498 Public Charging Stations Approved Posted On: 29 DEC 2026 5:43PM by PIB Delhi PLI Scheme for Automobile and Auto Component Industry in India (PLI-Auto scheme), notified on 23.09.2021 with a budgetary outlay of ₹25,938 crore to enhance India's manufacturing ...",
+   "image": null,
+   "why": [
+    "Subsidy or incentive",
+    "Large outlay (Rs 10,000 Cr or more)"
+   ],
+   "tags": [
+    "Energy & Power"
+   ],
+   "rank": 18,
    "must_read": false
   },
   {
    "desk": "Immigration",
    "score": 7,
-   "priority": 78,
+   "priority": 70,
+   "title": "Denmark's new work visa: Check salary, eligibility and how to apply for Indians",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONlFNNFNBc3QtN2F6eUg4U1pIVWFGZW9FMklZbC1IamN0cXl3Umo3RkRleG5rMzZhU0pHdnlMWXREUlI1TXlpQUE0RlIxZFJiUWdNYmdVTVoxSFpSZFFNTXJqSWhJN3diaTc1MlJXT3dfNmVOd01HQnhFVk1kWTlvWS1ob1MzTjhmOTVCUm1zU2RpdjhLSFdXRWNrNVBRcEQ5cHVadE80UmU4aXpZZmdkdDR2bzRPQVdXU3BGZVAxelU2YTBod29XODVOamF2YXhHWDYyQ3Z30gHbAUFVX3lxTE1iSHZ0bXR1aV9vRmNsRUpqNUZ6XzVjcjBYeWhqVTN2Y2dYQjR3a2hrenhueHZMUy12Nk5mZndqdWJWZkVEMk9KZFM3aTN2QkhuS0tUNjNJdV9iVmhEdlY0SFNYY3NodGxWMV90aU9EbDlDXzk5QllDVEVBWlhZVFRhM3o3SlFTZjd1XzlZaGlKYk9BYldRTlFJZmY3dTFmRFQzaURZZnhOV29NR09uOVpkaVdFN3dEREhvOERtODZkMjVWSWt2REVNbGRUMll4Z1czbEVJVzFmZ24tYw?oc=5",
+   "date": "2027-01-01",
+   "source": "The Economic Times",
+   "label": "Denmark",
+   "snippet": "Denmark has opened a new work permit route for Indian citizens from January 1, 2027, allowing eligible foreign workers to take up jobs covered by recognised collective agreements at a lower salary threshold. The minimum annual salary is DKK 333,000, or approximately Rs 43.96 lakh. However, applicants must first secure a qualifying job off",
+   "lead": "",
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1017424,resizemode-75,msid-137219287/nri/work/denmarks-new-work-visa-check-salary-eligibility-and-how-to-apply-for-indians.jpg",
+   "why": [
+    "Salary threshold change",
+    "Mentions India or Indians"
+   ],
+   "tags": [
+    "Salary threshold",
+    "Denmark"
+   ],
+   "rank": 19,
+   "must_read": false
+  },
+  {
+   "desk": "Immigration",
+   "score": 6,
+   "priority": 60,
    "title": "Egypt, France Sign Agreement Waiving Short-Stay Visas for Diplomatic Passport Holders: 11 outlets compared",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMVZaWmVkNVhPSWhvVnZSQTA2NC1NT1NlQnZrZkFoSDdyei1leVNDLVVuM3lPbVBwelhJbVp6d2RrbDQwX2g4NnN0QUY1SnpYMjItYjNJV29fWk93aHJicEVncnFyWV9fWXR4ZVB0MXFzM1N3QWRaWXlFRkZNejJMTmZ1RmVyU1dTOXV3WHJxTy1PUVFYYzZFWERGX1h3ZXg5QWtJU1ZDanNHalJKLVA3aHVSLWFRX2ZZRnFETGh4VWhia2U4NWkxcHpBUmdscmtyVUd2VEhMXy1sNVNKTjhYMUxtRE55MWFiSmc?oc=5",
    "date": "2027-01-01",
@@ -802,36 +852,13 @@
     "Citizenship",
     "France"
    ],
-   "rank": 17,
+   "rank": 20,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 7,
-   "priority": 78,
-   "title": "Canada extends work permit measure for PSTQ applicants through 2027",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ21ZT281NHVnWXB0cE1UaUtFbFM0LTFVNnU1V3FzWlgwMFpLNXB1OUotWm1RcGVhVUUwTDhfU0h4VkdrZnpWb2xDcXRmRHluZVQzczFfRXVXX0JZdmRDcGhBNHhGNVdtd05ZOWdKRl9TN0I0SEdzRkNoczNlalVlZ3BxV2RPVnVRUzJoNThHNUg0R2NLRkFIUzFnVW1wdWpHWkkzZkk2bG90WFp5RUxpM3h30gG3AUFVX3lxTE1UV2J0V3A4YjhMekprOHgxbDdlM01OUXYyb3VIUGtidFVwNUN1TmNYdWtnWm9xR1MtN2lEbGFNQkpLdFg4YkxudWtFOXJaVkVENlRKYWFFX2FiLXNhRXBrYTh4RUZPZ3VkSXIzMkc3RHRBY29heGJIZTBuYVFZdzRVdU50THEtRDVSdEV1SWFnMnpmSWE1akdBbjBiOWhNYTUwenh3dEpmMkZtMHBKUG9QWHZmdXpVVQ?oc=5",
-   "date": "2026-12-31",
-   "source": "CIC News",
-   "label": "Canada",
-   "snippet": "Canada has extended a temporary measure that allows eligible foreign workers in Quebec to obtain work permits while the province assesses their applications for permanent selection under its Skilled Worker Selection Program (PSTQ). The measure, which had been set to expire on Dec. 31, 2026, will now remain in place until Dec. 31, 2027, ac",
-   "lead": "Canada has extended a temporary measure that allows eligible foreign workers in Quebec to obtain work permits while the province assesses their applications for permanent selection under its Skilled Worker Selection Program (PSTQ). The measure, which had been set to expire on Dec. 31, 2026, will now remain in place until Dec. 31, 2027, according to a notice published by Immigration, Refugees and Citizenship Canada (IRCC) on Dec. 23. ...",
-   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/Quebec-PSTQ-extension-work-permits.jpg",
-   "why": [
-    "Affects work visas",
-    "Announces a change"
-   ],
-   "tags": [
-    "Work visa",
-    "Canada"
-   ],
-   "rank": 18,
-   "must_read": false
-  },
-  {
-   "desk": "Immigration",
-   "score": 7,
-   "priority": 78,
+   "score": 6,
+   "priority": 60,
    "title": "Australia tightened student and family visa routes in 2026; what Indians need to know for 2027",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTkIwaUtlekphU3R1SXB6YVZueXVkRWRSNXVaeGVFb1pNV3lYbTBackVpRGtUVWZhWHNRRnRVRUM5N2lMVGVmQWExQUI4anJjWjB0YUhBb1gwRGJoeEpCOTJ2TDB5LURXajZfZEFhMGllOHJrSk5lZkVGdzZ0YmtjZkZLdjFwWngxcDUxVmM1bkdfbFhrUXdGcnBxTkI0bjFiZ3I5d3c1UWxZN0F5TTRLN2VhN3FLUVpnbExoelNESVU2QlNDbnN0dUtLb29leDlyNmJqOXotTkIzQUZzelNRWm1OeVFDYWtoTmRyM1pB0gHzAUFVX3lxTE9BRmota0xweHFCU2tUd0NtZW10QUp3SUVha1ZkdGVDVV9DU0t0Y0FkN2k1RW5EWUxvZks5VnAwTVhTNTZaMmdFSlhNNUd4VjJhVWw0Uzdqbm1kS0dmRHBBeFh2b0k3U3RXdHprLXdyM3FFRkM3bHB1dXlfdUZMb3VEQzBXcWRUaWM2YzdRbUhYeVJzb2xQVWU4ckJfVFR2U1pranVfbGxTU3VaVVdsT3R5aGJES1AxeGctVEVZYXd5Y3hnVWRodkZNeTJxcEUzMi1TNHNmOXh3VUwxMFdPQXp3RF94TUNiMjM2Uzk5TEFlNUpJcw?oc=5",
    "date": "2026-12-30",
@@ -848,57 +875,13 @@
     "Student / Graduate",
     "Australia"
    ],
-   "rank": 19,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 75,
-   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 31, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290",
-   "date": "2026-12-31",
-   "source": "RBI",
-   "label": "Banking & Rates",
-   "snippet": "Press Releases - Reserve Bank of India",
-   "lead": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Thursday, December 31, 2026, as under: 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 .",
-   "image": null,
-   "why": [
-    "Rates and liquidity",
-    "Regulator: RBI"
-   ],
-   "tags": [
-    "Banking & Rates"
-   ],
-   "rank": 20,
-   "must_read": false
-  },
-  {
-   "desk": "Policy",
-   "score": 9,
-   "priority": 75,
-   "title": "Government extends deadline for submission of fresh applications under PLI Scheme for Textiles till 28th February, 2027",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356904",
-   "date": "2026-12-30",
-   "source": "PIB",
-   "label": "Industry & Manufacturing",
-   "snippet": "The deadline for submission of fresh applications and migration of applicants from previous rounds to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles has been extended up to 28",
-   "lead": "Ministry of Textiles Government extends deadline for submission of fresh applications under PLI Scheme for Textiles till 28th February, 2027 Posted On: 30 DEC 2026 1:19PM by PIB Delhi The deadline for submission of fresh applications and migration of applicants from previous rounds to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles has been extended up to 28th February, 2027. The extension aims to facilitate ...",
-   "image": null,
-   "why": [
-    "Subsidy or incentive",
-    "Rule change"
-   ],
-   "tags": [
-    "Industry & Manufacturing"
-   ],
    "rank": 21,
    "must_read": false
   },
   {
    "desk": "Immigration",
-   "score": 6,
-   "priority": 67,
+   "score": 5,
+   "priority": 50,
    "title": "Netherlands | New minimum salary thresholds effective Jan. 1, 2027",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaEZhaUpkdUxSc2prZFRrUFBDRmRNYzhRY1Q0UUx1MmxwMTlGZEItcWxSWF9PSnBJVTRLZG85YXNUOW16emstZkRfaDRfdjRRVWhFYUtoMzNhdVVERkpVUG1SQ2FPdmlkRzhYWlA1bTU0VHgtM185UnppMlA0Y25hUEROM09JdGdkbngzUnhWQi1IZU5pUkl3M2d4RUpJY2dnQ1E?oc=5",
    "date": "2026-12-30",
@@ -920,23 +903,22 @@
   },
   {
    "desk": "Immigration",
-   "score": 6,
-   "priority": 67,
-   "title": "New work permit rules and a royal procession: What changes in Denmark in January",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX21ibHhpNGo1Smw1SEItZ1JoQXplcXloMXo4a3paX1FrM1hqUWpWQV81UXdiTm9OdnliTkZ6U2J6YzBnT3VhOWJmZ3duUjJzUHlLajA2T3RFTHIxbGZVaW92akdvbkNvY01GOTJvRTVjVTZNcEVVSUdFY0Y1b1ZRbk5XU0lXX2YyaXJocVl4VTY2ZnRuRzd3YmFHcEM3dlB1Qk9nUmZtNUlZQ094ZGVzSEZ3?oc=5",
-   "date": "2026-12-29",
-   "source": "The Local Denmark",
-   "label": "Denmark",
-   "snippet": "A lower work permit salary threshold, stricter student grant rules, a royal procession, and a visit from K-pop superstars aespa. Here’s what changes in Denmark in January 2027.",
-   "lead": "About Us Contact Us News Archive Search articles All topics Advertise with us Post a job ad Get The Local App The Local Europe AB Västmannagatan 43 113 25 Stockholm Sweden Add a comment Add The Local as a preferred source A lower work permit salary threshold, stricter student grant rules, a royal procession, and a visit from K-pop superstars aespa. Here’s what changes in Denmark in January 2027. From January 1st, 2027, Danish companies ...",
-   "image": null,
+   "score": 5,
+   "priority": 50,
+   "title": "What foreign workers in Korea need to know about year-end tax settlement",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUZ0NkxwclZScUNabXlxUm9QQ1RibGxNOHJmbGhHY2d3UkhUSVkzMmYyS1pqbzkza2NjYWhpX3BDVVNkVHVXZWxsUUw1OXhXblU2cjhUenBqanItN2hnZi14REJsNko1NXpOYTMwRVdMbmZFUmhrRE5FR3g5Z2xmSmFqN2d2dzdtcVlyRW1SZWQwQzlQckxNREVncFB2VEF0RXRuNHI3dmIxR19WSWNseEtETlRBS3ZOM1HSAb8BQVVfeXFMTWtaVWJpczFOVFN2cXpzVEgxZE4tRkJsb0lpMFd4bC1abHY1UEVFUExESTA0TkJTMmpXTFVWTWpqT2UyODBHOVhINTZNWmFUVFZURjJZQnFhdHladkFUaEU4ZU50dC1xMGJ3ek01R2hCWjF1SEhKRlN6Z2ItS1FhUWpQcW9FeW52UXgwVFBGYzFpLXhfZkNHbjYwSUxVZTVNMmFabVpwXzVDeUthS0NITmdGTjROdnlOdldiaS1IeHM?oc=5",
+   "date": "2026-12-28",
+   "source": "The Korea Times",
+   "label": "South Korea",
+   "snippet": "About 700,000 foreign workers are expected to complete their 2026 year-end tax settlement in February 2027, the National Tax Service (NTS) said Mon...",
+   "lead": "Listen Text Size Print Summary Close summary About 700,000 foreign workers in Korea are expected to complete their 2026 year-end tax settlement in February 2027, the National Tax Service said Monday. Workers who are Korean tax residents follow the same settlement process as Korean nationals. They can share records with employers from Dec. 1, 2026, to Jan. 19, 2027, or download records from Hometax starting Jan. 15 and submit them ...",
+   "image": "https://newsimg.koreatimes.co.kr/2026/12/28/92ead0d6-5c9a-4366-8490-f669ba5d3559.jpg",
    "why": [
-    "Affects work visas",
-    "Announces a change"
+    "Affects permanent residence"
    ],
    "tags": [
-    "Work visa",
-    "Denmark"
+    "PR / Settlement",
+    "South Korea"
    ],
    "rank": 23,
    "must_read": false
